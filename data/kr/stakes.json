@@ -1,0 +1,3289 @@
+{
+"_doc": "주요주주 지분. from=주주(company id, holder id, P|org|이름), to=상장사 id, pct=지분율(%), asof=기준일. 사업보고서(2025년 말) 최대주주 현황과 5% 대량보유 신고를 모은 etfshopping 페이지(DART 인용) 기준. 해외 운용사·소액은 제외.",
+"asOf": "2025년 말 사업보고서 · 5% 신고는 각 신고일",
+"source": {
+"name": "DART 사업보고서·대량보유 신고 (etfshopping.com 정리, 2026.10~12 조회)",
+"url": "https://etfshopping.com/stock/005930/company"
+},
+"holders": {
+"P|samsung|이재용": {
+"name": "이재용",
+"kind": "person",
+"org": "samsung"
+},
+"P|samsung|이부진": {
+"name": "이부진",
+"kind": "person",
+"org": "samsung"
+},
+"f_삼성문화재단": {
+"name": "삼성문화재단",
+"kind": "foundation",
+"group": "samsung"
+},
+"f_삼성생명공익재단": {
+"name": "삼성생명공익재단",
+"kind": "foundation",
+"group": "samsung"
+},
+"P|samsung|이서현": {
+"name": "이서현",
+"kind": "person",
+"org": "samsung"
+},
+"pub_nps": {
+"name": "국민연금",
+"kind": "public"
+},
+"P|samsung|홍라희": {
+"name": "홍라희",
+"kind": "person",
+"org": "samsung"
+},
+"P|c042700|곽동신": {
+"name": "곽동신",
+"kind": "person",
+"org": "c042700"
+},
+"P|c042700|곽영미": {
+"name": "곽영미",
+"kind": "person",
+"org": "c042700"
+},
+"P|c042700|곽영아": {
+"name": "곽영아",
+"kind": "person",
+"org": "c042700"
+},
+"P|c042700|곽명신": {
+"name": "곽명신",
+"kind": "person",
+"org": "c042700"
+},
+"P|c042700|곽혜신": {
+"name": "곽혜신",
+"kind": "person",
+"org": "c042700"
+},
+"P|c042700|곽호성": {
+"name": "곽호성",
+"kind": "person",
+"org": "c042700"
+},
+"P|c042700|곽호중": {
+"name": "곽호중",
+"kind": "person",
+"org": "c042700"
+},
+"P|sk|최태원": {
+"name": "최태원",
+"kind": "person",
+"org": "sk"
+},
+"P|sk|최기원": {
+"name": "최기원",
+"kind": "person",
+"org": "sk"
+},
+"P|hyundai|정몽구": {
+"name": "정몽구",
+"kind": "person",
+"org": "hyundai"
+},
+"P|hyundai|정의선": {
+"name": "정의선",
+"kind": "person",
+"org": "hyundai"
+},
+"h_celhold": {
+"name": "셀트리온홀딩스",
+"kind": "holdco",
+"group": "celltrion"
+},
+"P|celltrion|서정진": {
+"name": "서정진",
+"kind": "person",
+"org": "celltrion"
+},
+"h_celskin": {
+"name": "셀트리온스킨큐어",
+"kind": "holdco",
+"group": "celltrion"
+},
+"h_hsteel": {
+"name": "현대제철",
+"kind": "holdco",
+"group": "hyundai"
+},
+"h_hwimpact": {
+"name": "한화임팩트파트너스",
+"kind": "holdco",
+"group": "hanwha"
+},
+"pub_kdb": {
+"name": "한국산업은행",
+"kind": "public"
+},
+"pub_kobc": {
+"name": "한국해양진흥공사",
+"kind": "public"
+},
+"P|c138040|조정호": {
+"name": "조정호",
+"kind": "person",
+"org": "c138040"
+},
+"h_hyosung": {
+"name": "효성",
+"kind": "holdco",
+"group": "hyosung"
+},
+"P|hyosung|조현준": {
+"name": "조현준",
+"kind": "person",
+"org": "hyosung"
+},
+"h_ypc": {
+"name": "와이피씨",
+"kind": "holdco",
+"group": "youngpoong"
+},
+"P|youngpoong|장형진": {
+"name": "장형진",
+"kind": "person",
+"org": "youngpoong"
+},
+"h_youngpoong": {
+"name": "영풍",
+"kind": "holdco",
+"group": "youngpoong"
+},
+"P|youngpoong|최윤범": {
+"name": "최윤범",
+"kind": "person",
+"org": "youngpoong"
+},
+"f_아산사회복지재단": {
+"name": "아산사회복지재단",
+"kind": "foundation",
+"group": "hdhyundai"
+},
+"f_현대차정몽구재단": {
+"name": "현대차 정몽구 재단",
+"kind": "foundation",
+"group": "hyundai"
+},
+"f_포항공과대학교": {
+"name": "포항공과대학교",
+"kind": "foundation",
+"group": "posco"
+},
+"P|lg|구광모": {
+"name": "구광모",
+"kind": "person",
+"org": "lg"
+},
+"P|lg|구본식": {
+"name": "구본식",
+"kind": "person",
+"org": "lg"
+},
+"P|lg|김영식": {
+"name": "김영식",
+"kind": "person",
+"org": "lg"
+},
+"P|lg|구본능": {
+"name": "구본능",
+"kind": "person",
+"org": "lg"
+},
+"P|lg|구연경": {
+"name": "구연경",
+"kind": "person",
+"org": "lg"
+},
+"f_LG연암학원": {
+"name": "LG연암학원",
+"kind": "foundation",
+"group": "lg"
+},
+"P|lg|구형모": {
+"name": "구형모",
+"kind": "person",
+"org": "lg"
+},
+"f_LG연암문화재단": {
+"name": "LG연암문화재단",
+"kind": "foundation",
+"group": "lg"
+},
+"P|lg|구본준": {
+"name": "구본준",
+"kind": "person",
+"org": "lg"
+},
+"h_miraecap": {
+"name": "미래에셋캐피탈",
+"kind": "holdco",
+"group": "mirae"
+},
+"P|kakao|김범수": {
+"name": "김범수",
+"kind": "person",
+"org": "kakao"
+},
+"h_kcube": {
+"name": "케이큐브홀딩스",
+"kind": "holdco",
+"group": "kakao"
+},
+"h_hwenergy": {
+"name": "한화에너지",
+"kind": "holdco",
+"group": "hanwha"
+},
+"P|hanjin|조원태": {
+"name": "조원태",
+"kind": "person",
+"org": "hanjin"
+},
+"P|hanjin|조현민": {
+"name": "조현민",
+"kind": "person",
+"org": "hanjin"
+},
+"P|hanjin|이명희": {
+"name": "이명희",
+"kind": "person",
+"org": "hanjin"
+},
+"f_정석인하학원": {
+"name": "정석인하학원",
+"kind": "foundation",
+"group": "hanjin"
+},
+"f_정석물류학술재단": {
+"name": "정석물류학술재단",
+"kind": "foundation",
+"group": "hanjin"
+},
+"h_hobancon": {
+"name": "호반건설",
+"kind": "holdco",
+"group": "hoban"
+},
+"P|hdhyundai|정몽준": {
+"name": "정몽준",
+"kind": "person",
+"org": "hdhyundai"
+},
+"P|hdhyundai|정기선": {
+"name": "정기선",
+"kind": "person",
+"org": "hdhyundai"
+},
+"P|db|김남호": {
+"name": "김남호",
+"kind": "person",
+"org": "db"
+},
+"P|db|김준기": {
+"name": "김준기",
+"kind": "person",
+"org": "db"
+},
+"f_DB김준기문화재단": {
+"name": "DB김준기문화재단",
+"kind": "foundation",
+"group": "db"
+},
+"P|db|김주원": {
+"name": "김주원",
+"kind": "person",
+"org": "db"
+},
+"h_aramco": {
+"name": "사우디 아람코",
+"kind": "holdco",
+"group": null
+},
+"P|doosan|박정원": {
+"name": "박정원",
+"kind": "person",
+"org": "doosan"
+},
+"P|doosan|박지원": {
+"name": "박지원",
+"kind": "person",
+"org": "doosan"
+},
+"P|doosan|박진원": {
+"name": "박진원",
+"kind": "person",
+"org": "doosan"
+},
+"P|doosan|박용성": {
+"name": "박용성",
+"kind": "person",
+"org": "doosan"
+},
+"P|doosan|박용현": {
+"name": "박용현",
+"kind": "person",
+"org": "doosan"
+},
+"f_두산연강재단": {
+"name": "두산연강재단",
+"kind": "foundation",
+"group": "doosan"
+},
+"P|doosan|박석원": {
+"name": "박석원",
+"kind": "person",
+"org": "doosan"
+},
+"P|doosan|박태원": {
+"name": "박태원",
+"kind": "person",
+"org": "doosan"
+},
+"pub_kexim": {
+"name": "한국수출입은행",
+"kind": "public"
+},
+"P|krafton|장병규": {
+"name": "장병규",
+"kind": "person",
+"org": "krafton"
+},
+"h_bonangels": {
+"name": "본엔젤스벤처파트너스",
+"kind": "holdco",
+"group": "krafton"
+},
+"P|krafton|김형준": {
+"name": "김형준",
+"kind": "person",
+"org": "krafton"
+},
+"P|krafton|김창한": {
+"name": "김창한",
+"kind": "person",
+"org": "krafton"
+},
+"h_lig": {
+"name": "LIG",
+"kind": "holdco",
+"group": "lig"
+},
+"h_amorehold": {
+"name": "아모레퍼시픽홀딩스",
+"kind": "holdco",
+"group": "amore"
+},
+"P|amore|서경배": {
+"name": "서경배",
+"kind": "person",
+"org": "amore"
+},
+"f_아모레퍼시픽재단": {
+"name": "아모레퍼시픽재단",
+"kind": "foundation",
+"group": "amore"
+},
+"h_hkcompany": {
+"name": "한국앤컴퍼니",
+"kind": "holdco",
+"group": "hankook"
+},
+"P|hankook|조현범": {
+"name": "조현범",
+"kind": "person",
+"org": "hankook"
+},
+"P|hankook|조희경": {
+"name": "조희경",
+"kind": "person",
+"org": "hankook"
+},
+"P|hybe|방시혁": {
+"name": "방시혁",
+"kind": "person",
+"org": "hybe"
+},
+"h_lscable": {
+"name": "LS전선",
+"kind": "holdco",
+"group": "ls"
+},
+"P|ls|구자은": {
+"name": "구자은",
+"kind": "person",
+"org": "ls"
+},
+"P|ls|구동휘": {
+"name": "구동휘",
+"kind": "person",
+"org": "ls"
+},
+"P|ls|구자용": {
+"name": "구자용",
+"kind": "person",
+"org": "ls"
+},
+"P|ls|구자철": {
+"name": "구자철",
+"kind": "person",
+"org": "ls"
+},
+"P|ls|구자열": {
+"name": "구자열",
+"kind": "person",
+"org": "ls"
+},
+"P|ls|구자균": {
+"name": "구자균",
+"kind": "person",
+"org": "ls"
+},
+"h_netmarble": {
+"name": "넷마블",
+"kind": "holdco",
+"group": "netmarble"
+},
+"P|gs|허용수": {
+"name": "허용수",
+"kind": "person",
+"org": "gs"
+},
+"P|gs|허준홍": {
+"name": "허준홍",
+"kind": "person",
+"org": "gs"
+},
+"P|gs|허창수": {
+"name": "허창수",
+"kind": "person",
+"org": "gs"
+},
+"P|gs|허서홍": {
+"name": "허서홍",
+"kind": "person",
+"org": "gs"
+},
+"P|gs|허세홍": {
+"name": "허세홍",
+"kind": "person",
+"org": "gs"
+},
+"P|gs|허연수": {
+"name": "허연수",
+"kind": "person",
+"org": "gs"
+},
+"P|gs|허태수": {
+"name": "허태수",
+"kind": "person",
+"org": "gs"
+},
+"h_daoutech": {
+"name": "다우기술",
+"kind": "holdco",
+"group": "daoukiwoom"
+},
+"P|hanwha|김승연": {
+"name": "김승연",
+"kind": "person",
+"org": "hanwha"
+},
+"P|hanwha|김동관": {
+"name": "김동관",
+"kind": "person",
+"org": "hanwha"
+},
+"P|hanwha|김동선": {
+"name": "김동선",
+"kind": "person",
+"org": "hanwha"
+},
+"P|hanwha|김동원": {
+"name": "김동원",
+"kind": "person",
+"org": "hanwha"
+},
+"f_북일학원": {
+"name": "북일학원",
+"kind": "foundation",
+"group": "hanwha"
+},
+"h_jhtg": {
+"name": "중흥토건",
+"kind": "holdco",
+"group": "jungheung"
+},
+"h_jhcon": {
+"name": "중흥건설",
+"kind": "holdco",
+"group": "jungheung"
+},
+"h_orionhold": {
+"name": "오리온홀딩스",
+"kind": "holdco",
+"group": "orion"
+},
+"P|orion|이화경": {
+"name": "이화경",
+"kind": "person",
+"org": "orion"
+},
+"P|orion|담서원": {
+"name": "담서원",
+"kind": "person",
+"org": "orion"
+},
+"P|c008930|신동국": {
+"name": "신동국",
+"kind": "person",
+"org": "c008930"
+},
+"P|c008930|임주현": {
+"name": "임주현",
+"kind": "person",
+"org": "c008930"
+},
+"h_hyjm": {
+"name": "한양정밀",
+"kind": "holdco",
+"group": null
+},
+"P|c008930|임종훈": {
+"name": "임종훈",
+"kind": "person",
+"org": "c008930"
+},
+"P|c008930|송영숙": {
+"name": "송영숙",
+"kind": "person",
+"org": "c008930"
+},
+"f_임성기재단": {
+"name": "임성기재단",
+"kind": "foundation",
+"group": null
+},
+"f_가현문화재단": {
+"name": "가현문화재단",
+"kind": "foundation",
+"group": null
+},
+"h_hdsite": {
+"name": "HD현대사이트솔루션",
+"kind": "holdco",
+"group": "hdhyundai"
+},
+"h_hobanind": {
+"name": "호반산업",
+"kind": "holdco",
+"group": "hoban"
+},
+"h_daisy": {
+"name": "데이지파트너스",
+"kind": "holdco",
+"group": "ecopro"
+},
+"P|ecopro|이동채": {
+"name": "이동채",
+"kind": "person",
+"org": "ecopro"
+},
+"P|ecopro|이선이": {
+"name": "이선이",
+"kind": "person",
+"org": "ecopro"
+},
+"P|samsung|이정호": {
+"name": "이정호",
+"kind": "person",
+"org": "samsung"
+},
+"P|samsung|허정우": {
+"name": "허정우",
+"kind": "person",
+"org": "samsung"
+},
+"h_wonik": {
+"name": "원익",
+"kind": "holdco",
+"group": "wonik"
+},
+"P|wonik|이용한": {
+"name": "이용한",
+"kind": "person",
+"org": "wonik"
+},
+"h_kakaoent": {
+"name": "카카오엔터테인먼트",
+"kind": "holdco",
+"group": "kakao"
+},
+"h_cj": {
+"name": "CJ",
+"kind": "holdco",
+"group": "cj"
+},
+"P|cj|이재현": {
+"name": "이재현",
+"kind": "person",
+"org": "cj"
+},
+"P|harim|김홍국": {
+"name": "김홍국",
+"kind": "person",
+"org": "harim"
+},
+"h_krbiotech": {
+"name": "한국바이오텍",
+"kind": "holdco",
+"group": "harim"
+},
+"h_allpum": {
+"name": "올품",
+"kind": "holdco",
+"group": "harim"
+},
+"h_nhfin": {
+"name": "농협금융지주",
+"kind": "holdco",
+"group": "nh"
+},
+"P|kakao|김재영": {
+"name": "김재영",
+"kind": "person",
+"org": "kakao"
+},
+"h_dsph": {
+"name": "두산포트폴리오홀딩스",
+"kind": "holdco",
+"group": "doosan"
+},
+"h_emoney": {
+"name": "이머니",
+"kind": "holdco",
+"group": "daoukiwoom"
+},
+"P|daoukiwoom|김익래": {
+"name": "김익래",
+"kind": "person",
+"org": "daoukiwoom"
+},
+"P|daoukiwoom|김동준": {
+"name": "김동준",
+"kind": "person",
+"org": "daoukiwoom"
+},
+"h_kolon": {
+"name": "코오롱",
+"kind": "holdco",
+"group": "kolon"
+},
+"P|kolon|이웅열": {
+"name": "이웅열",
+"kind": "person",
+"org": "kolon"
+},
+"h_kolonls": {
+"name": "코오롱생명과학",
+"kind": "holdco",
+"group": "kolon"
+},
+"h_kolonglo": {
+"name": "코오롱글로텍",
+"kind": "holdco",
+"group": "kolon"
+},
+"pub_gov": {
+"name": "정부(기획재정부)",
+"kind": "public"
+},
+"P|c278470|김병훈": {
+"name": "김병훈",
+"kind": "person",
+"org": "c278470"
+},
+"P|c278470|신재하": {
+"name": "신재하",
+"kind": "person",
+"org": "c278470"
+},
+"h_srs": {
+"name": "삼양라운드스퀘어",
+"kind": "holdco",
+"group": null
+},
+"P|c003230|김정수": {
+"name": "김정수",
+"kind": "person",
+"org": "c003230"
+},
+"P|c003230|전인장": {
+"name": "전인장",
+"kind": "person",
+"org": "c003230"
+},
+"f_삼양이건장학재단": {
+"name": "삼양이건장학재단",
+"kind": "foundation",
+"group": null
+},
+"P|c071050|김남구": {
+"name": "김남구",
+"kind": "person",
+"org": "c071050"
+},
+"P|c128940|신동국": {
+"name": "신동국",
+"kind": "person",
+"org": "c128940"
+},
+"f_유한재단": {
+"name": "유한재단",
+"kind": "foundation",
+"group": null
+},
+"P|c196170|박순재": {
+"name": "박순재",
+"kind": "person",
+"org": "c196170"
+},
+"P|c028300|진양곤": {
+"name": "진양곤",
+"kind": "person",
+"org": "c028300"
+},
+"h_hlbls": {
+"name": "HLB생명과학",
+"kind": "holdco",
+"group": null
+},
+"h_isu": {
+"name": "이수",
+"kind": "holdco",
+"group": null
+},
+"P|c007660|김선정": {
+"name": "김선정",
+"kind": "person",
+"org": "c007660"
+},
+"P|c062040|박동석": {
+"name": "박동석",
+"kind": "person",
+"org": "c062040"
+},
+"P|c062040|강은숙": {
+"name": "강은숙",
+"kind": "person",
+"org": "c062040"
+},
+"h_samyangcorp": {
+"name": "삼양사",
+"kind": "holdco",
+"group": "samyang"
+},
+"h_daeduck": {
+"name": "대덕",
+"kind": "holdco",
+"group": null
+},
+"f_대덕복지재단": {
+"name": "대덕복지재단",
+"kind": "foundation",
+"group": null
+},
+"P|c036930|황철주": {
+"name": "황철주",
+"kind": "person",
+"org": "c036930"
+},
+"P|c036930|황은석": {
+"name": "황은석",
+"kind": "person",
+"org": "c036930"
+},
+"h_soha": {
+"name": "소화",
+"kind": "holdco",
+"group": null
+},
+"P|c000250|전인석": {
+"name": "전인석",
+"kind": "person",
+"org": "c000250"
+},
+"P|c000250|윤은화": {
+"name": "윤은화",
+"kind": "person",
+"org": "c000250"
+},
+"h_simmtechh": {
+"name": "심텍홀딩스",
+"kind": "holdco",
+"group": null
+},
+"P|c058470|이채윤": {
+"name": "이채윤",
+"kind": "person",
+"org": "c058470"
+},
+"P|c108490|김병수": {
+"name": "김병수",
+"kind": "person",
+"org": "c108490"
+},
+"P|c310210|김현태": {
+"name": "김현태",
+"kind": "person",
+"org": "c310210"
+},
+"P|c310210|김현석": {
+"name": "김현석",
+"kind": "person",
+"org": "c310210"
+},
+"P|c039030|성규동": {
+"name": "성규동",
+"kind": "person",
+"org": "c039030"
+},
+"P|c039030|정윤혜": {
+"name": "정윤혜",
+"kind": "person",
+"org": "c039030"
+},
+"P|c053800|안철수": {
+"name": "안철수",
+"kind": "person",
+"org": "c053800"
+},
+"f_동그라미재단": {
+"name": "동그라미재단",
+"kind": "foundation",
+"group": null
+},
+"h_heat2025": {
+"name": "히트2025홀딩스",
+"kind": "holdco",
+"group": null
+},
+"P|c031980|박경수": {
+"name": "박경수",
+"kind": "person",
+"org": "c031980"
+},
+"P|c031980|박은영": {
+"name": "박은영",
+"kind": "person",
+"org": "c031980"
+},
+"P|c031980|김선경": {
+"name": "김선경",
+"kind": "person",
+"org": "c031980"
+},
+"P|c031980|박래형": {
+"name": "박래형",
+"kind": "person",
+"org": "c031980"
+}
+},
+"stakes": [
+{
+"from": "c028260",
+"to": "c032830",
+"pct": 19.34,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이재용",
+"to": "c032830",
+"pct": 10.44,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이부진",
+"to": "c032830",
+"pct": 5.76,
+"asof": "2025년 말"
+},
+{
+"from": "f_삼성문화재단",
+"to": "c032830",
+"pct": 4.68,
+"asof": "2025년 말"
+},
+{
+"from": "f_삼성생명공익재단",
+"to": "c032830",
+"pct": 2.18,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이서현",
+"to": "c032830",
+"pct": 1.15,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c032830",
+"pct": 7.07,
+"asof": "2024년 말"
+},
+{
+"from": "c032830",
+"to": "c005930",
+"pct": 8.51,
+"asof": "2025년 말"
+},
+{
+"from": "c028260",
+"to": "c005930",
+"pct": 5.05,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이재용",
+"to": "c005930",
+"pct": 1.65,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|홍라희",
+"to": "c005930",
+"pct": 1.49,
+"asof": "2025년 말"
+},
+{
+"from": "c000810",
+"to": "c005930",
+"pct": 1.49,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c005930",
+"pct": 7.26,
+"asof": "2024년 말"
+},
+{
+"from": "P|samsung|이재용",
+"to": "c028260",
+"pct": 19.76,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이서현",
+"to": "c028260",
+"pct": 6.8,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이부진",
+"to": "c028260",
+"pct": 6.1,
+"asof": "2025년 말"
+},
+{
+"from": "f_삼성생명공익재단",
+"to": "c028260",
+"pct": 1.17,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|홍라희",
+"to": "c028260",
+"pct": 1.05,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c028260",
+"pct": 8.19,
+"asof": "2025-11-19",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c042700|곽동신",
+"to": "c042700",
+"pct": 33.51,
+"asof": "2025년 말"
+},
+{
+"from": "P|c042700|곽영미",
+"to": "c042700",
+"pct": 4.42,
+"asof": "2025년 말"
+},
+{
+"from": "P|c042700|곽영아",
+"to": "c042700",
+"pct": 4.17,
+"asof": "2025년 말"
+},
+{
+"from": "P|c042700|곽명신",
+"to": "c042700",
+"pct": 4.16,
+"asof": "2025년 말"
+},
+{
+"from": "P|c042700|곽혜신",
+"to": "c042700",
+"pct": 4.11,
+"asof": "2025년 말"
+},
+{
+"from": "P|c042700|곽호성",
+"to": "c042700",
+"pct": 2.58,
+"asof": "2025년 말"
+},
+{
+"from": "P|c042700|곽호중",
+"to": "c042700",
+"pct": 2.58,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c042700",
+"pct": 5.39,
+"asof": "2024-10-07",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c034730",
+"to": "c402340",
+"pct": 32.14,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c402340",
+"pct": 8.8,
+"asof": "2026-01-02",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|sk|최태원",
+"to": "c034730",
+"pct": 17.9,
+"asof": "2025년 말"
+},
+{
+"from": "P|sk|최기원",
+"to": "c034730",
+"pct": 6.66,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c034730",
+"pct": 7.75,
+"asof": "2025-02-04",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c051910",
+"to": "c373220",
+"pct": 79.38,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c373220",
+"pct": 6.35,
+"asof": "2024년 말",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005930",
+"to": "c009150",
+"pct": 23.69,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c009150",
+"pct": 9.87,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c028260",
+"to": "c207940",
+"pct": 43.06,
+"asof": "2025년 말"
+},
+{
+"from": "c005930",
+"to": "c207940",
+"pct": 31.22,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c207940",
+"pct": 6.88,
+"asof": "2026-07-31",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c012330",
+"to": "c005380",
+"pct": 22.36,
+"asof": "2025년 말"
+},
+{
+"from": "P|hyundai|정몽구",
+"to": "c005380",
+"pct": 5.57,
+"asof": "2025년 말"
+},
+{
+"from": "P|hyundai|정의선",
+"to": "c005380",
+"pct": 2.73,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c005380",
+"pct": 7.15,
+"asof": "2024-09-25",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_celhold",
+"to": "c068270",
+"pct": 24.44,
+"asof": "2025년 말"
+},
+{
+"from": "P|celltrion|서정진",
+"to": "c068270",
+"pct": 4.03,
+"asof": "2025년 말"
+},
+{
+"from": "h_celskin",
+"to": "c068270",
+"pct": 2.08,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c068270",
+"pct": 7.28,
+"asof": "2026-08-03",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005380",
+"to": "c000270",
+"pct": 35.17,
+"asof": "2025년 말"
+},
+{
+"from": "P|hyundai|정의선",
+"to": "c000270",
+"pct": 1.81,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000270",
+"pct": 7.14,
+"asof": "2024년 말",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c000270",
+"to": "c012330",
+"pct": 18.1,
+"asof": "2025년 말"
+},
+{
+"from": "P|hyundai|정몽구",
+"to": "c012330",
+"pct": 7.47,
+"asof": "2025년 말"
+},
+{
+"from": "h_hsteel",
+"to": "c012330",
+"pct": 6.07,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c012330",
+"pct": 9.51,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005930",
+"to": "c006400",
+"pct": 19.44,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c006400",
+"pct": 7.97,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c000880",
+"to": "c012450",
+"pct": 32.18,
+"asof": "2025년 말"
+},
+{
+"from": "h_hwimpact",
+"to": "c012450",
+"pct": 2.27,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c012450",
+"pct": 7.92,
+"asof": "2025-08-27",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c000150",
+"to": "c034020",
+"pct": 30.39,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c034020",
+"pct": 7.63,
+"asof": "2026-07-31",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c009540",
+"to": "c329180",
+"pct": 69.23,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c329180",
+"pct": 8.02,
+"asof": "2026-09-08",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c003550",
+"to": "c066570",
+"pct": 35.26,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c066570",
+"pct": 6.48,
+"asof": "2025-08-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c032830",
+"to": "c000810",
+"pct": 15.43,
+"asof": "2025년 말"
+},
+{
+"from": "f_삼성문화재단",
+"to": "c000810",
+"pct": 3.15,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000810",
+"pct": 6.94,
+"asof": "2024년 말",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_nps",
+"to": "c035420",
+"pct": 8.22,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c006260",
+"to": "c010120",
+"pct": 48.46,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c010120",
+"pct": 8.79,
+"asof": "2025-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005930",
+"to": "c018260",
+"pct": 22.58,
+"asof": "2025년 말"
+},
+{
+"from": "c028260",
+"to": "c018260",
+"pct": 17.08,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이재용",
+"to": "c018260",
+"pct": 9.2,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c018260",
+"pct": 8.7,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_nps",
+"to": "c005490",
+"pct": 7.96,
+"asof": "2025년 말"
+},
+{
+"from": "pub_kdb",
+"to": "c011200",
+"pct": 35.42,
+"asof": "2025년 말"
+},
+{
+"from": "pub_kobc",
+"to": "c011200",
+"pct": 32.28,
+"asof": "2025-09-19",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_nps",
+"to": "c011200",
+"pct": 5.01,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c138040|조정호",
+"to": "c138040",
+"pct": 55.78,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c138040",
+"pct": 6.79,
+"asof": "2025-02-21",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_hyosung",
+"to": "c298040",
+"pct": 32.47,
+"asof": "2025년 말"
+},
+{
+"from": "P|hyosung|조현준",
+"to": "c298040",
+"pct": 9.99,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c298040",
+"pct": 10.13,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_ypc",
+"to": "c010130",
+"pct": 25.21,
+"asof": "2025년 말",
+"unc": true
+},
+{
+"from": "P|youngpoong|장형진",
+"to": "c010130",
+"pct": 3.46,
+"asof": "2025년 말",
+"unc": true
+},
+{
+"from": "h_youngpoong",
+"to": "c010130",
+"pct": 41.13,
+"asof": "2026-05-20",
+"unc": true,
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|youngpoong|최윤범",
+"to": "c010130",
+"pct": 17.72,
+"asof": "2026-08-06",
+"unc": true,
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_nps",
+"to": "c010130",
+"pct": 5.48,
+"asof": "2026-07-31",
+"unc": true,
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c267250",
+"to": "c267260",
+"pct": 35.74,
+"asof": "2025년 말"
+},
+{
+"from": "f_아산사회복지재단",
+"to": "c267260",
+"pct": 1.1,
+"asof": "2025년 말"
+},
+{
+"from": "c003550",
+"to": "c051910",
+"pct": 31.52,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c051910",
+"pct": 7.64,
+"asof": "2026-08-03",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c267250",
+"to": "c009540",
+"pct": 35.05,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c009540",
+"pct": 6.55,
+"asof": "2024년 말",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c024110",
+"to": "c033780",
+"pct": 8.06,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c033780",
+"pct": 7.5,
+"asof": "2025-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|hyundai|정의선",
+"to": "c086280",
+"pct": 20.0,
+"asof": "2025년 말"
+},
+{
+"from": "c005380",
+"to": "c086280",
+"pct": 4.88,
+"asof": "2025년 말"
+},
+{
+"from": "f_현대차정몽구재단",
+"to": "c086280",
+"pct": 4.46,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c086280",
+"pct": 9.05,
+"asof": "2026-05-06",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005490",
+"to": "c003670",
+"pct": 58.2,
+"asof": "2025년 말"
+},
+{
+"from": "f_포항공과대학교",
+"to": "c003670",
+"pct": 2.4,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c003670",
+"pct": 5.04,
+"asof": "2025-11-03",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c012450",
+"to": "c042660",
+"pct": 30.44,
+"asof": "2025년 말"
+},
+{
+"from": "c272210",
+"to": "c042660",
+"pct": 11.57,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c042660",
+"pct": 6.66,
+"asof": "2026-06-23",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c034730",
+"to": "c017670",
+"pct": 30.57,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c017670",
+"pct": 8.46,
+"asof": "2026-08-03",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c034730",
+"to": "c096770",
+"pct": 52.09,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c096770",
+"pct": 6.03,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|lg|구광모",
+"to": "c003550",
+"pct": 16.27,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|구본식",
+"to": "c003550",
+"pct": 4.57,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|김영식",
+"to": "c003550",
+"pct": 4.29,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|구본능",
+"to": "c003550",
+"pct": 3.11,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|구연경",
+"to": "c003550",
+"pct": 2.97,
+"asof": "2025년 말"
+},
+{
+"from": "f_LG연암학원",
+"to": "c003550",
+"pct": 2.17,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|구형모",
+"to": "c003550",
+"pct": 1.64,
+"asof": "2025년 말"
+},
+{
+"from": "f_LG연암문화재단",
+"to": "c003550",
+"pct": 1.14,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|구본준",
+"to": "c003550",
+"pct": 1.06,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c003550",
+"pct": 6.29,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c006400",
+"to": "c028050",
+"pct": 11.69,
+"asof": "2025년 말"
+},
+{
+"from": "c028260",
+"to": "c028050",
+"pct": 6.97,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이재용",
+"to": "c028050",
+"pct": 1.54,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c028050",
+"pct": 8.34,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005930",
+"to": "c010140",
+"pct": 15.23,
+"asof": "2025년 말"
+},
+{
+"from": "c032830",
+"to": "c010140",
+"pct": 2.92,
+"asof": "2025년 말"
+},
+{
+"from": "c009150",
+"to": "c010140",
+"pct": 2.06,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c010140",
+"pct": 7.98,
+"asof": "2025-03-19",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_miraecap",
+"to": "c006800",
+"pct": 33.13,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c006800",
+"pct": 7.23,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|kakao|김범수",
+"to": "c035720",
+"pct": 13.28,
+"asof": "2025년 말"
+},
+{
+"from": "h_kcube",
+"to": "c035720",
+"pct": 10.45,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c035720",
+"pct": 5.39,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c012450",
+"to": "c272210",
+"pct": 46.73,
+"asof": "2025년 말"
+},
+{
+"from": "h_hwenergy",
+"to": "c272210",
+"pct": 12.8,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c272210",
+"pct": 7.19,
+"asof": "2025-10-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005380",
+"to": "c030200",
+"pct": 4.86,
+"asof": "2025년 말"
+},
+{
+"from": "c012330",
+"to": "c030200",
+"pct": 3.21,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c030200",
+"pct": 7.05,
+"asof": "2026-02-02",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|hanjin|조원태",
+"to": "c180640",
+"pct": 5.78,
+"asof": "2025년 말"
+},
+{
+"from": "P|hanjin|조현민",
+"to": "c180640",
+"pct": 5.73,
+"asof": "2025년 말"
+},
+{
+"from": "P|hanjin|이명희",
+"to": "c180640",
+"pct": 1.98,
+"asof": "2025년 말"
+},
+{
+"from": "f_정석인하학원",
+"to": "c180640",
+"pct": 1.9,
+"asof": "2025년 말"
+},
+{
+"from": "f_정석물류학술재단",
+"to": "c180640",
+"pct": 1.01,
+"asof": "2025년 말"
+},
+{
+"from": "h_hobancon",
+"to": "c180640",
+"pct": 20.15,
+"asof": "2026-07-10",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|hdhyundai|정몽준",
+"to": "c267250",
+"pct": 26.6,
+"asof": "2025년 말"
+},
+{
+"from": "P|hdhyundai|정기선",
+"to": "c267250",
+"pct": 6.12,
+"asof": "2025년 말"
+},
+{
+"from": "f_아산사회복지재단",
+"to": "c267250",
+"pct": 3.9,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c267250",
+"pct": 7.47,
+"asof": "2025-08-27",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005380",
+"to": "c307950",
+"pct": 31.59,
+"asof": "2025년 말"
+},
+{
+"from": "c012330",
+"to": "c307950",
+"pct": 20.13,
+"asof": "2025년 말"
+},
+{
+"from": "c000270",
+"to": "c307950",
+"pct": 16.24,
+"asof": "2025년 말"
+},
+{
+"from": "P|hyundai|정의선",
+"to": "c307950",
+"pct": 7.33,
+"asof": "2025년 말"
+},
+{
+"from": "P|db|김남호",
+"to": "c005830",
+"pct": 9.19,
+"asof": "2025년 말"
+},
+{
+"from": "P|db|김준기",
+"to": "c005830",
+"pct": 6.07,
+"asof": "2025년 말"
+},
+{
+"from": "f_DB김준기문화재단",
+"to": "c005830",
+"pct": 5.1,
+"asof": "2025년 말"
+},
+{
+"from": "P|db|김주원",
+"to": "c005830",
+"pct": 3.21,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c005830",
+"pct": 8.33,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c180640",
+"to": "c003490",
+"pct": 26.13,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c003490",
+"pct": 8.1,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_aramco",
+"to": "c010950",
+"pct": 63.41,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c010950",
+"pct": 9.35,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c035720",
+"to": "c323410",
+"pct": 27.16,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c323410",
+"pct": 6.01,
+"asof": "2025-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|doosan|박정원",
+"to": "c000150",
+"pct": 7.87,
+"asof": "2025년 말"
+},
+{
+"from": "P|doosan|박지원",
+"to": "c000150",
+"pct": 5.63,
+"asof": "2025년 말"
+},
+{
+"from": "P|doosan|박진원",
+"to": "c000150",
+"pct": 3.72,
+"asof": "2025년 말"
+},
+{
+"from": "P|doosan|박용성",
+"to": "c000150",
+"pct": 3.55,
+"asof": "2025년 말"
+},
+{
+"from": "P|doosan|박용현",
+"to": "c000150",
+"pct": 3.51,
+"asof": "2025년 말"
+},
+{
+"from": "f_두산연강재단",
+"to": "c000150",
+"pct": 3.15,
+"asof": "2025년 말"
+},
+{
+"from": "P|doosan|박석원",
+"to": "c000150",
+"pct": 3.05,
+"asof": "2025년 말"
+},
+{
+"from": "P|doosan|박태원",
+"to": "c000150",
+"pct": 2.75,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000150",
+"pct": 9.47,
+"asof": "2025-10-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c003550",
+"to": "c064400",
+"pct": 44.96,
+"asof": "2025년 말"
+},
+{
+"from": "P|lg|구광모",
+"to": "c064400",
+"pct": 1.0,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c064400",
+"pct": 6.09,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_kexim",
+"to": "c047810",
+"pct": 26.41,
+"asof": "2025년 말"
+},
+{
+"from": "c012450",
+"to": "c047810",
+"pct": 15.89,
+"asof": "2026-08-10",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_nps",
+"to": "c047810",
+"pct": 8.12,
+"asof": "2025-08-27",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005380",
+"to": "c000720",
+"pct": 20.95,
+"asof": "2025년 말"
+},
+{
+"from": "c012330",
+"to": "c000720",
+"pct": 8.73,
+"asof": "2025년 말"
+},
+{
+"from": "c000270",
+"to": "c000720",
+"pct": 5.24,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000720",
+"pct": 10.22,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|krafton|장병규",
+"to": "c259960",
+"pct": 15.05,
+"asof": "2025년 말"
+},
+{
+"from": "h_bonangels",
+"to": "c259960",
+"pct": 1.99,
+"asof": "2025년 말"
+},
+{
+"from": "P|krafton|김형준",
+"to": "c259960",
+"pct": 1.5,
+"asof": "2025년 말"
+},
+{
+"from": "P|krafton|김창한",
+"to": "c259960",
+"pct": 1.17,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c259960",
+"pct": 6.1,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005490",
+"to": "c047050",
+"pct": 70.71,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c047050",
+"pct": 7.05,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c267250",
+"to": "c443060",
+"pct": 55.32,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c443060",
+"pct": 6.22,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_lig",
+"to": "c079550",
+"pct": 37.74,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c079550",
+"pct": 9.67,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_amorehold",
+"to": "c090430",
+"pct": 38.04,
+"asof": "2025년 말"
+},
+{
+"from": "P|amore|서경배",
+"to": "c090430",
+"pct": 10.65,
+"asof": "2025년 말"
+},
+{
+"from": "f_아모레퍼시픽재단",
+"to": "c090430",
+"pct": 1.19,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c090430",
+"pct": 8.42,
+"asof": "2026-03-17",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_hkcompany",
+"to": "c161390",
+"pct": 30.67,
+"asof": "2025년 말"
+},
+{
+"from": "P|hankook|조현범",
+"to": "c161390",
+"pct": 7.73,
+"asof": "2025년 말"
+},
+{
+"from": "P|hankook|조희경",
+"to": "c161390",
+"pct": 2.69,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c161390",
+"pct": 8.01,
+"asof": "2025-08-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c066570",
+"to": "c011070",
+"pct": 40.79,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c011070",
+"pct": 10.54,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c005380",
+"to": "c064350",
+"pct": 33.77,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c064350",
+"pct": 7.07,
+"asof": "2026-08-03",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|hybe|방시혁",
+"to": "c352820",
+"pct": 30.86,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c352820",
+"pct": 7.8,
+"asof": "2025-03-25",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_lscable",
+"to": "c000500",
+"pct": 81.62,
+"asof": "2025년 말"
+},
+{
+"from": "P|ls|구자은",
+"to": "c006260",
+"pct": 3.69,
+"asof": "2025년 말"
+},
+{
+"from": "P|ls|구동휘",
+"to": "c006260",
+"pct": 3.04,
+"asof": "2025년 말"
+},
+{
+"from": "P|ls|구자용",
+"to": "c006260",
+"pct": 2.43,
+"asof": "2025년 말"
+},
+{
+"from": "P|ls|구자철",
+"to": "c006260",
+"pct": 1.97,
+"asof": "2025년 말"
+},
+{
+"from": "P|ls|구자열",
+"to": "c006260",
+"pct": 1.9,
+"asof": "2025년 말"
+},
+{
+"from": "P|ls|구자균",
+"to": "c006260",
+"pct": 1.87,
+"asof": "2025년 말"
+},
+{
+"from": "c032830",
+"to": "c016360",
+"pct": 29.39,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c016360",
+"pct": 13.41,
+"asof": "2025-03-11",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_netmarble",
+"to": "c021240",
+"pct": 25.74,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c021240",
+"pct": 7.51,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c034730",
+"to": "c326030",
+"pct": 64.0,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c326030",
+"pct": 6.0,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|gs|허용수",
+"to": "c078930",
+"pct": 5.26,
+"asof": "2025년 말"
+},
+{
+"from": "P|gs|허준홍",
+"to": "c078930",
+"pct": 4.71,
+"asof": "2025년 말"
+},
+{
+"from": "P|gs|허창수",
+"to": "c078930",
+"pct": 4.68,
+"asof": "2025년 말"
+},
+{
+"from": "P|gs|허서홍",
+"to": "c078930",
+"pct": 2.69,
+"asof": "2025년 말"
+},
+{
+"from": "P|gs|허세홍",
+"to": "c078930",
+"pct": 2.37,
+"asof": "2025년 말"
+},
+{
+"from": "P|gs|허연수",
+"to": "c078930",
+"pct": 2.26,
+"asof": "2025년 말"
+},
+{
+"from": "P|gs|허태수",
+"to": "c078930",
+"pct": 2.12,
+"asof": "2025년 말"
+},
+{
+"from": "c003550",
+"to": "c032640",
+"pct": 38.25,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c032640",
+"pct": 7.38,
+"asof": "2025-10-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_daoutech",
+"to": "c039490",
+"pct": 41.55,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c039490",
+"pct": 11.69,
+"asof": "2025-10-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c000880",
+"to": "c009830",
+"pct": 36.31,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c009830",
+"pct": 5.75,
+"asof": "2025-10-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c032830",
+"to": "c029780",
+"pct": 71.86,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c029780",
+"pct": 6.02,
+"asof": "2024-10-07",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_hwenergy",
+"to": "c000880",
+"pct": 22.15,
+"asof": "2025년 말"
+},
+{
+"from": "P|hanwha|김승연",
+"to": "c000880",
+"pct": 11.33,
+"asof": "2025년 말"
+},
+{
+"from": "P|hanwha|김동관",
+"to": "c000880",
+"pct": 9.76,
+"asof": "2025년 말"
+},
+{
+"from": "P|hanwha|김동선",
+"to": "c000880",
+"pct": 5.38,
+"asof": "2025년 말"
+},
+{
+"from": "P|hanwha|김동원",
+"to": "c000880",
+"pct": 5.38,
+"asof": "2025년 말"
+},
+{
+"from": "f_북일학원",
+"to": "c000880",
+"pct": 1.83,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000880",
+"pct": 5.61,
+"asof": "2025-10-10",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_jhtg",
+"to": "c047040",
+"pct": 40.6,
+"asof": "2025년 말"
+},
+{
+"from": "h_jhcon",
+"to": "c047040",
+"pct": 10.15,
+"asof": "2025년 말"
+},
+{
+"from": "h_orionhold",
+"to": "c271560",
+"pct": 37.37,
+"asof": "2025년 말"
+},
+{
+"from": "P|orion|이화경",
+"to": "c271560",
+"pct": 4.08,
+"asof": "2025년 말"
+},
+{
+"from": "P|orion|담서원",
+"to": "c271560",
+"pct": 1.23,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c271560",
+"pct": 9.14,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c034020",
+"to": "c241560",
+"pct": 48.17,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c241560",
+"pct": 6.32,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c008930|신동국",
+"to": "c008930",
+"pct": 16.43,
+"asof": "2025년 말"
+},
+{
+"from": "P|c008930|임주현",
+"to": "c008930",
+"pct": 7.57,
+"asof": "2025년 말"
+},
+{
+"from": "h_hyjm",
+"to": "c008930",
+"pct": 6.95,
+"asof": "2025년 말"
+},
+{
+"from": "P|c008930|임종훈",
+"to": "c008930",
+"pct": 5.09,
+"asof": "2025년 말"
+},
+{
+"from": "P|c008930|송영숙",
+"to": "c008930",
+"pct": 3.38,
+"asof": "2025년 말"
+},
+{
+"from": "f_임성기재단",
+"to": "c008930",
+"pct": 3.07,
+"asof": "2025년 말"
+},
+{
+"from": "f_가현문화재단",
+"to": "c008930",
+"pct": 3.02,
+"asof": "2025년 말"
+},
+{
+"from": "h_hdsite",
+"to": "c267270",
+"pct": 37.59,
+"asof": "2025년 말"
+},
+{
+"from": "f_아산사회복지재단",
+"to": "c267270",
+"pct": 2.74,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c267270",
+"pct": 12.99,
+"asof": "2025-10-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_hobanind",
+"to": "c001440",
+"pct": 41.95,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c001440",
+"pct": 6.03,
+"asof": "2025-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c086520",
+"to": "c247540",
+"pct": 40.84,
+"asof": "2025년 말"
+},
+{
+"from": "h_daisy",
+"to": "c247540",
+"pct": 3.99,
+"asof": "2025년 말"
+},
+{
+"from": "P|ecopro|이동채",
+"to": "c086520",
+"pct": 18.84,
+"asof": "2025년 말"
+},
+{
+"from": "h_daisy",
+"to": "c086520",
+"pct": 4.81,
+"asof": "2025년 말"
+},
+{
+"from": "P|ecopro|이선이",
+"to": "c086520",
+"pct": 1.37,
+"asof": "2025년 말"
+},
+{
+"from": "c005930",
+"to": "c277810",
+"pct": 35.0,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|이정호",
+"to": "c277810",
+"pct": 3.67,
+"asof": "2025년 말"
+},
+{
+"from": "P|samsung|허정우",
+"to": "c277810",
+"pct": 1.85,
+"asof": "2025년 말"
+},
+{
+"from": "h_wonik",
+"to": "c030530",
+"pct": 30.0,
+"asof": "2025년 말"
+},
+{
+"from": "P|wonik|이용한",
+"to": "c030530",
+"pct": 18.1,
+"asof": "2025년 말"
+},
+{
+"from": "c030530",
+"to": "c240810",
+"pct": 32.9,
+"asof": "2025년 말"
+},
+{
+"from": "c035720",
+"to": "c041510",
+"pct": 21.61,
+"asof": "2025년 말"
+},
+{
+"from": "h_kakaoent",
+"to": "c041510",
+"pct": 19.89,
+"asof": "2025년 말"
+},
+{
+"from": "h_cj",
+"to": "c035760",
+"pct": 40.07,
+"asof": "2025년 말"
+},
+{
+"from": "P|cj|이재현",
+"to": "c035760",
+"pct": 1.82,
+"asof": "2025년 말"
+},
+{
+"from": "P|harim|김홍국",
+"to": "c003380",
+"pct": 21.1,
+"asof": "2025년 말"
+},
+{
+"from": "h_krbiotech",
+"to": "c003380",
+"pct": 18.0,
+"asof": "2025년 말"
+},
+{
+"from": "h_allpum",
+"to": "c003380",
+"pct": 5.78,
+"asof": "2025년 말"
+},
+{
+"from": "h_nhfin",
+"to": "c005940",
+"pct": 61.94,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c005940",
+"pct": 7.94,
+"asof": "2026-06-17",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c035720",
+"to": "c377300",
+"pct": 46.14,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c377300",
+"pct": 6.11,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c035720",
+"to": "c293490",
+"pct": 37.57,
+"asof": "2025년 말"
+},
+{
+"from": "P|kakao|김재영",
+"to": "c293490",
+"pct": 6.0,
+"asof": "2025년 말"
+},
+{
+"from": "c068270",
+"to": "c068760",
+"pct": 54.8,
+"asof": "2025년 말"
+},
+{
+"from": "h_dsph",
+"to": "c131970",
+"pct": 38.69,
+"asof": "2025년 말"
+},
+{
+"from": "h_lscable",
+"to": "c060370",
+"pct": 67.82,
+"asof": "2025년 말"
+},
+{
+"from": "h_emoney",
+"to": "c032190",
+"pct": 31.56,
+"asof": "2025년 말"
+},
+{
+"from": "P|daoukiwoom|김익래",
+"to": "c032190",
+"pct": 23.01,
+"asof": "2025년 말"
+},
+{
+"from": "P|daoukiwoom|김동준",
+"to": "c032190",
+"pct": 6.53,
+"asof": "2025년 말"
+},
+{
+"from": "h_kolon",
+"to": "c950160",
+"pct": 39.27,
+"asof": "2025년 말"
+},
+{
+"from": "P|kolon|이웅열",
+"to": "c950160",
+"pct": 14.32,
+"asof": "2025년 말"
+},
+{
+"from": "h_kolonls",
+"to": "c950160",
+"pct": 9.22,
+"asof": "2025년 말"
+},
+{
+"from": "h_kolonglo",
+"to": "c950160",
+"pct": 2.07,
+"asof": "2025년 말"
+},
+{
+"from": "c006800",
+"to": "c100790",
+"pct": 56.0,
+"asof": "2025년 말"
+},
+{
+"from": "h_miraecap",
+"to": "c100790",
+"pct": 10.7,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c105560",
+"pct": 8.68,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c055550",
+"pct": 9.03,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c086790",
+"pct": 8.66,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c316140",
+"pct": 6.7,
+"asof": "2025-03-19",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c402340",
+"to": "c000660",
+"pct": 20.07,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000660",
+"pct": 7.35,
+"asof": "2024-09-25",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_kdb",
+"to": "c015760",
+"pct": 32.9,
+"asof": "2025년 말"
+},
+{
+"from": "pub_gov",
+"to": "c015760",
+"pct": 18.2,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c015760",
+"pct": 6.88,
+"asof": "2026-06-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "pub_gov",
+"to": "c024110",
+"pct": 59.5,
+"asof": "2025년 말"
+},
+{
+"from": "pub_kdb",
+"to": "c024110",
+"pct": 7.2,
+"asof": "2025년 말"
+},
+{
+"from": "pub_kexim",
+"to": "c024110",
+"pct": 1.8,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c024110",
+"pct": 5.45,
+"asof": "2025-02-21",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c278470|김병훈",
+"to": "c278470",
+"pct": 31.94,
+"asof": "2025년 말"
+},
+{
+"from": "P|c278470|신재하",
+"to": "c278470",
+"pct": 1.22,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c278470",
+"pct": 8.38,
+"asof": "2024-10-07",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_srs",
+"to": "c003230",
+"pct": 35.48,
+"asof": "2025년 말"
+},
+{
+"from": "P|c003230|김정수",
+"to": "c003230",
+"pct": 3.76,
+"asof": "2025년 말"
+},
+{
+"from": "P|c003230|전인장",
+"to": "c003230",
+"pct": 3.13,
+"asof": "2025년 말"
+},
+{
+"from": "f_삼양이건장학재단",
+"to": "c003230",
+"pct": 1.68,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c003230",
+"pct": 10.58,
+"asof": "2026-06-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c071050|김남구",
+"to": "c071050",
+"pct": 20.7,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c071050",
+"pct": 12.86,
+"asof": "2025-07-02",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "c008930",
+"to": "c128940",
+"pct": 41.42,
+"asof": "2025년 말"
+},
+{
+"from": "P|c128940|신동국",
+"to": "c128940",
+"pct": 7.72,
+"asof": "2025년 말"
+},
+{
+"from": "h_hyjm",
+"to": "c128940",
+"pct": 1.24,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c128940",
+"pct": 10.61,
+"asof": "2026-03-25",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "f_유한재단",
+"to": "c000100",
+"pct": 15.87,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c000100",
+"pct": 6.83,
+"asof": "2026-03-03",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c196170|박순재",
+"to": "c196170",
+"pct": 19.1,
+"asof": "2025년 말"
+},
+{
+"from": "P|c028300|진양곤",
+"to": "c028300",
+"pct": 7.16,
+"asof": "2025년 말"
+},
+{
+"from": "h_hlbls",
+"to": "c028300",
+"pct": 1.51,
+"asof": "2025년 말"
+},
+{
+"from": "h_isu",
+"to": "c007660",
+"pct": 21.47,
+"asof": "2025년 말"
+},
+{
+"from": "P|c007660|김선정",
+"to": "c007660",
+"pct": 3.68,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c007660",
+"pct": 9.84,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c062040|박동석",
+"to": "c062040",
+"pct": 36.02,
+"asof": "2025년 말"
+},
+{
+"from": "P|c062040|강은숙",
+"to": "c062040",
+"pct": 19.17,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c062040",
+"pct": 8.29,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "h_samyangcorp",
+"to": "c175330",
+"pct": 14.5,
+"asof": "2025년 말"
+},
+{
+"from": "h_daeduck",
+"to": "c353200",
+"pct": 31.46,
+"asof": "2025년 말"
+},
+{
+"from": "f_대덕복지재단",
+"to": "c353200",
+"pct": 1.07,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c353200",
+"pct": 12.76,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c036930|황철주",
+"to": "c036930",
+"pct": 25.5,
+"asof": "2025년 말"
+},
+{
+"from": "P|c036930|황은석",
+"to": "c036930",
+"pct": 2.23,
+"asof": "2025년 말"
+},
+{
+"from": "h_soha",
+"to": "c000250",
+"pct": 30.7,
+"asof": "2025년 말"
+},
+{
+"from": "P|c000250|전인석",
+"to": "c000250",
+"pct": 3.4,
+"asof": "2025년 말"
+},
+{
+"from": "P|c000250|윤은화",
+"to": "c000250",
+"pct": 3.4,
+"asof": "2025년 말"
+},
+{
+"from": "h_simmtechh",
+"to": "c222800",
+"pct": 33.19,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c222800",
+"pct": 6.09,
+"asof": "2026-07-01",
+"filing": "5% 대량보유 신고"
+},
+{
+"from": "P|c058470|이채윤",
+"to": "c058470",
+"pct": 34.66,
+"asof": "2025년 말"
+},
+{
+"from": "P|c108490|김병수",
+"to": "c108490",
+"pct": 24.1,
+"asof": "2025년 말"
+},
+{
+"from": "P|c310210|김현태",
+"to": "c310210",
+"pct": 36.06,
+"asof": "2025년 말"
+},
+{
+"from": "P|c310210|김현석",
+"to": "c310210",
+"pct": 1.28,
+"asof": "2025년 말"
+},
+{
+"from": "P|c039030|성규동",
+"to": "c039030",
+"pct": 28.35,
+"asof": "2025년 말"
+},
+{
+"from": "P|c039030|정윤혜",
+"to": "c039030",
+"pct": 1.52,
+"asof": "2025년 말"
+},
+{
+"from": "P|c053800|안철수",
+"to": "c053800",
+"pct": 16.72,
+"asof": "2025년 말"
+},
+{
+"from": "f_동그라미재단",
+"to": "c053800",
+"pct": 8.99,
+"asof": "2025년 말"
+},
+{
+"from": "h_heat2025",
+"to": "c403870",
+"pct": 39.23,
+"asof": "2025년 말"
+},
+{
+"from": "P|c031980|박경수",
+"to": "c031980",
+"pct": 30.05,
+"asof": "2025년 말"
+},
+{
+"from": "P|c031980|박은영",
+"to": "c031980",
+"pct": 15.1,
+"asof": "2025년 말"
+},
+{
+"from": "P|c031980|김선경",
+"to": "c031980",
+"pct": 5.26,
+"asof": "2025년 말"
+},
+{
+"from": "P|c031980|박래형",
+"to": "c031980",
+"pct": 4.65,
+"asof": "2025년 말"
+},
+{
+"from": "pub_nps",
+"to": "c031980",
+"pct": 5.13,
+"asof": "2026-04-01",
+"filing": "5% 대량보유 신고"
+}
+],
+"totals": {
+"c032830": 43.56,
+"c005930": 19.84,
+"c028260": 36.02,
+"c042700": 55.7,
+"c402340": 32.16,
+"c034730": 25.42,
+"c373220": 79.38,
+"c009150": 23.8,
+"c207940": 74.32,
+"c005380": 30.67,
+"c068270": 31.21,
+"c000270": 36.99,
+"c012330": 32.7,
+"c006400": 20.21,
+"c012450": 35.55,
+"c034020": 30.68,
+"c329180": 69.3,
+"c066570": 35.27,
+"c000810": 19.05,
+"c010120": 49.33,
+"c018260": 48.93,
+"c138040": 56.13,
+"c298040": 43.96,
+"c010130": 32.88,
+"c267260": 37.4,
+"c051910": 31.54,
+"c009540": 36.64,
+"c086280": 50.35,
+"c003670": 60.6,
+"c042660": 42.01,
+"c017670": 30.59,
+"c096770": 52.09,
+"c003550": 42.54,
+"c028050": 20.63,
+"c010140": 20.86,
+"c006800": 33.22,
+"c035720": 24.1,
+"c272210": 59.53,
+"c030200": 8.07,
+"c180640": 20.56,
+"c267250": 37.19,
+"c307950": 75.29,
+"c005830": 25.96,
+"c003490": 27.01,
+"c000150": 40.92,
+"c064400": 45.96,
+"c000720": 34.92,
+"c259960": 21.89,
+"c047050": 70.72,
+"c443060": 55.35,
+"c079550": 38.21,
+"c090430": 50.15,
+"c161390": 43.19,
+"c011070": 40.79,
+"c064350": 33.77,
+"c352820": 31.75,
+"c000500": 81.63,
+"c006260": 32.6,
+"c016360": 29.62,
+"c021240": 25.77,
+"c078930": 53.59,
+"c032640": 38.26,
+"c039490": 41.59,
+"c009830": 36.48,
+"c029780": 71.87,
+"c000880": 55.84,
+"c047040": 50.75,
+"c271560": 43.81,
+"c241560": 48.2,
+"c008930": 55.84,
+"c267270": 41.06,
+"c001440": 41.97,
+"c247540": 45.59,
+"c086520": 25.54,
+"c277810": 41.63,
+"c030530": 48.2,
+"c240810": 32.98,
+"c041510": 41.85,
+"c035760": 48.21,
+"c003380": 49.81,
+"c005940": 61.94,
+"c377300": 46.18,
+"c293490": 45.1,
+"c068760": 54.95,
+"c131970": 39.39,
+"c060370": 68.25,
+"c032190": 63.26,
+"c950160": 66.22,
+"c100790": 68.03,
+"c015760": 51.1,
+"c024110": 68.5,
+"c278470": 34.8,
+"c003230": 44.98,
+"c071050": 21.3,
+"c128940": 50.38,
+"c000100": 15.96,
+"c196170": 20.4,
+"c028300": 9.75,
+"c007660": 26.13,
+"c062040": 55.35,
+"c175330": 14.98,
+"c353200": 32.76,
+"c036930": 30.08,
+"c000250": 37.6,
+"c222800": 33.28,
+"c058470": 34.66,
+"c108490": 24.2,
+"c310210": 40.2,
+"c039030": 31.06,
+"c053800": 25.71,
+"c403870": 39.23,
+"c031980": 67.1
+}
+}

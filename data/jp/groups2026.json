@@ -1,0 +1,97 @@
+{
+"_doc": "일본 기업집단. 옛 재벌 계열 사장회(게이레쓰)와 창업 가문 그룹. rank=시총 상위 50 안 계열사 시가총액 합계 순. ownerCorp=지배 가문 없이 사장회로 묶인 그룹.",
+"asOf": "2026-11-30",
+"totals": {
+"groups": 6
+},
+"sources": [
+{
+"name": "위키백과, 스미토모 백수회 회원사",
+"url": "https://ja.wikipedia.org/wiki/白水会"
+},
+{
+"name": "위키백과, 미쓰비시 그룹(금요회)",
+"url": "https://ja.wikipedia.org/wiki/三菱グループ"
+},
+{
+"name": "위키백과, 미쓰이 그룹(이목회)",
+"url": "https://ja.wikipedia.org/wiki/三井グループ"
+},
+{
+"name": "위키백과, 후요 그룹",
+"url": "https://ja.wikipedia.org/wiki/芙蓉グループ"
+}
+],
+"extraSectors": {
+"플랫폼·IT": "#06b6d4",
+"바이오": "#ec4899"
+},
+"groups": [
+{
+"id": "mitsubishi",
+"rank": 1,
+"name": "미쓰비시 그룹",
+"owner": "미쓰비시 금요회(金曜会)",
+"ownerCorp": true,
+"affiliates": null,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "toyota",
+"rank": 2,
+"name": "토요타 그룹",
+"owner": "도요다 아키오(豊田章男)",
+"ownerCorp": false,
+"affiliates": null,
+"assets": null,
+"sector": "자동차·기계",
+"cap": null
+},
+{
+"id": "mitsui",
+"rank": 3,
+"name": "미쓰이 그룹",
+"owner": "미쓰이 이목회(二木会)",
+"ownerCorp": true,
+"affiliates": null,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "fuyo",
+"rank": 4,
+"name": "후요 그룹",
+"owner": "후요 간담회(芙蓉懇談会, 옛 야스다·후지은행)",
+"ownerCorp": true,
+"affiliates": null,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "softbank",
+"rank": 5,
+"name": "소프트뱅크 그룹",
+"owner": "손정의(孫正義)",
+"ownerCorp": false,
+"affiliates": null,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "sumitomo",
+"rank": 6,
+"name": "스미토모 그룹",
+"owner": "스미토모 백수회(白水会)",
+"ownerCorp": true,
+"affiliates": null,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

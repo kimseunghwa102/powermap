@@ -1,0 +1,786 @@
+{
+ "_doc": "인맥도 노드. kind: group(총수 있는 대기업집단) | family(언론사·중견 가문 등) | person(향후 개별 인물). count = 원본 이미지 괄호 안 혼맥 수(없으면 null).",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "samsung",
+   "name": "삼성",
+   "kind": "group",
+   "sector": "전자",
+   "count": 2
+  },
+  {
+   "id": "lg",
+   "name": "LG",
+   "kind": "group",
+   "sector": "전자",
+   "count": 2
+  },
+  {
+   "id": "gs",
+   "name": "GS",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 10
+  },
+  {
+   "id": "ls",
+   "name": "LS",
+   "kind": "group",
+   "sector": "철강·소재",
+   "count": 8
+  },
+  {
+   "id": "doosan",
+   "name": "두산",
+   "kind": "group",
+   "sector": "자동차·기계",
+   "count": 6
+  },
+  {
+   "id": "kumho",
+   "name": "금호아시아나",
+   "kind": "group",
+   "sector": "운송·항공",
+   "count": 5
+  },
+  {
+   "id": "hyundai",
+   "name": "현대자동차",
+   "kind": "group",
+   "sector": "자동차·기계",
+   "count": 4
+  },
+  {
+   "id": "dongkuk1",
+   "name": "동국제강①",
+   "kind": "group",
+   "sector": "철강·소재",
+   "count": 4,
+   "note": "원본 각주 1) 표기"
+  },
+  {
+   "id": "dongkuk2",
+   "name": "동국제강②",
+   "kind": "group",
+   "sector": "철강·소재",
+   "count": 4,
+   "note": "원본 각주 2) 표기"
+  },
+  {
+   "id": "taekwang",
+   "name": "태광",
+   "kind": "group",
+   "sector": "금융",
+   "count": 3
+  },
+  {
+   "id": "aekyung",
+   "name": "애경",
+   "kind": "group",
+   "sector": "식품·소비재",
+   "count": 3
+  },
+  {
+   "id": "amore",
+   "name": "아모레퍼시픽",
+   "kind": "group",
+   "sector": "식품·소비재",
+   "count": 4
+  },
+  {
+   "id": "seah",
+   "name": "세아",
+   "kind": "group",
+   "sector": "철강·소재",
+   "count": 2
+  },
+  {
+   "id": "oci",
+   "name": "OCI",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 2
+  },
+  {
+   "id": "kolon",
+   "name": "코오롱",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 2
+  },
+  {
+   "id": "youngpoong",
+   "name": "영풍",
+   "kind": "group",
+   "sector": "철강·소재",
+   "count": 2
+  },
+  {
+   "id": "daelim",
+   "name": "대림",
+   "kind": "group",
+   "sector": "건설",
+   "count": 2
+  },
+  {
+   "id": "hanwha",
+   "name": "한화",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 1
+  },
+  {
+   "id": "hyosung",
+   "name": "효성",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 1
+  },
+  {
+   "id": "kcc",
+   "name": "KCC",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 1
+  },
+  {
+   "id": "db",
+   "name": "DB",
+   "kind": "group",
+   "sector": "금융",
+   "count": 1
+  },
+  {
+   "id": "hankook",
+   "name": "한국타이어",
+   "kind": "group",
+   "sector": "자동차·기계",
+   "count": 1
+  },
+  {
+   "id": "kumhopc",
+   "name": "금호석유화학",
+   "kind": "group",
+   "sector": "에너지·화학",
+   "count": 1
+  },
+  {
+   "id": "lotte",
+   "name": "롯데",
+   "kind": "group",
+   "sector": "유통·물류",
+   "count": null
+  },
+  {
+   "id": "cj",
+   "name": "CJ",
+   "kind": "group",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "spc",
+   "name": "SPC",
+   "kind": "group",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "bgf",
+   "name": "BGF",
+   "kind": "group",
+   "sector": "유통·물류",
+   "count": null
+  },
+  {
+   "id": "nongshim",
+   "name": "농심",
+   "kind": "group",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "daesang",
+   "name": "대상",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "donga",
+   "name": "동아일보",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null
+  },
+  {
+   "id": "chosun",
+   "name": "조선일보",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null
+  },
+  {
+   "id": "joongang",
+   "name": "중앙일보",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null
+  },
+  {
+   "id": "iljin",
+   "name": "일진",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "daeho",
+   "name": "대호",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "lig",
+   "name": "LIG",
+   "kind": "family",
+   "sector": "금융",
+   "count": null
+  },
+  {
+   "id": "daewoo",
+   "name": "대우",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "kiturami",
+   "name": "귀뚜라미",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "cheonil",
+   "name": "천일여객",
+   "kind": "family",
+   "sector": "운송·항공",
+   "count": null
+  },
+  {
+   "id": "sajo",
+   "name": "사조",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "dongbang",
+   "name": "동방",
+   "kind": "family",
+   "sector": "유통·물류",
+   "count": null
+  },
+  {
+   "id": "daeyoung",
+   "name": "대영",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "taihan",
+   "name": "대한전선",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null
+  },
+  {
+   "id": "samyang",
+   "name": "삼양",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "dongawon",
+   "name": "동아원",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "bokwang",
+   "name": "보광",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "woosung",
+   "name": "우성",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "sampyo",
+   "name": "삼표",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "bubang",
+   "name": "부방",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "byucksan",
+   "name": "벽산",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "samwoo",
+   "name": "삼우",
+   "kind": "family",
+   "sector": "자동차·기계",
+   "count": null
+  },
+  {
+   "id": "asia",
+   "name": "아세아",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "hyundaigrp",
+   "name": "현대그룹",
+   "kind": "family",
+   "sector": "운송·항공",
+   "count": null
+  },
+  {
+   "id": "ssangyong",
+   "name": "쌍용",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "kyungbang",
+   "name": "경방",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "samho",
+   "name": "삼호방직(정상희家)",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "taisei",
+   "name": "다이세이건설(일본)",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "kukje",
+   "name": "국제그룹(양정모家)",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "daenong",
+   "name": "대농(박용학家)",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "samhwan",
+   "name": "삼환기업(최용권家)",
+   "kind": "family",
+   "sector": "건설",
+   "count": null
+  },
+  {
+   "id": "p_roh",
+   "name": "노태우 전 대통령",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_lmb",
+   "name": "이명박 전 대통령",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kjp",
+   "name": "김종필 전 국무총리",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_lhd",
+   "name": "이한동 전 국무총리",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kdj",
+   "name": "김동조 전 외무부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_lhr",
+   "name": "이후락 전 중앙정보부장",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_sjh",
+   "name": "서정화 전 내무부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_njh",
+   "name": "노재현 전 국방부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_sis",
+   "name": "송인상 전 재무부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kjd",
+   "name": "김종대 전 농림부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kik",
+   "name": "김익기 전 국회의원",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_ljh",
+   "name": "이정환 전 재무부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_bts",
+   "name": "배태성 제헌의원",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_lhs",
+   "name": "이효상 전 국회의장",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_sbh",
+   "name": "신병현 전 부총리",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_mks",
+   "name": "민기식 전 국회의원",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_syk",
+   "name": "손영기 전 경기도지사",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_lcs1",
+   "name": "이철승 전 상공부 차관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_lcs2",
+   "name": "이철승 전 국회의원",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_ycj",
+   "name": "윤천주 전 문교부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_jjr",
+   "name": "장지량 전 공군참모총장",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_asy",
+   "name": "안상영 전 부산시장",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kbw",
+   "name": "고병우 전 건설교통부 장관",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_sg",
+   "name": "신건 전 국가정보원장",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kts",
+   "name": "김택수 전 국회의원",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_nwb",
+   "name": "나웅배 전 부총리",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_kimgu",
+   "name": "백범 김구家",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_ljhy",
+   "name": "이재형 전 국회의장",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_park",
+   "name": "박정희 전 대통령家",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_chun",
+   "name": "전두환 전 대통령家",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_ysh",
+   "name": "윤상현 의원家",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "p_pjj",
+   "name": "박태준 전 국무총리·포스코 창업家",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  },
+  {
+   "id": "poongsan",
+   "name": "풍산(류찬우家)",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null
+  },
+  {
+   "id": "shindongbang",
+   "name": "신동방(신명수家)",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null
+  },
+  {
+   "id": "r_unif",
+   "name": "통일교",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "rel": true,
+   "note": "1954년 문선명 창설(세계평화통일가정연합). 현 총재 한학자"
+  },
+  {
+   "id": "r_fgc",
+   "name": "여의도순복음교회",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "rel": true,
+   "note": "1958년 조용기·최자실 목사 설립. 2008년부터 이영훈 목사가 담임. 2002년 교회가 장남 조희준 회사 주식을 적정가의 약 4배에 사들여, 2018년 교회 자금 131억 원 피해로 유죄(집행유예, 뉴스타파)"
+  },
+  {
+   "id": "tongilgrp",
+   "name": "통일그룹",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "1963년 문선명 설립. 일화(1971), 세계일보(1988), 용평리조트(2003 인수), 선원건설 등"
+  },
+  {
+   "id": "kukmin",
+   "name": "국민일보",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "note": "1988년 조용기 목사 창간"
+  },
+  {
+   "id": "u_found",
+   "name": "통일교 유지재단",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "rel": true,
+   "note": "세계평화통일가정연합유지재단(통일재단). 교단 자산을 관리"
+  },
+  {
+   "id": "segye",
+   "name": "세계일보",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null
+  },
+  {
+   "id": "monayp",
+   "name": "모나용평",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "kmcf",
+   "name": "국민문화재단",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "rel": true,
+   "note": "여의도순복음교회가 세운 재단"
+  },
+  {
+   "id": "hansei",
+   "name": "한세대학교",
+   "kind": "family",
+   "sector": "기타",
+   "count": null
+  },
+  {
+   "id": "p_kspol",
+   "name": "권성동 전 의원",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "pol": true
+  }
+ ]
+}

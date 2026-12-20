@@ -1,0 +1,365 @@
+{
+ "_doc": "일본 혼맥(閨閥)·혈연·조직 관계. 출처는 sources.json.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 요코"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "아베 신타로"
+   },
+   "status": "current",
+   "source": "w_abe",
+   "note": "기시 노부스케의 딸 요코 ─ 아베 신타로. 아들이 아베 신조"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부스케"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "사토 에이사쿠"
+   },
+   "status": "current",
+   "source": "w_abe",
+   "note": "친형제(사토 집안에서 기시 집안으로 양자)"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "abe",
+    "person": "아베 신조"
+   },
+   "b": {
+    "entity": "matsuzaki",
+    "person": "아키에"
+   },
+   "status": "current",
+   "source": "w_abe",
+   "note": "모리나가제과 사장 마쓰자키 아키오의 장녀 ─ 1987년 결혼"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "yoshida",
+    "person": "요시다 가즈코"
+   },
+   "b": {
+    "entity": "aso",
+    "person": "아소 다카키치"
+   },
+   "status": "current",
+   "source": "w_aso",
+   "note": "요시다 시게루의 딸 ─ 아소 그룹 경영자. 아들이 아소 다로"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "aso",
+    "person": "아소 다로"
+   },
+   "b": {
+    "entity": "suzuki",
+    "person": "아소 지카코"
+   },
+   "status": "current",
+   "source": "w_aso",
+   "note": "스즈키 젠코 전 총리의 3녀"
+  },
+  {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "aso",
+    "person": "아소 노부코"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "도모히토 친왕"
+   },
+   "status": "current",
+   "source": "w_aso",
+   "note": "아소 다로의 여동생 ─ 寬仁親王妃"
+  },
+  {
+   "id": "m06",
+   "type": "marriage",
+   "a": {
+    "entity": "yoshida",
+    "person": "요시다 시게루"
+   },
+   "b": {
+    "entity": "makino",
+    "person": "요시다 유키코"
+   },
+   "status": "current",
+   "source": "w_aso",
+   "note": "마키노 노부아키의 딸(아소 다로에게 증조부) ─ 오쿠보 도시미치의 손녀"
+  },
+  {
+   "id": "m07",
+   "type": "marriage",
+   "a": {
+    "entity": "hatoyama",
+    "person": "하토야마 이이치로"
+   },
+   "b": {
+    "entity": "ishibashi",
+    "person": "하토야마 야스코"
+   },
+   "status": "current",
+   "source": "w_hatoyama",
+   "note": "브리지스톤 창업자 이시바시 쇼지로의 장녀 ─ 아들이 하토야마 유키오·구니오"
+  },
+  {
+   "id": "m08",
+   "type": "marriage",
+   "a": {
+    "entity": "iwasaki",
+    "person": "이와사키 하루지"
+   },
+   "b": {
+    "entity": "kato",
+    "person": "가토 다카아키"
+   },
+   "status": "current",
+   "source": "w_iwasaki",
+   "note": "이와사키 야타로의 딸 ─ 훗날 총리"
+  },
+  {
+   "id": "m09",
+   "type": "marriage",
+   "a": {
+    "entity": "iwasaki",
+    "person": "이와사키 야타로의 딸"
+   },
+   "b": {
+    "entity": "shidehara",
+    "person": "시데하라 기주로"
+   },
+   "status": "current",
+   "source": "w_iwasaki",
+   "note": "이와사키 야타로의 사위 ─ 훗날 총리. 사위 두 명이 총리가 된 재벌은 미쓰비시뿐"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "sumitomof",
+    "person": "스미토모 도모이토"
+   },
+   "b": {
+    "entity": "saionji",
+    "person": "사이온지 긴모치"
+   },
+   "status": "current",
+   "source": "w_sumitomo",
+   "note": "사이온지 긴모치의 친동생이 스미토모 가문 장녀와 결혼해 15대 당주가 됨(1893)"
+  },
+  {
+   "id": "m10",
+   "type": "marriage",
+   "a": {
+    "entity": "toyoda",
+    "person": "도요다 쇼이치로"
+   },
+   "b": {
+    "entity": "mitsuif",
+    "person": "도요다 히로코"
+   },
+   "status": "current",
+   "source": "w_toyoda",
+   "note": "미쓰이 가문 미쓰이 다카나가의 3녀 ─ 1952년 결혼"
+  },
+  {
+   "id": "m11",
+   "type": "marriage",
+   "a": {
+    "entity": "morita",
+    "person": "모리타 아키오"
+   },
+   "b": {
+    "entity": "kamei",
+    "person": "모리타 요시코"
+   },
+   "status": "current",
+   "source": "w_morita",
+   "note": "산세이도 사장의 4녀 ─ 1951년 결혼"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "miyazawa",
+    "person": "미야자와 요이치"
+   },
+   "b": {
+    "entity": "kishida",
+    "person": "기시다 후미오"
+   },
+   "status": "current",
+   "source": "w_miyazawa",
+   "note": "외사촌(모계 사촌)"
+  },
+  {
+   "id": "m12",
+   "type": "marriage",
+   "a": {
+    "entity": "miki",
+    "person": "미키 다케오"
+   },
+   "b": {
+    "entity": "mori",
+    "person": "미키 무쓰코"
+   },
+   "status": "current",
+   "source": "w_miki",
+   "note": "모리 콘체른 총수 모리 노부테루의 차녀 ─ 1940년 결혼"
+  },
+  {
+   "id": "m13",
+   "type": "marriage",
+   "a": {
+    "entity": "takeshita",
+    "person": "다케시타 가즈코"
+   },
+   "b": {
+    "entity": "kanemaru",
+    "person": "가네마루 야스노부"
+   },
+   "status": "current",
+   "source": "w_takeshita",
+   "note": "다케시타 노보루의 장녀 ─ 가네마루 신의 장남"
+  },
+  {
+   "id": "m14",
+   "type": "marriage",
+   "a": {
+    "entity": "takeshita",
+    "person": "다케시타 기미코"
+   },
+   "b": {
+    "entity": "takenaka",
+    "person": "다케나카 유지"
+   },
+   "status": "current",
+   "source": "w_takeshita",
+   "note": "다케시타 노보루의 3녀 ─ 다케나카공무점 창업 가문"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "iwasaki",
+    "person": "이와사키 야타로"
+   },
+   "b": {
+    "entity": "mitsubishi",
+    "person": "미쓰비시 그룹"
+   },
+   "status": "current",
+   "source": "w_iwasaki",
+   "note": "창업 가문. 1946년 재벌 해체 뒤 가문 지배는 끝나고 사장회(금요회)로 묶임"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "mitsuif",
+    "person": "미쓰이 가문"
+   },
+   "b": {
+    "entity": "mitsui",
+    "person": "미쓰이 그룹"
+   },
+   "status": "current",
+   "source": "w_mitsui",
+   "note": "창업 가문. 재벌 해체 뒤 사장회(이목회)로 묶임"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "sumitomof",
+    "person": "스미토모 가문"
+   },
+   "b": {
+    "entity": "sumitomo",
+    "person": "스미토모 그룹"
+   },
+   "status": "current",
+   "source": "w_hakusui",
+   "note": "창업 가문. 재벌 해체 뒤 사장회(백수회)로 묶임"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "toyoda",
+    "person": "도요다 아키오(豊田章男)"
+   },
+   "b": {
+    "entity": "toyota",
+    "person": "토요타 그룹"
+   },
+   "status": "current",
+   "source": "w_toyoda",
+   "note": "창업 가문, 도요다 아키오 회장"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "abe",
+    "person": "니시무라 마사오"
+   },
+   "b": {
+    "entity": "fuyo",
+    "person": "미즈호(옛 일본흥업은행)"
+   },
+   "status": "past",
+   "source": "w_abe",
+   "note": "아베 신조의 숙부 니시무라 마사오가 일본흥업은행(현 미즈호의 전신) 은행장을 지냄"
+  },
+  {
+   "id": "p01",
+   "type": "partner",
+   "a": {
+    "entity": "toyota",
+    "person": "토요타자동차"
+   },
+   "b": {
+    "entity": "mitsui",
+    "person": "미쓰이 그룹"
+   },
+   "status": "current",
+   "source": "w_mitsui",
+   "note": "토요타자동차는 미쓰이 그룹 참여 기업으로 꼽힘"
+  },
+  {
+   "id": "p02",
+   "type": "partner",
+   "a": {
+    "entity": "mitsui",
+    "person": "미쓰이 그룹"
+   },
+   "b": {
+    "entity": "sumitomo",
+    "person": "스미토모 그룹"
+   },
+   "status": "current",
+   "source": "w_hakusui",
+   "note": "2001년 은행 합병(미쓰이스미토모은행). 은행·해상보험 등이 두 사장회에 모두 속함"
+  }
+ ]
+}

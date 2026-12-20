@@ -1,0 +1,13 @@
+{
+  "_doc": "온톨로지 스키마. objectTypes = 객체 종류, linkTypes = 링크 종류. 새 관계(학연·정계 등)는 linkTypes에 추가하고 relations.json의 type으로 씀.",
+  "objectTypes": [
+    {"id":"group","name":"기업집단","desc":"총수 있는 대기업집단"},
+    {"id":"family","name":"가문","desc":"언론사·중견기업 가문"},
+    {"id":"person","name":"인물","desc":"총수 일가 구성원(relations.json에서 자동 생성)"}
+  ],
+  "linkTypes": [
+    {"id":"member_of","name":"소속","from":"person","to":"group|family","color":"#6b8a93"},
+    {"id":"marriage","name":"혼인","from":"person","to":"person","color":"#f2b84b"},
+    {"id":"divorced","name":"이혼","from":"person","to":"person","color":"#ef6f6c"}
+  ]
+}

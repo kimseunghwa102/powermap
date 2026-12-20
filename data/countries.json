@@ -1,0 +1,44 @@
+{
+ "_doc": "국가 목록. status: ready(데이터 있음) | planned(준비 중). data = 그 나라 데이터 폴더.",
+ "countries": [
+  {
+   "id": "kr",
+   "name": "한국",
+   "status": "ready",
+   "data": "data/kr/",
+   "title": "한국 경제는 몇 개의 집안이 쥐고 있을까"
+  },
+  {
+   "id": "jp",
+   "name": "일본",
+   "status": "ready",
+   "data": "data/jp/",
+   "title": "일본 경제는 어떤 계열과 가문이 쥐고 있을까"
+  },
+  {
+   "id": "us",
+   "name": "미국",
+   "status": "planned"
+  },
+  {
+   "id": "cn",
+   "name": "중국",
+   "status": "planned"
+  },
+  {
+   "id": "vn",
+   "name": "베트남",
+   "status": "planned"
+  },
+  {
+   "id": "tw",
+   "name": "대만",
+   "status": "planned"
+  },
+  {
+   "id": "in",
+   "name": "인도",
+   "status": "planned"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "sources": [
+  {
+   "id": "ceoscore2020",
+   "name": "CEO스코어, 총수가 있는 55개 대기업집단 혼맥도 (2020년 12월)",
+   "url": "https://www.ceoscoredaily.com/page/view/2020121515411308146",
+   "note": "경영에 참여했거나 참여 중인 세대 기준, 이혼·재혼 포함(이혼은 점선)"
+  },
+  {
+   "id": "seoul2005s",
+   "name": "서울신문, 2005 재계 인맥·혼맥 대탐구 ①삼성그룹",
+   "url": "https://www.seoul.co.kr/news/2005/01/10/20050110004001"
+  },
+  {
+   "id": "seoul2005h",
+   "name": "서울신문, 2005 재계 인맥·혼맥 대탐구 현대家 ①정주영 일가",
+   "url": "https://m.seoul.co.kr/news/2005/03/14/20050314016001"
+  },
+  {
+   "id": "seoul2005l",
+   "name": "서울신문, 2005 재계 인맥·혼맥 대탐구 LG家 ①구인회 일가",
+   "url": "https://www.seoul.co.kr/news/2005/05/16/20050516014001"
+  },
+  {
+   "id": "seoul2005lotte",
+   "name": "서울신문, 2005 재계 인맥·혼맥 대탐구 롯데가 (2) 농심 등 형제기업",
+   "url": "https://m.seoul.co.kr/news/2005/07/25/20050725014002"
+  },
+  {
+   "id": "etoday_hong",
+   "name": "이투데이, 중앙일보·보광그룹 오너 홍씨 일가",
+   "url": "https://www.etoday.co.kr/news/view/368088"
+  },
+  {
+   "id": "lg_split",
+   "name": "뉴시스, 범LG가 계열분리 (2025.4)",
+   "url": "https://www.newsis.com/view/NISX20250417_0003142654"
+  },
+  {
+   "id": "siblings",
+   "name": "아주경제, 형제 갈등 그룹 보도 (2019.4)",
+   "url": "https://www.ajunews.com/view/20190417173304137"
+  },
+  {
+   "id": "s_sk1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: SK家 ①창업 최종건·종현씨",
+   "url": "https://m.seoul.co.kr/news/2005/06/13/20050613014059"
+  },
+  {
+   "id": "s_sk2",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: SK家 (2) 2세경영",
+   "url": "https://m.seoul.co.kr/news/2005/06/20/20050620014003"
+  },
+  {
+   "id": "s_hw1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 한화(1) 김승연회장가",
+   "url": "https://m.seoul.co.kr/news/2005/08/22/20050822014002"
+  },
+  {
+   "id": "s_hw2",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 한화(2) 김호연 빙그레회장家",
+   "url": "https://m.seoul.co.kr/news/2005/08/29/20050829014001"
+  },
+  {
+   "id": "s_lt1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 롯데그룹(1) 신격호 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/07/18/20050718016002"
+  },
+  {
+   "id": "s_ds1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 두산그룹(1) 박용곤 명예회장 형제",
+   "url": "https://m.seoul.co.kr/news/2005/08/01/20050801014002"
+  },
+  {
+   "id": "s_hj1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 한진그룹(1) 창업 조회장 일가",
+   "url": "https://m.seoul.co.kr/news/2005/07/04/20050704014002"
+  },
+  {
+   "id": "s_gs",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: LG家③ 사업동지 GS 허씨일가",
+   "url": "https://m.seoul.co.kr/news/2005/05/30/20050530014001"
+  },
+  {
+   "id": "s_hs1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 효성그룹(1) 창업주 조홍제 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/10/04/20051004014002"
+  },
+  {
+   "id": "s_kh1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 금호아시아나그룹(1) 창업주 박인천회장家",
+   "url": "https://m.seoul.co.kr/news/newsView.php?id=20050905014002"
+  },
+  {
+   "id": "s_kl",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 코오롱그룹 이웅열 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/11/07/20051107014001"
+  },
+  {
+   "id": "s_cj",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 삼성家① CJ그룹",
+   "url": "https://m.seoul.co.kr/news/2005/02/21/20050221012001"
+  },
+  {
+   "id": "s_hd5",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 현대家⑤ 현대중공업",
+   "url": "https://m.seoul.co.kr/news/2005/04/11/20050411014001"
+  },
+  {
+   "id": "s_th",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 대한전선그룹 설원량 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/12/19/20051219014001"
+  },
+  {
+   "id": "s_ak",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 애경그룹 장영신 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/11/21/20051121014002"
+  },
+  {
+   "id": "s_db",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 동부그룹",
+   "url": "https://m.seoul.co.kr/news/2005/09/26/20050926014004"
+  },
+  {
+   "id": "s_dl",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 대림산업 이준용 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/12/12/20051212014002"
+  },
+  {
+   "id": "s_sy1",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 삼양그룹(1) 창업주 김연수家",
+   "url": "https://m.seoul.co.kr/news/2005/10/17/20051017014002"
+  },
+  {
+   "id": "s_dw",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 동원그룹 김재철 회장家",
+   "url": "https://m.seoul.co.kr/news/2005/10/31/20051031014001"
+  },
+  {
+   "id": "s_dk",
+   "name": "서울신문 재계 인맥·혼맥 대탐구: 2006 동국제강 철인 3대",
+   "url": "https://m.seoul.co.kr/news/2006/01/09/20060109014002"
+  },
+  {
+   "id": "ilyosisa2010",
+   "name": "일요시사, 전직 대통령 혼맥 대해부 (2010.9.20)",
+   "url": "https://www.ilyosisa.co.kr/news/article.html?no=9443"
+  },
+  {
+   "id": "ftoday2012",
+   "name": "파이낸셜투데이, 대통령 사돈 기업들 (2012.4.30)",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=9365"
+  },
+  {
+   "id": "khan_tongil",
+   "name": "주간경향, 통일그룹, 통일교의 든든한 후원자",
+   "url": "https://weekly.khan.co.kr/article/17595"
+  },
+  {
+   "id": "journalist_kukmin",
+   "name": "기자협회보, 국민일보 순복음교회에 넘어갔다",
+   "url": "https://www.journalist.or.kr/m/m_article.html?no=1592"
+  },
+  {
+   "id": "jad2010",
+   "name": "코리아중앙데일리, Business engine of a global faith (2010.4.11)",
+   "url": "https://www.koreajoongangdaily.com/business/business-engine-of-a-global-faith/11270699"
+  },
+  {
+   "id": "segye2012",
+   "name": "세계일보, 문선명 총재 별세 관련 (2012.9.14)",
+   "url": "https://www.segye.com/newsView/20120903020246"
+  },
+  {
+   "id": "journalist_segye",
+   "name": "기자협회보, 세계일보 신임 사장 내정 (2025.8.15)",
+   "url": "https://www.journalist.or.kr/m/m_article.html?no=59149"
+  },
+  {
+   "id": "segye2026",
+   "name": "세계일보, 세계일보 부회장에 김문식씨 선임 (2026.6.30)",
+   "url": "https://www.segye.com/newsView/20260630516926"
+  },
+  {
+   "id": "bizhk_mona",
+   "name": "비즈한국, HJ디오션리조트 모나용평 지분 매각 추진 (2026.5.26)",
+   "url": "https://bizhankook.com/articles/32346.html"
+  },
+  {
+   "id": "lawtimes_han",
+   "name": "법률신문, 한학자 총재 1심 징역 2년 (2026.8.31)",
+   "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=225641"
+  },
+  {
+   "id": "newstapa_fgc",
+   "name": "뉴스타파, 순복음교회와 조용기 아들 3형제 (2018.12)",
+   "url": "https://newstapa.org/article/d3MbY"
+  },
+  {
+   "id": "newsis_cho",
+   "name": "뉴시스, 조용기 목사 별세 (2021.9.14)",
+   "url": "https://mobile.newsis.com/view/NISX20210914_0001583116"
+  },
+  {
+   "id": "journalist_kukmin2026",
+   "name": "기자협회보, 조민제 국민일보 회장 신년사 (2026.1.6)",
+   "url": "https://journalist.or.kr/m/m_article.html?no=60040"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_aso",
+   "name": "위키백과, 麻生太郎",
+   "url": "https://ja.wikipedia.org/wiki/麻生太郎"
+  },
+  {
+   "id": "w_abe",
+   "name": "위키백과, 安倍晋三",
+   "url": "https://ja.wikipedia.org/wiki/安倍晋三"
+  },
+  {
+   "id": "w_hatoyama",
+   "name": "위키백과, 鳩山由紀夫",
+   "url": "https://ja.wikipedia.org/wiki/鳩山由紀夫"
+  },
+  {
+   "id": "w_iwasaki",
+   "name": "위키백과, 岩崎弥太郎",
+   "url": "https://ja.wikipedia.org/wiki/岩崎弥太郎"
+  },
+  {
+   "id": "w_toyoda",
+   "name": "위키백과, 豊田章一郎",
+   "url": "https://ja.wikipedia.org/wiki/豊田章一郎"
+  },
+  {
+   "id": "w_morita",
+   "name": "위키백과, 盛田昭夫",
+   "url": "https://ja.wikipedia.org/wiki/盛田昭夫"
+  },
+  {
+   "id": "w_miyazawa",
+   "name": "위키백과, 宮澤洋一",
+   "url": "https://ja.wikipedia.org/wiki/宮澤洋一"
+  },
+  {
+   "id": "w_sumitomo",
+   "name": "위키백과, 住友友純",
+   "url": "https://ja.wikipedia.org/wiki/住友友純"
+  },
+  {
+   "id": "w_miki",
+   "name": "위키백과, 三木武夫",
+   "url": "https://ja.wikipedia.org/wiki/三木武夫"
+  },
+  {
+   "id": "w_takeshita",
+   "name": "위키백과, 竹下登",
+   "url": "https://ja.wikipedia.org/wiki/竹下登"
+  },
+  {
+   "id": "w_keibatsu",
+   "name": "위키백과, 閨閥",
+   "url": "https://ja.wikipedia.org/wiki/閨閥"
+  },
+  {
+   "id": "w_mitsui",
+   "name": "위키백과, 三井グループ",
+   "url": "https://ja.wikipedia.org/wiki/三井グループ"
+  },
+  {
+   "id": "w_hakusui",
+   "name": "위키백과, 白水会",
+   "url": "https://ja.wikipedia.org/wiki/白水会"
+  },
+  {
+   "id": "w_mitsubishi",
+   "name": "위키백과, 三菱グループ",
+   "url": "https://ja.wikipedia.org/wiki/三菱グループ"
+  }
+ ]
+}
