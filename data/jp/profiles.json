@@ -1,1 +1,167 @@
-{"_doc": "인물 파일", "sources": {}, "profiles": {}}
+{
+ "_doc": "일본 인물 파일(공개 경영·공직 정보만). key = 그룹/가문 id:이름.",
+ "sources": {
+  "forbes2026jp": {
+   "name": "포브스 2026 일본 부자 명단 (Forbes Argentina 보도, 2026.6.8)",
+   "url": "https://www.forbesargentina.com/millonarios/los-50-mas-ricos-japon-2026-n92107"
+  },
+  "shashi": {
+   "name": "유가증권보고서 대주주 상황 (the-shashi.com 정리)",
+   "url": "https://the-shashi.com/tse/9984/shareholders/"
+  },
+  "w_abe": {
+   "name": "위키백과, 安倍晋三",
+   "url": "https://ja.wikipedia.org/wiki/安倍晋三"
+  },
+  "w_aso": {
+   "name": "위키백과, 麻生太郎",
+   "url": "https://ja.wikipedia.org/wiki/麻生太郎"
+  },
+  "w_toyoda": {
+   "name": "위키백과, 豊田章一郎",
+   "url": "https://ja.wikipedia.org/wiki/豊田章一郎"
+  },
+  "w_morita": {
+   "name": "위키백과, 盛田昭夫",
+   "url": "https://ja.wikipedia.org/wiki/盛田昭夫"
+  },
+  "w_iwasaki": {
+   "name": "위키백과, 岩崎弥太郎",
+   "url": "https://ja.wikipedia.org/wiki/岩崎弥太郎"
+  },
+  "w_hatoyama": {
+   "name": "위키백과, 鳩山由紀夫",
+   "url": "https://ja.wikipedia.org/wiki/鳩山由紀夫"
+  },
+  "w_shibusawa": {
+   "name": "위키백과, 渋沢栄一",
+   "url": "https://ja.wikipedia.org/wiki/渋沢栄一"
+  },
+  "w_tanaka": {
+   "name": "위키백과, 田中角栄",
+   "url": "https://ja.wikipedia.org/wiki/田中角栄"
+  },
+  "w_fukuda": {
+   "name": "위키백과, 福田赳夫",
+   "url": "https://ja.wikipedia.org/wiki/福田赳夫"
+  },
+  "w_miki": {
+   "name": "위키백과, 三木武夫",
+   "url": "https://ja.wikipedia.org/wiki/三木武夫"
+  }
+ },
+ "profiles": {
+  "softbank:손정의(孫正義)": {
+   "role": "소프트뱅크그룹 창업자·회장 겸 사장",
+   "holdings": [
+    "소프트뱅크그룹 32.67% (2026.9 말)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 일본 1위)",
+     "value": "800억 달러",
+     "src": "forbes2026jp"
+    }
+   ],
+   "src": "shashi",
+   "checked": true
+  },
+  "j9983:야나이 다다시(柳井正)": {
+   "role": "패스트리테일링(유니클로) 회장 겸 사장",
+   "holdings": [
+    "패스트리테일링 13.77% (2026.8 말, 본인 명의)",
+    "가족·자산관리회사 TTY·Fight&Step·MASTERMIND 지분 별도"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 일본 2위)",
+     "value": "650억 달러",
+     "src": "forbes2026jp"
+    }
+   ],
+   "src": "shashi",
+   "checked": true
+  },
+  "j6861:다키자키 다케미쓰(滝崎武光)": {
+   "role": "키엔스 창업자",
+   "holdings": [
+    "키엔스 3.15% (2026.8 말)",
+    "자산관리회사 티·티 15.07%, 키엔스재단 4.57%"
+   ],
+   "src": "shashi",
+   "checked": false
+  },
+  "toyota:도요다 아키오(豊田章男)": {
+   "role": "토요타자동차 회장, 도요다 가문 4대",
+   "holdings": [],
+   "src": "w_toyoda",
+   "checked": false
+  },
+  "abe:아베 신조": {
+   "role": "전 총리(2006~07, 2012~20). 2022년 7월 유세 중 피격 사망",
+   "holdings": [],
+   "src": "w_abe",
+   "checked": true
+  },
+  "abe:아베 신타로": {
+   "role": "전 외무대신. 아베 신조의 아버지",
+   "holdings": [],
+   "src": "w_abe",
+   "checked": true
+  },
+  "kishi:기시 노부스케": {
+   "role": "전 총리(1957~60). 아베 신조의 외조부",
+   "holdings": [],
+   "src": "w_abe",
+   "checked": true
+  },
+  "aso:아소 다로": {
+   "role": "전 총리(2008~09). 아소 그룹 경영 가문, 1973년 아소시멘트 사장",
+   "holdings": [],
+   "src": "w_aso",
+   "checked": true
+  },
+  "yoshida:요시다 시게루": {
+   "role": "전 총리. 아소 다로의 외조부",
+   "holdings": [],
+   "src": "w_aso",
+   "checked": true
+  },
+  "hatoyama:하토야마 이이치로": {
+   "role": "전 외무대신. 하토야마 이치로 전 총리의 아들, 유키오·구니오의 아버지",
+   "holdings": [],
+   "src": "w_hatoyama",
+   "checked": true
+  },
+  "toyoda:도요다 쇼이치로": {
+   "role": "토요타자동차 명예회장(작고). 창업자 도요다 기이치로의 장남",
+   "holdings": [],
+   "src": "w_toyoda",
+   "checked": true
+  },
+  "morita:모리타 아키오": {
+   "role": "소니 공동창업자(작고)",
+   "holdings": [],
+   "src": "w_morita",
+   "checked": true
+  },
+  "iwasaki:이와사키 야타로": {
+   "role": "미쓰비시 창업자(작고)",
+   "holdings": [],
+   "src": "w_iwasaki",
+   "checked": true
+  },
+  "shibusawa:시부사와 에이이치": {
+   "role": "근대 일본 자본주의의 아버지로 불리는 실업가(작고). 제일국립은행(현 미즈호) 등 설립",
+   "holdings": [],
+   "src": "w_shibusawa",
+   "checked": true
+  },
+  "miki:미키 다케오": {
+   "role": "전 총리(1974~76)",
+   "holdings": [],
+   "src": "w_miki",
+   "checked": true
+  }
+ }
+}

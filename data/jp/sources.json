@@ -69,6 +69,61 @@
    "id": "w_mitsubishi",
    "name": "위키백과, 三菱グループ",
    "url": "https://ja.wikipedia.org/wiki/三菱グループ"
+  },
+  {
+   "id": "w_ishibashi",
+   "name": "위키백과, 石橋正二郎",
+   "url": "https://ja.wikipedia.org/wiki/石橋正二郎"
+  },
+  {
+   "id": "w_tanaka",
+   "name": "위키백과, 田中角栄",
+   "url": "https://ja.wikipedia.org/wiki/田中角栄"
+  },
+  {
+   "id": "w_fukuda",
+   "name": "위키백과, 福田赳夫",
+   "url": "https://ja.wikipedia.org/wiki/福田赳夫"
+  },
+  {
+   "id": "w_hosokawa",
+   "name": "위키백과, 細川護熙",
+   "url": "https://ja.wikipedia.org/wiki/細川護熙"
+  },
+  {
+   "id": "w_kajima",
+   "name": "위키백과, 鹿島守之助",
+   "url": "https://ja.wikipedia.org/wiki/鹿島守之助"
+  },
+  {
+   "id": "w_shibusawa",
+   "name": "위키백과, 渋沢栄一",
+   "url": "https://ja.wikipedia.org/wiki/渋沢栄一"
+  },
+  {
+   "id": "w_komeito",
+   "name": "위키백과, 公明党",
+   "url": "https://ja.wikipedia.org/wiki/公明党"
+  },
+  {
+   "id": "w_kofuku",
+   "name": "위키백과, 幸福実現党",
+   "url": "https://ja.wikipedia.org/wiki/幸福実現党"
+  },
+  {
+   "id": "jcast2025",
+   "name": "J-CAST, 공명당 연립 이탈 (2025.10.10)",
+   "url": "https://www.j-cast.com/2025/10/10508315.html"
+  },
+  {
+   "id": "kobe2022",
+   "name": "고베신문, 옛 통일교와 자민당 의원 179명 접점 (2022.9.9)",
+   "url": "https://www.kobe-np.co.jp/news/sougou/202209/0015624675.shtml"
+  },
+  {
+   "id": "kumanichi2026",
+   "name": "구마모토일일신문(교도), 옛 통일교 해산명령 확정 (2026.6.23)",
+   "url": "https://kumanichi.com/articles/2005859"
   }
  ]
 }

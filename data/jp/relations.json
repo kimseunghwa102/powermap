@@ -360,6 +360,231 @@
    "status": "current",
    "source": "w_hakusui",
    "note": "2001년 은행 합병(미쓰이스미토모은행). 은행·해상보험 등이 두 사장회에 모두 속함"
+  },
+  {
+   "id": "m15",
+   "type": "marriage",
+   "a": {
+    "entity": "ishibashi",
+    "person": "이시바시 게이이치"
+   },
+   "b": {
+    "entity": "ikeda",
+    "person": "이케다 쇼코"
+   },
+   "status": "current",
+   "source": "w_ishibashi",
+   "note": "이시바시 쇼지로의 조카 ─ 이케다 하야토·유키히코 집안"
+  },
+  {
+   "id": "m16",
+   "type": "marriage",
+   "a": {
+    "entity": "tanaka",
+    "person": "다나카 시즈코"
+   },
+   "b": {
+    "entity": "ikeda",
+    "person": "야마모치 이와오"
+   },
+   "status": "current",
+   "source": "w_tanaka",
+   "note": "다나카 가쿠에이 부인의 딸 ─ 이케다 하야토의 조카. 이 인연으로 이케다가 다나카를 대장대신에 추천"
+  },
+  {
+   "id": "m17",
+   "type": "marriage",
+   "a": {
+    "entity": "fukuda",
+    "person": "후쿠다 가즈코"
+   },
+   "b": {
+    "entity": "ochi",
+    "person": "오치 미치오"
+   },
+   "status": "current",
+   "source": "w_fukuda",
+   "note": "후쿠다 다케오의 장녀 ─ 정치인 오치 미치오. 아들 오치 다카오도 중의원"
+  },
+  {
+   "id": "m18",
+   "type": "marriage",
+   "a": {
+    "entity": "konoe",
+    "person": "호소카와 아쓰코"
+   },
+   "b": {
+    "entity": "hosokawa",
+    "person": "호소카와 모리사다"
+   },
+   "status": "current",
+   "source": "w_hosokawa",
+   "note": "고노에 후미마로의 차녀 ─ 아들이 호소카와 모리히로 전 총리"
+  },
+  {
+   "id": "m19",
+   "type": "marriage",
+   "a": {
+    "entity": "konoe",
+    "person": "고노에 다다테루"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "고노에 야스코"
+   },
+   "status": "current",
+   "source": "w_hosokawa",
+   "note": "호소카와 모리히로의 동생(고노에 가문 계승) ─ 미카사노미야의 딸"
+  },
+  {
+   "id": "m20",
+   "type": "marriage",
+   "a": {
+    "entity": "kajima",
+    "person": "아쓰미 나오키"
+   },
+   "b": {
+    "entity": "nakasone",
+    "person": "나카소네 야스히로의 딸"
+   },
+   "status": "current",
+   "source": "w_kajima",
+   "note": "가지마 모리노스케의 손자, 훗날 가지마건설 부사장 ─ 1974년 결혼"
+  },
+  {
+   "id": "m21",
+   "type": "marriage",
+   "a": {
+    "entity": "shibusawa",
+    "person": "시부사와 고토코"
+   },
+   "b": {
+    "entity": "sakatani",
+    "person": "사카타니 요시로"
+   },
+   "status": "current",
+   "source": "w_shibusawa",
+   "note": "시부사와 에이이치의 차녀 ─ 대장대신·도쿄시장"
+  },
+  {
+   "id": "m22",
+   "type": "marriage",
+   "a": {
+    "entity": "shibusawa",
+    "person": "시부사와 우타코"
+   },
+   "b": {
+    "entity": "hozumi",
+    "person": "호즈미 노부시게"
+   },
+   "status": "current",
+   "source": "w_shibusawa",
+   "note": "시부사와 에이이치의 장녀 ─ 법학자, 추밀원 의장"
+  },
+  {
+   "id": "m23",
+   "type": "marriage",
+   "a": {
+    "entity": "shibusawa",
+    "person": "시부사와 다케노스케"
+   },
+   "b": {
+    "entity": "fukuhara",
+    "person": "시부사와 미에"
+   },
+   "status": "current",
+   "source": "w_shibusawa",
+   "note": "시세이도 창업자 후쿠하라 아리노부의 딸"
+  },
+  {
+   "id": "o06",
+   "type": "org",
+   "a": {
+    "entity": "shibusawa",
+    "person": "시부사와 에이이치"
+   },
+   "b": {
+    "entity": "fuyo",
+    "person": "미즈호(옛 제일국립은행)"
+   },
+   "status": "current",
+   "source": "w_shibusawa",
+   "note": "제일국립은행(현 미즈호은행) 설립을 이끌고 은행장을 맡음. 미즈호는 이 지도에서 후요 그룹에 둠"
+  },
+  {
+   "id": "o07",
+   "type": "org",
+   "a": {
+    "entity": "shibusawa",
+    "person": "시부사와 에이이치"
+   },
+   "b": {
+    "entity": "mitsubishi",
+    "person": "도쿄해상"
+   },
+   "status": "current",
+   "source": "w_shibusawa",
+   "note": "도쿄해상보험(현 도쿄해상일동) 설립에 관여. 도쿄해상은 미쓰비시 금요회 회원사"
+  },
+  {
+   "id": "o08",
+   "type": "org",
+   "a": {
+    "entity": "r_soka",
+    "person": "창가학회"
+   },
+   "b": {
+    "entity": "komeito",
+    "person": "공명당"
+   },
+   "status": "current",
+   "source": "w_komeito",
+   "note": "1954년 창가학회 문화부에서 출발해 1964년 결당. 창가학회가 지지 모체"
+  },
+  {
+   "id": "p03",
+   "type": "partner",
+   "a": {
+    "entity": "komeito",
+    "person": "공명당"
+   },
+   "b": {
+    "entity": "ldp",
+    "person": "자유민주당"
+   },
+   "status": "past",
+   "source": "jcast2025",
+   "note": "연립 여당(1999~2009, 2012~2025). 2025년 10월 10일 공명당이 \"정치와 돈\" 문제로 연립 이탈"
+  },
+  {
+   "id": "o09",
+   "type": "org",
+   "a": {
+    "entity": "r_kofuku",
+    "person": "오카와 류호"
+   },
+   "b": {
+    "entity": "kofukuparty",
+    "person": "행복실현당"
+   },
+   "status": "current",
+   "source": "w_kofuku",
+   "note": "2009년 행복의 과학이 만든 정당. 창립자 오카와 류호가 총재"
+  },
+  {
+   "id": "o10",
+   "type": "org",
+   "a": {
+    "entity": "r_ucjp",
+    "person": "가정연합"
+   },
+   "b": {
+    "entity": "ldp",
+    "person": "자유민주당"
+   },
+   "status": "past",
+   "source": "kobe2022",
+   "note": "2022년 아베 전 총리 피격 사건 뒤 자민당 자체 점검에서 소속 국회의원 379명 중 179명이 교단 측과 접점. 2026년 6월 최고재판소가 교단 해산명령 확정"
   }
  ]
 }

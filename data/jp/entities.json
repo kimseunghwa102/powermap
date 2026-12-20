@@ -248,6 +248,165 @@
    "count": null,
    "note": "가네마루 신(金丸信) 전 부총리",
    "pol": true
+  },
+  {
+   "id": "ikeda",
+   "name": "이케다 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "이케다 하야토(池田勇人) 전 총리, 이케다 유키히코 전 외무대신",
+   "pol": true
+  },
+  {
+   "id": "tanaka",
+   "name": "다나카 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "다나카 가쿠에이(田中角栄) 전 총리, 딸 다나카 마키코 전 외무대신과 남편 다나카 나오키 전 방위대신",
+   "pol": true
+  },
+  {
+   "id": "fukuda",
+   "name": "후쿠다 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "후쿠다 다케오(福田赳夫)·야스오(康夫) 부자 총리(일본 최초 부자 2대 총리), 손자 후쿠다 다쓰오",
+   "pol": true
+  },
+  {
+   "id": "ochi",
+   "name": "오치 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "오치 미치오(越智通雄) 전 경제기획청 장관, 아들 오치 다카오 중의원",
+   "pol": true
+  },
+  {
+   "id": "konoe",
+   "name": "고노에 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "고노에 후미마로(近衛文麿) 전 총리. 섭정 가문(五摂家) 중 으뜸",
+   "pol": true
+  },
+  {
+   "id": "hosokawa",
+   "name": "호소카와 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "호소카와 모리히로(細川護熙) 전 총리. 옛 구마모토 번주 가문",
+   "pol": true
+  },
+  {
+   "id": "nakasone",
+   "name": "나카소네 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "나카소네 야스히로(中曽根康弘) 전 총리, 아들 히로후미, 손자 야스타카",
+   "pol": true
+  },
+  {
+   "id": "kajima",
+   "name": "가지마 가문",
+   "kind": "family",
+   "sector": "건설",
+   "count": null,
+   "note": "가지마건설(鹿島建設) 창업 가문. 사위를 잇달아 맞아 가문을 이음"
+  },
+  {
+   "id": "shibusawa",
+   "name": "시부사와 가문",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "시부사와 에이이치(渋沢栄一). 제일국립은행(현 미즈호은행), 도쿄해상, 오지제지 등 500여 회사 설립에 관여"
+  },
+  {
+   "id": "sakatani",
+   "name": "사카타니 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "사카타니 요시로(阪谷芳郎) 전 대장대신·도쿄시장",
+   "pol": true
+  },
+  {
+   "id": "hozumi",
+   "name": "호즈미 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "호즈미 노부시게(穂積陳重) 도쿄대 법학부장·추밀원 의장",
+   "pol": true
+  },
+  {
+   "id": "fukuhara",
+   "name": "후쿠하라 가문",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null,
+   "note": "시세이도 창업자 후쿠하라 아리노부(福原有信) 집안"
+  },
+  {
+   "id": "ldp",
+   "name": "자유민주당",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "1955년 결당한 일본의 집권 여당",
+   "pol": true
+  },
+  {
+   "id": "komeito",
+   "name": "공명당",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "1964년 결당. 창가학회가 지지 모체",
+   "pol": true
+  },
+  {
+   "id": "kofukuparty",
+   "name": "행복실현당",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "2009년 결당. 행복의 과학이 만든 종교 정당",
+   "pol": true
+  },
+  {
+   "id": "r_soka",
+   "name": "창가학회",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "note": "일본 최대 신흥 불교 단체(創価学会)",
+   "rel": true
+  },
+  {
+   "id": "r_ucjp",
+   "name": "가정연합(옛 통일교) 일본",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "note": "세계평화통일가정연합 일본 교단. 한국 통일교 계열. 2026년 6월 해산명령 확정",
+   "rel": true
+  },
+  {
+   "id": "r_kofuku",
+   "name": "행복의 과학",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "note": "1986년 오카와 류호(大川隆法)가 세운 종교 단체(幸福の科学)",
+   "rel": true
   }
  ]
 }

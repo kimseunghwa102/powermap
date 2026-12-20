@@ -278,7 +278,7 @@ const photo=id=>MY[id]||(PH[id]&&PH[id].file);
 const j=u=>fetch(u).then(r=>r.json());
 const jo=v=>()=>v;
 
-let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스'},G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
+let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
 const I2S={'반도체':'전자','2차전지':'에너지·화학','바이오·제약':'바이오','자동차':'자동차·기계','조선·방산·항공':'자동차·기계','금융':'금융','전력·전선':'철강·소재','지주·종합':'기타','인터넷·IT·게임':'플랫폼·IT','통신':'플랫폼·IT','에너지·화학·소재':'에너지·화학','운송·물류':'운송·항공','건설·기계':'건설','소비재·식품':'식품·소비재','엔터·미디어':'미디어','로봇':'전자','가전·전자':'전자','기타':'기타'};
 function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'),j(BASE+'profiles.json').catch(jo({profiles:{},sources:{}})),j(BASE+'photos.json').catch(jo({photos:{}})),j(BASE+'companies.json').catch(jo({companies:[],industries:{},owners:{list:[]}})),j(BASE+'stakes.json').catch(jo({holders:{},stakes:[]})),j(BASE+'site.json').catch(jo({})),j(BASE+'sources.json').catch(jo({sources:[]})),j(BASE+'groups2026.json').catch(jo({groups:[],totals:{},sources:[],extraSectors:{}}))]).then(([E,R,P,F,C,ST,SI,RSR,GG])=>{STK=ST;SITE=SI||{};
   S={...E.sectors,...(GG.extraSectors||{})};ents=E.entities;rels=R.relations;PR=P.profiles||{};PS={};(RSR.sources||[]).forEach(x=>PS[x.id]=x);Object.assign(PS,P.sources||{});PH=F.photos||{};IND=C.industries||{};CS=C.source||{};asOf=C.asOf||'';FS=(C.owners&&C.owners.source)||{};G26=GG;
@@ -330,7 +330,7 @@ const secOf=d=>d.t==='company'?d.sec:(d.t==='person'?secOf(orgOf(d.org)):(d.t===
 const jo2=n=>(n>=1e4?(n/1e4).toFixed(n>=1e5?0:1).replace(/\.0$/,'')+'조':Math.round(n).toLocaleString()+'억')+(SITE.cur||'');
 const cv=document.createElement('canvas').getContext('2d');
 function emb(d){const fs=mode==='C'?12+13*(1-Math.log(d.rank||110)/Math.log(110)):13+Math.min(10,d.deg*1.1);cv.font=`900 ${fs}px "Noto Sans KR", sans-serif`;return{fs,w:cv.measureText(d.name).width+fs*1.3,h:fs*2.1}}
-const cr=c=>5+Math.sqrt(c.mcapE*(SITE.sizeScale||1)/1e4)*1.05;
+const cr=c=>c.market==='UNLISTED'?14:5+Math.sqrt(c.mcapE*(SITE.sizeScale||1)/1e4)*1.05;
 
 function legend(){
   const ks=Object.entries(S).filter(([s])=>nodes.some(n=>secOf(n)===s));
@@ -382,7 +382,7 @@ function build(){
     .on('mousemove',(e,l)=>tip(e,l.rs.map(r=>`${esc(byId[r.a.entity].name)} ─ ${esc(byId[r.b.entity].name)}<br>`+(rT(r)==='marriage'?`<b>${esc(r.a.person)}</b> ─ <b>${esc(r.b.person)}</b>${r.status==='divorced'?' <span class="badge d">이혼</span>':''}`:relTxt(r,r.a,r.b))).join('<hr style="border:0;border-top:1px solid #22373d">'))).on('mouseleave',()=>tip());
   N=gN.selectAll('g').data(nodes,d=>d.id).join('g').attr('class',d=>'node '+({person:'per',company:'co',holder:'hold',group:d.fam?'grp fam':'grp'}[d.t]))
     .on('click',(e,d)=>{e.stopPropagation();pick(d.id)})
-    .on('mouseenter',(e,d)=>{if(d.t==='company')tip(e,`<b>${esc(d.name)}</b> · ${d.market} ${d.rank}위<br>시가총액 <b>${esc(d.mcap)}</b> · ${esc(d.industry)}`);if(!sel&&!path)paint(d.id)})
+    .on('mouseenter',(e,d)=>{if(d.t==='company')tip(e,`<b>${esc(d.name)}</b> · ${esc(RK(d))}<br>시가총액 <b>${esc(d.mcap)}</b> · ${esc(d.industry)}`);if(!sel&&!path)paint(d.id)})
     .on('mouseleave',(e,d)=>{tip();if(!sel&&!path)paint()})
     .call(d3.drag().on('start',(e,d)=>{if(!e.active)sim.alphaTarget(.15).restart();d.fx=d.x;d.fy=d.y}).on('drag',(e,d)=>{d.fx=e.x;d.fy=e.y}).on('end',(e,d)=>{if(!e.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
   N.each(function(d){
@@ -478,19 +478,19 @@ function file(){
   const g=byId[sel],p=people[sel],co=comp[sel];
   if(co){
     const gg=co.group&&byId[co.group];
-    c.innerHTML=`<div class="id">${MK[co.market]||esc(co.market)} ${co.rank}위 · 종목코드 ${esc(co.code)}${co.ja?' · '+esc(co.ja):''}</div><h2 style="margin-top:6px">${esc(co.name)}</h2>
+    c.innerHTML=`<div class="id">${esc(RK(co))}${co.code?' · 종목코드 '+esc(co.code):''}${co.ja?' · '+esc(co.ja):''}</div><h2 style="margin-top:6px">${esc(co.name)}</h2>
     <div style="margin-top:8px"><span class="badge" style="background:${col(co)};color:#fff">${esc(co.industry)}</span></div>
-    <dl class="kv"><dt>시가총액</dt><dd><span class="w">${esc(co.mcap)}</span> <small>${esc(asOf)} 종가</small></dd><dt>시장</dt><dd>${MK[co.market]||esc(co.market)} ${co.rank}위</dd>
+    <dl class="kv"><dt>시가총액</dt><dd><span class="w">${esc(co.mcap)}</span> <small>${esc(co.asof||asOf)}${co.market==='UNLISTED'?'':' 종가'}</small></dd><dt>시장</dt><dd>${esc(RK(co))}</dd>${co.note?`<dt>메모</dt><dd>${esc(co.note)}</dd>`:''}
     <dt>소속 그룹</dt><dd>${gg?'':esc(co.groupName||'독립 기업')}</dd></dl>`+
-    (gg?`<button class="lnk" data-id="${esc(gg.id)}">${embHTML(gg)}<small>상장 계열사 ${gg.cos.length}곳 · 합계 ${jo2(gg.mcapE)}</small></button>`:'')+
+    (gg?`<button class="lnk" data-id="${esc(gg.id)}">${embHTML(gg)}<small>계열사 ${gg.cos.length}곳 · 상장사 합계 ${jo2(gg.mcapE)}</small></button>`:'')+
     (co.owners.length?'<h3>오너</h3>'+co.owners.map(o=>{const q=people[o];return `<button class="mem" data-id="${esc(o)}">${avatar(q,1)}<span><b>${esc(q.name)}</b><small>${esc(PR[o]?.role||'')}</small><br><span class="w">${esc(q.forbes||'')}</span> <small>순자산(포브스)</small></span></button>`}).join(''):'')+
     stkHTML(co.id,co)+srcLine([],[CS].concat(co.owners.length?[FS]:[]))+'<div class="src">'+esc(SITE.groupSrcNote||'소속 그룹은 공정위 기업집단 기준을 바탕으로 정리했어요.')+'</div>';
   }else if(g){
     const mem=Object.values(people).filter(x=>x.org===sel).sort((a,b)=>(!!(PR[b.id]||b.forbes))-(!!(PR[a.id]||a.forbes)));
     const cs=g.cos.map(x=>comp[x]).sort((a,b)=>b.mcapE-a.mcapE);
     c.innerHTML=`<div class="id">${g.code} · ${g.pol?'정관계 집안':(g.rel?'종교계':(g.fam?'가문':'기업집단'))} · ${esc(g.sector)}</div><div style="margin:8px 0">${embHTML(g,1)}</div>${g.note?`<p class="gnote" style="color:var(--mute);font-size:13px;line-height:1.5;margin:6px 0 10px">${esc(g.note)}</p>`:''}
-    ${g.g26?`<div style="margin-bottom:6px"><span class="badge g">${esc(SITE.rankBadge||'재계')} ${g.rank}위</span> ${g.cap==null?'':(g.cap?'<span class="badge">상호출자제한</span>':'<span class="badge">공시대상</span>')}</div>`:''}<dl class="kv">${g.g26?`<dt>${esc(SITE.headLabel||'동일인')}</dt><dd>${g.headId?`<button class="pbtn" data-id="${esc(g.headId)}">${esc(g.owner)}</button>`:esc(g.owner)+(SITE.headLabel?'':' <small>(법인)</small>')}</dd>${g.affiliates!=null?`<dt>소속회사</dt><dd>${g.affiliates}곳</dd><dt>자산총액</dt><dd>${g.assets?`<span class="w">${g.assets}조 원</span>`:'<small>공개 자료에서 확인 못함 (5조 원 이상)</small>'}</dd>`:''}`:''}${g.aka?`<dt>혼맥 자료 표기</dt><dd>${esc(g.aka)}</dd>`:''}${cs.length?`<dt>상장 계열사</dt><dd>${cs.length}곳 (시총 상위 ${SITE.topN||200} 안)</dd><dt>시총 합계</dt><dd><span class="w">${jo2(g.mcapE)}</span></dd>`:''}<dt>사돈 그룹</dt><dd>${g.deg}곳</dd>${g.count?`<dt>원본 표기</dt><dd>${g.count}</dd>`:''}</dl>`+
-    (cs.length?'<h3>상장 계열사</h3>'+cs.map(x=>`<button class="lnk" data-id="${esc(x.id)}"><i class="sw" style="background:${col(x)}"></i><b>${esc(x.name)}</b><small>${MK[x.market]||esc(x.market)} ${x.rank}위</small><span class="w" style="margin-left:auto">${esc(x.mcap)}</span></button>`).join(''):'')+
+    ${g.g26?`<div style="margin-bottom:6px"><span class="badge g">${esc(SITE.rankBadge||'재계')} ${g.rank}위</span> ${g.cap==null?'':(g.cap?'<span class="badge">상호출자제한</span>':'<span class="badge">공시대상</span>')}</div>`:''}<dl class="kv">${g.g26?`<dt>${esc(SITE.headLabel||'동일인')}</dt><dd>${g.headId?`<button class="pbtn" data-id="${esc(g.headId)}">${esc(g.owner)}</button>`:esc(g.owner)+(SITE.headLabel?'':' <small>(법인)</small>')}</dd>${g.affiliates!=null?`<dt>${esc(SITE.affLabel||'소속회사')}</dt><dd>${g.affiliates}곳</dd>`+(SITE.cur?'':`<dt>자산총액</dt><dd>${g.assets?`<span class="w">${g.assets}조 원</span>`:'<small>공개 자료에서 확인 못함 (5조 원 이상)</small>'}</dd>`):''}`:''}${g.aka?`<dt>혼맥 자료 표기</dt><dd>${esc(g.aka)}</dd>`:''}${cs.length?`<dt>상장 계열사</dt><dd>${cs.length}곳 (시총 상위 ${SITE.topN||200} 안)</dd><dt>시총 합계</dt><dd><span class="w">${jo2(g.mcapE)}</span></dd>`:''}<dt>사돈 그룹</dt><dd>${g.deg}곳</dd>${g.count?`<dt>원본 표기</dt><dd>${g.count}</dd>`:''}</dl>`+
+    (cs.length?'<h3>상장 계열사</h3>'+cs.map(x=>`<button class="lnk" data-id="${esc(x.id)}"><i class="sw" style="background:${col(x)}"></i><b>${esc(x.name)}</b><small>${esc(RK(x))}</small><span class="w" style="margin-left:auto">${esc(x.mcap)}</span></button>`).join(''):'')+
     (g.deg?'<h3>혼인·혈연 관계</h3>'+Object.entries(adj[sel]).map(([o,rs])=>`<button class="lnk" data-id="${esc(o)}">${embHTML(byId[o])}<span>${rs.map(r=>{const me=r.a.entity===sel?r.a:r.b,ot=r.a.entity===sel?r.b:r.a;return relTxt(r,me,ot)}).join('<br>')}</span></button>`).join(''):'')+
     (mem.length?`<h3>인물 파일 ${mem.length}</h3>`+mem.map(m=>{const f=PR[m.id],wv=f?.wealth?.[0]?.value||m.forbes;return `<button class="mem" data-id="${esc(m.id)}">${avatar(m,1)}<span><b>${esc(m.name)}</b><small>${esc(f?.role||'직책 정보 없음')}</small>${wv?`<br><span class="w">${esc(wv)}</span>`:''}</span></button>`}).join(''):'')+(g.deg?srcLine(Object.values(adj[sel]).flat().map(r=>r.source)).replace('출처:','혼맥 출처:'):'')+(g.g26?srcLine([],G26.sources||[])+`<div class="src">공정위 2026년 5월 1일 지정 기준. 자산총액은 보도로 확인된 그룹만 적었어요.</div>`:'');
   }else if(HN[sel]){const hn=HN[sel],og=hn.org&&byId[hn.org];
@@ -521,7 +521,7 @@ function rank(){
   const md=Object.values(byId).sort((a,b)=>b.deg-a.deg).slice(0,12);
   $('rank').className='rk';$('rank').style.cssText='';
   const top=Object.values(byId).filter(g=>g.g26).sort((a,b)=>a.rank-b.rank).slice(0,30);
-  $('rank').innerHTML=`<h3>${esc(SITE.rankTitle||'재계 순위 (공정위 2026, 자산 기준)')}</h3>${top.map(g=>`<button class="lnk" data-id="${esc(g.id)}"><b style="width:26px;color:var(--gold)">${g.rank}</b>${embHTML(g)}<small>${esc(g.owner)}${g.assets?' · '+g.assets+'조':''}${g.affiliates!=null?' · 계열사 '+g.affiliates:''}</small></button>`).join('')}<h3>그룹별 상장사 시가총액 (시총 상위 기업 합계)</h3>${bars(gs,x=>x.mcapE,x=>jo2(x.mcapE),gs[0].mcapE)}
+  $('rank').innerHTML=`<h3>${esc(SITE.rankTitle||'재계 순위 (공정위 2026, 자산 기준)')}</h3>${top.map(g=>`<button class="lnk" data-id="${esc(g.id)}"><b style="width:26px;color:var(--gold)">${g.rank}</b>${embHTML(g)}<small>${esc(g.owner)}${g.assets?' · '+g.assets+'조':''}${g.affiliates!=null?' · '+esc(SITE.affLabel||'계열사')+' '+g.affiliates:''}</small></button>`).join('')}<h3>그룹별 상장사 시가총액 (시총 상위 기업 합계)</h3>${bars(gs,x=>x.mcapE,x=>jo2(x.mcapE),gs[0].mcapE)}
   <h3>시가총액 상위 기업</h3>${bars(cs,x=>x.mcapE,x=>esc(x.mcap),cs[0].mcapE)}
   <h3>사돈을 맺은 그룹·가문 수</h3>${bars(md,x=>x.deg,x=>x.deg+'곳',md[0].deg)}<div class="src">시가총액 ${esc(asOf)} 종가 · 그룹 막대 길이는 비율이에요.</div>`;
   $('rank').querySelectorAll('.bar').forEach(b=>b.querySelector('b').style.width='auto');
@@ -586,14 +586,14 @@ function initHome(){
   const ac=ALLC,atot=ac.reduce((a,c)=>a+c.mcapE,0),ainG=ac.filter(c=>c.group).reduce((a,c)=>a+c.mcapE,0),T=G26.totals||{};
   const g26=Object.values(byId).filter(g=>g.g26).sort((a,b)=>a.rank-b.rank),heads=g26.filter(g=>!g.ownerCorp).length;
   const hideA=id=>{const a=$(id).closest('article');if(a)a.hidden=true};
-  if(SITE.lead)$('hLead').innerHTML=SITE.lead.replace('{groups}',`<b>${g26.length}곳</b>`).replace('{total}',esc(jo2(atot))).replace('{share}',`<b>${Math.round(ainG/atot*100)}%</b>`).replace('{n}',ac.length);else $('hLead').innerHTML=`공정위가 2026년 지정한 대기업집단은 <b>${T.groups}곳</b>, 소속회사는 <b>${(T.affiliates||0).toLocaleString()}개</b>예요. 그중 <b>${heads}곳</b>은 총수 한 사람이 정점에 있어요. 시가총액 상위 200개 기업 가치 ${jo2(atot)} 가운데 <b>${Math.round(ainG/atot*100)}%</b>가 이 그룹들 몫이에요.`;
+  if(SITE.lead)$('hLead').innerHTML=SITE.lead.replace('{groups}',`<b>${g26.length}곳</b>`).replace('{total}',esc(jo2(atot))).replace('{share}',`<b>${Math.round(ainG/atot*100)}%</b>`).replace('{n}',ac.filter(c=>c.market!=='UNLISTED').length);else $('hLead').innerHTML=`공정위가 2026년 지정한 대기업집단은 <b>${T.groups}곳</b>, 소속회사는 <b>${(T.affiliates||0).toLocaleString()}개</b>예요. 그중 <b>${heads}곳</b>은 총수 한 사람이 정점에 있어요. 시가총액 상위 200개 기업 가치 ${jo2(atot)} 가운데 <b>${Math.round(ainG/atot*100)}%</b>가 이 그룹들 몫이에요.`;
   const ka=g26.filter(g=>g.assets).sort((a,b)=>b.assets-a.assets).slice(0,10);
   if(ka.length<2)hideA('s1');else{$('s1t').textContent=`${ka[0].name} 자산 ${Math.round(ka[0].assets)}조, ${ka[1].name}의 ${(ka[0].assets/ka[1].assets).toFixed(1)}배`;
   $('s1p').textContent=`공정위 2026년 지정 기준 자산 10대 그룹이에요. ${ka.length}곳 자산을 합치면 ${Math.round(ka.reduce((a,g)=>a+g.assets,0)).toLocaleString()}조 원이에요.`;
   nbars('s1',ka,x=>x.assets,x=>Math.round(x.assets)+'조',ka[0].assets);}
   const gs=Object.values(byId).filter(g=>g.cos.length).sort((a,b)=>b.mcapE-a.mcapE),pc=x=>Math.round(x/atot*100);
   $('s5t').textContent=`${gs[0].name}·${gs[1].name} 두 그룹이 시가총액의 ${pc(gs[0].mcapE+gs[1].mcapE)}%`;
-  $('s5p').textContent=`시가총액 상위 ${SITE.topN||200}개 기업 가치 중 각 그룹 상장 계열사가 차지하는 몫이에요 (${asOf} 종가).`;
+  $('s5p').textContent=`시가총액 상위 ${SITE.topN||200}개 기업 가치 중 각 그룹 상장 계열사가 차지하는 몫이에요 (${SITE.mcapAsof||asOf+' 종가'}).`;
   nbars('s5',gs.slice(0,10),x=>x.mcapE,x=>pc(x.mcapE)+'%',gs[0].mcapE);
   // 혼맥 연결 성분
   const mg=Object.values(byId).filter(g=>g.deg).map(g=>g.id),seen=new Set();let comps=[];
@@ -619,8 +619,8 @@ function initHome(){
   $('s6p').textContent=SITE.s6p?SITE.s6p.replace('{npol}',npol):`박정희·전두환·노태우·이명박 전 대통령, 김종필·이한동 전 총리 등 정관계 ${npol}개 집안이 재계와 혼인으로 이어져 있어요. 막대는 그룹·가문마다 사돈을 맺은 정관계 집안 수예요.`;
   nbars('s6',pol.slice(0,10),x=>x.pc,x=>x.pc+'곳',pol[0].pc);}
   const tops=Object.keys(OUT).map(id=>({id,name:nm(id),n:OUT[id].length,t:(comp[id]||HN[id]||people[id]||{}).t})).sort((a,b)=>b.n-a.n).slice(0,10);
-  if(tops.length){const nps=(OUT.pub_nps||[]).length;$('s7t').textContent=`국민연금이 상장사 ${nps}곳의 5% 이상 주주`;
-  $('s7p').textContent='사업보고서와 5% 대량보유 신고로 본 주요주주예요. 삼성은 이재용 → 삼성물산 → 삼성생명 → 삼성전자로, 현대차는 현대모비스 → 현대차 → 기아 → 현대모비스로 지분이 이어져요. 막대는 지분을 가진 상장사 수이고, 누르면 지분 지도가 열려요.';
+  if(tops.length){const nps=(OUT.pub_nps||[]).length;$('s7t').textContent=SITE.s7t?SITE.s7t.replace('{name}',tops[0].name).replace('{n}',tops[0].n):`국민연금이 상장사 ${nps}곳의 5% 이상 주주`;
+  $('s7p').textContent=SITE.s7p||'사업보고서와 5% 대량보유 신고로 본 주요주주예요. 삼성은 이재용 → 삼성물산 → 삼성생명 → 삼성전자로, 현대차는 현대모비스 → 현대차 → 기아 → 현대모비스로 지분이 이어져요. 막대는 지분을 가진 상장사 수이고, 누르면 지분 지도가 열려요.';
   nbars('s7',tops,x=>x.n,x=>x.n+'곳',tops[0].n,x=>col(comp[x.id]||HN[x.id]||people[x.id]));
   $('s7').onclick=e=>{const b=e.target.closest('[data-id]');if(!b)return;e.stopPropagation();openMap(b.dataset.id,'S')};}else hideA('s7');
   $('ctaPath').onclick=e=>{e.preventDefault();openMap();tab('pR')};
