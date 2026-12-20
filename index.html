@@ -335,7 +335,7 @@ const cr=c=>c.market==='UNLISTED'?14:5+Math.sqrt(c.mcapE*(SITE.sizeScale||1)/1e4
 function legend(){
   const ks=Object.entries(S).filter(([s])=>nodes.some(n=>secOf(n)===s));
   $('legend').innerHTML=ks.map(([s,c])=>`<span data-s="${esc(s)}" class="${offSec.has(s)?'off':''}"><i class="sw" style="background:${c};border-radius:3px"></i>${esc(s)}</span>`).join('')+
-  (mode==='S'?'<span style="cursor:default"><i class="sw" style="background:var(--card);border:1.5px solid var(--mute);border-radius:3px"></i>비상장 지주·계열사</span><span style="cursor:default"><i class="sw" style="background:var(--card);border:1.5px dashed #c08cff;border-radius:6px"></i>공익재단</span><span style="cursor:default"><i class="ln" style="background:var(--mute)"></i>지분 (굵을수록 큼, 화살표는 주주→회사)</span>':mode==='C'?(SITE.cur?'':'<span style="cursor:default"><i class="sw" style="background:#8a8f9866;border:1px solid #8a8f98"></i>공시대상(12조 미만)</span><span style="cursor:default"><i class="sw" style="background:none;border:1.5px dashed var(--ink);border-radius:50%"></i>코스닥</span>')+'<span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,var(--gold) 0 3px,transparent 3px 6px)"></i>오너</span>':'')+
+  (mode==='S'?'<span style="cursor:default"><i class="sw" style="background:var(--card);border:1.5px solid var(--mute);border-radius:3px"></i>비상장 지주·계열사</span><span style="cursor:default"><i class="sw" style="background:var(--card);border:1.5px dashed #c08cff;border-radius:6px"></i>공익재단</span><span style="cursor:default"><i class="ln" style="background:var(--mute)"></i>지분 (굵을수록 큼, 화살표는 주주→회사)</span>':mode==='C'?(SITE.cur?'':'<span style="cursor:default"><i class="sw" style="background:#8a8f9866;border:1px solid #8a8f98"></i>공시대상(12조 미만)</span><span style="cursor:default"><i class="sw" style="background:none;border:1.5px dashed var(--ink);border-radius:50%"></i>코스닥</span>')+'<span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,var(--gold) 0 3px,transparent 3px 6px)"></i>오너</span>'+(SITE.mapN?`<span style="cursor:default;color:var(--mute)">지도엔 시총 상위 ${SITE.mapN}곳과 계열사만, 전체 ${Object.keys(comp).length}곳은 검색으로</span>`:''):'')+
   '<span style="cursor:default"><i class="ln" style="background:var(--gold)"></i>혼인</span><span style="cursor:default"><i class="ln" style="background:var(--teal)"></i>혈연·분가</span><span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,var(--mute) 0 2px,transparent 2px 6px)"></i>동업·조직</span>';
   $('legend').onclick=e=>{const b=e.target.closest('span[data-s]');if(!b)return;const s=b.dataset.s;offSec.has(s)?offSec.delete(s):offSec.add(s);b.classList.toggle('off',offSec.has(s));paint()};
 }
@@ -354,7 +354,7 @@ function build(){
   if(mode==='C'){
     const sk=Object.keys(S),angS=x=>Math.max(0,sk.indexOf(x))/sk.length*Math.PI*2-Math.PI/2;
     groups=Object.values(byId).filter(g=>g.g26);
-    const cs=Object.values(comp),hs=groups.filter(g=>g.headId).map(g=>people[g.headId]),ow=Object.values(people).filter(p=>p.cos.length&&!p.head);
+    const cs=Object.values(comp).filter(c=>!SITE.mapN||(c.rank&&c.rank<=SITE.mapN)||c.group||c.market==='UNLISTED'||c.owners.length||c.id===sel),hs=groups.filter(g=>g.headId).map(g=>people[g.headId]),ow=Object.values(people).filter(p=>p.cos.length&&!p.head);
     groups.forEach(g=>{Object.assign(g,emb(g));if(g.x==null){const a=angS(g.sector),f=.12+.2*Math.min(1,g.rank/102);g.x=w/2+Math.cos(a)*w*f+(Math.random()-.5)*60;g.y=h/2+Math.sin(a)*h*f+(Math.random()-.5)*60}});
     cs.forEach(c=>{c.r=cr(c);if(c.group){c.x??=byId[c.group].x+(Math.random()-.5)*60;c.y??=byId[c.group].y+(Math.random()-.5)*60}else if(c.x==null){const a=angS(c.sec);c.x=w/2+Math.cos(a)*w*.42;c.y=h/2+Math.sin(a)*h*.42}});
     [...hs,...ow].forEach(p=>{const o=p.head?byId[p.head]:comp[p.cos[0]];p.x??=o.x+24;p.y??=o.y-24});
@@ -542,7 +542,7 @@ $('go').onclick=()=>{
 };
 $('q').oninput=e=>{
   const q=e.target.value.trim(),out=$('hits');if(!q){out.innerHTML='';return}
-  const hs=[...Object.values(comp).filter(x=>x.name.includes(q)).map(x=>({id:x.id,h:`<span class="badge">${MK[x.market]||esc(x.market)}</span><b>${esc(x.name)}</b><small>${esc(x.mcap)}</small>`})),
+  const hs=[...Object.values(comp).filter(x=>x.name.includes(q)||(x.ja||'').includes(q)||x.code===q.toUpperCase()).map(x=>({id:x.id,h:`<span class="badge">${MK[x.market]||esc(x.market)}</span><b>${esc(x.name)}</b><small>${esc(x.mcap)}</small>`})),
     ...Object.values(byId).filter(x=>(x.name.includes(q)||(x.aka||'').includes(q))&&(x.deg||x.g26)).map(x=>({id:x.id,h:embHTML(x)+(x.g26?`<small>${esc(SITE.rankBadge||'재계')} ${x.rank}위 · ${esc(x.owner)}</small>`:'')})),
     ...Object.values(HN).filter(x=>x.name.includes(q)).map(x=>({id:x.id,h:`<span class="badge">${({holdco:'비상장',foundation:'재단',public:'공공'})[x.kind]}</span><b>${esc(x.name)}</b><small>지분 ${(OUT[x.id]||[]).length}곳</small>`})),
     ...Object.values(people).filter(x=>x.name.includes(q)).map(x=>({id:x.id,h:`<span class="badge">인물</span><b>${esc(x.name)}</b><small>${esc(orgOf(x.org).name)}${PR[x.id]?.role?' · '+esc(PR[x.id].role):''}</small>`}))].slice(0,24);

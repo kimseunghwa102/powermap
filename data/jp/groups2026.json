@@ -61,8 +61,19 @@
 "cap": null
 },
 {
-"id": "softbank",
+"id": "sumitomo",
 "rank": 4,
+"name": "스미토모 그룹",
+"owner": "스미토모 백수회(白水会)",
+"ownerCorp": true,
+"affiliates": 19,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "softbank",
+"rank": 5,
 "name": "소프트뱅크 그룹",
 "owner": "손정의(孫正義)",
 "ownerCorp": false,
@@ -73,22 +84,11 @@
 },
 {
 "id": "fuyo",
-"rank": 5,
+"rank": 6,
 "name": "후요 그룹",
 "owner": "후요 간담회(芙蓉懇談会, 옛 야스다·후지은행)",
 "ownerCorp": true,
 "affiliates": 64,
-"assets": null,
-"sector": "금융",
-"cap": null
-},
-{
-"id": "sumitomo",
-"rank": 6,
-"name": "스미토모 그룹",
-"owner": "스미토모 백수회(白水会)",
-"ownerCorp": true,
-"affiliates": 19,
 "assets": null,
 "sector": "금융",
 "cap": null
