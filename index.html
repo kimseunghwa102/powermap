@@ -191,7 +191,7 @@ a.btn.ghost::after{content:" ›";margin-left:4px}
     <div>
       <h1 class="big" id="hTitle">한국 경제는 몇 개의 집안이 쥐고 있을까</h1>
       <p class="hlead" id="hLead">시가총액 상위 200개 기업과 그 뒤의 그룹, 오너, 재벌가 혼맥을 한 지도에 모았다.</p>
-      <div class="stats"><div><b id="sG">–</b>대기업집단</div><div><b id="sA">–</b>소속회사</div><div><b id="sC">–</b>지도 속 상장사</div><div><b id="sP">–</b>인물</div><div><b id="sM">–</b>혼인</div></div>
+      <div class="stats"><div><b id="sG">–</b><span id="sGl">대기업집단</span></div><div><b id="sA">–</b><span id="sAl">소속회사</span></div><div><b id="sC">–</b><span id="sCl">지도 속 상장사</span></div><div><b id="sP">–</b>인물</div><div><b id="sM">–</b>혼인</div></div>
       <div class="asof" id="asof">데이터 기준: 공정위 대기업집단 2026.5.1 · 시가총액 2026.12.18 종가 · 혼맥 2005·2020년 보도</div>
       <div class="cta"><a class="btn" href="#map">관계 지도 열기</a><a class="btn ghost" href="#about">데이터 출처</a></div>
     </div>
@@ -301,7 +301,7 @@ function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'
   Object.values(comp).forEach(c=>{c.ctrl=(STK.totals||{})[c.id];(c.sh||[]).sort((a,b)=>b.pct-a.pct)});
   Object.values(byId).forEach(g=>g.deg=Object.keys(adj[g.id]).length);
   const T=GG.totals||{};
-  $('sG').textContent=T.groups||'–';$('sA').textContent=(T.affiliates||0).toLocaleString();$('sC').textContent=Object.keys(comp).length;$('sP').textContent=Object.keys(people).length;$('sM').textContent=rels.filter(r=>rT(r)==='marriage').length;
+  $('sG').textContent=T.groups||'–';$('sA').textContent=(T.affiliates||(G26.groups||[]).reduce((a,g)=>a+(g.affiliates||0),0)).toLocaleString();if(SITE.statLabels){const L=SITE.statLabels;L.G&&($('sGl').textContent=L.G);L.A&&($('sAl').textContent=L.A);L.C&&($('sCl').textContent=L.C)}$('sC').textContent=Object.keys(comp).length;$('sP').textContent=Object.keys(people).length;$('sM').textContent=rels.filter(r=>rT(r)==='marriage').length;
   if(SITE.asof)$('asof').textContent=SITE.asof;if(SITE.heroCap)document.querySelector('.hpic .cap').textContent=SITE.heroCap;
   if(SITE.footer)document.querySelector('.sitefoot').innerHTML=SITE.footer;if(SITE.asideFooter)document.querySelector('aside footer').innerHTML=SITE.asideFooter;
   if(SITE.about)document.querySelector('#v-about .about').innerHTML=SITE.about;if(SITE.cta)document.querySelector('.ctaband p').textContent=SITE.cta;
