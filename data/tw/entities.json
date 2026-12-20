@@ -1,0 +1,206 @@
+{
+ "_doc": "대만 가문·정당·종교 단체. 기업집단(그룹)은 groups2026.json에 있고 관계에서 그룹 id로 이어짐.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "tsai_wanchun",
+   "name": "차이완춘 가문(蔡萬春)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "옛 궈타이(國泰) 그룹·타이베이 제10신용조합(十信) 창업자 차이완춘의 가문. 1979년 국태 가문이 분가하며 동생 차이완린(캐세이)·차이완차이(푸본)와 갈라짐"
+  },
+  {
+   "id": "koo_ctbc_fam",
+   "name": "구렌쑹 가계(辜濂松)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "루강 구씨 가문(鹿港辜家) 중 중신(中信) 그룹을 이끈 가계. 구렌쑹은 구전푸의 조카, 아들 구중량이 이어받음"
+  },
+  {
+   "id": "lin_banqiao",
+   "name": "반차오 린씨 가문(板橋林家)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "청대·일제강점기 대만 최대 지주 가문. 린슝정(林熊徵)은 화난은행 설립에 참여, 지금도 린슝정 기금회가 화난금융 지분을 가짐"
+  },
+  {
+   "id": "yan_fu",
+   "name": "옌푸 집안(嚴復)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "청말 사상가 옌푸(嚴復)의 집안. 손녀 옌줘윈이 구전푸와 결혼",
+   "pol": true
+  },
+  {
+   "id": "yan_keelung",
+   "name": "지룽 옌씨 가문(基隆顏家)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "일제강점기 광산 재벌 지룽 옌씨 가문. 옌원룽(顏文隆)이 중신금융 이사회 지분을 가짐"
+  },
+  {
+   "id": "chao_apc",
+   "name": "자오팅전 가문(趙廷箴)",
+   "kind": "family",
+   "sector": "에너지·화학",
+   "count": null,
+   "note": "화샤해만플라스틱(華夏海灣塑膠)·롄청(聯成) 화학 계열 창업 가문"
+  },
+  {
+   "id": "chang_chiahsin",
+   "name": "장민위 가문(張敏鈺)",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null,
+   "note": "자신시멘트(嘉新水泥) 창업 가문. 아들 장안핑이 구전푸의 사위로 지금 타이니(台泥) 회장"
+  },
+  {
+   "id": "hsu_hn",
+   "name": "쉬보웨이 가문(許博偉)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "화난융창증권(華南永昌) 전 회장 쉬보웨이 집안. 청수이 양씨 가문, 천서우산 장군 집안과 사돈"
+  },
+  {
+   "id": "lin_tglass",
+   "name": "린위자 가문(林玉嘉)",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null,
+   "note": "타이완유리(台玻) 창업 가문"
+  },
+  {
+   "id": "ho_yfy",
+   "name": "허촨 가문(何傳)",
+   "kind": "family",
+   "sector": "에너지·화학",
+   "count": null,
+   "note": "융펑위(永豐餘) 제지·융펑(永豐) 금융 창업 가문"
+  },
+  {
+   "id": "lin_hongtai",
+   "name": "린위린 가문(林堉璘)",
+   "kind": "family",
+   "sector": "건설",
+   "count": null,
+   "note": "훙타이(宏泰) 건설 창업 가문"
+  },
+  {
+   "id": "chen_weiwang",
+   "name": "천젠중 가문(陳建忠)",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null,
+   "note": "웨이왕(味王) 식품 창업 가문"
+  },
+  {
+   "id": "kuo_chen",
+   "name": "천펑위안·궈루이쑹 집안",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null,
+   "note": "타이완제철(台灣煉鐵) 전 회장 천펑위안(陳逢源)과 외손자 궈루이쑹(郭瑞嵩)"
+  },
+  {
+   "id": "lin_wufeng",
+   "name": "우펑 린씨 가문(霧峰林家)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "청대부터 이어진 중부의 명문가. 린룽스(林隆士) 전 국민대회 대표",
+   "pol": true
+  },
+  {
+   "id": "lien",
+   "name": "롄씨 가문(連家)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "롄전둥(連震東) 전 내정부장, 아들 롄잔(連戰) 전 부총통·행정원장·국민당 주석, 손자 롄성원(連勝文)",
+   "pol": true
+  },
+  {
+   "id": "chiang",
+   "name": "장씨 가문(蔣家)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "장제스(蔣介石)·장징궈(蔣經國) 전 총통 가문. 장징궈의 아들 장샤오우(蔣孝武)",
+   "pol": true
+  },
+  {
+   "id": "chen_shoushan",
+   "name": "천서우산 집안(陳守山)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "천서우산 전 대만경비총사령관(군·치안 최고직) 집안",
+   "pol": true
+  },
+  {
+   "id": "kmt",
+   "name": "중국국민당(國民黨)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "1919년 창당, 계엄기 집권당. 지금 제1야당",
+   "pol": true
+  },
+  {
+   "id": "dpp",
+   "name": "민주진보당(民進黨)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "1986년 창당, 2016년부터 집권 여당",
+   "pol": true
+  },
+  {
+   "id": "tpp",
+   "name": "대만민중당(民眾黨)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "2019년 커원저(柯文哲)가 창당한 제3당",
+   "pol": true
+  },
+  {
+   "id": "r_fgs",
+   "name": "포광산(佛光山)",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "note": "1967년 싱윈(星雲) 법사가 가오슝에 세운 불교 단체. 지금 종장은 신바오(心保). 국제불광회(1992), 대학·고교, 신문·TV를 거느림. 싱윈(2023년 사망)은 2008년 마잉주, 2016년 훙슈주 등 국민당 후보를 공개 지지",
+   "rel": true
+  },
+  {
+   "id": "r_tzuchi",
+   "name": "츠지(慈濟) 기금회",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "note": "1966년 정옌(證嚴) 법사가 화롄에 세운 불교 자선 단체. 다아이(大愛) TV, 츠지병원, 츠지대학, 재활용 사업체 다아이간언과학기술을 거느림. 공개된 상장사 지분·정당 관계는 찾지 못함",
+   "rel": true
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "sources": [
+  {
+   "id": "w_koo",
+   "name": "위키백과, 辜振甫",
+   "url": "https://zh.wikipedia.org/wiki/辜振甫"
+  },
+  {
+   "id": "w_tsai",
+   "name": "위키백과, 蔡萬霖·蔡萬春",
+   "url": "https://zh.wikipedia.org/wiki/蔡萬霖"
+  },
+  {
+   "id": "bnext_wu",
+   "name": "디지털타임스(數位時代), 우훠스 가문 한눈에 보기 (2024)",
+   "url": "https://www.bnext.com.tw/article/80261/taishin-family-map-2024"
+  },
+  {
+   "id": "cw_2010",
+   "name": "천하잡지(天下雜誌), 혈맥·인맥·돈맥이 얽힌 화려한 일족 (2010.12.15)",
+   "url": "https://www.cw.com.tw/article/5111415"
+  },
+  {
+   "id": "ettoday_wu",
+   "name": "ETtoday, 신광금 삼각관계는 모두 한 가족 (2024)",
+   "url": "https://finance.ettoday.net/news/2811452"
+  },
+  {
+   "id": "w_cher",
+   "name": "위키백과, 王雪紅",
+   "url": "https://zh.wikipedia.org/wiki/王雪紅"
+  },
+  {
+   "id": "w_gou",
+   "name": "Wikipedia, Terry Gou",
+   "url": "https://en.wikipedia.org/wiki/Terry_Gou"
+  },
+  {
+   "id": "w_lien",
+   "name": "위키백과, 連戰",
+   "url": "https://zh.wikipedia.org/wiki/連戰"
+  },
+  {
+   "id": "w_hsingyun",
+   "name": "Wikipedia, Hsing Yun",
+   "url": "https://en.wikipedia.org/wiki/Hsing_Yun"
+  },
+  {
+   "id": "w_fgs",
+   "name": "위키백과, 佛光山",
+   "url": "https://zh.wikipedia.org/wiki/佛光山"
+  },
+  {
+   "id": "w_tzuchi",
+   "name": "위키백과, 慈濟基金會",
+   "url": "https://zh.wikipedia.org/wiki/慈濟基金會"
+  },
+  {
+   "id": "djstk",
+   "name": "이사·감사 지분 신고 (MoneyDJ, 푸본증권 화면, 2026.11)",
+   "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zck/zck_2880.djhtm"
+  }
+ ]
+}

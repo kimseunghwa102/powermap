@@ -1,0 +1,322 @@
+{
+"_doc": "대만 기업집단. 대만에는 정부가 지정한 대기업집단 명단이 없어서, 창업 가문이 지배하거나 지분으로 묶인 상장사 묶음을 공시 대주주와 보도로 정리. affiliates=이 지도 안 계열사 수.",
+"asOf": "2026-12-18",
+"totals": {
+"groups": 28
+},
+"sources": [],
+"extraSectors": {
+"플랫폼·IT": "#06b6d4",
+"바이오": "#ec4899"
+},
+"groups": [
+{
+"id": "tsmc",
+"rank": 1,
+"name": "TSMC 그룹",
+"owner": "국가발전기금(최대주주)",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "mediatek",
+"rank": 2,
+"name": "미디어텍(聯發科) 그룹",
+"owner": "차이밍제(蔡明介)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "formosa",
+"rank": 3,
+"name": "포모사(台塑) 그룹",
+"owner": "왕원위안(王文淵)",
+"ownerCorp": false,
+"affiliates": 9,
+"assets": null,
+"sector": "에너지·화학",
+"cap": null
+},
+{
+"id": "state",
+"rank": 4,
+"name": "공영 기업·금융(公股)",
+"owner": "재정부·교통부·경제부",
+"ownerCorp": true,
+"affiliates": 16,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "honhai",
+"rank": 5,
+"name": "훙하이(鴻海·폭스콘) 그룹",
+"owner": "궈타이밍(郭台銘)",
+"ownerCorp": false,
+"affiliates": 9,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "delta",
+"rank": 6,
+"name": "델타(台達) 그룹",
+"owner": "정충화(鄭崇華)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "umc",
+"rank": 7,
+"name": "UMC(聯電) 그룹",
+"owner": "전문경영인(롄뎬 이사회)",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "ase",
+"rank": 8,
+"name": "ASE(日月光) 그룹",
+"owner": "장첸성(張虔生)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "fubon",
+"rank": 9,
+"name": "푸본(富邦) 그룹",
+"owner": "차이밍싱(蔡明興)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "ctbc",
+"rank": 10,
+"name": "중신(中信)·카이지 그룹",
+"owner": "구중량(辜仲諒)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "wistron",
+"rank": 11,
+"name": "위스트론(緯創) 그룹",
+"owner": "린셴밍(林憲銘)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "cathay",
+"rank": 12,
+"name": "캐세이(國泰) 그룹",
+"owner": "차이훙투(蔡宏圖)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "asus",
+"rank": 13,
+"name": "아수스(華碩) 그룹",
+"owner": "스충탕(施崇棠)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "quanta",
+"rank": 14,
+"name": "콴타(廣達) 그룹",
+"owner": "린바이리(林百里)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "taishin",
+"rank": 15,
+"name": "타이신·신광(台新新光) 그룹",
+"owner": "우둥량(吳東亮)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "evergreen",
+"rank": 16,
+"name": "에버그린(長榮) 그룹",
+"owner": "장궈화(張國華)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "운송·항공",
+"cap": null
+},
+{
+"id": "fareastern",
+"rank": 17,
+"name": "원동(遠東) 그룹",
+"owner": "쉬쉬둥(徐旭東)",
+"ownerCorp": false,
+"affiliates": 7,
+"assets": null,
+"sector": "에너지·화학",
+"cap": null
+},
+{
+"id": "walsin",
+"rank": 18,
+"name": "월신(華新) 그룹",
+"owner": "자오유룬(焦佑倫)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "yageo",
+"rank": 19,
+"name": "야교(國巨) 그룹",
+"owner": "천타이밍(陳泰銘)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "uni",
+"rank": 20,
+"name": "퉁이(統一) 그룹",
+"owner": "뤄즈셴(羅智先)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "식품·소비재",
+"cap": null
+},
+{
+"id": "hotai",
+"rank": 21,
+"name": "허타이(和泰) 그룹",
+"owner": "황난광(黃南光)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "자동차·기계",
+"cap": null
+},
+{
+"id": "csc",
+"rank": 22,
+"name": "중강(中鋼) 그룹",
+"owner": "경제부(대주주)",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "철강·소재",
+"cap": null
+},
+{
+"id": "acer",
+"rank": 23,
+"name": "에이서·BenQ 그룹",
+"owner": "스전룽(施振榮)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "ruentex",
+"rank": 24,
+"name": "룬타이(潤泰) 그룹",
+"owner": "인옌량(尹衍樑)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "건설",
+"cap": null
+},
+{
+"id": "tcc",
+"rank": 25,
+"name": "타이니(台泥) 그룹",
+"owner": "장안핑(張安平)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "철강·소재",
+"cap": null
+},
+{
+"id": "compal",
+"rank": 26,
+"name": "컴팔(仁寶·金寶) 그룹",
+"owner": "쉬성슝(許勝雄)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전자",
+"cap": null
+},
+{
+"id": "yulon",
+"rank": 27,
+"name": "위룽(裕隆) 그룹",
+"owner": "옌천리롄(嚴陳莉蓮)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "자동차·기계",
+"cap": null
+},
+{
+"id": "htc",
+"rank": 28,
+"name": "HTC·VIA 그룹",
+"owner": "왕쉐훙(王雪紅)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전자",
+"cap": null
+}
+]
+}

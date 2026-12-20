@@ -33,7 +33,9 @@
   {
    "id": "tw",
    "name": "대만",
-   "status": "planned"
+   "status": "ready",
+   "data": "data/tw/",
+   "title": "대만 경제는 어떤 가문과 국가 지분이 쥐고 있을까"
   },
   {
    "id": "in",

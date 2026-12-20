@@ -1,0 +1,221 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "forbes2026tw": {
+   "name": "Taiwan News, 포브스 2026 대만 50대 부자 (2026.6.11)",
+   "url": "https://www.taiwannews.com.tw/news/6381176"
+  },
+  "tplus": {
+   "name": "TaiwanPlus, 포브스 대만 50대 부자 발표 (2026.6.12)",
+   "url": "https://www.taiwanplus.com/news/newscasts/whats-up-taiwan/260612004/forbes-publishes-taiwans-50-richest-list-june-12-2026"
+  },
+  "djstk": {
+   "name": "이사·감사 지분 신고 (MoneyDJ, 2026.11)",
+   "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zck/zck_2317.djhtm"
+  },
+  "w_koo": {
+   "name": "위키백과, 辜振甫",
+   "url": "https://zh.wikipedia.org/wiki/辜振甫"
+  },
+  "bnext_wu": {
+   "name": "數位時代, 우훠스 가문 (2024)",
+   "url": "https://www.bnext.com.tw/article/80261/taishin-family-map-2024"
+  },
+  "w_lien": {
+   "name": "위키백과, 連戰",
+   "url": "https://zh.wikipedia.org/wiki/連戰"
+  }
+ },
+ "profiles": {
+  "honhai:궈타이밍(郭台銘)": {
+   "role": "훙하이(폭스콘) 창업자, 2023년 이사회 사임",
+   "holdings": [
+    "훙하이 12.36% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 4위)",
+     "value": "155억 달러",
+     "src": "forbes2026tw"
+    }
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "tsmc:장중머우(張忠謀)": {
+   "role": "TSMC 창업자, 2018년 은퇴",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "포브스 2026 대만 9위",
+     "value": "순자산 보도 없음",
+     "src": "tplus"
+    }
+   ],
+   "src": "tplus",
+   "checked": true
+  },
+  "formosa:왕원위안(王文淵)": {
+   "role": "포모사 그룹 총재(왕융짜이의 장남)",
+   "holdings": [
+    "타이화(台化) 2.17%",
+    "난야 0.48% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "fubon:차이밍싱(蔡明興)": {
+   "role": "푸본금융 회장",
+   "holdings": [
+    "푸본금융 3.15%",
+    "타이완모바일 2.48% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "형 차이밍중과 합산(포브스 2026 대만 3위)",
+     "value": "167억 달러",
+     "src": "forbes2026tw"
+    }
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "cathay:차이훙투(蔡宏圖)": {
+   "role": "캐세이금융 회장(차이완린의 차남)",
+   "holdings": [
+    "캐세이금융 0.34% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "ctbc:구중량(辜仲諒)": {
+   "role": "중신금융 창업 가문 3세(구렌쑹의 장남)",
+   "holdings": [],
+   "src": "w_koo",
+   "checked": false
+  },
+  "taishin:우둥량(吳東亮)": {
+   "role": "타이신신광금융 회장(우훠스의 3남)",
+   "holdings": [],
+   "src": "bnext_wu",
+   "checked": true
+  },
+  "fareastern:쉬쉬둥(徐旭東)": {
+   "role": "원동 그룹 회장(쉬유샹의 아들)",
+   "holdings": [
+    "원동신스지 1.71%",
+    "아시아시멘트 0.66% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "evergreen:장궈화(張國華)": {
+   "role": "에버그린 그룹 회장(장룽파의 차남)",
+   "holdings": [
+    "에버그린해운 1.50% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "quanta:린바이리(林百里)": {
+   "role": "콴타컴퓨터 창업자·회장",
+   "holdings": [
+    "콴타 10.12% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "mediatek:차이밍제(蔡明介)": {
+   "role": "미디어텍 회장",
+   "holdings": [
+    "미디어텍 2.61% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "delta:정충화(鄭崇華)": {
+   "role": "델타일렉트로닉스 창업자",
+   "holdings": [
+    "델타 3.15%, 가문 투자회사 10.30% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 7위)",
+     "value": "145억 달러",
+     "src": "forbes2026tw"
+    }
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "asus:스충탕(施崇棠)": {
+   "role": "아수스 회장",
+   "holdings": [
+    "아수스 4.05% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "htc:왕쉐훙(王雪紅)": {
+   "role": "HTC 창업자·회장, 왕융칭의 딸",
+   "holdings": [
+    "VIA 6.46%",
+    "HTC 3.86% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "yageo:천타이밍(陳泰銘)": {
+   "role": "야교(國巨) 회장",
+   "holdings": [
+    "가문 투자회사 陳氏傳承 6.86% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 2위)",
+     "value": "182억 달러",
+     "src": "forbes2026tw"
+    }
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "ase:장첸성(張虔生)": {
+   "role": "ASE 회장",
+   "holdings": [
+    "가문 투자회사 15.25% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "동생 장훙번과 합산(포브스 2026 대만 1위)",
+     "value": "224억 달러",
+     "src": "forbes2026tw"
+    }
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "walsin:자오유룬(焦佑倫)": {
+   "role": "월신(華新麗華) 회장",
+   "holdings": [
+    "화신리화 1.14% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "yulon:옌천리롄(嚴陳莉蓮)": {
+   "role": "위룽자동차 회장(고 옌카이타이의 부인)",
+   "holdings": [
+    "위룽자동차 3.19% (2026.11)"
+   ],
+   "src": "djstk",
+   "checked": true
+  },
+  "lien:롄잔(連戰)": {
+   "role": "전 부총통(1996~2000)·행정원장·국민당 주석",
+   "holdings": [],
+   "src": "w_lien",
+   "checked": true
+  }
+ }
+}

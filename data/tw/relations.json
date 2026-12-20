@@ -1,0 +1,458 @@
+{
+ "_doc": "대만 재계·정계 혼맥·혈연·조직 관계. 출처 id는 sources.json.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "tcc",
+    "person": "구전푸(辜振甫)"
+   },
+   "b": {
+    "entity": "yan_fu",
+    "person": "옌줘윈(嚴倬雲)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "구전푸의 두 번째 부인. 옌푸의 손녀이자 반차오 린씨 가문의 외손녀"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "tcc",
+    "person": "구화이루(辜懷如)"
+   },
+   "b": {
+    "entity": "chang_chiahsin",
+    "person": "장안핑(張安平)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "구전푸의 막내딸 ─ 자신시멘트 장민위의 아들. 장안핑은 지금 타이니 회장"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "tcc",
+    "person": "구화이전(辜懷箴)"
+   },
+   "b": {
+    "entity": "chao_apc",
+    "person": "자오위안슈(趙元修)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "구전푸의 둘째 딸 ─ 화샤해만플라스틱 창업자 자오팅전의 아들"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "tcc",
+    "person": "구전푸(辜振甫)"
+   },
+   "b": {
+    "entity": "koo_ctbc_fam",
+    "person": "구렌쑹(辜濂松)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "숙부와 조카. 가문이 나뉘어 구렌쑹 가계가 중신(中信)을 이끎"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "koo_ctbc_fam",
+    "person": "구렌쑹(辜濂松)"
+   },
+   "b": {
+    "entity": "ctbc",
+    "person": "구중량(辜仲諒)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "부자. 구중량이 중신·카이지 그룹을 이어받음"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "tcc",
+    "person": "구전푸(辜振甫)"
+   },
+   "b": {
+    "entity": "dpp",
+    "person": "구콴민(辜寬敏)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "이복형제. 구콴민은 대만독립운동가이자 민진당 원로(조직 관계로 표시)"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "yan_fu",
+    "person": "옌줘윈 외가"
+   },
+   "b": {
+    "entity": "lin_banqiao",
+    "person": "린얼캉(林爾康)"
+   },
+   "status": "current",
+   "source": "w_koo",
+   "note": "옌줘윈은 반차오 린씨 린얼캉의 외손녀, 린슝정의 조카딸"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "cathay",
+    "person": "차이완린(蔡萬霖)"
+   },
+   "b": {
+    "entity": "fubon",
+    "person": "차이완차이(蔡萬才)"
+   },
+   "status": "current",
+   "source": "w_tsai",
+   "note": "형제. 1979년 분가로 형 차이완린은 캐세이(國泰·霖園), 동생 차이완차이는 푸본(富邦)"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "tsai_wanchun",
+    "person": "차이완춘(蔡萬春)"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "차이완린(蔡萬霖)"
+   },
+   "status": "current",
+   "source": "w_tsai",
+   "note": "형제. 차이완춘이 궈타이 그룹과 제10신용조합을 세우고 동생들을 데려옴"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "taishin",
+    "person": "우둥량(吳東亮)"
+   },
+   "b": {
+    "entity": "taishin",
+    "person": "우둥진(吳東進)"
+   },
+   "status": "current",
+   "source": "bnext_wu",
+   "note": "형제(우훠스의 3남·장남). 타이신금융과 신광금융이 2025년 합병해 우둥량이 회장"
+  },
+  {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우웨루(吳月如)"
+   },
+   "b": {
+    "entity": "kuo_chen",
+    "person": "궈루이쑹(郭瑞嵩)"
+   },
+   "status": "current",
+   "source": "bnext_wu",
+   "note": "우훠스의 장녀 ─ 천펑위안(타이완제철 전 회장)의 외손자"
+  },
+  {
+   "id": "m06",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우잉루(吳英如)"
+   },
+   "b": {
+    "entity": "lin_wufeng",
+    "person": "린룽스(林隆士)"
+   },
+   "status": "current",
+   "source": "bnext_wu",
+   "note": "우훠스의 차녀 ─ 우펑 린씨, 전 국민대회 대표"
+  },
+  {
+   "id": "m07",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우신루(吳欣儒)"
+   },
+   "b": {
+    "entity": "hsu_hn",
+    "person": "쉬위안전(許元禎)"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "우둥진의 딸 ─ 화난융창증권 쉬보웨이의 아들"
+  },
+  {
+   "id": "m08",
+   "type": "marriage",
+   "a": {
+    "entity": "hsu_hn",
+    "person": "쉬보웨이(許博偉)"
+   },
+   "b": {
+    "entity": "chen_shoushan",
+    "person": "천서우산의 딸"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "쉬보웨이는 천서우산 전 경비총사령관의 사위"
+  },
+  {
+   "id": "m09",
+   "type": "marriage",
+   "a": {
+    "entity": "hsu_hn",
+    "person": "쉬보웨이의 누이"
+   },
+   "b": {
+    "entity": "formosa",
+    "person": "왕원차오(王文潮)"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "쉬보웨이의 매형·처남 관계로 포모사 왕융짜이의 아들 왕원차오와 사돈"
+  },
+  {
+   "id": "m10",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우둥진 집안"
+   },
+   "b": {
+    "entity": "lin_tglass",
+    "person": "린위자 집안"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "우둥진의 직·간접 사돈으로 타이완유리 창업자 린위자 집안이 꼽힘(구체적 혼인 당사자는 보도에 없음)",
+   "uncertain": true
+  },
+  {
+   "id": "m11",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우둥진 집안"
+   },
+   "b": {
+    "entity": "ho_yfy",
+    "person": "허씨 집안"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "우둥진의 사돈으로 융펑위 허씨 집안이 꼽힘(구체적 당사자는 보도에 없음)",
+   "uncertain": true
+  },
+  {
+   "id": "m12",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우둥진 집안"
+   },
+   "b": {
+    "entity": "lin_hongtai",
+    "person": "린위린 집안"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "우둥진의 사돈으로 훙타이건설 린위린 집안이 꼽힘(구체적 당사자는 보도에 없음)",
+   "uncertain": true
+  },
+  {
+   "id": "m13",
+   "type": "marriage",
+   "a": {
+    "entity": "lien",
+    "person": "롄성원(連勝文)"
+   },
+   "b": {
+    "entity": "tsai_wanchun",
+    "person": "차이이산(蔡依珊)"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "롄잔의 장남 ─ 차이이산. 차이이산의 아버지는 장샤오우 부인의 오빠"
+  },
+  {
+   "id": "m14",
+   "type": "marriage",
+   "a": {
+    "entity": "chiang",
+    "person": "장샤오우(蔣孝武)"
+   },
+   "b": {
+    "entity": "tsai_wanchun",
+    "person": "차이후이메이(蔡惠媚)"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "장징궈의 아들 장샤오우의 부인. 차이이산의 고모"
+  },
+  {
+   "id": "m15",
+   "type": "marriage",
+   "a": {
+    "entity": "tsai_wanchun",
+    "person": "차이이룬(蔡依倫)"
+   },
+   "b": {
+    "entity": "formosa",
+    "person": "린징룬 집안"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "차이이산의 언니가 린징룬(林靖倫)과 결혼, 린징룬의 누나는 왕융짜이의 아들 왕원야오(王文堯)의 부인. 이로써 포모사 왕씨·롄씨·장씨가 먼 사돈"
+  },
+  {
+   "id": "m16",
+   "type": "marriage",
+   "a": {
+    "entity": "lien",
+    "person": "롄후이신(連惠心)"
+   },
+   "b": {
+    "entity": "chen_weiwang",
+    "person": "천훙위안(陳弘元)"
+   },
+   "status": "current",
+   "source": "cw_2010",
+   "note": "롄잔의 장녀 ─ 웨이왕 천젠중 집안과 사돈"
+  },
+  {
+   "id": "m17",
+   "type": "marriage",
+   "a": {
+    "entity": "taishin",
+    "person": "우신둥(吳欣東)"
+   },
+   "b": {
+    "entity": "yan_keelung",
+    "person": "옌웨이이(顏維怡)"
+   },
+   "status": "current",
+   "source": "ettoday_wu",
+   "note": "우둥진의 외아들 ─ 중신금융 대주주 옌원룽의 조카딸(2021년 결혼)"
+  },
+  {
+   "id": "m18",
+   "type": "marriage",
+   "a": {
+    "entity": "htc",
+    "person": "천원치(陳文琦)"
+   },
+   "b": {
+    "entity": "formosa",
+    "person": "왕쉐훙(王雪紅)"
+   },
+   "status": "current",
+   "source": "w_cher",
+   "note": "왕융칭의 딸 왕쉐훙(HTC 창업자) ─ 천원치(VIA 회장)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "honhai",
+    "person": "궈타이밍(郭台銘)"
+   },
+   "b": {
+    "entity": "kmt",
+    "person": "국민당 경선"
+   },
+   "status": "current",
+   "source": "w_gou",
+   "note": "2019년 국민당 총통 후보 경선 2위(27.73%), 그해 탈당. 2023년 무소속 출마 선언 후 사퇴"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "taishin",
+    "person": "우신잉(吳欣盈)"
+   },
+   "b": {
+    "entity": "tpp",
+    "person": "부총통 후보"
+   },
+   "status": "current",
+   "source": "bnext_wu",
+   "note": "우둥진의 장녀. 2024년 대선에 민중당 부총통 후보로 출마"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "lien",
+    "person": "롄잔(連戰)"
+   },
+   "b": {
+    "entity": "kmt",
+    "person": "국민당 주석"
+   },
+   "status": "current",
+   "source": "w_lien",
+   "note": "2000~05년 국민당 주석, 이후 명예주석"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "chiang",
+    "person": "장징궈(蔣經國)"
+   },
+   "b": {
+    "entity": "kmt",
+    "person": "국민당"
+   },
+   "status": "current",
+   "source": "w_lien",
+   "note": "장제스·장징궈 부자가 국민당 총재·주석으로 계엄기 대만을 통치"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "r_fgs",
+    "person": "싱윈(星雲)"
+   },
+   "b": {
+    "entity": "kmt",
+    "person": "후보 지지"
+   },
+   "status": "current",
+   "source": "w_hsingyun",
+   "note": "싱윈 법사가 2008년 마잉주, 2016년 훙슈주 등 국민당 후보를 공개 지지"
+  },
+  {
+   "id": "o06",
+   "type": "org",
+   "a": {
+    "entity": "lin_banqiao",
+    "person": "린슝정 기금회"
+   },
+   "b": {
+    "entity": "state",
+    "person": "화난금융 지분"
+   },
+   "status": "current",
+   "source": "djstk",
+   "note": "반차오 린씨의 린슝정 기금회가 공영 화난금융 지분 1.77%를 가짐(2026.11)"
+  }
+ ]
+}
