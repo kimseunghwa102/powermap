@@ -5,6 +5,10 @@
    "name": "Taiwan News, 포브스 2026 대만 50대 부자 (2026.6.11)",
    "url": "https://www.taiwannews.com.tw/news/6381176"
   },
+  "forbes_bella": {
+   "name": "Bella, 포브스 2026 대만 부자 상위 10명 (2026.6)",
+   "url": "https://www.bella.tw/articles/novelty/58433/forbes-taiwans-richest-kist-2026"
+  },
   "tplus": {
    "name": "TaiwanPlus, 포브스 대만 50대 부자 발표 (2026.6.12)",
    "url": "https://www.taiwanplus.com/news/newscasts/whats-up-taiwan/260612004/forbes-publishes-taiwans-50-richest-list-june-12-2026"
@@ -47,9 +51,9 @@
    "holdings": [],
    "wealth": [
     {
-     "label": "포브스 2026 대만 9위",
-     "value": "순자산 보도 없음",
-     "src": "tplus"
+     "label": "순자산(포브스 2026 대만 9위)",
+     "value": "94억 달러",
+     "src": "forbes_bella"
     }
    ],
    "src": "tplus",
@@ -84,6 +88,13 @@
    "role": "캐세이금융 회장(차이완린의 차남)",
    "holdings": [
     "캐세이금융 0.34% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 5위, 형제 차이정다와 합산)",
+     "value": "150억 달러",
+     "src": "forbes2026tw"
+    }
    ],
    "src": "djstk",
    "checked": true
@@ -122,6 +133,13 @@
    "holdings": [
     "콴타 10.12% (2026.11)"
    ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 6위)",
+     "value": "149억 달러",
+     "src": "forbes2026tw"
+    }
+   ],
    "src": "djstk",
    "checked": true
   },
@@ -129,6 +147,13 @@
    "role": "미디어텍 회장",
    "holdings": [
     "미디어텍 2.61% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 8위)",
+     "value": "109억 달러",
+     "src": "forbes2026tw"
+    }
    ],
    "src": "djstk",
    "checked": true

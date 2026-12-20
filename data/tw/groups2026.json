@@ -110,25 +110,25 @@
 "cap": null
 },
 {
-"id": "ctbc",
-"rank": 10,
-"name": "중신(中信)·카이지 그룹",
-"owner": "구중량(辜仲諒)",
-"ownerCorp": false,
-"affiliates": 2,
-"assets": null,
-"sector": "금융",
-"cap": null
-},
-{
 "id": "wistron",
-"rank": 11,
+"rank": 10,
 "name": "위스트론(緯創) 그룹",
 "owner": "린셴밍(林憲銘)",
 "ownerCorp": false,
 "affiliates": 3,
 "assets": null,
 "sector": "전자",
+"cap": null
+},
+{
+"id": "ctbc",
+"rank": 11,
+"name": "중신(中信)·카이지 그룹",
+"owner": "구중량(辜仲諒)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
 "cap": null
 },
 {
@@ -143,19 +143,8 @@
 "cap": null
 },
 {
-"id": "asus",
-"rank": 13,
-"name": "아수스(華碩) 그룹",
-"owner": "스충탕(施崇棠)",
-"ownerCorp": false,
-"affiliates": 4,
-"assets": null,
-"sector": "전자",
-"cap": null
-},
-{
 "id": "quanta",
-"rank": 14,
+"rank": 13,
 "name": "콴타(廣達) 그룹",
 "owner": "린바이리(林百里)",
 "ownerCorp": false,
@@ -165,25 +154,36 @@
 "cap": null
 },
 {
-"id": "taishin",
-"rank": 15,
-"name": "타이신·신광(台新新光) 그룹",
-"owner": "우둥량(吳東亮)",
+"id": "asus",
+"rank": 14,
+"name": "아수스(華碩) 그룹",
+"owner": "스충탕(施崇棠)",
 "ownerCorp": false,
-"affiliates": 5,
+"affiliates": 4,
 "assets": null,
-"sector": "금융",
+"sector": "전자",
 "cap": null
 },
 {
 "id": "evergreen",
-"rank": 16,
+"rank": 15,
 "name": "에버그린(長榮) 그룹",
 "owner": "장궈화(張國華)",
 "ownerCorp": false,
 "affiliates": 5,
 "assets": null,
 "sector": "운송·항공",
+"cap": null
+},
+{
+"id": "taishin",
+"rank": 16,
+"name": "타이신·신광(台新新光) 그룹",
+"owner": "우둥량(吳東亮)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "금융",
 "cap": null
 },
 {
