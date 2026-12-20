@@ -179,23 +179,11 @@
 "group": null,
 "ja": "UCHIYAMA HOLDINGS"
 },
-"x_f36c972a": {
-"name": "다케나카공무점",
-"kind": "holdco",
-"group": null,
-"ja": "竹中工務店"
-},
 "x_f6ba1513": {
 "name": "고치신용금고",
 "kind": "holdco",
 "group": null,
 "ja": "高知信用金庫"
-},
-"x_c21eb14c": {
-"name": "농림중앙금고",
-"kind": "holdco",
-"group": null,
-"ja": "農林中央金庫"
 },
 "h_fukoku": {
 "name": "후코쿠생명보험",
@@ -564,12 +552,6 @@
 "kind": "foundation",
 "group": null,
 "ja": "公益財団法人内藤記念科学振興財団"
-},
-"x_09fbddfc": {
-"name": "산토리홀딩스",
-"kind": "holdco",
-"group": null,
-"ja": "サントリーホールディングス"
 },
 "x_88380eb7": {
 "name": "사토교통유아복지기금(다이요유덴 창업자)",
@@ -1455,7 +1437,7 @@
 "asof": "2026년 9월 말"
 },
 {
-"from": "x_f36c972a",
+"from": "h_takenaka",
 "to": "j8802",
 "pct": 1.51,
 "asof": "2026년 9월 말"
@@ -1551,7 +1533,7 @@
 "asof": "2026년 9월 말"
 },
 {
-"from": "x_c21eb14c",
+"from": "h_norinchukin",
 "to": "j9022",
 "pct": 1.76,
 "asof": "2026년 9월 말"
@@ -1617,7 +1599,7 @@
 "asof": "2026년 2월 말"
 },
 {
-"from": "x_c21eb14c",
+"from": "h_norinchukin",
 "to": "j8267",
 "pct": 2.04,
 "asof": "2026년 2월 말"
@@ -1791,7 +1773,7 @@
 "asof": "2026년 9월 말"
 },
 {
-"from": "x_f36c972a",
+"from": "h_takenaka",
 "to": "j8830",
 "pct": 1.53,
 "asof": "2026년 9월 말"
@@ -2321,13 +2303,7 @@
 {
 "from": "j8306",
 "to": "j8593",
-"pct": 14.48,
-"asof": "2026년 9월 말"
-},
-{
-"from": "j8306",
-"to": "j8593",
-"pct": 3.5,
+"pct": 17.98,
 "asof": "2026년 9월 말"
 },
 {
@@ -2925,7 +2901,7 @@
 "asof": "2025년 12월 말"
 },
 {
-"from": "x_09fbddfc",
+"from": "h_suntory",
 "to": "j2587",
 "pct": 59.48,
 "asof": "2026년 6월 말"
@@ -2961,7 +2937,7 @@
 "asof": "2026년 9월 말"
 },
 {
-"from": "x_c21eb14c",
+"from": "h_norinchukin",
 "to": "j8303",
 "pct": 0.38,
 "asof": "2026년 9월 말"
@@ -3003,7 +2979,7 @@
 "asof": "2026년 8월 말"
 },
 {
-"from": "x_f36c972a",
+"from": "h_takenaka",
 "to": "j9602",
 "pct": 2.27,
 "asof": "2026년 8월 말"
@@ -3141,7 +3117,7 @@
 "asof": "2026년 9월 말"
 },
 {
-"from": "x_c21eb14c",
+"from": "h_norinchukin",
 "to": "j8439",
 "pct": 1.49,
 "asof": "2026년 9월 말"

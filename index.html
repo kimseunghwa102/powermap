@@ -286,7 +286,7 @@ function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'
   let gi=ents.length;
   (GG.groups||[]).forEach(g=>{let b=byId[g.id];if(!b){b=byId[g.id]={id:g.id,t:'group',kind:'group',fam:false,sector:g.sector,code:'G-'+String(++gi).padStart(3,'0'),cos:[],mcapE:0};adj[g.id]={}}
     if(b.name&&b.name!==g.name)b.aka=b.name;Object.assign(b,{name:g.name,rank:g.rank,owner:g.owner,ownerCorp:g.ownerCorp,affiliates:g.affiliates,assets:g.assets,cap:g.cap,g26:true,fam:false,kind:'group'});if(!b.sector||b.sector==='기타')b.sector=g.sector});
-  ALLC=C.companies||[];
+  ALLC=(C.companies||[]).map(c=>(c.market??=C.defMarket||'KOSPI',c.name??=c.ja,c.group??=null,c.industry??='기타',c.asof??=C.defAsof,c.mcap??=(c.mcapE>=1e4?(c.mcapE/1e4).toFixed(1).replace(/\.0$/,'')+'조'+(SITE.cur||' 원'):Math.round(c.mcapE).toLocaleString()+'억'+(SITE.cur||' 원')),c));
   ALLC.filter(c=>!c.minor).forEach(c=>{const g=c.group&&byId[c.group];comp[c.id]={...c,t:'company',owners:[],sec:g?g.sector:(I2S[c.industry]||'기타')};if(g){g.cos.push(c.id);g.mcapE+=c.mcapE}});
   let k=0;const addP=(org,name)=>{const id=org+':'+name;if(!people[id])people[id]={id,t:'person',name,org,rels:[],cos:[],code:'P-'+String(++k).padStart(3,'0')};return people[id]};
   rels.forEach(r=>{['a','b'].forEach(s=>{const x=r[s],p=addP(x.entity,x.person);p.rels.push(r);x.pid=p.id});
