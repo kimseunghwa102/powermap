@@ -283,7 +283,7 @@ const photo=id=>MY[id]||(PH[id]&&PH[id].file);
 const j=u=>{const P=window.__pre,p=P&&P[u];if(p)delete P[u];return(p||fetch(u)).then(r=>r.json())};
 const jo=v=>()=>v;
 
-let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',TWSE:'대만증권거래소',HOSE:'호찌민증권거래소',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
+let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',TWSE:'대만증권거래소',HOSE:'호찌민증권거래소',HNX:'하노이증권거래소',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
 const I2S={'반도체':'전자','2차전지':'에너지·화학','바이오·제약':'바이오','자동차':'자동차·기계','조선·방산·항공':'자동차·기계','금융':'금융','전력·전선':'철강·소재','지주·종합':'기타','인터넷·IT·게임':'플랫폼·IT','통신':'플랫폼·IT','에너지·화학·소재':'에너지·화학','운송·물류':'운송·항공','건설·기계':'건설','소비재·식품':'식품·소비재','엔터·미디어':'미디어','로봇':'전자','가전·전자':'전자','기타':'기타'};
 function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'),j(BASE+'profiles.json').catch(jo({profiles:{},sources:{}})),j(BASE+'photos.json').catch(jo({photos:{}})),j(BASE+'companies.json').catch(jo({companies:[],industries:{},owners:{list:[]}})),j(BASE+'stakes.json').catch(jo({holders:{},stakes:[]})),j(BASE+'site.json').catch(jo({})),j(BASE+'sources.json').catch(jo({sources:[]})),j(BASE+'groups2026.json').catch(jo({groups:[],totals:{},sources:[],extraSectors:{}}))]).then(([E,R,P,F,C,ST,SI,RSR,GG])=>{STK=ST;SITE=SI||{};
   S={...E.sectors,...(GG.extraSectors||{})};ents=E.entities;rels=R.relations;PR=P.profiles||{};PS={};(RSR.sources||[]).forEach(x=>PS[x.id]=x);Object.assign(PS,P.sources||{});PH=F.photos||{};IND=C.industries||{};CS=C.source||{};asOf=C.asOf||'';FS=(C.owners&&C.owners.source)||{};G26=GG;
@@ -359,7 +359,7 @@ function build(){
   if(mode==='C'){
     const sk=Object.keys(S),angS=x=>Math.max(0,sk.indexOf(x))/sk.length*Math.PI*2-Math.PI/2;
     groups=Object.values(byId).filter(g=>g.g26);
-    const cs=Object.values(comp).filter(c=>!SITE.mapN||(c.rank&&c.rank<=SITE.mapN)||c.group||c.market==='UNLISTED'||c.owners.length||c.id===sel),hs=groups.filter(g=>g.headId).map(g=>people[g.headId]),ow=Object.values(people).filter(p=>p.cos.length&&!p.head);
+    const cs=Object.values(comp).filter(c=>!SITE.mapN||(c.rank&&c.rank<=((SITE.mapNM||{})[c.market]??SITE.mapN))||c.group||c.market==='UNLISTED'||c.owners.length||c.id===sel),hs=groups.filter(g=>g.headId).map(g=>people[g.headId]),ow=Object.values(people).filter(p=>p.cos.length&&!p.head);
     groups.forEach(g=>{Object.assign(g,emb(g));if(g.x==null){const a=angS(g.sector),f=.12+.2*Math.min(1,g.rank/102);g.x=w/2+Math.cos(a)*w*f+(Math.random()-.5)*60;g.y=h/2+Math.sin(a)*h*f+(Math.random()-.5)*60}});
     cs.forEach(c=>{c.r=cr(c);if(c.group){c.x??=byId[c.group].x+(Math.random()-.5)*60;c.y??=byId[c.group].y+(Math.random()-.5)*60}else if(c.x==null){const a=angS(c.sec);c.x=w/2+Math.cos(a)*w*.42;c.y=h/2+Math.sin(a)*h*.42}});
     [...hs,...ow].forEach(p=>{const o=p.head?byId[p.head]:comp[p.cos[0]];p.x??=o.x+24;p.y??=o.y-24});
