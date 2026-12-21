@@ -57,6 +57,10 @@
    "name": "Forbes Australia, China’s 100 richest 2026 (2026.11.5)",
    "url": "https://www.forbes.com.au/news/billionaires/chinas-100-richest-2026-zhang-yiming-rises-to-no-1/"
   },
+  "forbespr": {
+   "name": "포브스 보도자료, China’s 100 Richest 2026 (2026.11.4)",
+   "url": "https://www.forbes.com/sites/forbespr/2026/11/04/bytedance-cofounder-zhang-yiming-tops-forbes-list-of-chinas-100-richest-for-the-first-time/"
+  },
   "em": {
    "name": "둥팡차이푸 F10, 10대 주주·실제 지배자 (2026.9.30)",
    "url": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601398"
@@ -176,7 +180,7 @@
    ],
    "wealth": [
     {
-     "label": "순자산(포브스 2026 중국 신규)",
+     "label": "순자산(포브스 2026 중국 31위)",
      "value": "130억 달러",
      "src": "forbes"
     }
@@ -189,13 +193,40 @@
    "holdings": [
     "유니트리 21.4%(2026.9월 말)"
    ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 56위)",
+     "value": "78억 달러",
+     "src": "forbes"
+    }
+   ],
    "src": "em",
+   "checked": true
+  },
+  "c301377:왕신(王馨)": {
+   "role": "광둥 딩타이고과(Dtech) 실제 지배자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 55위)",
+     "value": "79억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbespr",
    "checked": true
   },
   "c300408:장완전(张万镇)": {
    "role": "싼환그룹(CCTC) 실제 지배자",
    "holdings": [],
-   "src": "em",
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 68위)",
+     "value": "65.5억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbespr",
    "checked": true
   },
   "xiaomi:레이쥔(雷军)": {
