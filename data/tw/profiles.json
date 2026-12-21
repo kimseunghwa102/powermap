@@ -5,6 +5,10 @@
    "name": "Taiwan News, 포브스 2026 대만 50대 부자 (2026.6.11)",
    "url": "https://www.taiwannews.com.tw/news/6381176"
   },
+  "forbes_list": {
+   "name": "포브스, Taiwan’s 50 Richest 2026",
+   "url": "https://www.forbes.com/lists/taiwan-billionaires/"
+  },
   "forbes_bella": {
    "name": "Bella, 포브스 2026 대만 부자 상위 10명 (2026.6)",
    "url": "https://www.bella.tw/articles/novelty/58433/forbes-taiwans-richest-kist-2026"
@@ -102,12 +106,26 @@
   "ctbc:구중량(辜仲諒)": {
    "role": "중신금융 창업 가문 3세(구렌쑹의 장남)",
    "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 19위)",
+     "value": "63억 달러",
+     "src": "forbes_list"
+    }
+   ],
    "src": "w_koo",
    "checked": false
   },
   "taishin:우둥량(吳東亮)": {
    "role": "타이신신광금융 회장(우훠스의 3남)",
    "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 34위)",
+     "value": "29억 달러",
+     "src": "forbes_list"
+    }
+   ],
    "src": "bnext_wu",
    "checked": true
   },
@@ -117,6 +135,13 @@
     "원동신스지 1.71%",
     "아시아시멘트 0.66% (2026.11)"
    ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 대만 38위)",
+     "value": "26억 달러",
+     "src": "forbes_list"
+    }
+   ],
    "src": "djstk",
    "checked": true
   },
@@ -124,6 +149,13 @@
    "role": "에버그린 그룹 회장(장룽파의 차남)",
    "holdings": [
     "에버그린해운 1.50% (2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "형제 합산(포브스 2026 대만 22위)",
+     "value": "55억 달러",
+     "src": "forbes_list"
+    }
    ],
    "src": "djstk",
    "checked": true

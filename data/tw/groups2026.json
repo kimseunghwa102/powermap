@@ -198,8 +198,19 @@
 "cap": null
 },
 {
-"id": "walsin",
+"id": "uni",
 "rank": 18,
+"name": "퉁이(統一) 그룹",
+"owner": "뤄즈셴(羅智先)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "식품·소비재",
+"cap": null
+},
+{
+"id": "walsin",
+"rank": 19,
 "name": "월신(華新) 그룹",
 "owner": "자오유룬(焦佑倫)",
 "ownerCorp": false,
@@ -210,24 +221,13 @@
 },
 {
 "id": "yageo",
-"rank": 19,
+"rank": 20,
 "name": "야교(國巨) 그룹",
 "owner": "천타이밍(陳泰銘)",
 "ownerCorp": false,
 "affiliates": 1,
 "assets": null,
 "sector": "전자",
-"cap": null
-},
-{
-"id": "uni",
-"rank": 20,
-"name": "퉁이(統一) 그룹",
-"owner": "뤄즈셴(羅智先)",
-"ownerCorp": false,
-"affiliates": 4,
-"assets": null,
-"sector": "식품·소비재",
 "cap": null
 },
 {
