@@ -40,6 +40,13 @@
    "title": "대만 경제는 어떤 가문과 국가 지분이 쥐고 있을까"
   },
   {
+   "id": "hk",
+   "name": "홍콩",
+   "status": "ready",
+   "data": "data/hk/",
+   "title": "홍콩 증시는 누가 쥐고 있을까"
+  },
+  {
    "id": "in",
    "name": "인도",
    "status": "planned"

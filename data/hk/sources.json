@@ -1,0 +1,84 @@
+{
+ "sources": [
+  {
+   "id": "wiki_woo",
+   "name": "위키백과, 우광정(Peter Woo)",
+   "url": "https://en.wikipedia.org/wiki/Peter_Woo"
+  },
+  {
+   "id": "wiki_pao",
+   "name": "위키백과, 포옥강(Y.K. Pao)",
+   "url": "https://en.wikipedia.org/wiki/Yue-Kong_Pao"
+  },
+  {
+   "id": "wiki_guo",
+   "name": "위키백과, 궈징징",
+   "url": "https://en.wikipedia.org/wiki/Guo_Jingjing"
+  },
+  {
+   "id": "wiki_kad",
+   "name": "위키백과, 마이클 카두리",
+   "url": "https://en.wikipedia.org/wiki/Michael_Kadoorie"
+  },
+  {
+   "id": "wiki_ho",
+   "name": "위키백과, 스탠리 호",
+   "url": "https://en.wikipedia.org/wiki/Stanley_Ho"
+  },
+  {
+   "id": "wiki_li",
+   "name": "위키백과, 리카싱",
+   "url": "https://en.wikipedia.org/wiki/Li_Ka-shing"
+  },
+  {
+   "id": "wiki_yung",
+   "name": "위키백과, 래리 융",
+   "url": "https://en.wikipedia.org/wiki/Larry_Yung"
+  },
+  {
+   "id": "wiki_kwok",
+   "name": "위키백과, 곽득승",
+   "url": "https://en.wikipedia.org/wiki/Kwok_Tak-seng"
+  },
+  {
+   "id": "wiki_tung",
+   "name": "위키백과, 둥젠화",
+   "url": "https://en.wikipedia.org/wiki/Tung_Chee-hwa"
+  },
+  {
+   "id": "wiki_fok",
+   "name": "위키백과, 훠잉둥",
+   "url": "https://en.wikipedia.org/wiki/Henry_Fok"
+  },
+  {
+   "id": "wiki_lui",
+   "name": "위키백과, 뤼즈허",
+   "url": "https://en.wikipedia.org/wiki/Lui_Che-woo"
+  },
+  {
+   "id": "wiki_tlky",
+   "name": "위키백과, 동련각원",
+   "url": "https://en.wikipedia.org/wiki/Tung_Lin_Kok_Yuen"
+  },
+  {
+   "id": "wiki_lee",
+   "name": "위키백과, 이조기",
+   "url": "https://en.wikipedia.org/wiki/Lee_Shau-kee"
+  },
+  {
+   "id": "wiki_cheng",
+   "name": "위키백과, 애드리언 청(정씨 가문)",
+   "url": "https://en.wikipedia.org/wiki/Adrian_Cheng"
+  },
+  {
+   "id": "forbes",
+   "name": "The Standard, 포브스 2026 홍콩 50대 부자 (2026.2.12)",
+   "url": "https://www.thestandard.com.hk/finance/article/324320/Forbes-announces-HKs-richest-50-with-Li-Ka-shing-securing-no1"
+  },
+  {
+   "id": "di",
+   "name": "홍콩거래소 지분공시(DI), 대주주 통합 목록 (2026.12.21)",
+   "url": "https://di.hkex.com.hk/di/NSSrchCorp.aspx?src=MAIN"
+  }
+ ]
+}

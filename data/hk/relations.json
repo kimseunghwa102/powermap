@@ -1,0 +1,215 @@
+{
+ "_doc": "홍콩 재계·정계 혼맥·혈연·조직 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "wharf",
+    "person": "우광정(吳光正, Peter Woo)"
+   },
+   "b": {
+    "entity": "pao",
+    "person": "바오페이룽(包陪容, Bessie Pao)"
+   },
+   "status": "current",
+   "source": "wiki_woo",
+   "note": "우광정은 포옥강의 사위. 1986년 장인에게서 휠록·워프를 물려받음"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "sohmen",
+    "person": "헬무트 조멘(Helmut Sohmen)"
+   },
+   "b": {
+    "entity": "pao",
+    "person": "바오페이칭(包陪慶, Anna Pao)"
+   },
+   "status": "current",
+   "source": "wiki_pao",
+   "note": "포옥강의 맏사위. 해운 사업(현 BW그룹)을 이어받음"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "fok",
+    "person": "케네스 훠(霍啟剛)"
+   },
+   "b": {
+    "entity": "guojj",
+    "person": "궈징징(郭晶晶)"
+   },
+   "status": "current",
+   "source": "wiki_guo",
+   "note": "2012년 11월 결혼. 케네스 훠는 훠잉둥의 손자"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "kadoorie",
+    "person": "리타 카두리(Rita Kadoorie)"
+   },
+   "b": {
+    "entity": "mcaulay",
+    "person": "로널드 매콜리(Ronald McAulay)"
+   },
+   "status": "current",
+   "source": "wiki_kad",
+   "note": "마이클 카두리의 누이 부부"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "ho",
+    "person": "스탠리 호(何鴻燊)"
+   },
+   "b": {
+    "entity": "hotung",
+    "person": "로버트 호퉁(何東)"
+   },
+   "status": "current",
+   "source": "wiki_ho",
+   "note": "스탠리 호의 할아버지 하복이 로버트 호퉁의 동생(스탠리 호는 종손자)"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "ckh",
+    "person": "빅터 리(李澤鉅)"
+   },
+   "b": {
+    "entity": "pccw",
+    "person": "리처드 리(李澤楷)"
+   },
+   "status": "current",
+   "source": "wiki_li",
+   "note": "리카싱의 두 아들. 형 빅터 리가 CK허치슨·CK에셋, 동생 리처드 리가 PCCW를 이끎"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "rong",
+    "person": "룽이런(榮毅仁)"
+   },
+   "b": {
+    "entity": "citic",
+    "person": "래리 융(榮智健)"
+   },
+   "status": "current",
+   "source": "wiki_yung",
+   "note": "부자. 룽이런이 세운 CITIC의 홍콩 자회사 중신태평양을 아들 래리 융이 이끔(1990~2009)"
+  },
+  {
+   "id": "p01",
+   "type": "partner",
+   "a": {
+    "entity": "fok",
+    "person": "훠잉둥(霍英東)"
+   },
+   "b": {
+    "entity": "ho",
+    "person": "스탠리 호(何鴻燊)"
+   },
+   "status": "current",
+   "source": "wiki_ho",
+   "note": "1961년 마카오 도박 독점권 입찰을 함께 따낸 동업자(STDM 공동 설립)"
+  },
+  {
+   "id": "p02",
+   "type": "partner",
+   "a": {
+    "entity": "henderson",
+    "person": "이조기(李兆基)"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "곽득승(郭得勝)"
+   },
+   "status": "current",
+   "source": "wiki_kwok",
+   "note": "1963년 곽득승·이조기·풍경희가 신홍기를 함께 세움(이후 이조기는 헨더슨 설립)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "tung",
+    "person": "둥젠화(董建華)"
+   },
+   "b": {
+    "entity": "cosco",
+    "person": "코스코해운"
+   },
+   "status": "current",
+   "source": "wiki_tung",
+   "note": "둥씨 가문의 OOCL 모회사를 2017년 코스코해운에 492억 홍콩달러에 매각"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "fok",
+    "person": "훠잉둥(霍英東)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_fok",
+   "note": "전국정협 부주석(1993~2006)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "tung",
+    "person": "둥젠화(董建華)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_tung",
+   "note": "전국정협 부주석(2005~2023), 초대 홍콩 행정장관"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "lui",
+    "person": "뤼즈허(呂志和)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_lui",
+   "note": "제9기 전국정협 위원(1998~2003)"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "hotung",
+    "person": "클라라 호퉁(Clara Ho Tung)"
+   },
+   "b": {
+    "entity": "r_tlky",
+    "person": "동련각원"
+   },
+   "status": "current",
+   "source": "wiki_tlky",
+   "note": "1935년 로버트 호퉁 경의 부인 클라라 호퉁이 설립"
+  }
+ ]
+}

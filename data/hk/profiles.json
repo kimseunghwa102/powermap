@@ -1,0 +1,267 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "wiki_woo": {
+   "name": "위키백과, 우광정(Peter Woo)",
+   "url": "https://en.wikipedia.org/wiki/Peter_Woo"
+  },
+  "wiki_pao": {
+   "name": "위키백과, 포옥강(Y.K. Pao)",
+   "url": "https://en.wikipedia.org/wiki/Yue-Kong_Pao"
+  },
+  "wiki_guo": {
+   "name": "위키백과, 궈징징",
+   "url": "https://en.wikipedia.org/wiki/Guo_Jingjing"
+  },
+  "wiki_kad": {
+   "name": "위키백과, 마이클 카두리",
+   "url": "https://en.wikipedia.org/wiki/Michael_Kadoorie"
+  },
+  "wiki_ho": {
+   "name": "위키백과, 스탠리 호",
+   "url": "https://en.wikipedia.org/wiki/Stanley_Ho"
+  },
+  "wiki_li": {
+   "name": "위키백과, 리카싱",
+   "url": "https://en.wikipedia.org/wiki/Li_Ka-shing"
+  },
+  "wiki_yung": {
+   "name": "위키백과, 래리 융",
+   "url": "https://en.wikipedia.org/wiki/Larry_Yung"
+  },
+  "wiki_kwok": {
+   "name": "위키백과, 곽득승",
+   "url": "https://en.wikipedia.org/wiki/Kwok_Tak-seng"
+  },
+  "wiki_tung": {
+   "name": "위키백과, 둥젠화",
+   "url": "https://en.wikipedia.org/wiki/Tung_Chee-hwa"
+  },
+  "wiki_fok": {
+   "name": "위키백과, 훠잉둥",
+   "url": "https://en.wikipedia.org/wiki/Henry_Fok"
+  },
+  "wiki_lui": {
+   "name": "위키백과, 뤼즈허",
+   "url": "https://en.wikipedia.org/wiki/Lui_Che-woo"
+  },
+  "wiki_tlky": {
+   "name": "위키백과, 동련각원",
+   "url": "https://en.wikipedia.org/wiki/Tung_Lin_Kok_Yuen"
+  },
+  "wiki_lee": {
+   "name": "위키백과, 이조기",
+   "url": "https://en.wikipedia.org/wiki/Lee_Shau-kee"
+  },
+  "wiki_cheng": {
+   "name": "위키백과, 애드리언 청(정씨 가문)",
+   "url": "https://en.wikipedia.org/wiki/Adrian_Cheng"
+  },
+  "forbes": {
+   "name": "The Standard, 포브스 2026 홍콩 50대 부자 (2026.2.12)",
+   "url": "https://www.thestandard.com.hk/finance/article/324320/Forbes-announces-HKs-richest-50-with-Li-Ka-shing-securing-no1"
+  },
+  "di": {
+   "name": "홍콩거래소 지분공시(DI), 대주주 통합 목록 (2026.12.21)",
+   "url": "https://di.hkex.com.hk/di/NSSrchCorp.aspx?src=MAIN"
+  }
+ },
+ "profiles": {
+  "ckh:리카싱(李嘉誠)": {
+   "role": "CK허치슨·CK에셋 창업자, 고문",
+   "holdings": [
+    "CK허치슨 30.4%(가문 신탁 포함, 2023 공시)",
+    "CK에셋 48.8%(2025 공시)",
+    "포춘 리츠 25.9%(2024)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 1위)",
+     "value": "451억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "ckh:빅터 리(李澤鉅)": {
+   "role": "CK허치슨·CK에셋 회장, 리카싱의 장남",
+   "holdings": [
+    "CK허치슨 30.4%·CK에셋 48.9%(가문 신탁 수익자로 함께 신고)"
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "pccw:리처드 리(李澤楷)": {
+   "role": "PCCW 회장, FWD 보험 창업자, 리카싱의 차남",
+   "holdings": [
+    "PCCW 31.8%(2023)",
+    "FWD 66.2%(2026)"
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "henderson:이조기(李兆基)": {
+   "role": "헨더슨 랜드 창업자(2025년 3월 17일 별세), 신홍기 공동창업자",
+   "holdings": [
+    "헨더슨 랜드 72.8%(가문 신탁 경유, 2025 공시)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 2위(가문))",
+     "value": "349억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_lee",
+   "checked": true
+  },
+  "henderson:이가걸(李家傑, Peter Lee)": {
+   "role": "헨더슨 랜드 공동회장, 이조기의 장남",
+   "holdings": [
+    "헨더슨 투자 69.3%·미라마 50.1%(2026 공시)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 2위(가문))",
+     "value": "349억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "nwd:정가순(鄭家純, Henry Cheng)": {
+   "role": "주대복 그룹·뉴월드 가문 수장, 정유통의 장남",
+   "holdings": [
+    "정유통 가문 지주회사 경유 뉴월드개발 72.5%·주대복 주얼리 73.4%·CTF서비스 74.1%(2025~2026 공시)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 3위)",
+     "value": "261억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "shkp:광소경(鄺肖卿)": {
+   "role": "신홍기 공동창업자 곽득승의 부인",
+   "holdings": [
+    "신홍기 28.2%(가문 신탁, 2026 공시)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 5위)",
+     "value": "175억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "shkp:곽병련(郭炳聯, Raymond Kwok)": {
+   "role": "신홍기 회장, 곽득승의 아들",
+   "holdings": [
+    "신홍기 20.9%(가문 신탁 수익자, 2026 공시)"
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "wharf:우광정(吳光正, Peter Woo)": {
+   "role": "워프·휠록 전 회장(2015년까지), 포옥강의 사위",
+   "holdings": [
+    "가문 신탁 경유 워프 약 70%·워프 부동산투자 약 49%(수탁자 HSBC 신탁 명의 신고)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 6위)",
+     "value": "149억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_woo",
+   "checked": true
+  },
+  "lui:뤼야오둥(呂耀東, Francis Lui)": {
+   "role": "갤럭시 엔터테인먼트·K와 회장, 뤼즈허의 장남",
+   "holdings": [
+    "갤럭시 54.2%·K와 67.2%(가문 신탁 포함, 2026 공시)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 9위(가문))",
+     "value": "127억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "lui:뤼즈허(呂志和)": {
+   "role": "K와 그룹 창업자, 갤럭시 회장(2024년 11월 7일 별세), 제9기 전국정협 위원",
+   "holdings": [
+    "갤럭시 40.5%(2024 공시)"
+   ],
+   "src": "wiki_lui",
+   "checked": true
+  },
+  "alibaba:차이충신(蔡崇信, Joseph Tsai)": {
+   "role": "알리바바 그룹 공동창업자·회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 8위)",
+     "value": "142억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "kadoorie:마이클 카두리": {
+   "role": "CLP 홀딩스·홍콩상하이호텔(페닌슐라) 회장",
+   "holdings": [
+    "홍콩상하이호텔 51.6%(2024)",
+    "CLP는 가문 합산 약 35%(위키백과)"
+   ],
+   "src": "wiki_kad",
+   "checked": true
+  },
+  "ho:팬시 호(何超瓊)": {
+   "role": "순탁(신덕) 홀딩스 회장, MGM차이나 공동회장, 스탠리 호의 딸",
+   "holdings": [
+    "순탁 25.6%(2024)"
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "ho:로런스 호(何猷龍)": {
+   "role": "멜코 인터내셔널 회장, 스탠리 호의 아들",
+   "holdings": [
+    "멜코 인터내셔널 65.0%(2026)"
+   ],
+   "src": "di",
+   "checked": true
+  },
+  "fok:훠잉둥(霍英東)": {
+   "role": "부동산·해운 사업가(2006년 별세), 전국정협 부주석(1993~2006)",
+   "holdings": [],
+   "src": "wiki_fok",
+   "checked": true
+  },
+  "tung:둥젠화(董建華)": {
+   "role": "초대 홍콩 행정장관(1997~2005), 전국정협 부주석(2005~2023), 전 OOCL 회장",
+   "holdings": [],
+   "src": "wiki_tung",
+   "checked": true
+  },
+  "rong:래리 융(榮智健)": {
+   "role": "전 중신태평양 회장(1990~2009), 룽이런 전 국가부주석의 아들",
+   "holdings": [],
+   "src": "wiki_yung",
+   "checked": true
+  }
+ }
+}
