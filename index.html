@@ -7,7 +7,11 @@
 <title>파워맵</title>
 <meta name="claude:search" content="한국·일본 등 나라별로 경제를 움직이는 대기업집단(일본은 게이레쓰)과 지배 가문, 시가총액 상위 기업, 가문 사이의 혼인·혈연과 정관계 사돈 관계를 보여 주는 인터랙티브 지도 사이트. 국가를 고르고, 데이터 이야기가 담긴 홈과 기업·그룹·인물을 누르며 탐색하는 관계 지도, 두 그룹 사이 경로 찾기, 출처 소개를 볼 수 있다. 주요주주 지분을 화살표로 잇는 지분 지도도 있다. 밝고 깔끔한 애플풍 화면(다크 모드 지원)에 업종별 색 원, 금색 혼인선, 청록 혈연선이 이어지는 재벌 혼맥도·지배구조·경제 권력 지도.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw'].indexOf(cc)<0)cc='kr';var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}})();</script>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f5f5f7,#000);--bg2:light-dark(#fbfbfd,#0d0d0f);--card:light-dark(#fff,#1c1c1e);--chip:light-dark(#f0f0f3,#2c2c2e);
@@ -46,6 +50,7 @@ aside{overflow-y:auto;background:var(--bg2);display:flex;flex-direction:column;b
 #stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,var(--card) 0%,var(--stage) 70%)}
 svg#g{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 svg#g:active{cursor:grabbing}
+svg#g.moving .clbl,svg#g.moving .lbl,svg#g.moving .cin{visibility:hidden}
 input[type=search],select{width:100%;font:16px var(--f);padding:10px 14px;border:0;border-radius:10px;background:var(--chip);color:var(--ink);transition:box-shadow .2s;-webkit-appearance:none;appearance:none}
 input[type=search]{padding-left:36px;padding-right:44px;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238e8e93' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") no-repeat 12px 50%}
 select{padding-right:32px;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%238e8e93' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center}
@@ -275,7 +280,7 @@ let mode='C',sim,zoom,sel=null,path=null,N,L,M,nodes=[],links=[];
 const offSec=new Set();
 try{MY=JSON.parse(localStorage.getItem('hm-photos')||'{}')}catch(e){}
 const photo=id=>MY[id]||(PH[id]&&PH[id].file);
-const j=u=>fetch(u).then(r=>r.json());
+const j=u=>{const P=window.__pre,p=P&&P[u];if(p)delete P[u];return(p||fetch(u)).then(r=>r.json())};
 const jo=v=>()=>v;
 
 let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',TWSE:'대만증권거래소',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
@@ -416,9 +421,10 @@ function build(){
   setPhotos();legend();
   svg.on('click',()=>{if(path)clearPath();pick(null)});
   const C=mode==='C',sk2=Object.keys(S),angS2=x=>Math.max(0,sk2.indexOf(x))/sk2.length*Math.PI*2-Math.PI/2;
+  svg.classed('moving',nodes.length>150);
   sim=d3.forceSimulation(nodes).alphaDecay(C?.04:.03).velocityDecay(.45)
     .force('link',d3.forceLink(links).id(d=>d.id).distance(l=>({stk:70+(l.target.r||10)+(l.source.w||26)/2,mem:l.target.w/2+34,aff:l.target.w/2+l.source.r+26,own:(l.target.r||20)+34,head:l.target.w/2+30}[l.k]??(mode==='P'?170:(C?240:110+(l.source.w+l.target.w)/4)))).strength(l=>({stk:.25,mem:1,aff:.6,own:.4,head:.9}[l.k]??(mode==='P'?.1:(C?.04:.45)))))
-    .force('charge',d3.forceManyBody().strength(d=>d.t==='holder'?-160:d.t==='person'?-70:d.t==='company'?-30-d.r*5:(C?-260-(110-(d.rank||110))*6:-650)))
+    .force('charge',d3.forceManyBody().theta(1.2).strength(d=>d.t==='holder'?-160:d.t==='person'?-70:d.t==='company'?-30-d.r*5:(C?-260-(110-(d.rank||110))*6:-650)))
     .force('collide',d3.forceCollide(d=>d.t==='holder'?d.w/2+8:d.t==='person'?28:d.t==='company'?d.r+(d.r>=11?14:5):d.w/2+16))
     .force('sx',d3.forceX(d=>{if(C){const a=angS2(secOf(d)),f=d.t==='group'?.1+.22*Math.min(1,d.rank/102):.42;return w/2+Math.cos(a)*w*f}const a=ang(mode==='S'?secOf(d):d.sector);return w/2+Math.cos(a)*w*(mode==='S'?.34:.22)}).strength(d=>mode==='S'?.035:(d.t==='person'||(d.t==='company'&&d.group)?0:(d.t==='company'?.06:(C?.06:.04)))))
     .force('sy',d3.forceY(d=>{if(C){const a=angS2(secOf(d)),f=d.t==='group'?.1+.22*Math.min(1,d.rank/102):.42;return h/2+Math.sin(a)*h*f}const a=ang(mode==='S'?secOf(d):d.sector);return h/2+Math.sin(a)*h*(mode==='S'?.34:.22)}).strength(d=>mode==='S'?.035:(d.t==='person'||(d.t==='company'&&d.group)?0:(d.t==='company'?.06:(C?.06:.04)))))
@@ -431,7 +437,7 @@ function labels(k){gN.selectAll('.lbl').attr('display',k<.5?'none':null);gN.sele
 function ini(n){n=n.replace('故','').replace(/\(\?\)|○/g,'');return n.length>2?n.slice(1,3):n}
 function setPhotos(){N&&N.select('.ph').attr('href',d=>photo(d.id)||null).attr('display',d=>photo(d.id)?null:'none')}
 function curve(l){const s=l.source,t=l.target,dx=t.x-s.x,dy=t.y-s.y,len=Math.hypot(dx,dy)||1,o=len*.1;return `M${s.x},${s.y}Q${(s.x+t.x)/2-dy/len*o},${(s.y+t.y)/2+dx/len*o} ${t.x},${t.y}`}
-function tick(){const ex=(d,c)=>{if(d.k!=='stk')return c?d.target.y:d.target.x;const dx=d.target.x-d.source.x,dy=d.target.y-d.source.y,l=Math.hypot(dx,dy)||1,r=(d.target.r||8)+2;return c?d.target.y-dy/l*r:d.target.x-dx/l*r};L.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>ex(d,0)).attr('y2',d=>ex(d,1));M.attr('d',curve);N.attr('transform',d=>`translate(${d.x},${d.y})`)}
+function tick(){if(sim&&sim.alpha()<.12&&svg.classed('moving'))svg.classed('moving',false);const ex=(d,c)=>{if(d.k!=='stk')return c?d.target.y:d.target.x;const dx=d.target.x-d.source.x,dy=d.target.y-d.source.y,l=Math.hypot(dx,dy)||1,r=(d.target.r||8)+2;return c?d.target.y-dy/l*r:d.target.x-dx/l*r};L.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>ex(d,0)).attr('y2',d=>ex(d,1));M.attr('d',curve);N.attr('transform',d=>`translate(${d.x},${d.y})`)}
 function fit(){const b=gN.node().getBBox(),w=$('stage').clientWidth,h=$('stage').clientHeight;if(!b.width)return;const k=Math.min(1.5,.92*Math.min(w/b.width,h/b.height));svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity.translate(w/2-k*(b.x+b.width/2),h/2-k*(b.y+b.height/2)).scale(k))}
 function tip(e,html){const t=$('tip');if(!html){t.style.display='none';return}const r=$('stage').getBoundingClientRect();t.innerHTML=html;t.style.display='block';t.style.left=Math.min(e.clientX-r.left+14,r.width-290)+'px';t.style.top=(e.clientY-r.top+14)+'px'}
 const idOf=x=>x.id??x;
