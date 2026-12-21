@@ -1,0 +1,231 @@
+{
+"_doc": "베트남 기업집단. 정부 지정 명단이 없어 창업 가문·대주주 지분·국가 소유 구조로 정리. affiliates=지도에 있는 계열사 수. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-21",
+"totals": {
+"groups": 20
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "vingroup",
+"rank": 1,
+"name": "빈그룹",
+"owner": "팜녓브엉(Phạm Nhật Vượng)",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "statebank",
+"rank": 2,
+"name": "국영 상업은행",
+"owner": "베트남 국가은행(중앙은행)",
+"ownerCorp": true,
+"affiliates": 8,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "pvn",
+"rank": 3,
+"name": "페트로베트남(국영)",
+"owner": "베트남 정부",
+"ownerCorp": true,
+"affiliates": 11,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "techcombank",
+"rank": 4,
+"name": "테크콤뱅크 그룹",
+"owner": "호흥아인(Hồ Hùng Anh)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "masan",
+"rank": 5,
+"name": "마산 그룹",
+"owner": "응우옌당꽝(Nguyễn Đăng Quang)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "vpbank",
+"rank": 6,
+"name": "VP뱅크 그룹",
+"owner": "응오찌중(Ngô Chí Dũng)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "sovico",
+"rank": 7,
+"name": "소비코 그룹",
+"owner": "응우옌티프엉타오(Nguyễn Thị Phương Thảo)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "mwg",
+"rank": 8,
+"name": "모바일월드 그룹",
+"owner": "응우옌득따이(Nguyễn Đức Tài)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "viettel",
+"rank": 9,
+"name": "비엣텔·군 소유 기업",
+"owner": "베트남 국방부",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "hoaphat",
+"rank": 10,
+"name": "호아팟 그룹",
+"owner": "쩐딘롱(Trần Đình Long)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "vrg",
+"rank": 11,
+"name": "베트남고무그룹(국영)",
+"owner": "베트남 정부(재정부)",
+"ownerCorp": true,
+"affiliates": 6,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "fpt",
+"rank": 12,
+"name": "FPT 그룹",
+"owner": "쯔엉자빈(Trương Gia Bình)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "state",
+"rank": 13,
+"name": "기타 국영 기업",
+"owner": "베트남 정부(재정부·SCIC)",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "gelex",
+"rank": 14,
+"name": "젤렉스 그룹",
+"owner": "응우옌반뚜언(Nguyễn Văn Tuấn)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "thaibev",
+"rank": 15,
+"name": "타이베브(태국)",
+"owner": "짜런 시리와타나팍디(태국 TCC 그룹)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "tt",
+"rank": 16,
+"name": "T&T 그룹",
+"owner": "도꽝히엔(Đỗ Quang Hiển)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "becamex",
+"rank": 17,
+"name": "베카멕스 그룹",
+"owner": "빈즈엉 지역 공기업(호찌민시)",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "petrolimex",
+"rank": 18,
+"name": "페트롤리멕스(국영)",
+"owner": "베트남 정부(재정부)",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "evn",
+"rank": 19,
+"name": "베트남전력(EVN, 국영)",
+"owner": "베트남 정부",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "ttc",
+"rank": 20,
+"name": "TTC 그룹",
+"owner": "당반타인(Đặng Văn Thành)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

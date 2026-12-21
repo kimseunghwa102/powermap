@@ -1,0 +1,34 @@
+{
+ "sources": [
+  {
+   "id": "vcci_couples",
+   "name": "베트남상공회의소(VCCI), 자산 수십억 달러의 기업인 부부들 (2025.9)",
+   "url": "https://www.vcci.com.vn/tin-tuc/nhung-cap-vo-chong-doanh-nhan-viet-so-huu-khoi-tai-san-ty-usd"
+  },
+  {
+   "id": "inv_vietcap",
+   "name": "The Investor, 전 총리의 사위가 비엣캡증권을 떠나요 (2024.3.8)",
+   "url": "https://theinvestor.vn/son-in-law-of-vietnams-former-prime-minister-to-leave-vietcap-securities-d8945.html"
+  },
+  {
+   "id": "vietstock",
+   "name": "비엣스톡, 테크콤뱅크 회사 개요 대주주 (2025)",
+   "url": "https://finance.vietstock.vn/VIC/ho-so-doanh-nghiep.htm"
+  },
+  {
+   "id": "nhadautu_xt",
+   "name": "Nhà Đầu Tư, 쑤언쯔엉과 대형 사찰 프로젝트 (2018.3.21)",
+   "url": "https://nhadautu.vn/dai-gia-xuan-truong-nguoi-dung-sau-hang-loat-sieu-du-an-tam-linh-d7896.html"
+  },
+  {
+   "id": "vne_sons",
+   "name": "VnExpress, 팜녓브엉이 두 아들을 빈패스트·GSM CEO로 (2026.9.12)",
+   "url": "https://e.vnexpress.net/news/business/billionaires/southeast-asia-s-richest-man-pham-nhat-vuong-appoints-2-sons-as-ceos-of-vinfast-green-sm-5119458.html"
+  },
+  {
+   "id": "vne_rank",
+   "name": "VnExpress, 베트남 억만장자 실시간 순위 (2026.10.26)",
+   "url": "https://e.vnexpress.net/news/business/billionaires/wife-of-southeast-asia-s-richest-man-returns-to-second-place-in-vietnam-s-billionaire-ranking-5137061.html"
+  }
+ ]
+}

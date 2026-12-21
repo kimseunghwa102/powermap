@@ -28,7 +28,9 @@
   {
    "id": "vn",
    "name": "베트남",
-   "status": "planned"
+   "status": "ready",
+   "data": "data/vn/",
+   "title": "베트남 경제는 어떤 그룹과 국가가 쥐고 있을까"
   },
   {
    "id": "tw",

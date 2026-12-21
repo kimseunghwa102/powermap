@@ -1,0 +1,65 @@
+{
+ "_doc": "베트남 재계·정계 혼맥·혈연·조직 관계. 공개 보도로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "vingroup",
+    "person": "팜녓브엉(Phạm Nhật Vượng)"
+   },
+   "b": {
+    "entity": "pham_sisters",
+    "person": "팜투흐엉(Phạm Thu Hương)"
+   },
+   "status": "current",
+   "source": "vcci_couples",
+   "note": "빈그룹 회장 부부. 팜투흐엉은 빈그룹 부회장·GSM 회장. 두 아들 팜녓꾸언아인(빈패스트 CEO)·팜녓민호앙(GSM CEO, 2026.9)"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "nguyen_tandung",
+    "person": "응우옌떤중(Nguyễn Tấn Dũng)"
+   },
+   "b": {
+    "entity": "vietcap",
+    "person": "응우옌타인프엉(Nguyễn Thanh Phượng)"
+   },
+   "status": "current",
+   "source": "inv_vietcap",
+   "note": "부녀. 응우옌타인프엉은 비엣캡증권 회장(지분 약 4%, 2024년 보도)"
+  },
+  {
+   "id": "o01",
+   "type": "partner",
+   "a": {
+    "entity": "masan",
+    "person": "응우옌당꽝(Nguyễn Đăng Quang)"
+   },
+   "b": {
+    "entity": "techcombank",
+    "person": "호흥아인(Hồ Hùng Anh)"
+   },
+   "status": "current",
+   "source": "vietstock",
+   "note": "마산 그룹이 테크콤뱅크 지분 9.9%를 가진 최대 주주(2025년 신고). 두 그룹이 오래 함께해 온 관계"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "xuantruong",
+    "person": "응우옌반쯔엉(Nguyễn Văn Trường)"
+   },
+   "b": {
+    "entity": "r_temples",
+    "person": "바이딘·땀쭉"
+   },
+   "status": "current",
+   "source": "nhadautu_xt",
+   "note": "쑤언쯔엉 건설이 바이딘·짱안 사찰 단지와 땀쭉 사찰 단지 등을 짓고 투자(2018년 보도)"
+  }
+ ]
+}

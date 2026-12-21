@@ -1,0 +1,190 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "forbes": {
+   "name": "베트남 정부 전자신문, 포브스 2026 베트남 억만장자 8명 (2026.3.11)",
+   "url": "https://en.baochinhphu.vn/eight-vietnamese-billionaires-named-in-forbes-annual-list-111260311101958377.htm"
+  },
+  "vietstock": {
+   "name": "비엣스톡, 회사 개요 대주주 신고",
+   "url": "https://finance.vietstock.vn/VIC/ho-so-doanh-nghiep.htm"
+  },
+  "vcci_couples": {
+   "name": "VCCI, 기업인 부부들 (2025.9)",
+   "url": "https://www.vcci.com.vn/tin-tuc/nhung-cap-vo-chong-doanh-nhan-viet-so-huu-khoi-tai-san-ty-usd"
+  },
+  "inv_vietcap": {
+   "name": "The Investor (2024.3.8)",
+   "url": "https://theinvestor.vn/son-in-law-of-vietnams-former-prime-minister-to-leave-vietcap-securities-d8945.html"
+  },
+  "vne_rank": {
+   "name": "VnExpress 억만장자 순위 (2026.10.26)",
+   "url": "https://e.vnexpress.net/news/business/billionaires/wife-of-southeast-asia-s-richest-man-returns-to-second-place-in-vietnam-s-billionaire-ranking-5137061.html"
+  }
+ },
+ "profiles": {
+  "vingroup:팜녓브엉(Phạm Nhật Vượng)": {
+   "role": "빈그룹 창업자·회장",
+   "holdings": [
+    "빈그룹 9.1%(직접), VIG 지주회사 32.4%, 빈스피드 10.8% 경유(2025~2026 신고)",
+    "LP뱅크 4.9%(2026)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 1위, 세계 93위)",
+     "value": "277억 달러",
+     "src": "forbes"
+    },
+    {
+     "label": "포브스 실시간(2026.10.26)",
+     "value": "373억 달러",
+     "src": "vne_rank"
+    }
+   ],
+   "src": "vietstock",
+   "checked": true
+  },
+  "vingroup:팜투흐엉(Phạm Thu Hương)": {
+   "role": "빈그룹 부회장, GSM 회장",
+   "holdings": [
+    "LP뱅크 5.0%(2026)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 3위)",
+     "value": "30억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "vcci_couples",
+   "checked": true
+  },
+  "pham_sisters:팜투흐엉(Phạm Thu Hương)": {
+   "role": "빈그룹 부회장, GSM 회장(팜녓브엉의 부인)",
+   "holdings": [
+    "LP뱅크 5.0%(2026)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 3위)",
+     "value": "30억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "vcci_couples",
+   "checked": true
+  },
+  "sovico:응우옌티프엉타오(Nguyễn Thị Phương Thảo)": {
+   "role": "비엣젯 회장, HD은행 부회장(남편 응우옌타인훙은 소비코 창업 회장)",
+   "holdings": [
+    "비엣젯 6.2%(2025)",
+    "HD은행 2.6%(2026)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 2위)",
+     "value": "42억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "vcci_couples",
+   "checked": true
+  },
+  "hoaphat:쩐딘롱(Trần Đình Long)": {
+   "role": "호아팟 그룹 창업자·회장(부인 부티히엔도 6.3% 주주)",
+   "holdings": [
+    "호아팟 23.4%(2025)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 4위)",
+     "value": "29억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "vietstock",
+   "checked": true
+  },
+  "techcombank:호흥아인(Hồ Hùng Anh)": {
+   "role": "테크콤뱅크 회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 5위)",
+     "value": "25억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "vpbank:응오찌중(Ngô Chí Dũng)": {
+   "role": "VP뱅크 회장",
+   "holdings": [
+    "VP뱅크 3.3%(2024)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 공동 7위)",
+     "value": "12억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "vietstock",
+   "checked": true
+  },
+  "masan:응우옌당꽝(Nguyễn Đăng Quang)": {
+   "role": "마산 그룹 회장(부인 응우옌호앙이엔은 마산 이사)",
+   "holdings": [
+    "마산 JSC·화흐엉즈엉 경유 마산그룹 41%대(2024 신고)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026, 베트남 공동 7위)",
+     "value": "12억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "vcci_couples",
+   "checked": true
+  },
+  "fpt:쯔엉자빈(Trương Gia Bình)": {
+   "role": "FPT 창업자·회장",
+   "holdings": [
+    "FPT 6.2%(2025)"
+   ],
+   "src": "vietstock",
+   "checked": true
+  },
+  "tt:도꽝히엔(Đỗ Quang Hiển)": {
+   "role": "T&T 그룹 창업자, SHB 은행 회장",
+   "holdings": [
+    "SHB 2.4%(2025), T&T 그룹 경유 6.8%(2026)"
+   ],
+   "src": "vietstock",
+   "checked": true
+  },
+  "gelex:응우옌반뚜언(Nguyễn Văn Tuấn)": {
+   "role": "젤렉스 그룹 회장",
+   "holdings": [
+    "젤렉스 16.3%(2025)"
+   ],
+   "src": "vietstock",
+   "checked": true
+  },
+  "nguyen_tandung:응우옌떤중(Nguyễn Tấn Dũng)": {
+   "role": "전 총리(2006~2016)",
+   "holdings": [],
+   "src": "inv_vietcap",
+   "checked": true
+  },
+  "vietcap:응우옌타인프엉(Nguyễn Thanh Phượng)": {
+   "role": "비엣캡증권 회장, 응우옌떤중 전 총리의 딸",
+   "holdings": [
+    "비엣캡증권 약 4%(2024년 보도)"
+   ],
+   "src": "inv_vietcap",
+   "checked": true
+  }
+ }
+}
