@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
-<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw'].indexOf(cc)<0)cc='kr';var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}})();</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" id="fnt"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw'].indexOf(cc)<0)cc='kr';var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}try{var l=document.getElementById('fnt'),on=function(){l.media='all'};if(l.sheet)on();else l.addEventListener('load',on)}catch(e){}})();</script>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f5f5f7,#000);--bg2:light-dark(#fbfbfd,#0d0d0f);--card:light-dark(#fff,#1c1c1e);--chip:light-dark(#f0f0f3,#2c2c2e);
