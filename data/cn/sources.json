@@ -1,0 +1,79 @@
+{
+ "sources": [
+  {
+   "id": "wiki_jmh",
+   "name": "위키백과, 장몐헝",
+   "url": "https://en.wikipedia.org/wiki/Jiang_Mianheng"
+  },
+  {
+   "id": "wiki_lxl",
+   "name": "위키백과, 리샤오린",
+   "url": "https://en.wikipedia.org/wiki/Li_Xiaolin"
+  },
+  {
+   "id": "wiki_lxp",
+   "name": "위키백과, 리샤오펑",
+   "url": "https://en.wikipedia.org/wiki/Li_Xiaopeng"
+  },
+  {
+   "id": "wiki_levin",
+   "name": "위키백과, 주윈라이(Levin Zhu)",
+   "url": "https://en.wikipedia.org/wiki/Levin_Zhu"
+  },
+  {
+   "id": "wiki_wangjun",
+   "name": "위키백과, 왕쥔",
+   "url": "https://en.wikipedia.org/wiki/Wang_Jun_(businessman)"
+  },
+  {
+   "id": "wiki_wys",
+   "name": "위키백과, 원윈쑹",
+   "url": "https://en.wikipedia.org/wiki/Wen_Yunsong"
+  },
+  {
+   "id": "wiki_hhf",
+   "name": "위키백과, 후하이펑",
+   "url": "https://en.wikipedia.org/wiki/Hu_Haifeng"
+  },
+  {
+   "id": "wiki_heping",
+   "name": "위키백과, 허핑",
+   "url": "https://en.wikipedia.org/wiki/He_Ping_(general)"
+  },
+  {
+   "id": "wiki_leijun",
+   "name": "위키백과, 레이쥔",
+   "url": "https://en.wikipedia.org/wiki/Lei_Jun"
+  },
+  {
+   "id": "wiki_lyh",
+   "name": "위키백과, 류융하오",
+   "url": "https://en.wikipedia.org/wiki/Liu_Yonghao"
+  },
+  {
+   "id": "wiki_hxj",
+   "name": "위키백과, 허샹젠",
+   "url": "https://en.wikipedia.org/wiki/He_Xiangjian"
+  },
+  {
+   "id": "wiki_wcf",
+   "name": "위키백과, 왕촨푸",
+   "url": "https://en.wikipedia.org/wiki/Wang_Chuanfu"
+  },
+  {
+   "id": "forbes",
+   "name": "Forbes Türkiye, 포브스 2026 중국 100대 부자 상위 10명",
+   "url": "https://www.forbes.com.tr/milyarderler/cin-in-en-zengin-100-ismi-bytedance-in-kurucusu-zirveye-yukseldi"
+  },
+  {
+   "id": "forbesau",
+   "name": "Forbes Australia, China’s 100 richest 2026 (2026.11.5)",
+   "url": "https://www.forbes.com.au/news/billionaires/chinas-100-richest-2026-zhang-yiming-rises-to-no-1/"
+  },
+  {
+   "id": "em",
+   "name": "둥팡차이푸 F10, 10대 주주·실제 지배자 (2026.9.30)",
+   "url": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601398"
+  }
+ ]
+}

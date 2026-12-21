@@ -1,0 +1,214 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "wiki_jmh": {
+   "name": "위키백과, 장몐헝",
+   "url": "https://en.wikipedia.org/wiki/Jiang_Mianheng"
+  },
+  "wiki_lxl": {
+   "name": "위키백과, 리샤오린",
+   "url": "https://en.wikipedia.org/wiki/Li_Xiaolin"
+  },
+  "wiki_lxp": {
+   "name": "위키백과, 리샤오펑",
+   "url": "https://en.wikipedia.org/wiki/Li_Xiaopeng"
+  },
+  "wiki_levin": {
+   "name": "위키백과, 주윈라이(Levin Zhu)",
+   "url": "https://en.wikipedia.org/wiki/Levin_Zhu"
+  },
+  "wiki_wangjun": {
+   "name": "위키백과, 왕쥔",
+   "url": "https://en.wikipedia.org/wiki/Wang_Jun_(businessman)"
+  },
+  "wiki_wys": {
+   "name": "위키백과, 원윈쑹",
+   "url": "https://en.wikipedia.org/wiki/Wen_Yunsong"
+  },
+  "wiki_hhf": {
+   "name": "위키백과, 후하이펑",
+   "url": "https://en.wikipedia.org/wiki/Hu_Haifeng"
+  },
+  "wiki_heping": {
+   "name": "위키백과, 허핑",
+   "url": "https://en.wikipedia.org/wiki/He_Ping_(general)"
+  },
+  "wiki_leijun": {
+   "name": "위키백과, 레이쥔",
+   "url": "https://en.wikipedia.org/wiki/Lei_Jun"
+  },
+  "wiki_lyh": {
+   "name": "위키백과, 류융하오",
+   "url": "https://en.wikipedia.org/wiki/Liu_Yonghao"
+  },
+  "wiki_hxj": {
+   "name": "위키백과, 허샹젠",
+   "url": "https://en.wikipedia.org/wiki/He_Xiangjian"
+  },
+  "wiki_wcf": {
+   "name": "위키백과, 왕촨푸",
+   "url": "https://en.wikipedia.org/wiki/Wang_Chuanfu"
+  },
+  "forbes": {
+   "name": "Forbes Türkiye, 포브스 2026 중국 100대 부자 상위 10명",
+   "url": "https://www.forbes.com.tr/milyarderler/cin-in-en-zengin-100-ismi-bytedance-in-kurucusu-zirveye-yukseldi"
+  },
+  "forbesau": {
+   "name": "Forbes Australia, China’s 100 richest 2026 (2026.11.5)",
+   "url": "https://www.forbes.com.au/news/billionaires/chinas-100-richest-2026-zhang-yiming-rises-to-no-1/"
+  },
+  "em": {
+   "name": "둥팡차이푸 F10, 10대 주주·실제 지배자 (2026.9.30)",
+   "url": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601398"
+  }
+ },
+ "profiles": {
+  "catl:쩡위췬(曾毓群)": {
+   "role": "CATL 창업자·회장",
+   "holdings": [
+    "CATL 22.0%(개인 회사 샤먼루이팅투자 경유, 2026.9월 말)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 4위)",
+     "value": "458억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "em",
+   "checked": true
+  },
+  "midea:허샹젠(何享健)": {
+   "role": "메이디그룹 창업자, 실제 지배자",
+   "holdings": [
+    "메이디그룹 28.4%(메이디홀딩스 경유, 2026.9월 말)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 7위)",
+     "value": "371억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "em",
+   "checked": true
+  },
+  "byd:왕촨푸(王传福)": {
+   "role": "BYD 창업자·회장",
+   "holdings": [
+    "BYD 16.9%(2026.9월 말)"
+   ],
+   "src": "em",
+   "checked": true
+  },
+  "hengli:천젠화(陈建华)·판훙웨이(范红卫) 부부": {
+   "role": "헝리그룹 회장(천젠화)·헝리석화 회장(판훙웨이)",
+   "holdings": [
+    "헝리석화: 헝리그룹 29.8%·헝넝투자 21.3%·판훙웨이 11.2%(2026.9월 말)",
+    "쑹파구펀: 쑤저우중쿤투자 33.7%·천젠화 12.9%"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 10위)",
+     "value": "252억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "em",
+   "checked": true
+  },
+  "alibaba:마윈(马云)": {
+   "role": "알리바바·앤트그룹 창업자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 9위)",
+     "value": "261억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "cn_bytedance:장이밍(张一鸣)": {
+   "role": "바이트댄스 공동창업자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 1위)",
+     "value": "840억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "c603392:중산산(钟睒睒)": {
+   "role": "눙푸산취안 창업자, 완타이생물 실제 지배자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 2위)",
+     "value": "602억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "cn_deepseek:량원펑(梁文锋)": {
+   "role": "딥시크 창업자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 3위)",
+     "value": "460억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "c688825:주이밍(朱一明)": {
+   "role": "창신메모리(CXMT) 회장, 기가디바이스 실제 지배자",
+   "holdings": [
+    "기가디바이스 5.4%(2026.9월 말)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 중국 신규)",
+     "value": "130억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbesau",
+   "checked": true
+  },
+  "c688836:왕싱싱(王兴兴)": {
+   "role": "유니트리(위수커지) 창업자",
+   "holdings": [
+    "유니트리 21.4%(2026.9월 말)"
+   ],
+   "src": "em",
+   "checked": true
+  },
+  "c300408:장완전(张万镇)": {
+   "role": "싼환그룹(CCTC) 실제 지배자",
+   "holdings": [],
+   "src": "em",
+   "checked": true
+  },
+  "xiaomi:레이쥔(雷军)": {
+   "role": "샤오미 창업자, 킹소프트 회장, 전인대 대표",
+   "holdings": [],
+   "src": "wiki_leijun",
+   "checked": true
+  },
+  "newhope:류융하오(刘永好)": {
+   "role": "신시왕그룹 창업자, 전국정협 위원",
+   "holdings": [],
+   "src": "wiki_lyh",
+   "checked": true
+  }
+ }
+}

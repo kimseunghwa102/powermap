@@ -1,0 +1,215 @@
+{
+ "_doc": "중국 재계·정계 혈연·조직 관계. 공개 자료(위키백과·보도)로 확인한 직책·가족 관계만. 의혹은 넣지 않음.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "jiang",
+    "person": "장몐헝(江绵恒)"
+   },
+   "b": {
+    "entity": "shanghai",
+    "person": "상하이롄허투자"
+   },
+   "status": "current",
+   "source": "wiki_jmh",
+   "note": "장쩌민의 장남. 1994년 상하이롄허투자(上海联和投资) 설립을 이끌고 회장을 지냄. 이 회사는 상하이은행 14.6%, 유나이티드이미징 16.4%, 화훙반도체(홍콩 경유) 지분을 가짐(2026.9월 말)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "lipeng",
+    "person": "리샤오린(李小琳)"
+   },
+   "b": {
+    "entity": "spic",
+    "person": "중국전력국제발전"
+   },
+   "status": "current",
+   "source": "wiki_lxl",
+   "note": "리펑의 딸. 국가전력투자 계열 중국전력국제발전 회장을 지냄(이 회사가 위안다환경 42.3% 대주주)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "lipeng",
+    "person": "리샤오펑(李小鹏)"
+   },
+   "b": {
+    "entity": "huaneng",
+    "person": "화능국제전력"
+   },
+   "status": "current",
+   "source": "wiki_lxp",
+   "note": "리펑의 아들. 화능국제전력 회장을 거쳐 산시성 부성장, 교통운수부장(2016~2022)"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "zhu",
+    "person": "주윈라이(朱云来)"
+   },
+   "b": {
+    "entity": "statebank",
+    "person": "중금공사(CICC)"
+   },
+   "status": "current",
+   "source": "wiki_levin",
+   "note": "주룽지의 아들. 중금공사 총재(2006~2014). 중금공사 최대주주는 중앙회금(24.4%)"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "wangzhen",
+    "person": "왕쥔(王军)"
+   },
+   "b": {
+    "entity": "citic",
+    "person": "중신(CITIC)그룹"
+   },
+   "status": "current",
+   "source": "wiki_wangjun",
+   "note": "왕전의 아들. 중신그룹 회장(1995~2006)"
+  },
+  {
+   "id": "o06",
+   "type": "org",
+   "a": {
+    "entity": "wen",
+    "person": "원윈쑹(温云松)"
+   },
+   "b": {
+    "entity": "casc",
+    "person": "중국위성통신"
+   },
+   "status": "current",
+   "source": "wiki_wys",
+   "note": "원자바오의 아들. 중국위성통신 회장(2012~2015). 중국위통(601698)의 최대주주는 중국항천과기(67%)"
+  },
+  {
+   "id": "o07",
+   "type": "org",
+   "a": {
+    "entity": "hu",
+    "person": "후하이펑(胡海峰)"
+   },
+   "b": {
+    "entity": "cnnc",
+    "person": "누크테크(同方威视)"
+   },
+   "status": "current",
+   "source": "wiki_hhf",
+   "note": "후진타오의 아들. 칭화퉁팡 계열 보안검색장비 회사 누크테크 총재를 지냄. 퉁팡구펀(600100)의 지배 주주는 2019년 이후 중국핵공업 계열"
+  },
+  {
+   "id": "o08",
+   "type": "org",
+   "a": {
+    "entity": "deng",
+    "person": "허핑(贺平)"
+   },
+   "b": {
+    "entity": "poly",
+    "person": "바오리그룹"
+   },
+   "status": "current",
+   "source": "wiki_heping",
+   "note": "덩샤오핑의 사위(덩룽의 남편). 군 장성 출신으로 바오리그룹 총재를 지냄"
+  },
+  {
+   "id": "o09",
+   "type": "org",
+   "a": {
+    "entity": "xiaomi",
+    "person": "레이쥔(雷军)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "wiki_leijun",
+   "note": "샤오미 창업자, 킹소프트 오피스 실제 지배자. 제12~14기 전인대 대표"
+  },
+  {
+   "id": "o10",
+   "type": "org",
+   "a": {
+    "entity": "newhope",
+    "person": "류융하오(刘永好)"
+   },
+   "b": {
+    "entity": "cppcc_cn",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_lyh",
+   "note": "신시왕그룹 창업자. 전국정협 위원, 전국공상업연합회 부주석을 지냄"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "midea",
+    "person": "허샹젠(何享健)"
+   },
+   "b": {
+    "entity": "yingfeng",
+    "person": "허젠펑(何剑锋)"
+   },
+   "status": "current",
+   "source": "wiki_hxj",
+   "note": "부자. 아버지 허샹젠은 메이디그룹 창업자, 아들 허젠펑은 잉펑환경·구자홈 실제 지배자"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "byd",
+    "person": "왕촨푸(王传福)"
+   },
+   "b": {
+    "entity": "lvxy",
+    "person": "뤼샹양(吕向阳)"
+   },
+   "status": "current",
+   "source": "wiki_wcf",
+   "note": "사촌. 뤼샹양은 1995년 BYD 창업 자금을 대고 2대 주주가 됨"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "newhope",
+    "person": "류융하오(刘永好)"
+   },
+   "b": {
+    "entity": "liuyx",
+    "person": "류융싱(刘永行)"
+   },
+   "status": "current",
+   "source": "wiki_lyh",
+   "note": "형제. 1982년 4형제가 함께 창업해 1990년대 신시왕(류융하오)·둥팡시왕(류융싱) 등으로 나뉨"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "newhope",
+    "person": "류융하오(刘永好)"
+   },
+   "b": {
+    "entity": "liu",
+    "person": "류창(刘畅)"
+   },
+   "status": "current",
+   "source": "wiki_lyh",
+   "note": "부녀. 류창이 2013년부터 신시왕류허 이사장"
+  }
+ ]
+}

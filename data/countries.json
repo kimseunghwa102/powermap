@@ -23,7 +23,9 @@
   {
    "id": "cn",
    "name": "중국",
-   "status": "planned"
+   "status": "ready",
+   "data": "data/cn/",
+   "title": "중국 경제는 국가와 창업자 중 누가 쥐고 있을까"
   },
   {
    "id": "vn",

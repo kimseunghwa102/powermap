@@ -2,7 +2,7 @@
 "_doc": "홍콩 기업집단. 정부 지정 명단이 없어 가문 지주회사·대주주 지분 공시와 회사 공시로 정리. 중국 본토 국영 그룹은 소유 주체별로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-21",
 "totals": {
-"groups": 43
+"groups": 72
 },
 "sources": [],
 "extraSectors": {},
@@ -13,31 +13,31 @@
 "name": "중앙회금·국영 금융",
 "owner": "중국 국무원(중앙회금투자)",
 "ownerCorp": true,
-"affiliates": 12,
+"affiliates": 16,
 "assets": null,
 "sector": "금융",
 "cap": null
 },
 {
-"id": "state",
-"rank": 2,
-"name": "기타 중국 국영기업",
-"owner": "중국 국무원·지방 정부",
-"ownerCorp": true,
-"affiliates": 57,
-"assets": null,
-"sector": "지주·종합",
-"cap": null
-},
-{
 "id": "tencent",
-"rank": 3,
+"rank": 2,
 "name": "텐센트 그룹",
 "owner": "마화텅(馬化騰)",
 "ownerCorp": false,
 "affiliates": 2,
 "assets": null,
 "sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "state",
+"rank": 3,
+"name": "기타 중국 국영기업",
+"owner": "중국 국무원·지방 정부",
+"ownerCorp": true,
+"affiliates": 22,
+"assets": null,
+"sector": "지주·종합",
 "cap": null
 },
 {
@@ -96,8 +96,19 @@
 "cap": null
 },
 {
+"id": "chnenergy",
+"name": "국가에너지투자그룹(CHN Energy)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null,
+"affiliates": 1,
+"rank": 9
+},
+{
 "id": "zijin",
-"rank": 9,
+"rank": 10,
 "name": "쯔진광업 그룹",
 "owner": "푸젠성 룽옌시 상항현 국유자산",
 "ownerCorp": true,
@@ -107,8 +118,19 @@
 "cap": null
 },
 {
+"id": "catl",
+"name": "CATL(쩡위췬)",
+"owner": "쩡위췬(曾毓群)",
+"ownerCorp": false,
+"assets": null,
+"sector": "전력·전선",
+"cap": null,
+"affiliates": 1,
+"rank": 11
+},
+{
 "id": "cnooc",
-"rank": 10,
+"rank": 12,
 "name": "CNOOC 그룹",
 "owner": "중국 국무원 국자위",
 "ownerCorp": true,
@@ -119,7 +141,7 @@
 },
 {
 "id": "pingan",
-"rank": 11,
+"rank": 13,
 "name": "중국평안보험 그룹",
 "owner": "최대주주 없음(선전투자 9%)",
 "ownerCorp": false,
@@ -130,7 +152,7 @@
 },
 {
 "id": "sinopec",
-"rank": 12,
+"rank": 14,
 "name": "시노펙 그룹",
 "owner": "중국 국무원 국자위",
 "ownerCorp": true,
@@ -140,8 +162,19 @@
 "cap": null
 },
 {
+"id": "midea",
+"name": "메이디그룹(허샹젠)",
+"owner": "허샹젠(何享健)",
+"ownerCorp": false,
+"assets": null,
+"sector": "가전·전자",
+"cap": null,
+"affiliates": 1,
+"rank": 15
+},
+{
 "id": "ckh",
-"rank": 13,
+"rank": 16,
 "name": "CK 그룹(리카싱)",
 "owner": "리카싱(李嘉誠)·빅터 리",
 "ownerCorp": false,
@@ -151,8 +184,41 @@
 "cap": null
 },
 {
+"id": "ctelecom",
+"name": "차이나텔레콤 그룹",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "통신",
+"cap": null,
+"affiliates": 1,
+"rank": 17
+},
+{
+"id": "shanghai",
+"rank": 18,
+"name": "상하이시 국유기업",
+"owner": "상하이시 정부",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "byd",
+"name": "BYD(왕촨푸)",
+"owner": "왕촨푸(王传福)",
+"ownerCorp": false,
+"assets": null,
+"sector": "자동차",
+"cap": null,
+"affiliates": 1,
+"rank": 19
+},
+{
 "id": "cosco",
-"rank": 14,
+"rank": 20,
 "name": "코스코(COSCO) 해운",
 "owner": "중국 국무원 국자위",
 "ownerCorp": true,
@@ -162,8 +228,19 @@
 "cap": null
 },
 {
+"id": "chinapost",
+"name": "중국우정그룹",
+"owner": "중국 국무원(재정부)",
+"ownerCorp": true,
+"assets": null,
+"sector": "금융",
+"cap": null,
+"affiliates": 1,
+"rank": 21
+},
+{
 "id": "cr",
-"rank": 15,
+"rank": 22,
 "name": "화룬(China Resources) 그룹",
 "owner": "중국 국무원 국자위",
 "ownerCorp": true,
@@ -173,8 +250,19 @@
 "cap": null
 },
 {
+"id": "p_shandong",
+"name": "산둥성 국유기업",
+"owner": "산둥성 정부",
+"ownerCorp": true,
+"assets": null,
+"sector": "지주·종합",
+"cap": null,
+"affiliates": 4,
+"rank": 23
+},
+{
 "id": "swire",
-"rank": 16,
+"rank": 24,
 "name": "스와이어 그룹(영국)",
 "owner": "스와이어 가문(John Swire & Sons)",
 "ownerCorp": false,
@@ -185,7 +273,7 @@
 },
 {
 "id": "jd",
-"rank": 17,
+"rank": 25,
 "name": "징둥 그룹",
 "owner": "류창둥(劉強東)",
 "ownerCorp": false,
@@ -196,7 +284,7 @@
 },
 {
 "id": "shkp",
-"rank": 18,
+"rank": 26,
 "name": "신홍기 그룹(곽씨 가문)",
 "owner": "광소경·곽병련(Raymond Kwok) 가문",
 "ownerCorp": false,
@@ -206,8 +294,19 @@
 "cap": null
 },
 {
+"id": "crrc",
+"name": "중국중차(CRRC)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "건설·기계",
+"cap": null,
+"affiliates": 2,
+"rank": 27
+},
+{
 "id": "henderson",
-"rank": 19,
+"rank": 28,
 "name": "헨더슨 그룹(이조기 가문)",
 "owner": "이가걸(Peter Lee)·이가성(Martin Lee)",
 "ownerCorp": false,
@@ -217,8 +316,30 @@
 "cap": null
 },
 {
+"id": "cgn",
+"name": "중국광핵(CGN)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "전력·전선",
+"cap": null,
+"affiliates": 1,
+"rank": 29
+},
+{
+"id": "p_jiangsu",
+"name": "장쑤성 국유기업",
+"owner": "장쑤성 정부",
+"ownerCorp": true,
+"assets": null,
+"sector": "지주·종합",
+"cap": null,
+"affiliates": 3,
+"rank": 30
+},
+{
 "id": "kadoorie",
-"rank": 20,
+"rank": 31,
 "name": "카두리 그룹(CLP·페닌슐라)",
 "owner": "마이클 카두리 가문",
 "ownerCorp": false,
@@ -228,8 +349,19 @@
 "cap": null
 },
 {
+"id": "chinacoal",
+"name": "중국중메이(China Coal)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null,
+"affiliates": 1,
+"rank": 32
+},
+{
 "id": "hkgov",
-"rank": 21,
+"rank": 33,
 "name": "홍콩 정부 소유 기업",
 "owner": "홍콩 특별행정구 정부",
 "ownerCorp": true,
@@ -240,7 +372,7 @@
 },
 {
 "id": "cscec",
-"rank": 22,
+"rank": 34,
 "name": "중국건축(CSCEC)·중국해외",
 "owner": "중국 국무원 국자위",
 "ownerCorp": true,
@@ -251,7 +383,7 @@
 },
 {
 "id": "wharf",
-"rank": 23,
+"rank": 35,
 "name": "워프·휠록(우씨 가문)",
 "owner": "우광정(Peter Woo) 가문",
 "ownerCorp": false,
@@ -262,7 +394,7 @@
 },
 {
 "id": "pccw",
-"rank": 24,
+"rank": 36,
 "name": "퍼시픽센추리(리처드 리)",
 "owner": "리처드 리(李澤楷)",
 "ownerCorp": false,
@@ -272,8 +404,19 @@
 "cap": null
 },
 {
+"id": "cunicom",
+"name": "차이나유니콤 그룹",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "통신",
+"cap": null,
+"affiliates": 1,
+"rank": 37
+},
+{
 "id": "nwd",
-"rank": 25,
+"rank": 38,
 "name": "뉴월드·주대복(정유통 가문)",
 "owner": "정가순(Henry Cheng) 가문",
 "ownerCorp": false,
@@ -283,8 +426,19 @@
 "cap": null
 },
 {
+"id": "chinalco",
+"name": "중국알루미늄그룹(치날코)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null,
+"affiliates": 1,
+"rank": 39
+},
+{
 "id": "lui",
-"rank": 26,
+"rank": 40,
 "name": "갤럭시·K와(뤼즈허 가문)",
 "owner": "뤼야오둥(Francis Lui) 가문",
 "ownerCorp": false,
@@ -295,7 +449,7 @@
 },
 {
 "id": "sino",
-"rank": 27,
+"rank": 41,
 "name": "사이노 그룹(황씨 가문)",
 "owner": "로버트 응(黃志祥) 가문",
 "ownerCorp": false,
@@ -305,8 +459,63 @@
 "cap": null
 },
 {
+"id": "guangdong",
+"rank": 42,
+"name": "광둥성·광저우시 국유기업(웨하이·웨슈)",
+"owner": "광둥성·광저우시 정부",
+"ownerCorp": true,
+"affiliates": 6,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "huaneng",
+"name": "화능그룹(Huaneng)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "전력·전선",
+"cap": null,
+"affiliates": 1,
+"rank": 43
+},
+{
+"id": "ctgtravel",
+"name": "중국여유그룹(중국중면)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null,
+"affiliates": 1,
+"rank": 44
+},
+{
+"id": "airchina",
+"name": "중국항공그룹",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "운송·물류",
+"cap": null,
+"affiliates": 1,
+"rank": 45
+},
+{
+"id": "crec",
+"name": "중국중철(CREC)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "건설·기계",
+"cap": null,
+"affiliates": 1,
+"rank": 46
+},
+{
 "id": "kingboard",
-"rank": 28,
+"rank": 47,
 "name": "킹보드(장씨)",
 "owner": "장궈룽(張國榮) 가문",
 "ownerCorp": false,
@@ -316,19 +525,52 @@
 "cap": null
 },
 {
-"id": "guangdong",
-"rank": 29,
-"name": "광둥성·광저우시 국유기업(웨하이·웨슈)",
-"owner": "광둥성·광저우시 정부",
+"id": "p_anhui",
+"name": "안후이성 국유기업",
+"owner": "안후이성 정부",
 "ownerCorp": true,
-"affiliates": 5,
 "assets": null,
 "sector": "지주·종합",
-"cap": null
+"cap": null,
+"affiliates": 1,
+"rank": 48
+},
+{
+"id": "ceec",
+"name": "중국에너지건설(CEEC)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "건설·기계",
+"cap": null,
+"affiliates": 1,
+"rank": 49
+},
+{
+"id": "cccc",
+"name": "중국교통건설(CCCC)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "건설·기계",
+"cap": null,
+"affiliates": 1,
+"rank": 50
+},
+{
+"id": "p_jiangxi",
+"name": "장시성 국유기업",
+"owner": "장시성 정부",
+"ownerCorp": true,
+"assets": null,
+"sector": "지주·종합",
+"cap": null,
+"affiliates": 1,
+"rank": 51
 },
 {
 "id": "fosun",
-"rank": 30,
+"rank": 52,
 "name": "푸싱 그룹",
 "owner": "궈광창(郭廣昌)",
 "ownerCorp": false,
@@ -338,19 +580,96 @@
 "cap": null
 },
 {
-"id": "shanghai",
-"rank": 31,
-"name": "상하이시 국유기업",
-"owner": "상하이시 정부",
+"id": "csair",
+"name": "남방항공그룹",
+"owner": "중국 국무원 국자위",
 "ownerCorp": true,
-"affiliates": 2,
 "assets": null,
-"sector": "지주·종합",
-"cap": null
+"sector": "운송·물류",
+"cap": null,
+"affiliates": 1,
+"rank": 53
+},
+{
+"id": "crcc",
+"name": "중국철건(CRCC)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "건설·기계",
+"cap": null,
+"affiliates": 1,
+"rank": 54
+},
+{
+"id": "dec",
+"name": "둥팡전기그룹",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "전력·전선",
+"cap": null,
+"affiliates": 1,
+"rank": 55
+},
+{
+"id": "ceair",
+"name": "동방항공그룹",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "운송·물류",
+"cap": null,
+"affiliates": 1,
+"rank": 56
+},
+{
+"id": "datang",
+"name": "다탕그룹(Datang)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "전력·전선",
+"cap": null,
+"affiliates": 1,
+"rank": 57
+},
+{
+"id": "huadian",
+"name": "화뎬그룹(Huadian)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "전력·전선",
+"cap": null,
+"affiliates": 1,
+"rank": 58
+},
+{
+"id": "chinarail",
+"name": "중국국가철로그룹(국철)",
+"owner": "중국 국무원(재정부)",
+"ownerCorp": true,
+"assets": null,
+"sector": "운송·물류",
+"cap": null,
+"affiliates": 1,
+"rank": 59
+},
+{
+"id": "minmetals",
+"name": "중국오광(Minmetals)",
+"owner": "중국 국무원 국자위",
+"ownerCorp": true,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null,
+"affiliates": 1,
+"rank": 60
 },
 {
 "id": "ho",
-"rank": 32,
+"rank": 61,
 "name": "스탠리 호 가문(SJM·신덕·멜코·MGM차이나)",
 "owner": "호씨 가문(팬시 호·로런스 호·데이지 호·앤절라 렁)",
 "ownerCorp": false,
@@ -361,7 +680,7 @@
 },
 {
 "id": "hanglung",
-"rank": 33,
+"rank": 62,
 "name": "항룽 그룹(천씨 가문)",
 "owner": "천치펀(Chan Tan Ching-fen)·애드리얼 찬 가문",
 "ownerCorp": false,
@@ -372,7 +691,7 @@
 },
 {
 "id": "beijing",
-"rank": 34,
+"rank": 63,
 "name": "베이징시 국유기업",
 "owner": "베이징시 정부",
 "ownerCorp": true,
@@ -383,7 +702,7 @@
 },
 {
 "id": "bea",
-"rank": 35,
+"rank": 64,
 "name": "동아은행(이씨 가문)",
 "owner": "데이비드 리(李國寶) 가문",
 "ownerCorp": false,
@@ -394,7 +713,7 @@
 },
 {
 "id": "kerry",
-"rank": 36,
+"rank": 65,
 "name": "케리 그룹(쿠옥 가문)",
 "owner": "로버트 쿠옥(郭鶴年) 가문(말레이시아)",
 "ownerCorp": false,
@@ -405,7 +724,7 @@
 },
 {
 "id": "dahsing",
-"rank": 37,
+"rank": 66,
 "name": "대신 그룹(왕씨)",
 "owner": "데이비드 왕(王守業) 가문",
 "ownerCorp": false,
@@ -416,7 +735,7 @@
 },
 {
 "id": "greateagle",
-"rank": 38,
+"rank": 67,
 "name": "그레이트이글(뤄씨 가문)",
 "owner": "뤄자루이(Lo Ka-shui) 가문",
 "ownerCorp": false,
@@ -427,7 +746,7 @@
 },
 {
 "id": "guoco",
-"rank": 39,
+"rank": 68,
 "name": "구오코(퀙 가문)",
 "owner": "퀙렝찬(郭令燦) 가문(말레이시아 홍릉)",
 "ownerCorp": false,
@@ -438,7 +757,7 @@
 },
 {
 "id": "hysan",
-"rank": 40,
+"rank": 69,
 "name": "하이산(이희산 가문)",
 "owner": "이희산(Lee Hysan) 가문",
 "ownerCorp": false,
@@ -449,7 +768,7 @@
 },
 {
 "id": "shkco",
-"rank": 41,
+"rank": 70,
 "name": "신홍기금융(리선회)",
 "owner": "리선회(Lee Seng Hui) 가문",
 "ownerCorp": false,
@@ -460,7 +779,7 @@
 },
 {
 "id": "laisun",
-"rank": 42,
+"rank": 71,
 "name": "라이선 그룹(림씨 가문)",
 "owner": "피터 람(林建岳)·림포옌 가문",
 "ownerCorp": false,
@@ -471,7 +790,7 @@
 },
 {
 "id": "jardine",
-"rank": 43,
+"rank": 72,
 "name": "자딘 그룹(영국)",
 "owner": "케직 가문",
 "ownerCorp": false,
