@@ -60,6 +60,216 @@
    "status": "current",
    "source": "nhadautu_xt",
    "note": "쑤언쯔엉 건설이 바이딘·짱안 사찰 단지와 땀쭉 사찰 단지 등을 짓고 투자(2018년 보도)"
+  },
+  {
+   "id": "pt_001",
+   "type": "party",
+   "a": {
+    "entity": "cpv",
+    "person": "쩐타인먼(Trần Thanh Mẫn)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의장"
+   },
+   "status": "current",
+   "source": "inv_pb",
+   "note": "정치국원·국회 당위원회 서기·국회의장(14기 정치국, 2026.1)"
+  },
+  {
+   "id": "pt_002",
+   "type": "party",
+   "a": {
+    "entity": "cpv",
+    "person": "판반장(Phan Văn Giang)"
+   },
+   "b": {
+    "entity": "vn_mod",
+    "person": "국방장관"
+   },
+   "status": "current",
+   "source": "inv_pb",
+   "note": "정치국원·중앙군사위 부서기·국방장관"
+  },
+  {
+   "id": "pt_003",
+   "type": "party",
+   "a": {
+    "entity": "pvn",
+    "person": "레응옥선(Lê Ngọc Sơn)"
+   },
+   "b": {
+    "entity": "vn_mof",
+    "person": "재정부 당위원회"
+   },
+   "status": "current",
+   "source": "tcct",
+   "note": "페트로베트남 회장 겸 사장(2025.12.26). 그룹 당 조직이 2025.12.25 재정부 당위원회로 이관"
+  },
+  {
+   "id": "pt_004",
+   "type": "party",
+   "a": {
+    "entity": "pvn",
+    "person": "레응옥선(Lê Ngọc Sơn)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "16기 국회의원(2026.3), 페트로베트남 회장"
+  },
+  {
+   "id": "pt_005",
+   "type": "party",
+   "a": {
+    "entity": "evn",
+    "person": "당호앙안(Đặng Hoàng An)"
+   },
+   "b": {
+    "entity": "vn_mof",
+    "person": "재정부"
+   },
+   "status": "current",
+   "source": "thcl",
+   "note": "EVN 당위원회 서기·회장(2026.1 보도). 국가 소유권은 재정부가 대표(2026.10)"
+  },
+  {
+   "id": "pt_006",
+   "type": "party",
+   "a": {
+    "entity": "viettel",
+    "person": "따오득탕(Tào Đức Thắng)"
+   },
+   "b": {
+    "entity": "vn_mod",
+    "person": "국방부"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "중장, 비엣텔 회장 겸 사장. 비엣텔은 국방부 소유"
+  },
+  {
+   "id": "pt_007",
+   "type": "party",
+   "a": {
+    "entity": "viettel",
+    "person": "따오득탕(Tào Đức Thắng)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_008",
+   "type": "party",
+   "a": {
+    "entity": "petrolimex",
+    "person": "팜반타인(Phạm Văn Thanh)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "tcdn",
+   "note": "페트롤리멕스 당위원회 서기·회장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_009",
+   "type": "party",
+   "a": {
+    "entity": "statebank",
+    "person": "응우옌타인뚱(Nguyễn Thanh Tùng)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "비엣콤뱅크 회장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_010",
+   "type": "party",
+   "a": {
+    "entity": "statebank",
+    "person": "또휘부(Tô Huy Vũ)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "아그리뱅크 회장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_011",
+   "type": "party",
+   "a": {
+    "entity": "state",
+    "person": "레홍하(Lê Hồng Hà)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "베트남항공 사장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_012",
+   "type": "party",
+   "a": {
+    "entity": "becamex",
+    "person": "응우옌테주이(Nguyễn Thế Duy)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "베카멕스IDC 부회장 겸 부사장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_013",
+   "type": "party",
+   "a": {
+    "entity": "tt",
+    "person": "응우옌티타인빈(Nguyễn Thị Thanh Bình)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "T&T 그룹 부사장·T&T에너지 회장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "pt_014",
+   "type": "party",
+   "a": {
+    "entity": "p_nguyennhuso",
+    "person": "응우옌느소(Nguyễn Như So)"
+   },
+   "b": {
+    "entity": "vn_na",
+    "person": "국회의원"
+   },
+   "status": "current",
+   "source": "dnse",
+   "note": "다바코 회장, 16기 국회의원(2026.3)"
   }
  ]
 }

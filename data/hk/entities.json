@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "당·국가": "#e5484d"
  },
  "entities": [
   {
@@ -87,10 +88,11 @@
    "id": "cppcc",
    "name": "중국인민정치협상회의(정협)",
    "kind": "family",
-   "sector": "정관계",
+   "sector": "당·국가",
    "count": null,
    "note": "중국의 최고 정치 자문 기구. 홍콩 재계 거물 다수가 위원·부주석을 지냄",
-   "pol": true
+   "pol": true,
+   "party": true
   },
   {
    "id": "hui",
@@ -120,10 +122,11 @@
    "id": "legco",
    "name": "홍콩 입법회",
    "kind": "family",
-   "sector": "정관계",
+   "sector": "당·국가",
    "count": null,
    "note": "홍콩 의회. 직능별 의석으로 재계 가문 인사가 들어감",
-   "pol": true
+   "pol": true,
+   "party": true
   },
   {
    "id": "r_tlky",
@@ -133,6 +136,16 @@
    "count": null,
    "note": "1935년 로버트 호퉁 경의 부인 클라라 호퉁이 세운 불교 사원·교육 단체. 두 사람의 이름을 따서 이름 지음",
    "rel": true
+  },
+  {
+   "id": "sasac",
+   "name": "국무원 국자위(중국)",
+   "sector": "당·국가",
+   "note": "중국 중앙기업을 감독하는 국무원 기구. 당위원회 서기 청푸보(2026.6.30 임명). 홍콩 상장 본토 국유기업 다수의 최종 지배자",
+   "pol": true,
+   "kind": "family",
+   "count": null,
+   "ptadd": true
   }
  ]
 }

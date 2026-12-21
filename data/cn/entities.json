@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "당·국가": "#e5484d"
  },
  "entities": [
   {
@@ -83,19 +84,21 @@
    "id": "npc",
    "name": "전국인민대표대회(전인대)",
    "kind": "family",
-   "sector": "정관계",
+   "sector": "당·국가",
    "count": null,
-   "note": "중국의 입법기구. 레이쥔·마화텅 등 기업인이 대표로 활동",
-   "pol": true
+   "note": "중국의 입법기구(14기, 2023~2028). 위원장 자오러지(정치국 상무위원). 대표 약 3,000명 중 기업인도 있음",
+   "pol": true,
+   "party": true
   },
   {
    "id": "cppcc_cn",
    "name": "중국인민정치협상회의(정협)",
    "kind": "family",
-   "sector": "정관계",
+   "sector": "당·국가",
    "count": null,
-   "note": "중국의 최고 정치 자문 기구. 기업인 다수가 위원으로 활동",
-   "pol": true
+   "note": "당이 이끄는 최고 정치 자문 기구(14기, 2023~2028). 주석 왕후닝(정치국 상무위원). 위원 약 2,170명 중 기업인 다수",
+   "pol": true,
+   "party": true
   },
   {
    "id": "lvxy",
@@ -120,6 +123,144 @@
    "sector": "소비재·식품",
    "count": null,
    "note": "류융하오의 딸. 신시왕류허(新希望六和) 이사장(2013~)"
+  },
+  {
+   "id": "cn_ccp",
+   "name": "중국공산당 중앙위원회",
+   "sector": "당·국가",
+   "note": "중국공산당 중앙위원회(20기, 2022~). 정치국 상무위원 7명: 시진핑(총서기·국가주석·중앙군사위 주석), 리창(총리), 자오러지(전인대 상무위원장), 왕후닝(전국정협 주석), 차이치(중앙서기처), 딩쉐샹(상무부총리), 리시(중앙기율검사위). 정치국원 23명(2026.4 기준, 1명 제명·2명 조사 중). 중앙기업 책임자 인사는 당 중앙이 관리함",
+   "pol": true,
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "cn_sasac",
+   "name": "국무원 국자위(국유자산감독관리위원회)",
+   "sector": "당·국가",
+   "note": "중앙기업 99곳(2026.9 기준)을 감독하는 국무원 기구. 당위원회 서기 청푸보(程福波, 2026.6.30 임명). 전임 장위줘는 2026.5 중국공정원 당조 서기로 옮김",
+   "pol": true,
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "cn_mof",
+   "name": "중국 재정부",
+   "sector": "당·국가",
+   "note": "중신(CITIC)·국철·중국우정 등 국가 출자 그룹의 출자자",
+   "pol": true,
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_gaojifan",
+   "name": "가오지판(高纪凡)",
+   "sector": "에너지·화학",
+   "note": "트리나솔라(톈허광넝, 688599) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_lidongsheng",
+   "name": "리둥성(李东生)",
+   "sector": "전자",
+   "note": "TCL과기(000100) 창업자·회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_liliangbin",
+   "name": "리량빈(李良彬)",
+   "sector": "에너지·화학",
+   "note": "간펑리튬(002460) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_liuqingfeng",
+   "name": "류칭펑(刘庆峰)",
+   "sector": "전자",
+   "note": "아이플라이텍(002230) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_qinyinglin",
+   "name": "친잉린(秦英林)",
+   "sector": "식품·소비재",
+   "note": "무위안식품(002714) 회장, 포브스 2026 중국 18위",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_zhongbaoshen",
+   "name": "중바오선(钟宝申)",
+   "sector": "에너지·화학",
+   "note": "롱기 그린에너지(601012) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_xuguanju",
+   "name": "쉬관쥐(徐冠巨)",
+   "sector": "유통·물류",
+   "note": "촨화즈롄(002010) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_chenbaohua",
+   "name": "천바오화(陈保华)",
+   "sector": "식품·소비재",
+   "note": "화하이제약(600521) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_zhangtianren",
+   "name": "장톈런(张天任)",
+   "sector": "에너지·화학",
+   "note": "톈넝배터리(688819) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_xiaowei",
+   "name": "샤오웨이(肖伟)",
+   "sector": "식품·소비재",
+   "note": "캉위안제약(600557) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_chennan",
+   "name": "천난(陈南)",
+   "sector": "식품·소비재",
+   "note": "싼취안식품(002216) 회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
+  },
+  {
+   "id": "p_zhouhongyi",
+   "name": "저우훙이(周鸿祎)",
+   "sector": "전자",
+   "note": "치후360(601360) 창업자·회장",
+   "kind": "family",
+   "count": null,
+   "ptadd": true
   }
  ]
 }

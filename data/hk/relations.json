@@ -153,7 +153,7 @@
   },
   {
    "id": "o02",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "fok",
     "person": "훠잉둥(霍英東)"
@@ -168,7 +168,7 @@
   },
   {
    "id": "o03",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "tung",
     "person": "둥젠화(董建華)"
@@ -183,7 +183,7 @@
   },
   {
    "id": "o04",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "lui",
     "person": "뤼즈허(呂志和)"
@@ -228,7 +228,7 @@
   },
   {
    "id": "o06",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "laisun",
     "person": "피터 람(林建岳)"
@@ -239,11 +239,11 @@
    },
    "status": "current",
    "source": "wiki_lam",
-   "note": "제12기 전국정협 상무위원(2013 선출). 홍콩관광청 회장(2013~), 무역발전국 회장(2019~)"
+   "note": "제12기 전국정협 상무위원(2013), 14기 위원(2023). 홍콩관광청 회장(2013~), 무역발전국 회장(2019~)"
   },
   {
    "id": "o07",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "ckh",
     "person": "빅터 리(李澤鉅)"
@@ -254,11 +254,11 @@
    },
    "status": "current",
    "source": "wiki_victor",
-   "note": "제13기 전국정협 상무위원"
+   "note": "제13기 전국정협 상무위원, 14기 위원(2023 재임명)"
   },
   {
    "id": "o08",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "ho",
     "person": "로런스 호(何猷龍)"
@@ -273,7 +273,7 @@
   },
   {
    "id": "o09",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "fok",
     "person": "티머시 훠(霍震霆)"
@@ -288,7 +288,7 @@
   },
   {
    "id": "o10",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "fok",
     "person": "케네스 훠(霍啟剛)"
@@ -303,7 +303,7 @@
   },
   {
    "id": "o11",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "fok",
     "person": "케네스 훠(霍啟剛)"
@@ -318,7 +318,7 @@
   },
   {
    "id": "o12",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "wu",
     "person": "고든 우(胡應湘)"
@@ -345,6 +345,531 @@
    "status": "current",
    "source": "wiki_tlky",
    "note": "1935년 로버트 호퉁 경의 부인 클라라 호퉁이 설립"
+  },
+  {
+   "id": "pt_001",
+   "type": "party",
+   "a": {
+    "entity": "cnpc",
+    "person": "다이허우량(戴厚良)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_002",
+   "type": "party",
+   "a": {
+    "entity": "sinopec",
+    "person": "허우치쥔(侯启军)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_003",
+   "type": "party",
+   "a": {
+    "entity": "cnooc",
+    "person": "장촨장(张传江)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_004",
+   "type": "party",
+   "a": {
+    "entity": "huaneng",
+    "person": "바이융(白勇)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_005",
+   "type": "party",
+   "a": {
+    "entity": "datang",
+    "person": "뤼쥔(吕军)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_006",
+   "type": "party",
+   "a": {
+    "entity": "huadian",
+    "person": "예샹둥(叶向东)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_007",
+   "type": "party",
+   "a": {
+    "entity": "chnenergy",
+    "person": "쩌우레이(邹磊)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_008",
+   "type": "party",
+   "a": {
+    "entity": "ctelecom",
+    "person": "커루이원(柯瑞文)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_009",
+   "type": "party",
+   "a": {
+    "entity": "cunicom",
+    "person": "둥신(董昕)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_010",
+   "type": "party",
+   "a": {
+    "entity": "chinamobile",
+    "person": "천중웨(陈忠岳)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_011",
+   "type": "party",
+   "a": {
+    "entity": "dec",
+    "person": "뤄첸이(罗乾宜)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_012",
+   "type": "party",
+   "a": {
+    "entity": "chinalco",
+    "person": "돤샹둥(段向东)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_013",
+   "type": "party",
+   "a": {
+    "entity": "cosco",
+    "person": "완민(万敏)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_014",
+   "type": "party",
+   "a": {
+    "entity": "airchina",
+    "person": "류톄샹(刘铁祥)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_015",
+   "type": "party",
+   "a": {
+    "entity": "ceair",
+    "person": "왕즈칭(王志清)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_016",
+   "type": "party",
+   "a": {
+    "entity": "csair",
+    "person": "마쉬룬(马须伦)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_017",
+   "type": "party",
+   "a": {
+    "entity": "minmetals",
+    "person": "천더신(陈得信)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_018",
+   "type": "party",
+   "a": {
+    "entity": "cscec",
+    "person": "정쉐쉬안(郑学选)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_019",
+   "type": "party",
+   "a": {
+    "entity": "cm",
+    "person": "먀오젠민(缪建民)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_020",
+   "type": "party",
+   "a": {
+    "entity": "cr",
+    "person": "왕하이민(王海民)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_021",
+   "type": "party",
+   "a": {
+    "entity": "ctgtravel",
+    "person": "스다이(石岱)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_022",
+   "type": "party",
+   "a": {
+    "entity": "chinacoal",
+    "person": "왕수둥(王树东)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_023",
+   "type": "party",
+   "a": {
+    "entity": "crrc",
+    "person": "쑨융차이(孙永才)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_024",
+   "type": "party",
+   "a": {
+    "entity": "crec",
+    "person": "천원젠(陈文健)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_025",
+   "type": "party",
+   "a": {
+    "entity": "crcc",
+    "person": "다이허건(戴和根)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_026",
+   "type": "party",
+   "a": {
+    "entity": "cccc",
+    "person": "쑹하이량(宋海良)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_027",
+   "type": "party",
+   "a": {
+    "entity": "ceec",
+    "person": "니전(倪真)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_028",
+   "type": "party",
+   "a": {
+    "entity": "cgn",
+    "person": "양창리(杨长利)"
+   },
+   "b": {
+    "entity": "sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_029",
+   "type": "party",
+   "a": {
+    "entity": "nwd",
+    "person": "애드리언 청(郑志刚)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원(2023 첫 임명), 뉴월드 가문 3세"
+  },
+  {
+   "id": "pt_030",
+   "type": "party",
+   "a": {
+    "entity": "shkp",
+    "person": "애덤 궉(郭基煇)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원(2023 첫 임명), 신홍기 회장"
+  },
+  {
+   "id": "pt_031",
+   "type": "party",
+   "a": {
+    "entity": "wharf",
+    "person": "더글러스 우(吴宗权)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원(2023 첫 임명), 워프 회장"
+  },
+  {
+   "id": "pt_032",
+   "type": "party",
+   "a": {
+    "entity": "sino",
+    "person": "로버트 응(黄志祥)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원(2023 재임명), 사이노그룹 회장"
+  },
+  {
+   "id": "pt_033",
+   "type": "party",
+   "a": {
+    "entity": "henderson",
+    "person": "피터 리(李家杰)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원(2023 재임명), 헨더슨랜드 회장"
+  },
+  {
+   "id": "pt_034",
+   "type": "party",
+   "a": {
+    "entity": "ho",
+    "person": "팬시 호(何超琼)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원(2023 첫 임명), 순탁·MGM차이나"
+  },
+  {
+   "id": "pt_035",
+   "type": "party",
+   "a": {
+    "entity": "lui",
+    "person": "프랜시스 뤼(吕耀东)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "std0119",
+   "note": "14기 전국정협 위원, 갤럭시 엔터테인먼트 부회장"
   }
  ]
 }

@@ -123,7 +123,7 @@
   },
   {
    "id": "o09",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "xiaomi",
     "person": "레이쥔(雷军)"
@@ -138,7 +138,7 @@
   },
   {
    "id": "o10",
-   "type": "org",
+   "type": "party",
    "a": {
     "entity": "newhope",
     "person": "류융하오(刘永好)"
@@ -210,6 +210,1341 @@
    "status": "current",
    "source": "wiki_lyh",
    "note": "부녀. 류창이 2013년부터 신시왕류허 이사장"
+  },
+  {
+   "id": "pt_001",
+   "type": "party",
+   "a": {
+    "entity": "cnnc",
+    "person": "선옌펑(申彦锋)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_002",
+   "type": "party",
+   "a": {
+    "entity": "casc",
+    "person": "천밍보(陈鸣波)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_003",
+   "type": "party",
+   "a": {
+    "entity": "casic",
+    "person": "천시밍(陈锡明)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_004",
+   "type": "party",
+   "a": {
+    "entity": "avic",
+    "person": "웨이잉뱌오(魏应彪)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_005",
+   "type": "party",
+   "a": {
+    "entity": "cssc",
+    "person": "쉬펑(徐鹏)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_006",
+   "type": "party",
+   "a": {
+    "entity": "norinco",
+    "person": "저우즈핑(周治平)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_007",
+   "type": "party",
+   "a": {
+    "entity": "norinco",
+    "person": "쉬셴핑(许宪平)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_008",
+   "type": "party",
+   "a": {
+    "entity": "cetc",
+    "person": "왕하이보(王海波)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_009",
+   "type": "party",
+   "a": {
+    "entity": "aecc",
+    "person": "장위진(张玉金)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_010",
+   "type": "party",
+   "a": {
+    "entity": "cnpc",
+    "person": "다이허우량(戴厚良)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_011",
+   "type": "party",
+   "a": {
+    "entity": "sinopec",
+    "person": "허우치쥔(侯启军)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_012",
+   "type": "party",
+   "a": {
+    "entity": "cnooc",
+    "person": "장촨장(张传江)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_013",
+   "type": "party",
+   "a": {
+    "entity": "stategrid",
+    "person": "장즈강(张智刚)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_014",
+   "type": "party",
+   "a": {
+    "entity": "csg",
+    "person": "첸차오양(钱朝阳)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_015",
+   "type": "party",
+   "a": {
+    "entity": "huaneng",
+    "person": "바이융(白勇)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_016",
+   "type": "party",
+   "a": {
+    "entity": "datang",
+    "person": "뤼쥔(吕军)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_017",
+   "type": "party",
+   "a": {
+    "entity": "huadian",
+    "person": "예샹둥(叶向东)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_018",
+   "type": "party",
+   "a": {
+    "entity": "spic",
+    "person": "류밍성(刘明胜)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_019",
+   "type": "party",
+   "a": {
+    "entity": "ctg",
+    "person": "류웨이핑(刘伟平)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_020",
+   "type": "party",
+   "a": {
+    "entity": "chnenergy",
+    "person": "쩌우레이(邹磊)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_021",
+   "type": "party",
+   "a": {
+    "entity": "ctelecom",
+    "person": "커루이원(柯瑞文)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_022",
+   "type": "party",
+   "a": {
+    "entity": "cunicom",
+    "person": "둥신(董昕)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_023",
+   "type": "party",
+   "a": {
+    "entity": "chinamobile",
+    "person": "천중웨(陈忠岳)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_024",
+   "type": "party",
+   "a": {
+    "entity": "cec",
+    "person": "리리궁(李立功)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_025",
+   "type": "party",
+   "a": {
+    "entity": "faw",
+    "person": "추셴둥(邱现东)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_026",
+   "type": "party",
+   "a": {
+    "entity": "sinomach",
+    "person": "장샤오룬(张晓仑)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_027",
+   "type": "party",
+   "a": {
+    "entity": "dec",
+    "person": "뤄첸이(罗乾宜)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_028",
+   "type": "party",
+   "a": {
+    "entity": "ansteel",
+    "person": "탄청쉬(谭成旭)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_029",
+   "type": "party",
+   "a": {
+    "entity": "baowu",
+    "person": "후왕밍(胡望明)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_030",
+   "type": "party",
+   "a": {
+    "entity": "chinalco",
+    "person": "돤샹둥(段向东)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_031",
+   "type": "party",
+   "a": {
+    "entity": "cosco",
+    "person": "완민(万敏)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_032",
+   "type": "party",
+   "a": {
+    "entity": "airchina",
+    "person": "류톄샹(刘铁祥)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_033",
+   "type": "party",
+   "a": {
+    "entity": "ceair",
+    "person": "왕즈칭(王志清)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_034",
+   "type": "party",
+   "a": {
+    "entity": "csair",
+    "person": "마쉬룬(马须伦)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_035",
+   "type": "party",
+   "a": {
+    "entity": "sinochem",
+    "person": "리판룽(李凡荣)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_036",
+   "type": "party",
+   "a": {
+    "entity": "cofco",
+    "person": "리궈창(李国强)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_037",
+   "type": "party",
+   "a": {
+    "entity": "minmetals",
+    "person": "천더신(陈得信)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_038",
+   "type": "party",
+   "a": {
+    "entity": "cscec",
+    "person": "정쉐쉬안(郑学选)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_039",
+   "type": "party",
+   "a": {
+    "entity": "sdic",
+    "person": "푸강펑(付刚峰)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_040",
+   "type": "party",
+   "a": {
+    "entity": "cm",
+    "person": "먀오젠민(缪建民)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_041",
+   "type": "party",
+   "a": {
+    "entity": "cr",
+    "person": "왕하이민(王海民)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_042",
+   "type": "party",
+   "a": {
+    "entity": "ctgtravel",
+    "person": "스다이(石岱)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_043",
+   "type": "party",
+   "a": {
+    "entity": "cecep",
+    "person": "랴오자성(廖家生)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_044",
+   "type": "party",
+   "a": {
+    "entity": "chinacoal",
+    "person": "왕수둥(王树东)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_045",
+   "type": "party",
+   "a": {
+    "entity": "ccteg",
+    "person": "후산팅(胡善亭)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_046",
+   "type": "party",
+   "a": {
+    "entity": "cncec",
+    "person": "모딩거(莫鼎革)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_047",
+   "type": "party",
+   "a": {
+    "entity": "cnmc",
+    "person": "원강(文岗)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_048",
+   "type": "party",
+   "a": {
+    "entity": "chinare",
+    "person": "류레이윈(刘雷云)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_049",
+   "type": "party",
+   "a": {
+    "entity": "crrc",
+    "person": "쑨융차이(孙永才)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_050",
+   "type": "party",
+   "a": {
+    "entity": "changan",
+    "person": "주화룽(朱华荣)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_051",
+   "type": "party",
+   "a": {
+    "entity": "crec",
+    "person": "천원젠(陈文健)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_052",
+   "type": "party",
+   "a": {
+    "entity": "crcc",
+    "person": "다이허건(戴和根)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_053",
+   "type": "party",
+   "a": {
+    "entity": "cccc",
+    "person": "쑹하이량(宋海良)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_054",
+   "type": "party",
+   "a": {
+    "entity": "cict",
+    "person": "허수핑(何书平)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_055",
+   "type": "party",
+   "a": {
+    "entity": "sinopharm",
+    "person": "바이중취안(白忠泉)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_056",
+   "type": "party",
+   "a": {
+    "entity": "poly",
+    "person": "쭈빈(祖斌)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_057",
+   "type": "party",
+   "a": {
+    "entity": "powerchina",
+    "person": "딩옌장(丁焰章)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_058",
+   "type": "party",
+   "a": {
+    "entity": "ceec",
+    "person": "니전(倪真)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_059",
+   "type": "party",
+   "a": {
+    "entity": "chinagold",
+    "person": "저우저우(周洲)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_060",
+   "type": "party",
+   "a": {
+    "entity": "cgn",
+    "person": "양창리(杨长利)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_061",
+   "type": "party",
+   "a": {
+    "entity": "ceeg",
+    "person": "리훙펑(李洪凤)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "s163",
+   "note": "중앙기업 책임자(대개 당위원회 서기·회장 겸직). 2026년 9월 보도 기준"
+  },
+  {
+   "id": "pt_062",
+   "type": "party",
+   "a": {
+    "entity": "cnbm",
+    "person": "창장리(常张利)"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "국자위"
+   },
+   "status": "current",
+   "source": "xh1124",
+   "note": "2026.11.24 중국건재그룹 당위원회 서기·회장 임명(국자위 발표)"
+  },
+  {
+   "id": "pt_063",
+   "type": "party",
+   "a": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "b": {
+    "entity": "cn_sasac",
+    "person": "청푸보(程福波) 당서기"
+   },
+   "status": "current",
+   "source": "bjn0630",
+   "note": "2026.6.30 청푸보를 국자위 당위원회 서기로 임명"
+  },
+  {
+   "id": "pt_064",
+   "type": "party",
+   "a": {
+    "entity": "citic",
+    "person": "그룹"
+   },
+   "b": {
+    "entity": "cn_mof",
+    "person": "재정부"
+   },
+   "status": "current",
+   "source": null,
+   "note": "국가 출자 그룹(출자자: 재정부)"
+  },
+  {
+   "id": "pt_065",
+   "type": "party",
+   "a": {
+    "entity": "chinarail",
+    "person": "그룹"
+   },
+   "b": {
+    "entity": "cn_mof",
+    "person": "재정부"
+   },
+   "status": "current",
+   "source": null,
+   "note": "국가 출자 그룹(출자자: 재정부)"
+  },
+  {
+   "id": "pt_066",
+   "type": "party",
+   "a": {
+    "entity": "chinapost",
+    "person": "그룹"
+   },
+   "b": {
+    "entity": "cn_mof",
+    "person": "재정부"
+   },
+   "status": "current",
+   "source": null,
+   "note": "국가 출자 그룹(출자자: 재정부)"
+  },
+  {
+   "id": "pt_067",
+   "type": "party",
+   "a": {
+    "entity": "jiang",
+    "person": "장쩌민(江泽民)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "전 총서기(1989~2002)·국가주석"
+  },
+  {
+   "id": "pt_068",
+   "type": "party",
+   "a": {
+    "entity": "lipeng",
+    "person": "리펑(李鹏)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "전 총리(1987~1998)·정치국 상무위원"
+  },
+  {
+   "id": "pt_069",
+   "type": "party",
+   "a": {
+    "entity": "zhu",
+    "person": "주룽지(朱镕基)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "전 총리(1998~2003)·정치국 상무위원"
+  },
+  {
+   "id": "pt_070",
+   "type": "party",
+   "a": {
+    "entity": "wangzhen",
+    "person": "왕전(王震)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "전 국가부주석(1988~1993)"
+  },
+  {
+   "id": "pt_071",
+   "type": "party",
+   "a": {
+    "entity": "wen",
+    "person": "원자바오(温家宝)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "전 총리(2003~2013)·정치국 상무위원"
+  },
+  {
+   "id": "pt_072",
+   "type": "party",
+   "a": {
+    "entity": "hu",
+    "person": "후진타오(胡锦涛)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "전 총서기(2002~2012)·국가주석"
+  },
+  {
+   "id": "pt_073",
+   "type": "party",
+   "a": {
+    "entity": "deng",
+    "person": "덩샤오핑(邓小平)"
+   },
+   "b": {
+    "entity": "cn_ccp",
+    "person": "당 중앙"
+   },
+   "status": "current",
+   "source": "crs",
+   "note": "최고지도자(1978~1989), 중앙군사위 주석"
+  },
+  {
+   "id": "pt_075",
+   "type": "party",
+   "a": {
+    "entity": "tongwei",
+    "person": "류한위안(刘汉元)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 퉁웨이그룹 회장"
+  },
+  {
+   "id": "pt_076",
+   "type": "party",
+   "a": {
+    "entity": "haier",
+    "person": "저우윈제(周云杰)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 하이얼그룹 회장"
+  },
+  {
+   "id": "pt_077",
+   "type": "party",
+   "a": {
+    "entity": "p_gaojifan",
+    "person": "가오지판(高纪凡)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 트리나솔라(톈허광넝, 688599) 회장"
+  },
+  {
+   "id": "pt_078",
+   "type": "party",
+   "a": {
+    "entity": "p_lidongsheng",
+    "person": "리둥성(李东生)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, TCL과기(000100) 창업자·회장"
+  },
+  {
+   "id": "pt_079",
+   "type": "party",
+   "a": {
+    "entity": "p_liliangbin",
+    "person": "리량빈(李良彬)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 간펑리튬(002460) 회장"
+  },
+  {
+   "id": "pt_080",
+   "type": "party",
+   "a": {
+    "entity": "p_liuqingfeng",
+    "person": "류칭펑(刘庆峰)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 아이플라이텍(002230) 회장"
+  },
+  {
+   "id": "pt_081",
+   "type": "party",
+   "a": {
+    "entity": "p_qinyinglin",
+    "person": "친잉린(秦英林)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 무위안식품(002714) 회장, 포브스 2026 중국 18위"
+  },
+  {
+   "id": "pt_082",
+   "type": "party",
+   "a": {
+    "entity": "p_zhongbaoshen",
+    "person": "중바오선(钟宝申)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 롱기 그린에너지(601012) 회장"
+  },
+  {
+   "id": "pt_083",
+   "type": "party",
+   "a": {
+    "entity": "p_xuguanju",
+    "person": "쉬관쥐(徐冠巨)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 촨화즈롄(002010) 회장"
+  },
+  {
+   "id": "pt_084",
+   "type": "party",
+   "a": {
+    "entity": "p_chenbaohua",
+    "person": "천바오화(陈保华)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 화하이제약(600521) 회장"
+  },
+  {
+   "id": "pt_085",
+   "type": "party",
+   "a": {
+    "entity": "p_zhangtianren",
+    "person": "장톈런(张天任)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 톈넝배터리(688819) 회장"
+  },
+  {
+   "id": "pt_086",
+   "type": "party",
+   "a": {
+    "entity": "p_xiaowei",
+    "person": "샤오웨이(肖伟)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 캉위안제약(600557) 회장"
+  },
+  {
+   "id": "pt_087",
+   "type": "party",
+   "a": {
+    "entity": "p_chennan",
+    "person": "천난(陈南)"
+   },
+   "b": {
+    "entity": "npc",
+    "person": "전인대 대표"
+   },
+   "status": "current",
+   "source": "maigoo",
+   "note": "14기 전인대 대표, 싼취안식품(002216) 회장"
+  },
+  {
+   "id": "pt_088",
+   "type": "party",
+   "a": {
+    "entity": "catl",
+    "person": "쩡위췬(曾毓群)"
+   },
+   "b": {
+    "entity": "cppcc_cn",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "cppcc14",
+   "note": "14기 전국정협 위원(전국공상련 부문), CATL 회장"
+  },
+  {
+   "id": "pt_090",
+   "type": "party",
+   "a": {
+    "entity": "zhengtai",
+    "person": "난춘후이(南存辉)"
+   },
+   "b": {
+    "entity": "cppcc_cn",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "cppcc14",
+   "note": "14기 전국정협 위원(전국공상련 부문), 정타이(CHINT)그룹 회장"
+  },
+  {
+   "id": "pt_091",
+   "type": "party",
+   "a": {
+    "entity": "p_zhouhongyi",
+    "person": "저우훙이(周鸿祎)"
+   },
+   "b": {
+    "entity": "cppcc_cn",
+    "person": "정협 위원"
+   },
+   "status": "current",
+   "source": "cppcc14",
+   "note": "14기 전국정협 위원(구삼학사 부문), 치후360 창업자"
   }
  ]
 }

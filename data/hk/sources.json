@@ -124,6 +124,21 @@
    "id": "di",
    "name": "홍콩거래소 지분공시(DI), 대주주 통합 목록 (2026.12.21)",
    "url": "https://di.hkex.com.hk/di/NSSrchCorp.aspx?src=MAIN"
+  },
+  {
+   "id": "s163",
+   "name": "중앙기업 99곳 명단과 책임자 (163.com 정리, 2026.9.21)",
+   "url": "https://www.163.com/dy/article/L7C7V90F05560ZXB.html"
+  },
+  {
+   "id": "std0119",
+   "name": "The Standard, Six major HK developers appointed to CPPCC (2023.1.19)",
+   "url": "https://www.thestandard.com.hk/section-news/section/11/249157/Six-major-HK-developers-appointed-to-top-political-advisory-body"
+  },
+  {
+   "id": "cppcc14",
+   "name": "중국신문망, 14기 전국정협 위원 명단 (2023.1.18)",
+   "url": "https://www.chinanews.com.cn/gn/2023/01-18/9937768.shtml"
   }
  ]
 }
