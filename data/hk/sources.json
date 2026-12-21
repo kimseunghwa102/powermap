@@ -71,6 +71,51 @@
    "url": "https://en.wikipedia.org/wiki/Adrian_Cheng"
   },
   {
+   "id": "wiki_pansy",
+   "name": "위키백과, 팬시 호",
+   "url": "https://en.wikipedia.org/wiki/Pansy_Ho"
+  },
+  {
+   "id": "wiki_martin",
+   "name": "위키백과, 이가성(Martin Lee)",
+   "url": "https://en.wikipedia.org/wiki/Martin_Lee_Ka-shing"
+  },
+  {
+   "id": "wiki_lam",
+   "name": "위키백과, 피터 람",
+   "url": "https://en.wikipedia.org/wiki/Peter_Lam"
+  },
+  {
+   "id": "wiki_victor",
+   "name": "위키백과, 빅터 리",
+   "url": "https://en.wikipedia.org/wiki/Victor_Li_Tzar-kuoi"
+  },
+  {
+   "id": "wiki_lawrence",
+   "name": "위키백과, 로런스 호",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_Ho"
+  },
+  {
+   "id": "wiki_timothy",
+   "name": "위키백과, 티머시 훠",
+   "url": "https://en.wikipedia.org/wiki/Timothy_Fok"
+  },
+  {
+   "id": "wiki_kenneth",
+   "name": "위키백과, 케네스 훠",
+   "url": "https://en.wikipedia.org/wiki/Kenneth_Fok"
+  },
+  {
+   "id": "wiki_wu",
+   "name": "위키백과, 고든 우",
+   "url": "https://en.wikipedia.org/wiki/Gordon_Wu"
+  },
+  {
+   "id": "forbesfull",
+   "name": "포브스, Hong Kong’s 50 Richest 2026",
+   "url": "https://www.forbes.com/lists/hong-kong-billionaires/"
+  },
+  {
    "id": "forbes",
    "name": "The Standard, 포브스 2026 홍콩 50대 부자 (2026.2.12)",
    "url": "https://www.thestandard.com.hk/finance/article/324320/Forbes-announces-HKs-richest-50-with-Li-Ka-shing-securing-no1"

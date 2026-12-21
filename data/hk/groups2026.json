@@ -2,7 +2,7 @@
 "_doc": "홍콩 기업집단. 정부 지정 명단이 없어 가문 지주회사·대주주 지분 공시와 회사 공시로 정리. 중국 본토 국영 그룹은 소유 주체별로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-21",
 "totals": {
-"groups": 42
+"groups": 43
 },
 "sources": [],
 "extraSectors": {},
@@ -24,7 +24,7 @@
 "name": "기타 중국 국영기업",
 "owner": "중국 국무원·지방 정부",
 "ownerCorp": true,
-"affiliates": 56,
+"affiliates": 57,
 "assets": null,
 "sector": "지주·종합",
 "cap": null
@@ -321,7 +321,7 @@
 "name": "광둥성·광저우시 국유기업(웨하이·웨슈)",
 "owner": "광둥성·광저우시 정부",
 "ownerCorp": true,
-"affiliates": 4,
+"affiliates": 5,
 "assets": null,
 "sector": "지주·종합",
 "cap": null
@@ -459,8 +459,19 @@
 "cap": null
 },
 {
-"id": "jardine",
+"id": "laisun",
 "rank": 42,
+"name": "라이선 그룹(림씨 가문)",
+"owner": "피터 람(林建岳)·림포옌 가문",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "jardine",
+"rank": 43,
 "name": "자딘 그룹(영국)",
 "owner": "케직 가문",
 "ownerCorp": false,

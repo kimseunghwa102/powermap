@@ -57,6 +57,42 @@
    "name": "위키백과, 애드리언 청(정씨 가문)",
    "url": "https://en.wikipedia.org/wiki/Adrian_Cheng"
   },
+  "wiki_pansy": {
+   "name": "위키백과, 팬시 호",
+   "url": "https://en.wikipedia.org/wiki/Pansy_Ho"
+  },
+  "wiki_martin": {
+   "name": "위키백과, 이가성(Martin Lee)",
+   "url": "https://en.wikipedia.org/wiki/Martin_Lee_Ka-shing"
+  },
+  "wiki_lam": {
+   "name": "위키백과, 피터 람",
+   "url": "https://en.wikipedia.org/wiki/Peter_Lam"
+  },
+  "wiki_victor": {
+   "name": "위키백과, 빅터 리",
+   "url": "https://en.wikipedia.org/wiki/Victor_Li_Tzar-kuoi"
+  },
+  "wiki_lawrence": {
+   "name": "위키백과, 로런스 호",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_Ho"
+  },
+  "wiki_timothy": {
+   "name": "위키백과, 티머시 훠",
+   "url": "https://en.wikipedia.org/wiki/Timothy_Fok"
+  },
+  "wiki_kenneth": {
+   "name": "위키백과, 케네스 훠",
+   "url": "https://en.wikipedia.org/wiki/Kenneth_Fok"
+  },
+  "wiki_wu": {
+   "name": "위키백과, 고든 우",
+   "url": "https://en.wikipedia.org/wiki/Gordon_Wu"
+  },
+  "forbesfull": {
+   "name": "포브스, Hong Kong’s 50 Richest 2026",
+   "url": "https://www.forbes.com/lists/hong-kong-billionaires/"
+  },
   "forbes": {
    "name": "The Standard, 포브스 2026 홍콩 50대 부자 (2026.2.12)",
    "url": "https://www.thestandard.com.hk/finance/article/324320/Forbes-announces-HKs-richest-50-with-Li-Ka-shing-securing-no1"
@@ -85,7 +121,7 @@
    "checked": true
   },
   "ckh:빅터 리(李澤鉅)": {
-   "role": "CK허치슨·CK에셋 회장, 리카싱의 장남",
+   "role": "CK허치슨·CK에셋 회장, 리카싱의 장남, 제13기 전국정협 상무위원",
    "holdings": [
     "CK허치슨 30.4%·CK에셋 48.9%(가문 신탁 수익자로 함께 신고)"
    ],
@@ -238,7 +274,7 @@
    "checked": true
   },
   "ho:로런스 호(何猷龍)": {
-   "role": "멜코 인터내셔널 회장, 스탠리 호의 아들",
+   "role": "멜코 인터내셔널 회장, 스탠리 호의 아들, 전국정협 위원",
    "holdings": [
     "멜코 인터내셔널 65.0%(2026)"
    ],
@@ -255,6 +291,27 @@
    "role": "초대 홍콩 행정장관(1997~2005), 전국정협 부주석(2005~2023), 전 OOCL 회장",
    "holdings": [],
    "src": "wiki_tung",
+   "checked": true
+  },
+  "laisun:피터 람(林建岳)": {
+   "role": "라이선 개발 회장, 홍콩무역발전국 회장(2019~), 제12기 전국정협 상무위원",
+   "holdings": [
+    "라이선 개발 55.7%(가문 회사 경유 포함, 2026 공시)"
+   ],
+   "src": "wiki_lam",
+   "checked": true
+  },
+  "henderson:이가성(李家誠, Martin Lee)": {
+   "role": "헨더슨 랜드 공동회장, 이조기의 차남",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 홍콩 2위(가문))",
+     "value": "349억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_martin",
    "checked": true
   },
   "rong:래리 융(榮智健)": {

@@ -93,6 +93,39 @@
    "pol": true
   },
   {
+   "id": "hui",
+   "name": "허사이펀(許世勳) 가문",
+   "kind": "family",
+   "sector": "운송·물류",
+   "count": null,
+   "note": "해운 사업가 허사이펀(Hui Sai-fun)의 가문. 아들 줄리언 허(許晉亨)가 팬시 호와 결혼(1991~2000)"
+  },
+  {
+   "id": "chui",
+   "name": "추이추이(徐子淇, Cathy Chui)",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "배우 출신. 2006년 이조기의 차남 이가성(Martin Lee)과 결혼"
+  },
+  {
+   "id": "wu",
+   "name": "고든 우(胡應湘) 가문",
+   "kind": "family",
+   "sector": "건설·기계",
+   "count": null,
+   "note": "호프웰 홀딩스 창업자 고든 우(Gordon Wu) 가문. 호프웰은 2019년 상장 폐지"
+  },
+  {
+   "id": "legco",
+   "name": "홍콩 입법회",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "홍콩 의회. 직능별 의석으로 재계 가문 인사가 들어감",
+   "pol": true
+  },
+  {
    "id": "r_tlky",
    "name": "동련각원(東蓮覺苑)",
    "kind": "family",

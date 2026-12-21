@@ -197,6 +197,141 @@
    "note": "제9기 전국정협 위원(1998~2003)"
   },
   {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "ho",
+    "person": "팬시 호(何超瓊)"
+   },
+   "b": {
+    "entity": "hui",
+    "person": "줄리언 허(許晉亨)"
+   },
+   "status": "current",
+   "source": "wiki_pansy",
+   "note": "1991년 결혼, 2000년 이혼. 줄리언 허는 해운 사업가 허사이펀의 아들"
+  },
+  {
+   "id": "m06",
+   "type": "marriage",
+   "a": {
+    "entity": "henderson",
+    "person": "이가성(李家誠, Martin Lee)"
+   },
+   "b": {
+    "entity": "chui",
+    "person": "추이추이(徐子淇)"
+   },
+   "status": "current",
+   "source": "wiki_martin",
+   "note": "2006년 결혼. 이가성은 이조기의 차남, 헨더슨 랜드 공동회장"
+  },
+  {
+   "id": "o06",
+   "type": "org",
+   "a": {
+    "entity": "laisun",
+    "person": "피터 람(林建岳)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_lam",
+   "note": "제12기 전국정협 상무위원(2013 선출). 홍콩관광청 회장(2013~), 무역발전국 회장(2019~)"
+  },
+  {
+   "id": "o07",
+   "type": "org",
+   "a": {
+    "entity": "ckh",
+    "person": "빅터 리(李澤鉅)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_victor",
+   "note": "제13기 전국정협 상무위원"
+  },
+  {
+   "id": "o08",
+   "type": "org",
+   "a": {
+    "entity": "ho",
+    "person": "로런스 호(何猷龍)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_lawrence",
+   "note": "전국정협 위원"
+  },
+  {
+   "id": "o09",
+   "type": "org",
+   "a": {
+    "entity": "fok",
+    "person": "티머시 훠(霍震霆)"
+   },
+   "b": {
+    "entity": "legco",
+    "person": "입법회"
+   },
+   "status": "current",
+   "source": "wiki_timothy",
+   "note": "입법회 의원(체육·공연예술 직능), 훠잉둥의 장남"
+  },
+  {
+   "id": "o10",
+   "type": "org",
+   "a": {
+    "entity": "fok",
+    "person": "케네스 훠(霍啟剛)"
+   },
+   "b": {
+    "entity": "legco",
+    "person": "입법회"
+   },
+   "status": "current",
+   "source": "wiki_kenneth",
+   "note": "입법회 의원(체육·공연예술·문화·출판 직능, 2021~), 전국정협 위원"
+  },
+  {
+   "id": "o11",
+   "type": "org",
+   "a": {
+    "entity": "fok",
+    "person": "케네스 훠(霍啟剛)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_kenneth",
+   "note": "전국정협 위원"
+  },
+  {
+   "id": "o12",
+   "type": "org",
+   "a": {
+    "entity": "wu",
+    "person": "고든 우(胡應湘)"
+   },
+   "b": {
+    "entity": "cppcc",
+    "person": "전국정협"
+   },
+   "status": "current",
+   "source": "wiki_wu",
+   "note": "전국정협 위원"
+  },
+  {
    "id": "o05",
    "type": "org",
    "a": {
