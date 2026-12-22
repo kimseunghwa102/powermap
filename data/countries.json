@@ -58,7 +58,9 @@
   {
    "id": "in",
    "name": "인도",
-   "status": "planned"
+   "status": "ready",
+   "data": "data/in/",
+   "title": "인도 증시는 가문과 국가 중 누가 쥐고 있을까"
   }
  ]
 }

@@ -1,0 +1,159 @@
+{
+ "_doc": "인도 가문·정치 기구. 기업집단(그룹)은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "merchant",
+   "name": "머천트 가문(엔코어 헬스케어)",
+   "kind": "family",
+   "sector": "바이오·제약",
+   "count": null,
+   "note": "제약사 엔코어 헬스케어의 비렌 머천트 가문. 딸 라디카가 아난트 암바니와 결혼(2024)"
+  },
+  {
+   "id": "rosyblue",
+   "name": "메타 가문(로지 블루)",
+   "kind": "family",
+   "sector": "소비재·식품",
+   "count": null,
+   "note": "다이아몬드 회사 로지 블루의 러셀 메타 가문. 딸 슐로카가 아카시 암바니와 결혼(2019)"
+  },
+  {
+   "id": "shroff",
+   "name": "시릴 슈로프 가문(로펌)",
+   "kind": "family",
+   "sector": "서비스·인력",
+   "count": null,
+   "note": "인도 최대 로펌 시릴 아마찬드 망갈다스의 대표 시릴 슈로프 가문. 딸 파리디가 카란 아다니와 결혼(2013)"
+  },
+  {
+   "id": "kkbirla",
+   "name": "K.K. 비를라 가문",
+   "kind": "family",
+   "sector": "지주·종합",
+   "count": null,
+   "note": "비를라 가문의 한 갈래(K.K. 비를라, 1918~2008). 딸 쇼바나가 샴 바르티아(주빌런트)와 결혼"
+  },
+  {
+   "id": "jinnah",
+   "name": "무함마드 알리 진나 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "파키스탄 건국자 진나(1876~1948). 외동딸 디나가 네빌 와디아와 결혼해 누슬리 와디아를 낳음",
+   "pol": true
+  },
+  {
+   "id": "in_gov",
+   "name": "인도 정부(대통령 명의 지분, 재무부 DIPAM)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중앙 공기업 지분은 인도 대통령 명의로 등록되고 재무부 투자·공공자산관리국(DIPAM)이 관리",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "bjp",
+   "name": "인도국민당(BJP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "2014년부터 집권한 여당(총리 나렌드라 모디)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "inc",
+   "name": "인도국민회의(INC)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "제1야당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "rajyasabha",
+   "name": "인도 상원(라지야 사바)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "주 의회가 뽑거나 대통령이 지명하는 의원으로 구성된 상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "loksabha",
+   "name": "인도 하원(로크 사바)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "국민이 직접 뽑는 하원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "haryana",
+   "name": "하리아나주 의회",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "하리아나주 입법의회",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "uidai",
+   "name": "인도 고유식별청(UIDAI·아드하르)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "전 국민 디지털 신분증 아드하르를 운영하는 정부 기관(2009년 설립)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "nilekani",
+   "name": "난단 닐레카니(인포시스 공동창업자)",
+   "kind": "family",
+   "sector": "인터넷·IT·게임",
+   "count": null,
+   "note": "인포시스 공동창업자(1981)·이사회 의장(2017~)",
+   "pol": true
+  },
+  {
+   "id": "essel",
+   "name": "수바시 찬드라 가문(에셀 그룹)",
+   "kind": "family",
+   "sector": "엔터·미디어",
+   "count": null,
+   "note": "지 엔터테인먼트를 세운 에셀 그룹. 현재 지 엔터테인먼트 지분은 소수",
+   "pol": true
+  },
+  {
+   "id": "ysrcp",
+   "name": "YSR 의회당(YSRCP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "안드라프라데시주 지역 정당",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

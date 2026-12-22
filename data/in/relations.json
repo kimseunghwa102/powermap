@@ -1,0 +1,365 @@
+{
+ "_doc": "인도 재계·정계 혼맥·혈연·조직·국가 직책 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "reliance",
+    "person": "이샤 암바니"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "아난드 피라말"
+   },
+   "status": "current",
+   "source": "wiki_isha",
+   "note": "2018년 12월 결혼. 무케시 암바니의 딸과 아자이 피라말의 아들. 이샤는 릴라이언스 리테일을 이끎"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "reliance",
+    "person": "아카시 암바니"
+   },
+   "b": {
+    "entity": "rosyblue",
+    "person": "슐로카 메타"
+   },
+   "status": "current",
+   "source": "wiki_akash",
+   "note": "2019년 3월 결혼. 아카시는 릴라이언스 지오 회장(2022~)"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "reliance",
+    "person": "아난트 암바니"
+   },
+   "b": {
+    "entity": "merchant",
+    "person": "라디카 머천트"
+   },
+   "status": "current",
+   "source": "wiki_anant",
+   "note": "2024년 7월 결혼. 아난트는 릴라이언스 이사"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "tata",
+    "person": "노엘 타타"
+   },
+   "b": {
+    "entity": "in_sp",
+    "person": "알루 미스트리"
+   },
+   "status": "current",
+   "source": "wiki_noel",
+   "note": "노엘 타타(타타 트러스트 의장, 2024.10~)의 부인 알루는 사이러스 미스트리(전 타타 선스 회장)의 누나"
+  },
+  {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "adani",
+    "person": "카란 아다니"
+   },
+   "b": {
+    "entity": "shroff",
+    "person": "파리디 슈로프"
+   },
+   "status": "current",
+   "source": "wiki_karan",
+   "note": "2013년 결혼. 카란은 아다니 포츠 상무이사"
+  },
+  {
+   "id": "m06",
+   "type": "marriage",
+   "a": {
+    "entity": "jubilant",
+    "person": "샴 바르티아"
+   },
+   "b": {
+    "entity": "kkbirla",
+    "person": "쇼바나 바르티아(K.K. 비를라의 딸)"
+   },
+   "status": "current",
+   "source": "wiki_shobhana",
+   "note": "쇼바나 바르티아는 HT 미디어 회장, 대통령 지명 상원의원(2006~2012)"
+  },
+  {
+   "id": "m07",
+   "type": "marriage",
+   "a": {
+    "entity": "wadia",
+    "person": "네빌 와디아"
+   },
+   "b": {
+    "entity": "jinnah",
+    "person": "디나 진나"
+   },
+   "status": "current",
+   "source": "wiki_nusli",
+   "note": "진나의 외동딸 디나가 1938년 네빌 와디아와 결혼. 아들이 누슬리 와디아(와디아 그룹 회장)"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "무케시 암바니"
+   },
+   "b": {
+    "entity": "ambanianil",
+    "person": "아닐 암바니"
+   },
+   "status": "current",
+   "source": "wiki_mukesh",
+   "note": "형제. 아버지 디루바이 암바니(2002년 별세) 사후 2005년 그룹을 나눔"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "jsw",
+    "person": "사잔 진달"
+   },
+   "b": {
+    "entity": "jindal",
+    "person": "나빈 진달"
+   },
+   "status": "current",
+   "source": "wiki_opjindal",
+   "note": "형제. O.P. 진달(2005년 별세)의 아들들. 어머니 사비트리 진달"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "rpg",
+    "person": "하르시 고엔카"
+   },
+   "b": {
+    "entity": "rpsg",
+    "person": "산지브 고엔카"
+   },
+   "status": "current",
+   "source": "wiki_rpg",
+   "note": "형제. 2011년 RPG 그룹을 나눔"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "노엘 타타"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "라탄 타타"
+   },
+   "status": "current",
+   "source": "wiki_noel",
+   "note": "이복형제. 라탄 타타(타타 선스 회장 1991~2012, 2024년 10월 별세)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "tata",
+    "person": "타타 선스"
+   },
+   "b": {
+    "entity": "in_sp",
+    "person": "샤푸르지 팔롱지 18.4%"
+   },
+   "status": "past",
+   "source": "wiki_mistry",
+   "note": "사이러스 미스트리가 타타 선스 회장(2012~2016)에서 해임된 뒤 법정 다툼, 대법원이 2021년 타타 손을 들어줌"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "jindal",
+    "person": "나빈 진달"
+   },
+   "b": {
+    "entity": "bjp",
+    "person": "하원의원(쿠루크셰트라, BJP)"
+   },
+   "status": "current",
+   "source": "wiki_naveen",
+   "note": "2024년 하원 선거에서 BJP 후보로 당선. 이전엔 INC 소속 하원의원(2004~2014)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "jindal",
+    "person": "나빈 진달"
+   },
+   "b": {
+    "entity": "loksabha",
+    "person": "하원의원"
+   },
+   "status": "current",
+   "source": "wiki_naveen",
+   "note": "쿠루크셰트라 선거구"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "jsw",
+    "person": "사비트리 진달"
+   },
+   "b": {
+    "entity": "haryana",
+    "person": "하리아나주 의원(히사르, 무소속)"
+   },
+   "status": "current",
+   "source": "wiki_savitri",
+   "note": "2024년 10월 무소속으로 당선. 이전엔 INC 소속 주 장관"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "reliance",
+    "person": "파리말 나트와니"
+   },
+   "b": {
+    "entity": "rajyasabha",
+    "person": "상원의원(안드라프라데시)"
+   },
+   "status": "current",
+   "source": "wiki_nathwani",
+   "note": "릴라이언스 기업담당 사장. 2020년 YSRCP 공천으로 상원의원"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "reliance",
+    "person": "파리말 나트와니"
+   },
+   "b": {
+    "entity": "ysrcp",
+    "person": "YSRCP 공천"
+   },
+   "status": "current",
+   "source": "wiki_nathwani",
+   "note": "2020년 안드라프라데시에서 YSRCP 공천"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "bajaj",
+    "person": "라훌 바자즈"
+   },
+   "b": {
+    "entity": "rajyasabha",
+    "person": "상원의원(2006~2010)"
+   },
+   "status": "past",
+   "source": "wiki_rahul",
+   "note": "바자즈 그룹 명예회장(2022년 별세). 마하라슈트라에서 무소속으로 선출"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "nilekani",
+    "person": "난단 닐레카니"
+   },
+   "b": {
+    "entity": "uidai",
+    "person": "UIDAI 초대 의장(2009~2014)"
+   },
+   "status": "current",
+   "source": "wiki_nilekani",
+   "note": "인포시스 공동창업자·이사회 의장. 2014년 INC 후보로 하원 선거에 나가 낙선"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "nilekani",
+    "person": "난단 닐레카니"
+   },
+   "b": {
+    "entity": "inc",
+    "person": "하원 후보(2014, INC)"
+   },
+   "status": "past",
+   "source": "wiki_nilekani",
+   "note": "방갈로르 남부 선거구"
+  },
+  {
+   "id": "pt09",
+   "type": "party",
+   "a": {
+    "entity": "essel",
+    "person": "수바시 찬드라"
+   },
+   "b": {
+    "entity": "rajyasabha",
+    "person": "상원의원(2016~2022)"
+   },
+   "status": "past",
+   "source": "wiki_subhash",
+   "note": "지 엔터테인먼트 창업자. BJP 지원을 받아 무소속으로 하리아나에서 선출"
+  },
+  {
+   "id": "pt10",
+   "type": "party",
+   "a": {
+    "entity": "jubilant",
+    "person": "쇼바나 바르티아"
+   },
+   "b": {
+    "entity": "rajyasabha",
+    "person": "대통령 지명 상원의원(2006~2012)"
+   },
+   "status": "past",
+   "source": "wiki_shobhana",
+   "note": "HT 미디어 회장"
+  },
+  {
+   "id": "pt11",
+   "type": "party",
+   "a": {
+    "entity": "sbi",
+    "person": "인도국영은행"
+   },
+   "b": {
+    "entity": "in_gov",
+    "person": "인도 대통령 55.5%"
+   },
+   "status": "current",
+   "source": "screener",
+   "note": "중앙 공기업 지분은 인도 대통령 명의"
+  },
+  {
+   "id": "pt12",
+   "type": "party",
+   "a": {
+    "entity": "lic",
+    "person": "인도생명보험공사"
+   },
+   "b": {
+    "entity": "in_gov",
+    "person": "인도 대통령 90%"
+   },
+   "status": "current",
+   "source": "screener",
+   "note": "2022년 상장. 정부 지분 90%(2026년 9월 분기)"
+  }
+ ]
+}

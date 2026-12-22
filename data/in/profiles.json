@@ -1,0 +1,262 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "wiki_isha": {
+   "name": "위키백과, 이샤 암바니",
+   "url": "https://en.wikipedia.org/wiki/Isha_Ambani"
+  },
+  "wiki_akash": {
+   "name": "위키백과, 아카시 암바니",
+   "url": "https://en.wikipedia.org/wiki/Akash_Ambani"
+  },
+  "wiki_anant": {
+   "name": "위키백과, 아난트 암바니",
+   "url": "https://en.wikipedia.org/wiki/Anant_Ambani"
+  },
+  "wiki_noel": {
+   "name": "위키백과, 노엘 타타",
+   "url": "https://en.wikipedia.org/wiki/Noel_Tata"
+  },
+  "wiki_karan": {
+   "name": "위키백과, 카란 아다니",
+   "url": "https://en.wikipedia.org/wiki/Karan_Adani"
+  },
+  "wiki_shobhana": {
+   "name": "위키백과, 쇼바나 바르티아",
+   "url": "https://en.wikipedia.org/wiki/Shobhana_Bhartia"
+  },
+  "wiki_nusli": {
+   "name": "위키백과, 누슬리 와디아",
+   "url": "https://en.wikipedia.org/wiki/Nusli_Wadia"
+  },
+  "wiki_mukesh": {
+   "name": "위키백과, 무케시 암바니",
+   "url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+  },
+  "wiki_opjindal": {
+   "name": "위키백과, O.P. 진달",
+   "url": "https://en.wikipedia.org/wiki/Om_Prakash_Jindal"
+  },
+  "wiki_rpg": {
+   "name": "위키백과, RPG 그룹",
+   "url": "https://en.wikipedia.org/wiki/RPG_Group"
+  },
+  "wiki_mistry": {
+   "name": "위키백과, 사이러스 미스트리",
+   "url": "https://en.wikipedia.org/wiki/Cyrus_Mistry"
+  },
+  "wiki_naveen": {
+   "name": "위키백과, 나빈 진달",
+   "url": "https://en.wikipedia.org/wiki/Naveen_Jindal"
+  },
+  "wiki_savitri": {
+   "name": "위키백과, 사비트리 진달",
+   "url": "https://en.wikipedia.org/wiki/Savitri_Jindal"
+  },
+  "wiki_nathwani": {
+   "name": "위키백과, 파리말 나트와니",
+   "url": "https://en.wikipedia.org/wiki/Parimal_Nathwani"
+  },
+  "wiki_rahul": {
+   "name": "위키백과, 라훌 바자즈",
+   "url": "https://en.wikipedia.org/wiki/Rahul_Bajaj"
+  },
+  "wiki_nilekani": {
+   "name": "위키백과, 난단 닐레카니",
+   "url": "https://en.wikipedia.org/wiki/Nandan_Nilekani"
+  },
+  "wiki_subhash": {
+   "name": "위키백과, 수바시 찬드라",
+   "url": "https://en.wikipedia.org/wiki/Subhash_Chandra"
+  },
+  "screener": {
+   "name": "Screener.in, 상장사 주주 구성·프로모터 명단 (2026년 9월 분기)",
+   "url": "https://www.screener.in/"
+  },
+  "forbes": {
+   "name": "Forbes, India's 100 Richest 2026 (2026.9.30)",
+   "url": "https://www.forbes.com/lists/india-billionaires/"
+  },
+  "tv": {
+   "name": "TradingView, 인도 시가총액 순위 (2026.12.22)",
+   "url": "https://www.tradingview.com/markets/stocks-india/market-movers-large-cap/"
+  }
+ },
+ "profiles": {
+  "adani:가우탐 아다니": {
+   "role": "아다니 그룹 창업자·회장(1988~)",
+   "holdings": [
+    "가문 합산 아다니 엔터프라이지스·포츠·파워·그린 등 프로모터 지분(스크리너 2026.9)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 1위(가문))",
+     "value": "1,127억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "reliance:무케시 암바니": {
+   "role": "릴라이언스 인더스트리즈 회장·상무이사(2002~)",
+   "holdings": [
+    "가문 지주회사 경유 릴라이언스 약 50.4%(프로모터 합계, 2026.9)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 2위)",
+     "value": "863억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_mukesh",
+   "checked": true
+  },
+  "reliance:이샤 암바니": {
+   "role": "릴라이언스 리테일 상무이사, 무케시 암바니의 딸",
+   "holdings": [],
+   "src": "wiki_isha",
+   "checked": true
+  },
+  "reliance:아카시 암바니": {
+   "role": "릴라이언스 지오 인포콤 회장(2022~)",
+   "holdings": [],
+   "src": "wiki_akash",
+   "checked": true
+  },
+  "jsw:사비트리 진달": {
+   "role": "O.P. 진달 그룹 명예회장, 하리아나주 의원(2024~, 무소속)",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 3위(가문))",
+     "value": "398억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_savitri",
+   "checked": true
+  },
+  "jsw:사잔 진달": {
+   "role": "JSW 그룹 회장",
+   "holdings": [],
+   "src": "wiki_opjindal",
+   "checked": true
+  },
+  "jindal:나빈 진달": {
+   "role": "진달 스틸 회장, 하원의원(2024~, BJP)",
+   "holdings": [],
+   "src": "wiki_naveen",
+   "checked": true
+  },
+  "bharti:수닐 미탈": {
+   "role": "바르티 엔터프라이지스 창업자·회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 5위(가문))",
+     "value": "329억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "hcl:시브 나다르": {
+   "role": "HCL 창업자·명예회장. 딸 로시니 나다르 말호트라가 회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 7위)",
+     "value": "274억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "birla:쿠마르 망갈람 비를라": {
+   "role": "아디티아 비를라 그룹 회장(1995~)",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 9위)",
+     "value": "232억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "tata:노엘 타타": {
+   "role": "타타 트러스트 의장(2024.10~), 트렌트·볼타스 회장",
+   "holdings": [],
+   "src": "wiki_noel",
+   "checked": true
+  },
+  "tata:라탄 타타": {
+   "role": "타타 선스 회장(1991~2012, 2016~2017 임시), 2024년 10월 9일 별세",
+   "holdings": [],
+   "src": "wiki_noel",
+   "checked": true
+  },
+  "wipro:아짐 프렘지": {
+   "role": "위프로 창업자·전 회장, 아짐 프렘지 재단",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 32위)",
+     "value": "78.7억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "nilekani:난단 닐레카니": {
+   "role": "인포시스 공동창업자·이사회 의장(2017~), UIDAI 초대 의장(2009~2014)",
+   "holdings": [],
+   "src": "wiki_nilekani",
+   "checked": true
+  },
+  "reliance:파리말 나트와니": {
+   "role": "릴라이언스 기업담당 사장, 상원의원(2020~, YSRCP)",
+   "holdings": [],
+   "src": "wiki_nathwani",
+   "checked": true
+  },
+  "wadia:누슬리 와디아": {
+   "role": "와디아 그룹 회장, 브리태니아 회장. 외할아버지가 진나",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 62위)",
+     "value": "48.5억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_nusli",
+   "checked": true
+  },
+  "bajaj:라훌 바자즈": {
+   "role": "바자즈 그룹 명예회장, 상원의원(2006~2010), 2022년 2월 별세",
+   "holdings": [],
+   "src": "wiki_rahul",
+   "checked": true
+  },
+  "vedanta:아닐 아가르왈": {
+   "role": "베단타 리소시스 창업자·회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 인도 41위(가문))",
+     "value": "64억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  }
+ }
+}

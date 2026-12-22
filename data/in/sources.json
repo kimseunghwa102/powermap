@@ -1,0 +1,104 @@
+{
+ "sources": [
+  {
+   "id": "wiki_isha",
+   "name": "위키백과, 이샤 암바니",
+   "url": "https://en.wikipedia.org/wiki/Isha_Ambani"
+  },
+  {
+   "id": "wiki_akash",
+   "name": "위키백과, 아카시 암바니",
+   "url": "https://en.wikipedia.org/wiki/Akash_Ambani"
+  },
+  {
+   "id": "wiki_anant",
+   "name": "위키백과, 아난트 암바니",
+   "url": "https://en.wikipedia.org/wiki/Anant_Ambani"
+  },
+  {
+   "id": "wiki_noel",
+   "name": "위키백과, 노엘 타타",
+   "url": "https://en.wikipedia.org/wiki/Noel_Tata"
+  },
+  {
+   "id": "wiki_karan",
+   "name": "위키백과, 카란 아다니",
+   "url": "https://en.wikipedia.org/wiki/Karan_Adani"
+  },
+  {
+   "id": "wiki_shobhana",
+   "name": "위키백과, 쇼바나 바르티아",
+   "url": "https://en.wikipedia.org/wiki/Shobhana_Bhartia"
+  },
+  {
+   "id": "wiki_nusli",
+   "name": "위키백과, 누슬리 와디아",
+   "url": "https://en.wikipedia.org/wiki/Nusli_Wadia"
+  },
+  {
+   "id": "wiki_mukesh",
+   "name": "위키백과, 무케시 암바니",
+   "url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+  },
+  {
+   "id": "wiki_opjindal",
+   "name": "위키백과, O.P. 진달",
+   "url": "https://en.wikipedia.org/wiki/Om_Prakash_Jindal"
+  },
+  {
+   "id": "wiki_rpg",
+   "name": "위키백과, RPG 그룹",
+   "url": "https://en.wikipedia.org/wiki/RPG_Group"
+  },
+  {
+   "id": "wiki_mistry",
+   "name": "위키백과, 사이러스 미스트리",
+   "url": "https://en.wikipedia.org/wiki/Cyrus_Mistry"
+  },
+  {
+   "id": "wiki_naveen",
+   "name": "위키백과, 나빈 진달",
+   "url": "https://en.wikipedia.org/wiki/Naveen_Jindal"
+  },
+  {
+   "id": "wiki_savitri",
+   "name": "위키백과, 사비트리 진달",
+   "url": "https://en.wikipedia.org/wiki/Savitri_Jindal"
+  },
+  {
+   "id": "wiki_nathwani",
+   "name": "위키백과, 파리말 나트와니",
+   "url": "https://en.wikipedia.org/wiki/Parimal_Nathwani"
+  },
+  {
+   "id": "wiki_rahul",
+   "name": "위키백과, 라훌 바자즈",
+   "url": "https://en.wikipedia.org/wiki/Rahul_Bajaj"
+  },
+  {
+   "id": "wiki_nilekani",
+   "name": "위키백과, 난단 닐레카니",
+   "url": "https://en.wikipedia.org/wiki/Nandan_Nilekani"
+  },
+  {
+   "id": "wiki_subhash",
+   "name": "위키백과, 수바시 찬드라",
+   "url": "https://en.wikipedia.org/wiki/Subhash_Chandra"
+  },
+  {
+   "id": "screener",
+   "name": "Screener.in, 상장사 주주 구성·프로모터 명단 (2026년 9월 분기)",
+   "url": "https://www.screener.in/"
+  },
+  {
+   "id": "forbes",
+   "name": "Forbes, India's 100 Richest 2026 (2026.9.30)",
+   "url": "https://www.forbes.com/lists/india-billionaires/"
+  },
+  {
+   "id": "tv",
+   "name": "TradingView, 인도 시가총액 순위 (2026.12.22)",
+   "url": "https://www.tradingview.com/markets/stocks-india/market-movers-large-cap/"
+  }
+ ]
+}
