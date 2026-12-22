@@ -1,1 +1,65 @@
-{"photos": {}}
+{
+ "photos": {
+  "lky:리셴룽(李顯龍)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/1_lee_hsien_loong_2026.jpg/120px-1_lee_hsien_loong_2026.jpg",
+   "credit": "Chensiyuan · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:1_lee_hsien_loong_2026.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "temasek:호칭(何晶)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Ho_Ching_in_August_2016.jpg/120px-Ho_Ching_in_August_2016.jpg",
+   "credit": "U.S. Department of State · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Ho_Ching_in_August_2016.jpg",
+   "license": "Public domain"
+  },
+  "temasek:테오치히안(張志賢)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Teo_Chee_Hean_2.jpg/120px-Teo_Chee_Hean_2.jpg",
+   "credit": "People’s Action Party of Singapore · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Teo_Chee_Hean_2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "guoco:퀙렝찬(郭令燦)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Tan_Sri_Quek_%28Kwek%3F%29_Leng_Chan_%28cropped%29.jpg/120px-Tan_Sri_Quek_%28Kwek%3F%29_Leng_Chan_%28cropped%29.jpg",
+   "credit": "Encik Tekateki · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Tan_Sri_Quek_%28Kwek%3F%29_Leng_Chan_%28cropped%29.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "tonytan:토니 탄(陳慶炎)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Tony_Tan_in_2017_%28cropped%29.jpg/120px-Tony_Tan_in_2017_%28cropped%29.jpg",
+   "credit": "Chairman of the Joint Chiefs of Staff · CC BY 2.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Tony_Tan_in_2017_%28cropped%29.jpg",
+   "license": "CC BY 2.0"
+  },
+  "ocbc:리콩치안(李光前)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lee_Kong_Chian%2C_1946.png/120px-Lee_Kong_Chian%2C_1946.png",
+   "credit": "Tan Kah Kee Memorial Museum · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Lee_Kong_Chian%2C_1946.png",
+   "license": "Public domain"
+  },
+  "iswaran:S. 이스와란": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/The_Trade_Minister_of_Singapore%2C_Shri_S._Iswaran_meeting_the_Union_Minister_for_Urban_Development%2C_Housing_%26_Urban_Poverty_Alleviation_and_Information_%26_Broadcasting%2C_Shri_M._Venkaiah_Naidu%2C_in_New_Delhi_on_October_03%2C_2016_%28cropped%29.jpg/120px-The_Trade_Minister_of_Singapore%2C_Shri_S._Iswaran_meeting_the_Union_Minister_for_Urban_Development%2C_Housing_%26_Urban_Poverty_Alleviation_and_Information_%26_Broadcasting%2C_Shri_M._Venkaiah_Naidu%2C_in_New_Delhi_on_October_03%2C_2016_%28cropped%29.jpg",
+   "credit": "Ministry of Information and Broadcasting (India) · GODL-India · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Trade_Minister_of_Singapore%2C_Shri_S._Iswaran_meeting_the_Union_Minister_for_Urban_Development%2C_Housing_%26_Urban_Poverty_Alleviation_and_Information_%26_Broadcasting%2C_Shri_M._Venkaiah_Naidu%2C_in_New_Delhi_on_October_03%2C_2016_%28cropped%29.jpg",
+   "license": "GODL-India"
+  },
+  "thomson:피터 림(林榮福)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Peter_Lim.jpg/120px-Peter_Lim.jpg",
+   "credit": "Anilmurthy1973 · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Peter_Lim.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "hpl:옹벵셍(王明星)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ong_Beng_Seng_04_August_2024_%28cropped%29.jpg/120px-Ong_Beng_Seng_04_August_2024_%28cropped%29.jpg",
+   "credit": "Lyg 2001 · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Ong_Beng_Seng_04_August_2024_%28cropped%29.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "straits:탄친투안(陳振傳)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Tan_Chin_Tuan.jpg/120px-Tan_Chin_Tuan.jpg",
+   "credit": "Singapore Press Holdings · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Tan_Chin_Tuan.jpg",
+   "license": "Public domain"
+  }
+ },
+ "_doc": "인물 사진. key = 인물 id(그룹id:이름), file = 위키미디어 공용 썸네일 주소, credit = 저작자·라이선스. 영어 위키백과 대표 이미지 중 위키미디어 공용의 자유 이용 사진(퍼블릭 도메인·CC BY·CC BY-SA 등)만 넣음(2026.12.22 확인)."
+}
