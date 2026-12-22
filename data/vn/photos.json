@@ -1,1 +1,17 @@
-{"photos": {}}
+{
+ "photos": {
+  "vingroup:팜녓브엉(Phạm Nhật Vượng)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Phamnhatvuong2024.jpg/120px-Phamnhatvuong2024.jpg",
+   "credit": "Office of the President of the Philippines · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Phamnhatvuong2024.jpg",
+   "license": "Public domain"
+  },
+  "nguyen_tandung:응우옌떤중(Nguyễn Tấn Dũng)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Nguy%E1%BB%85n_T%E1%BA%A5n_D%C5%A9ng_in_2026.jpg/120px-Nguy%E1%BB%85n_T%E1%BA%A5n_D%C5%A9ng_in_2026.jpg",
+   "credit": "Consulate General of the United States, Ho Chi Minh City · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Nguy%E1%BB%85n_T%E1%BA%A5n_D%C5%A9ng_in_2026.jpg",
+   "license": "Public domain"
+  }
+ },
+ "_doc": "인물 사진. key = 인물 id(그룹id:이름), file = 위키미디어 공용 썸네일 주소, credit = 저작자·라이선스. 영어 위키백과 대표 이미지 중 위키미디어 공용의 자유 이용 사진(퍼블릭 도메인·CC BY·CC BY-SA 등)만 넣음(2026.12.22 확인)."
+}

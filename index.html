@@ -369,7 +369,7 @@ function build(){
   }else if(mode==='S'){
     groups=[];const ids=new Set();STAKES.forEach(x=>{ids.add(x.from);ids.add(x.to)});
     nodes=[...ids].map(id=>comp[id]||HN[id]||people[id]).filter(Boolean);
-    nodes.forEach(n=>{if(n.t==='company')n.r=cr(n);if(n.t==='holder'){cv.font='800 12px "Noto Sans KR", sans-serif';n.w=cv.measureText(n.name).width+18;n.h=24}place(n,secOf(n),.32)});
+    cv.font='800 12px "Noto Sans KR", sans-serif';nodes.forEach(n=>{if(n.t==='company')n.r=cr(n);if(n.t==='holder'){n.w=cv.measureText(n.name).width+18;n.h=24}place(n,secOf(n),.32)});
     links=STAKES.map(x=>({k:'stk',source:x.from,target:x.to,pct:x.pct,s:x}));
   }else{
     groups=Object.values(byId).filter(g=>g.deg);
@@ -485,7 +485,7 @@ function file(){
   if(co){
     const gg=co.group&&byId[co.group];
     c.innerHTML=`<div class="id">${esc(RK(co))}${co.code?' · 종목코드 '+esc(co.code):''}${co.ja?' · '+esc(co.ja):''}</div><h2 style="margin-top:6px">${esc(co.name)}</h2>
-    <div style="margin-top:8px"><span class="badge" style="background:${col(co)};color:#fff">${esc(co.industry)}</span></div>
+    <div style="margin-top:8px"><span class="badge" style="background:${col(co)};color:#fff">${esc(co.industry)}</span>${co.nameAuto?' <span class="badge" title="현지어 발음을 자동으로 옮긴 이름이에요">이름 자동 표기</span>':''}</div>
     <dl class="kv"><dt>시가총액</dt><dd><span class="w">${esc(co.mcap)}</span> <small>${esc(co.asof||asOf)}${co.market==='UNLISTED'?'':' 종가'}</small></dd><dt>시장</dt><dd>${esc(RK(co))}</dd>${co.note?`<dt>메모</dt><dd>${esc(co.note)}</dd>`:''}
     <dt>소속 그룹</dt><dd>${gg?'':esc(co.groupName||'독립 기업')}</dd></dl>`+
     (gg?`<button class="lnk" data-id="${esc(gg.id)}">${embHTML(gg)}<small>계열사 ${gg.cos.length}곳 · 상장사 합계 ${jo2(gg.mcapE)}</small></button>`:'')+
@@ -506,7 +506,7 @@ function file(){
     const hold=(f.holdings&&f.holdings.length)?f.holdings:p.cos.map(x=>comp[x].name);
     c.innerHTML=`<div class="id">${p.code} · 인물 파일${p.name.startsWith('故')?' · 작고':''}</div>
     <div class="who" style="margin-top:10px">${avatar(p)}<div><h2>${esc(p.name)}</h2><div style="margin-top:6px">${o.t==='company'?coHTML(o):embHTML(o)}</div>
-      <div class="pb"><label class="pbtn" for="photoIn" tabindex="0">사진 넣기</label>${MY[p.id]?'<button class="pbtn" id="photoDel">사진 빼기</button>':''}</div></div></div>
+      <div class="pb"><label class="pbtn" for="photoIn" tabindex="0">사진 넣기</label>${MY[p.id]?'<button class="pbtn" id="photoDel">사진 빼기</button>':''}</div>${!MY[p.id]&&PH[p.id]&&PH[p.id].credit?`<div style="font-size:11px;color:var(--mute);margin-top:4px">사진: ${PH[p.id].url?`<a href="${esc(PH[p.id].url)}" target="_blank" rel="noopener">${esc(PH[p.id].credit)}</a>`:esc(PH[p.id].credit)}</div>`:''}</div></div>
     <dl class="kv"><dt>소속</dt><dd>${esc(o.name)}</dd>${p.head?`<dt>${esc(SITE.headLabel||'동일인')}</dt><dd>${esc(byId[p.head].name)} (${esc(SITE.rankBadge||'재계')} ${byId[p.head].rank}위)${SITE.headLabel?'':' 총수'}</dd>`:''}<dt>직책</dt><dd>${esc(f.role||'정보 없음')}</dd>
     <dt>보유 주식</dt><dd>${hold.length?`<div class="chips">${hold.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`:'정보 없음'}</dd>
     ${(f.wealth||[]).map(x=>`<dt>${esc(x.label)}</dt><dd><span class="w">${esc(x.value)}</span></dd>`).join('')}

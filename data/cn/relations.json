@@ -1168,8 +1168,8 @@
     "person": "재정부"
    },
    "status": "current",
-   "source": null,
-   "note": "국가 출자 그룹(출자자: 재정부)"
+   "source": "em",
+   "note": "국가 출자 그룹(출자자: 재정부, 실제 지배자 공시 기준)"
   },
   {
    "id": "pt_065",
@@ -1183,8 +1183,8 @@
     "person": "재정부"
    },
    "status": "current",
-   "source": null,
-   "note": "국가 출자 그룹(출자자: 재정부)"
+   "source": "em",
+   "note": "국가 출자 그룹(출자자: 재정부, 실제 지배자 공시 기준)"
   },
   {
    "id": "pt_066",
@@ -1198,8 +1198,8 @@
     "person": "재정부"
    },
    "status": "current",
-   "source": null,
-   "note": "국가 출자 그룹(출자자: 재정부)"
+   "source": "em",
+   "note": "국가 출자 그룹(출자자: 재정부, 실제 지배자 공시 기준)"
   },
   {
    "id": "pt_067",

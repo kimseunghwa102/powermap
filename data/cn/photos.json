@@ -1,1 +1,47 @@
-{"photos": {}}
+{
+ "photos": {
+  "catl:쩡위췬(曾毓群)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Robin_Zeng_2023.jpg/120px-Robin_Zeng_2023.jpg",
+   "credit": "中国新闻社 · CC BY 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Robin_Zeng_2023.jpg",
+   "license": "CC BY 4.0"
+  },
+  "byd:왕촨푸(王传福)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Wang_Chuanfu_IAA_2023_1X7A0154_%28cropped%29.jpg/120px-Wang_Chuanfu_IAA_2023_1X7A0154_%28cropped%29.jpg",
+   "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Wang_Chuanfu_IAA_2023_1X7A0154_%28cropped%29.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "alibaba:마윈(马云)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg/120px-20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg",
+   "credit": "World Economic Forum · CC BY 2.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg",
+   "license": "CC BY 2.0"
+  },
+  "cn_deepseek:량원펑(梁文锋)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png/120px-%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png",
+   "credit": "中国新闻社 · CC BY 3.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png",
+   "license": "CC BY 3.0"
+  },
+  "c688836:왕싱싱(王兴兴)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Unitree_World_Physical_AI_Conference_2026_-_Wang_Xingxing_07.jpg/120px-Unitree_World_Physical_AI_Conference_2026_-_Wang_Xingxing_07.jpg",
+   "credit": "Xuthoria · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Unitree_World_Physical_AI_Conference_2026_-_Wang_Xingxing_07.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "xiaomi:레이쥔(雷军)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/PM_Sanchez_with_Lei_Jun_%282026%29_%28cropped_2%29.jpg/120px-PM_Sanchez_with_Lei_Jun_%282026%29_%28cropped_2%29.jpg",
+   "credit": "Pool Moncloa/Borja Puig de la Bellacasa · Attribution · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:PM_Sanchez_with_Lei_Jun_%282026%29_%28cropped_2%29.jpg",
+   "license": "Attribution"
+  },
+  "newhope:류융하오(刘永好)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Liu_Yonghao_2024.jpg/120px-Liu_Yonghao_2024.jpg",
+   "credit": "中国新闻社 · CC BY 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Liu_Yonghao_2024.jpg",
+   "license": "CC BY 4.0"
+  }
+ },
+ "_doc": "인물 사진. key = 인물 id(그룹id:이름), file = 위키미디어 공용 썸네일 주소, credit = 저작자·라이선스. 영어 위키백과 대표 이미지 중 위키미디어 공용의 자유 이용 사진(퍼블릭 도메인·CC BY·CC BY-SA 등)만 넣음(2026.12.22 확인)."
+}

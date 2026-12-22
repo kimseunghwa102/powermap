@@ -1,1 +1,17 @@
-{"_doc":"인물 사진. key = 인물 id(그룹id:이름), file = photos/ 아래 파일, credit = 출처·저작자·라이선스. 자유 이용 가능한 사진만 넣는다.","photos":{}}
+{
+ "_doc": "인물 사진. key = 인물 id(그룹id:이름), file = 위키미디어 공용 썸네일 주소, credit = 저작자·라이선스. 영어 위키백과 대표 이미지 중 위키미디어 공용의 자유 이용 사진(퍼블릭 도메인·CC BY·CC BY-SA 등)만 넣음(2026.12.22 확인).",
+ "photos": {
+  "hyundai:정의선": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Chung_Eui-sun_%282025%29_cropped_1.jpg/120px-Chung_Eui-sun_%282025%29_cropped_1.jpg",
+   "credit": "The White House · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Chung_Eui-sun_%282025%29_cropped_1.jpg",
+   "license": "Public domain"
+  },
+  "hyosung:조현준": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Cho_Hyun-joon.jpg/120px-Cho_Hyun-joon.jpg",
+   "credit": "Cho Hyun-joon · CC BY-SA 2.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Cho_Hyun-joon.jpg",
+   "license": "CC BY-SA 2.0"
+  }
+ }
+}
