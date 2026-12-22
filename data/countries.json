@@ -49,6 +49,13 @@
    "title": "홍콩 증시는 누가 쥐고 있을까"
   },
   {
+   "id": "sg",
+   "name": "싱가포르",
+   "status": "ready",
+   "data": "data/sg/",
+   "title": "싱가포르 증시는 국가와 가문 중 누가 쥐고 있을까"
+  },
+  {
    "id": "in",
    "name": "인도",
    "status": "planned"

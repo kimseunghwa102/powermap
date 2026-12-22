@@ -1,0 +1,250 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "wiki_lkc": {
+   "name": "위키백과, 리콩치안",
+   "url": "https://en.wikipedia.org/wiki/Lee_Kong_Chian"
+  },
+  "wiki_hoching": {
+   "name": "위키백과, 호칭",
+   "url": "https://en.wikipedia.org/wiki/Ho_Ching"
+  },
+  "wiki_tct": {
+   "name": "위키백과, 탄친투안",
+   "url": "https://en.wikipedia.org/wiki/Tan_Chin_Tuan"
+  },
+  "wiki_klb": {
+   "name": "위키백과, 궉렝벵",
+   "url": "https://en.wikipedia.org/wiki/Kwek_Leng_Beng"
+  },
+  "wiki_ntf": {
+   "name": "위키백과, 응텡퐁",
+   "url": "https://en.wikipedia.org/wiki/Ng_Teng_Fong"
+  },
+  "wiki_kkh": {
+   "name": "위키백과, 쿠옥쿤홍",
+   "url": "https://en.wikipedia.org/wiki/Kuok_Khoon_Hong"
+  },
+  "wiki_lhy": {
+   "name": "위키백과, 리셴양",
+   "url": "https://en.wikipedia.org/wiki/Lee_Hsien_Yang"
+  },
+  "wiki_obs": {
+   "name": "위키백과, 옹벵셍",
+   "url": "https://en.wikipedia.org/wiki/Ong_Beng_Seng"
+  },
+  "wiki_temasek": {
+   "name": "위키백과, 테마섹 홀딩스",
+   "url": "https://en.wikipedia.org/wiki/Temasek_Holdings"
+  },
+  "wiki_gic": {
+   "name": "위키백과, GIC",
+   "url": "https://en.wikipedia.org/wiki/GIC_Private_Limited"
+  },
+  "wiki_wcy": {
+   "name": "위키백과, 위초야우",
+   "url": "https://en.wikipedia.org/wiki/Wee_Cho_Yaw"
+  },
+  "wiki_ocbc": {
+   "name": "위키백과, OCBC 은행",
+   "url": "https://en.wikipedia.org/wiki/Oversea-Chinese_Banking_Corporation"
+  },
+  "wiki_uob": {
+   "name": "위키백과, UOB",
+   "url": "https://en.wikipedia.org/wiki/United_Overseas_Bank"
+  },
+  "wiki_jm": {
+   "name": "위키백과, 자딘 매시선",
+   "url": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+  },
+  "wiki_feo": {
+   "name": "위키백과, 극동기구",
+   "url": "https://en.wikipedia.org/wiki/Far_East_Organization"
+  },
+  "temasek_pf": {
+   "name": "테마섹, 주요 투자 포트폴리오 (2026.3.31)",
+   "url": "https://www.temasek.com.sg/en/our-investments/our-portfolio"
+  },
+  "sws": {
+   "name": "Simply Wall St(S&P Global Market Intelligence), 싱가포르 상장사 주주 현황 (2025~2026)",
+   "url": "https://simplywall.st/stocks/sg"
+  },
+  "forbes": {
+   "name": "Vulcan Post, 포브스 2026 싱가포르 50대 부자 (2026.9.3)",
+   "url": "https://vulcanpost.com/913028/forbes-singapore-50-richest-2026/"
+  },
+  "tv": {
+   "name": "TradingView, 싱가포르 시가총액 순위 (2026.12.22)",
+   "url": "https://www.tradingview.com/markets/stocks-singapore/market-movers-large-cap/"
+  }
+ },
+ "profiles": {
+  "hongleong:궉렝벵(郭令明)": {
+   "role": "홍릉 그룹 회장, CDL 회장, 홍릉 창업자 궉홍핑의 장남",
+   "holdings": [
+    "홍릉 인베스트먼트 홀딩스 경유 CDL 54.8%·홍릉파이낸스 55.6%·홍릉아시아 75.2%(2026)",
+    "홍릉파이낸스 1.48%(개인)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 2위(가문))",
+     "value": "161억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_klb",
+   "checked": true
+  },
+  "fareast:필립 응(黃志達)": {
+   "role": "극동기구 CEO(1991~), 응텡퐁의 차남, 전 칠레·아르헨티나 비상주 대사",
+   "holdings": [
+    "극동기구 경유 극동 오처드 63.5%·여협성 53.6%(2026)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 3위(형제 합산))",
+     "value": "143억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_ntf",
+   "checked": true
+  },
+  "temasek:호칭(何晶)": {
+   "role": "테마섹 CEO(2004~2021), 테마섹 트러스트 의장(2022~), 리셴룽 전 총리의 부인",
+   "holdings": [],
+   "src": "wiki_hoching",
+   "checked": true
+  },
+  "lky:리셴룽(李顯龍)": {
+   "role": "싱가포르 3대 총리(2004~2024), GIC 회장(위키백과 기준), 리콴유의 장남",
+   "holdings": [],
+   "src": "wiki_gic",
+   "checked": true
+  },
+  "lky:리셴양(李顯揚)": {
+   "role": "전 싱텔 CEO(1995~2007), 전 F&N 회장(2007~2013), 전 CAAS 회장(2009~2018), 리콴유의 차남",
+   "holdings": [],
+   "src": "wiki_lhy",
+   "checked": true
+  },
+  "temasek:테오치히안(張志賢)": {
+   "role": "테마섹 회장(2025.10.9~), 선임장관·전 부총리",
+   "holdings": [],
+   "src": "wiki_temasek",
+   "checked": true
+  },
+  "hpl:옹벵셍(王明星)": {
+   "role": "호텔 프로퍼티스 창업자·사장, 싱가포르 그랑프리(F1) 회장",
+   "holdings": [
+    "호텔 프로퍼티스 25.5%(개인), 68 홀딩스 34.2%(주주 현황)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 30위(부부))",
+     "value": "21억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_obs",
+   "checked": true
+  },
+  "wilmar:쿠옥쿤홍(郭孔豐)": {
+   "role": "윌마 인터내셔널 공동창업자(1991)·회장",
+   "holdings": [
+    "윌마 7.26%(개인), 쿠옥 그룹 27.1%(2026.11)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 13위)",
+     "value": "47억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_kkh",
+   "checked": true
+  },
+  "uob:위씨 가문(UOB)": {
+   "role": "고(故) 위초야우(UOB 회장 1974~2018, 2024년 2월 3일 별세)의 가문. 아들 위이청이 UOB를 이끎",
+   "holdings": [
+    "위 인베스트먼트 경유 UOB 7.83%(2017), UOL 15.95%·호파 28.4%"
+   ],
+   "src": "wiki_wcy",
+   "checked": true
+  },
+  "ocbc:리콩치안(李光前)": {
+   "role": "OCBC 설립 주도(1932), 회장(1938~1967), 리 재단 설립(1952), 탄카키의 사위",
+   "holdings": [],
+   "src": "wiki_lkc",
+   "checked": true
+  },
+  "ocbc:리씨 가문(OCBC)": {
+   "role": "OCBC 창업자 리콩치안의 가문, 약 100년간 최대주주",
+   "holdings": [
+    "OCBC 약 28%(셀랏 10.43%·리 재단 4.43%·싱가포르인베스트먼트 3.51%·리러버 3.17%·헤럴드 2.28%, 2021.3.8)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 4위)",
+     "value": "138억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_ocbc",
+   "checked": true
+  },
+  "straits:탄친투안(陳振傳)": {
+   "role": "OCBC 회장(1966~1983)·종신 명예회장, 입법평의회 의원(1948~1955)",
+   "holdings": [
+    "탄친투안 Pte Ltd 경유 해협무역 64.2%"
+   ],
+   "src": "wiki_tct",
+   "checked": true
+  },
+  "yanlord:중성젠(鍾聲堅)": {
+   "role": "얀로드랜드 창업자·회장",
+   "holdings": [
+    "얀로드랜드 71.55%(2026.12)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 47위)",
+     "value": "13억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "sws",
+   "checked": true
+  },
+  "thomson:피터 림(林榮福)": {
+   "role": "톰슨 메디컬 그룹 대주주",
+   "holdings": [
+    "톰슨 메디컬 89.7%"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 33위)",
+     "value": "18.5억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "sws",
+   "checked": true
+  },
+  "shengsiong:림혹치(林福治)": {
+   "role": "성시웅 그룹 CEO",
+   "holdings": [
+    "성시웅 7.83%(개인), 성시웅 홀딩스 29.9%(형제 공동)"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 2026 싱가포르 24위(가문))",
+     "value": "27억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "sws",
+   "checked": true
+  }
+ }
+}

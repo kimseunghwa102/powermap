@@ -1,0 +1,111 @@
+{
+ "_doc": "싱가포르 가문·정치 기구. 기업집단(그룹)은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "lky",
+   "name": "리콴유(李光耀) 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "싱가포르 초대 총리 리콴유(1923~2015)의 가문. 장남 리셴룽은 3대 총리(2004~2024), 차남 리셴양은 싱텔 CEO를 지냄",
+   "pol": true
+  },
+  {
+   "id": "tankahkee",
+   "name": "탄카키(陳嘉庚) 가문",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "고무 사업가이자 교육 기부로 유명한 탄카키(1874~1961)의 가문. 사위 리콩치안이 OCBC를 세움"
+  },
+  {
+   "id": "tonytan",
+   "name": "토니 탄(陳慶炎)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "싱가포르 7대 대통령(2011~2017)·부총리를 지냄. 큰아버지 탄친투안은 OCBC 회장",
+   "pol": true
+  },
+  {
+   "id": "sino_hk",
+   "name": "사이노 그룹(홍콩, 로버트 응)",
+   "kind": "family",
+   "sector": "건설·기계",
+   "count": null,
+   "note": "응텡퐁의 장남 로버트 응이 이끄는 홍콩 부동산 그룹(홍콩판의 사이노 그룹)"
+  },
+  {
+   "id": "kerry_hk",
+   "name": "로버트 쿠옥(郭鶴年) 가문",
+   "kind": "family",
+   "sector": "지주·종합",
+   "count": null,
+   "note": "말레이시아 출신 재벌 로버트 쿠옥의 가문. 케리 그룹(홍콩)·샹그릴라를 거느림"
+  },
+  {
+   "id": "iswaran",
+   "name": "S. 이스와란(전 교통부 장관)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 싱가포르 교통부 장관. 2024년 10월 공무원 신분으로 선물 수수·사법방해로 징역 12개월",
+   "pol": true
+  },
+  {
+   "id": "sg_mof",
+   "name": "싱가포르 재무부(Minister for Finance)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "재무부 장관이 테마섹의 단독 주주. GIC가 운용하는 자금도 정부 소유",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pap",
+   "name": "인민행동당(PAP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "1959년부터 집권한 싱가포르 여당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "sg_gicorg",
+   "name": "GIC(싱가포르투자청)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "정부 외환보유액을 운용하는 국부펀드. 회장은 리셴룽 전 총리(위키백과 기준)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "sg_legco",
+   "name": "싱가포르 입법평의회(1948~1955)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "자치 이전 영국 식민지 시기의 입법 기구",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

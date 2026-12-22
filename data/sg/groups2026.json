@@ -1,0 +1,352 @@
+{
+"_doc": "싱가포르 기업집단. 정부 지정 명단이 없어 대주주 지분과 회사 공시로 정리. 테마섹 계열은 캐피타랜드·메이플트리·케펠을 따로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-22",
+"totals": {
+"groups": 31
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "temasek",
+"rank": 1,
+"name": "테마섹 그룹(싱가포르 정부)",
+"owner": "싱가포르 재무부(테마섹 홀딩스)",
+"ownerCorp": true,
+"affiliates": 13,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "ocbc",
+"rank": 2,
+"name": "OCBC(리씨 가문)",
+"owner": "리콩치안 가문(리 재단·셀랏 등)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "uob",
+"rank": 3,
+"name": "UOB(위씨 가문)",
+"owner": "위초야우 가문(위 인베스트먼트·C.Y.위)",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "jardine",
+"rank": 4,
+"name": "자딘 그룹(케직 가문, 영국)",
+"owner": "케직 가문",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "capitaland",
+"rank": 5,
+"name": "캐피타랜드 그룹(테마섹)",
+"owner": "테마섹 홀딩스(100%)",
+"ownerCorp": true,
+"affiliates": 7,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "keppel",
+"rank": 6,
+"name": "케펠 그룹",
+"owner": "테마섹 홀딩스(21%)",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "tcc",
+"rank": 7,
+"name": "TCC 그룹(태국 짜런 가문)",
+"owner": "짜런 시리와타나팍디 가문",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "yzj",
+"rank": 8,
+"name": "양쯔장 그룹(런위안린)",
+"owner": "런위안린(任元林) 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "wilmar",
+"rank": 9,
+"name": "윌마(쿠옥쿤홍)",
+"owner": "쿠옥 그룹·쿠옥쿤홍, ADM(미국)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "mapletree",
+"rank": 10,
+"name": "메이플트리 그룹(테마섹)",
+"owner": "테마섹 홀딩스(100%)",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "hongleong",
+"rank": 11,
+"name": "홍릉 그룹(궉씨 가문)",
+"owner": "궉렝벵 가문(홍릉 인베스트먼트 홀딩스)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "genting",
+"rank": 12,
+"name": "겐팅(림 가문, 말레이시아)",
+"owner": "림콕타이(겐팅 베르하드)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "cdg",
+"rank": 13,
+"name": "컴포트델그로",
+"owner": "지배주주 없음",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "tang",
+"rank": 14,
+"name": "탕 가문(싱하이이)",
+"owner": "고든 탕·셀린 탕",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "firstres",
+"rank": 15,
+"name": "퍼스트 리소스(팡 가문)",
+"owner": "팡 가문(에이트 캐피털 트러스트)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "shengsiong",
+"rank": 16,
+"name": "성시웅(림씨 형제)",
+"owner": "림혹치·림혹엥·림혹렝",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "sinarmas",
+"rank": 17,
+"name": "시나르마스(위자야 가문, 인도네시아)",
+"owner": "위자야 가문(플람보 인터내셔널)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "hpl",
+"rank": 18,
+"name": "호텔 프로퍼티스(옹벵셍)",
+"owner": "옹벵셍·크리스티나 옹",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "lippo",
+"rank": 19,
+"name": "리포 그룹(리아디 가문, 인도네시아)",
+"owner": "리아디 가문(리포 ASM)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "bumitama",
+"rank": 20,
+"name": "부미타마(림 가문)",
+"owner": "림궁아완 하리얀토 가문, IOI(말레이시아)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "guoco",
+"rank": 21,
+"name": "구오코(퀙 가문, 말레이시아 홍릉)",
+"owner": "퀙렝찬(郭令燦) 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "hourglass",
+"rank": 22,
+"name": "아워글라스(테이 가문)",
+"owner": "테이윤추안 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "fareast",
+"rank": 23,
+"name": "극동기구(응씨 가문)",
+"owner": "로버트 응·필립 응(응텡퐁 가문)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "salim",
+"rank": 24,
+"name": "살림 그룹(인도네시아)",
+"owner": "안토니 살림 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "raffles",
+"rank": 25,
+"name": "래플스 메디컬(루춘용)",
+"owner": "루춘용(Loo Choon Yong)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "pccw",
+"rank": 26,
+"name": "퍼시픽센추리(리처드 리)",
+"owner": "리처드 리(李澤楷, 홍콩)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "thomson",
+"rank": 27,
+"name": "톰슨 메디컬(피터 림)",
+"owner": "피터 림(林榮福)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "hobee",
+"rank": 28,
+"name": "호비랜드(차티엔포)",
+"owner": "차티엔포(蔡天寶) 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "wingtai",
+"rank": 29,
+"name": "윙타이(쳉 가문)",
+"owner": "쳉와이컹(鄭維強) 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "yanlord",
+"rank": 30,
+"name": "얀로드(중성젠)",
+"owner": "중성젠(鍾聲堅)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "straits",
+"rank": 31,
+"name": "해협무역(탄친투안 가문)",
+"owner": "탄친투안 가문(추겍킴)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

@@ -1,0 +1,245 @@
+{
+ "_doc": "싱가포르 재계·정계 혼맥·혈연·조직·국가 직책 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "ocbc",
+    "person": "리콩치안(李光前)"
+   },
+   "b": {
+    "entity": "tankahkee",
+    "person": "탄아이레(陳愛禮)"
+   },
+   "status": "current",
+   "source": "wiki_lkc",
+   "note": "1920년 결혼. 리콩치안은 장인 탄카키의 고무 회사에서 일했고 1932년 OCBC 설립을 이끎(1938~1967 회장)"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "lky",
+    "person": "리셴룽(李顯龍)"
+   },
+   "b": {
+    "entity": "temasek",
+    "person": "호칭(何晶)"
+   },
+   "status": "current",
+   "source": "wiki_hoching",
+   "note": "1985년 결혼. 호칭은 테마섹 CEO(2004~2021), 이전엔 싱가포르테크놀로지 사장"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "straits",
+    "person": "탄친투안(陳振傳)"
+   },
+   "b": {
+    "entity": "tonytan",
+    "person": "토니 탄(陳慶炎)"
+   },
+   "status": "current",
+   "source": "wiki_tct",
+   "note": "토니 탄 전 대통령이 탄친투안의 조카. 탄친투안은 OCBC 회장(1966~1983)"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "hongleong",
+    "person": "궉렝벵(郭令明)"
+   },
+   "b": {
+    "entity": "guoco",
+    "person": "퀙렝찬(郭令燦)"
+   },
+   "status": "current",
+   "source": "wiki_klb",
+   "note": "사촌. 궉렝벵은 싱가포르 홍릉, 퀙렝찬은 말레이시아 홍릉(구오코)을 이끎"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "fareast",
+    "person": "필립 응(黃志達)"
+   },
+   "b": {
+    "entity": "sino_hk",
+    "person": "로버트 응(黃志祥)"
+   },
+   "status": "current",
+   "source": "wiki_ntf",
+   "note": "응텡퐁(2010년 별세)의 두 아들. 장남 로버트 응은 홍콩 사이노 그룹, 차남 필립 응은 극동기구(1991~ CEO)"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "wilmar",
+    "person": "쿠옥쿤홍(郭孔豐)"
+   },
+   "b": {
+    "entity": "kerry_hk",
+    "person": "로버트 쿠옥(郭鶴年)"
+   },
+   "status": "current",
+   "source": "wiki_kkh",
+   "note": "쿠옥쿤홍의 아버지가 로버트 쿠옥의 사촌형. 쿠옥쿤홍은 1991년 쿠옥 그룹을 나와 윌마를 세움"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "lky",
+    "person": "리셴양(李顯揚)"
+   },
+   "b": {
+    "entity": "temasek",
+    "person": "싱텔 CEO"
+   },
+   "status": "current",
+   "source": "wiki_lhy",
+   "note": "리콴유의 차남. 싱텔 CEO(1995~2007), 민간항공청(CAAS) 회장(2009~2018)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "lky",
+    "person": "리셴양(李顯揚)"
+   },
+   "b": {
+    "entity": "tcc",
+    "person": "프레이저 앤 니브 회장"
+   },
+   "status": "current",
+   "source": "wiki_lhy",
+   "note": "F&N 비상임 회장(2007.10~2013.2). F&N은 2013년 TCC 그룹이 인수"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "hpl",
+    "person": "옹벵셍(王明星)"
+   },
+   "b": {
+    "entity": "iswaran",
+    "person": "S. 이스와란"
+   },
+   "status": "current",
+   "source": "wiki_obs",
+   "note": "2023년 체포, 2025년 8월 4일 공무원 범죄 방조 혐의 유죄 인정, 건강 때문에 징역 대신 벌금 3만 싱가포르달러"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "temasek",
+    "person": "테마섹 홀딩스"
+   },
+   "b": {
+    "entity": "sg_mof",
+    "person": "재무부 장관(단독 주주)"
+   },
+   "status": "current",
+   "source": "wiki_temasek",
+   "note": "테마섹은 재무부 장관이 100% 가진 회사"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "temasek",
+    "person": "테오치히안(張志賢)"
+   },
+   "b": {
+    "entity": "pap",
+    "person": "전 부총리(인민행동당)"
+   },
+   "status": "current",
+   "source": "wiki_temasek",
+   "note": "2025년 10월 9일부터 테마섹 회장. 선임장관·전 부총리"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "lky",
+    "person": "리셴룽(李顯龍)"
+   },
+   "b": {
+    "entity": "sg_gicorg",
+    "person": "GIC 회장"
+   },
+   "status": "current",
+   "source": "wiki_gic",
+   "note": "3대 총리(2004~2024), GIC 회장(위키백과 기준). 로런스 웡 총리는 GIC 부회장"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "lky",
+    "person": "리셴룽(李顯龍)"
+   },
+   "b": {
+    "entity": "pap",
+    "person": "3대 총리"
+   },
+   "status": "current",
+   "source": "wiki_hoching",
+   "note": "인민행동당 소속 3대 총리(2004.8~2024.5)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "straits",
+    "person": "탄친투안(陳振傳)"
+   },
+   "b": {
+    "entity": "sg_legco",
+    "person": "입법평의회 의원"
+   },
+   "status": "current",
+   "source": "wiki_tct",
+   "note": "중화총상회 대표로 입법평의회 의원(1948~1955)"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "fareast",
+    "person": "필립 응(黃志達)"
+   },
+   "b": {
+    "entity": "sg_mof",
+    "person": "칠레·아르헨티나 비상주 대사"
+   },
+   "status": "current",
+   "source": "wiki_ntf",
+   "note": "싱가포르 정부의 칠레·아르헨티나 비상주 대사를 지냄"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "temasek",
+    "person": "호칭(何晶)"
+   },
+   "b": {
+    "entity": "sg_mof",
+    "person": "테마섹 CEO(2004~2021)"
+   },
+   "status": "current",
+   "source": "wiki_hoching",
+   "note": "국방부 엔지니어 출신, 싱가포르테크놀로지 사장(1997~), 테마섹 CEO(2004.1~2021.10), 테마섹 트러스트 의장(2022~)"
+  }
+ ]
+}

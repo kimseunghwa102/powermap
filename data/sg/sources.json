@@ -1,0 +1,99 @@
+{
+ "sources": [
+  {
+   "id": "wiki_lkc",
+   "name": "위키백과, 리콩치안",
+   "url": "https://en.wikipedia.org/wiki/Lee_Kong_Chian"
+  },
+  {
+   "id": "wiki_hoching",
+   "name": "위키백과, 호칭",
+   "url": "https://en.wikipedia.org/wiki/Ho_Ching"
+  },
+  {
+   "id": "wiki_tct",
+   "name": "위키백과, 탄친투안",
+   "url": "https://en.wikipedia.org/wiki/Tan_Chin_Tuan"
+  },
+  {
+   "id": "wiki_klb",
+   "name": "위키백과, 궉렝벵",
+   "url": "https://en.wikipedia.org/wiki/Kwek_Leng_Beng"
+  },
+  {
+   "id": "wiki_ntf",
+   "name": "위키백과, 응텡퐁",
+   "url": "https://en.wikipedia.org/wiki/Ng_Teng_Fong"
+  },
+  {
+   "id": "wiki_kkh",
+   "name": "위키백과, 쿠옥쿤홍",
+   "url": "https://en.wikipedia.org/wiki/Kuok_Khoon_Hong"
+  },
+  {
+   "id": "wiki_lhy",
+   "name": "위키백과, 리셴양",
+   "url": "https://en.wikipedia.org/wiki/Lee_Hsien_Yang"
+  },
+  {
+   "id": "wiki_obs",
+   "name": "위키백과, 옹벵셍",
+   "url": "https://en.wikipedia.org/wiki/Ong_Beng_Seng"
+  },
+  {
+   "id": "wiki_temasek",
+   "name": "위키백과, 테마섹 홀딩스",
+   "url": "https://en.wikipedia.org/wiki/Temasek_Holdings"
+  },
+  {
+   "id": "wiki_gic",
+   "name": "위키백과, GIC",
+   "url": "https://en.wikipedia.org/wiki/GIC_Private_Limited"
+  },
+  {
+   "id": "wiki_wcy",
+   "name": "위키백과, 위초야우",
+   "url": "https://en.wikipedia.org/wiki/Wee_Cho_Yaw"
+  },
+  {
+   "id": "wiki_ocbc",
+   "name": "위키백과, OCBC 은행",
+   "url": "https://en.wikipedia.org/wiki/Oversea-Chinese_Banking_Corporation"
+  },
+  {
+   "id": "wiki_uob",
+   "name": "위키백과, UOB",
+   "url": "https://en.wikipedia.org/wiki/United_Overseas_Bank"
+  },
+  {
+   "id": "wiki_jm",
+   "name": "위키백과, 자딘 매시선",
+   "url": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+  },
+  {
+   "id": "wiki_feo",
+   "name": "위키백과, 극동기구",
+   "url": "https://en.wikipedia.org/wiki/Far_East_Organization"
+  },
+  {
+   "id": "temasek_pf",
+   "name": "테마섹, 주요 투자 포트폴리오 (2026.3.31)",
+   "url": "https://www.temasek.com.sg/en/our-investments/our-portfolio"
+  },
+  {
+   "id": "sws",
+   "name": "Simply Wall St(S&P Global Market Intelligence), 싱가포르 상장사 주주 현황 (2025~2026)",
+   "url": "https://simplywall.st/stocks/sg"
+  },
+  {
+   "id": "forbes",
+   "name": "Vulcan Post, 포브스 2026 싱가포르 50대 부자 (2026.9.3)",
+   "url": "https://vulcanpost.com/913028/forbes-singapore-50-richest-2026/"
+  },
+  {
+   "id": "tv",
+   "name": "TradingView, 싱가포르 시가총액 순위 (2026.12.22)",
+   "url": "https://www.tradingview.com/markets/stocks-singapore/market-movers-large-cap/"
+  }
+ ]
+}
