@@ -70,6 +70,13 @@
    "status": "ready",
    "data": "data/my/",
    "title": "말레이시아 증시는 정부와 화교 가문 중 누가 쥐고 있을까"
+  },
+  {
+   "id": "id",
+   "name": "인도네시아",
+   "status": "ready",
+   "data": "data/id/",
+   "title": "인도네시아 증시는 국부펀드와 가문 중 누가 쥐고 있을까"
   }
  ]
 }

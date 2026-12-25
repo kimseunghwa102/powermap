@@ -1,0 +1,135 @@
+{
+ "_doc": "인도네시아 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "prabowo_fam",
+   "name": "프라보워 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "프라보워 수비안토(8대 대통령, 2024~)와 동생 하심 조요하디쿠수모(아르사리 그룹)",
+   "pol": true
+  },
+  {
+   "id": "jokowi_fam",
+   "name": "조코 위도도 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "조코 위도도(7대 대통령, 2014~2024)와 아들 기브란(부통령, 2024~)",
+   "pol": true
+  },
+  {
+   "id": "soeharto_fam",
+   "name": "수하르토 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "수하르토(2대 대통령, 1967~1998) 가문",
+   "pol": true
+  },
+  {
+   "id": "luhut_fam",
+   "name": "루훗 판자이탄 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "루훗 빈사르 판자이탄(해양투자조정장관 2019~2024)과 조카 판두 샤흐리르",
+   "pol": true
+  },
+  {
+   "id": "rosan",
+   "name": "로산 루슬라니",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "다난타라 CEO(2025~), 투자장관(2024~), 옛 리캐피털 공동창업자",
+   "pol": true
+  },
+  {
+   "id": "president",
+   "name": "대통령·대통령실",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "국가원수 겸 행정부 수반. 다난타라는 대통령 직속",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "cabinet",
+   "name": "내각(장관직)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "대통령이 임명하는 장관·조정장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "bumn_min",
+   "name": "국영기업부(BUMN)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "국영기업 감독 부처. 2025년 국영기업 지분을 다난타라로 넘기고 규제 기구(BP BUMN)로 바뀜",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "gerindra",
+   "name": "그린드라당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "프라보워가 2008년 세운 정당. 2024년부터 집권 연립 주도",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "golkar",
+   "name": "골카르당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "수하르토 시절 집권 세력, 현 연립정부 참여",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "perindo",
+   "name": "페린도당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "하리 타누수디브요가 2015년 세운 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pdip",
+   "name": "투쟁민주당(PDI-P)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "메가와티 수카르노푸트리의 정당. 조코 위도도의 옛 소속",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

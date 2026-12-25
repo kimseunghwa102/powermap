@@ -1,0 +1,124 @@
+{
+ "sources": [
+  {
+   "id": "w_prabowo",
+   "name": "위키백과, 프라보워 수비안토",
+   "url": "https://en.wikipedia.org/wiki/Prabowo_Subianto"
+  },
+  {
+   "id": "w_hashim",
+   "name": "위키백과, 하심 조요하디쿠수모",
+   "url": "https://en.wikipedia.org/wiki/Hashim_Djojohadikusumo"
+  },
+  {
+   "id": "w_soeharto",
+   "name": "위키백과, 수하르토",
+   "url": "https://en.wikipedia.org/wiki/Suharto"
+  },
+  {
+   "id": "w_salim",
+   "name": "위키백과, 수도노 살림",
+   "url": "https://en.wikipedia.org/wiki/Sudono_Salim"
+  },
+  {
+   "id": "w_jokowi",
+   "name": "위키백과, 조코 위도도",
+   "url": "https://en.wikipedia.org/wiki/Joko_Widodo"
+  },
+  {
+   "id": "w_gibran",
+   "name": "위키백과, 기브란 라카부밍 라카",
+   "url": "https://en.wikipedia.org/wiki/Gibran_Rakabuming_Raka"
+  },
+  {
+   "id": "w_danantara",
+   "name": "위키백과, 다난타라",
+   "url": "https://en.wikipedia.org/wiki/Danantara"
+  },
+  {
+   "id": "w_erick",
+   "name": "위키백과, 에릭 토히르",
+   "url": "https://en.wikipedia.org/wiki/Erick_Thohir"
+  },
+  {
+   "id": "d_erick",
+   "name": "detik, 에릭 토히르 청년체육부 장관 겸 다난타라 감독위원장",
+   "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8162595/meski-jabat-menpora-erick-thohir-masih-ketua-dewan-pengawas-danantara"
+  },
+  {
+   "id": "a_danantara",
+   "name": "안타라, 다난타라 경영진(로산 루슬라니 CEO)",
+   "url": "https://jatim.antaranews.com/berita/886681/roeslani-to-lead-danantara-with-pandu-sjahrir-dony-oskaria-assisting"
+  },
+  {
+   "id": "m_pandu",
+   "name": "메트로TV, 판두 샤흐리르 다난타라 CIO 사임(2026.12.1)",
+   "url": "https://www.metrotvnews.com/read/N4ECv0DO-pandu-sjahrir-steps-down-as-cio-danantara"
+  },
+  {
+   "id": "w_luhut",
+   "name": "위키백과, 루훗 판자이탄",
+   "url": "https://en.wikipedia.org/wiki/Luhut_Binsar_Pandjaitan"
+  },
+  {
+   "id": "w_pandu",
+   "name": "위키백과, 판두 샤흐리르",
+   "url": "https://en.wikipedia.org/wiki/Pandu_Sjahrir"
+  },
+  {
+   "id": "w_sandiaga",
+   "name": "위키백과, 산디아가 우노",
+   "url": "https://en.wikipedia.org/wiki/Sandiaga_Uno"
+  },
+  {
+   "id": "w_hary",
+   "name": "위키백과, 하리 타누수디브요",
+   "url": "https://en.wikipedia.org/wiki/Hary_Tanoesoedibjo"
+  },
+  {
+   "id": "w_aburizal",
+   "name": "위키백과, 아부리잘 바크리",
+   "url": "https://en.wikipedia.org/wiki/Aburizal_Bakrie"
+  },
+  {
+   "id": "w_chairul",
+   "name": "위키백과, 차이룰 탄중",
+   "url": "https://en.wikipedia.org/wiki/Chairul_Tanjung"
+  },
+  {
+   "id": "w_hartono",
+   "name": "위키백과, 하르토노 형제",
+   "url": "https://en.wikipedia.org/wiki/R._Budi_Hartono"
+  },
+  {
+   "id": "w_sinarmas",
+   "name": "위키백과, 에카 치프타 위자야",
+   "url": "https://en.wikipedia.org/wiki/Eka_Tjipta_Widjaja"
+  },
+  {
+   "id": "w_lippo",
+   "name": "위키백과, 목타르 리아디",
+   "url": "https://en.wikipedia.org/wiki/Mochtar_Riady"
+  },
+  {
+   "id": "w_bayan",
+   "name": "위키백과 인도네시아어판, 바얀 리소시스",
+   "url": "https://id.wikipedia.org/wiki/Bayan_Resources"
+  },
+  {
+   "id": "wikiid",
+   "name": "위키백과 인도네시아어판, 상장사 정보상자 주주 항목 (2026.12 확인)",
+   "url": "https://id.wikipedia.org/"
+  },
+  {
+   "id": "forbes",
+   "name": "Forbes, 인도네시아 50대 부자 2026 (Bisnis.com 보도, 2026.12.12)",
+   "url": "https://market.bisnis.com/read/20261212/192/2028996/50-orang-terkaya-ri-hartono-widjaja-low-tuck-kwong-salim-prajogo"
+  },
+  {
+   "id": "tv",
+   "name": "TradingView, 인도네시아 시가총액 순위 (2026.12.25)",
+   "url": "https://www.tradingview.com/markets/stocks-indonesia/market-movers-large-cap/"
+  }
+ ]
+}

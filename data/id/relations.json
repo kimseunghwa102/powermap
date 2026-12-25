@@ -1,0 +1,500 @@
+{
+ "_doc": "인도네시아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "b": {
+    "entity": "president",
+    "person": "8대 대통령(2024.10~)"
+   },
+   "status": "current",
+   "source": "w_prabowo",
+   "note": ""
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "b": {
+    "entity": "gerindra",
+    "person": "그린드라당 창당·총재"
+   },
+   "status": "current",
+   "source": "w_prabowo",
+   "note": ""
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "하심 조요하디쿠수모"
+   },
+   "status": "current",
+   "source": "w_hashim",
+   "note": "형제. 하심은 아르사리 그룹 회장"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "티티엑 수하르토"
+   },
+   "status": "divorced",
+   "source": "w_prabowo",
+   "note": "1983년 결혼, 1998년 이혼. 티티엑은 수하르토 전 대통령의 딸"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "president",
+    "person": "2대 대통령(1967~1998)"
+   },
+   "status": "current",
+   "source": "w_soeharto",
+   "note": ""
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "golkar",
+    "person": "골카르를 집권 기반으로 삼음"
+   },
+   "status": "current",
+   "source": "w_soeharto",
+   "note": ""
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "salim",
+    "person": "림시오롱(수도노 살림)"
+   },
+   "status": "current",
+   "source": "w_salim",
+   "note": "살림 그룹 창업자. 수하르토 정권 시절 밀가루·시멘트 독점 사업으로 성장(보도)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "조코 위도도"
+   },
+   "b": {
+    "entity": "president",
+    "person": "7대 대통령(2014~2024)"
+   },
+   "status": "current",
+   "source": "w_jokowi",
+   "note": ""
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "조코 위도도"
+   },
+   "b": {
+    "entity": "pdip",
+    "person": "투쟁민주당 소속(~2024)"
+   },
+   "status": "current",
+   "source": "w_jokowi",
+   "note": ""
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "조코 위도도"
+   },
+   "b": {
+    "entity": "jokowi_fam",
+    "person": "기브란 라카부밍 라카"
+   },
+   "status": "current",
+   "source": "w_gibran",
+   "note": "부자"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "기브란 라카부밍 라카"
+   },
+   "b": {
+    "entity": "president",
+    "person": "부통령(2024.10~)"
+   },
+   "status": "current",
+   "source": "w_gibran",
+   "note": "프라보워의 러닝메이트"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "danantara",
+    "person": "다난타라"
+   },
+   "b": {
+    "entity": "president",
+    "person": "대통령 직속 국부펀드(2025.2 출범)"
+   },
+   "status": "current",
+   "source": "w_danantara",
+   "note": "국영 은행·텔콤·페르타미나·PLN·MIND ID 등 지분 보유"
+  },
+  {
+   "id": "pt09",
+   "type": "party",
+   "a": {
+    "entity": "danantara",
+    "person": "다난타라"
+   },
+   "b": {
+    "entity": "bumn_min",
+    "person": "국영기업부가 가졌던 국영기업 지분을 넘겨받음(2025)"
+   },
+   "status": "current",
+   "source": "w_danantara",
+   "note": ""
+  },
+  {
+   "id": "pt10",
+   "type": "party",
+   "a": {
+    "entity": "thohir",
+    "person": "에릭 토히르"
+   },
+   "b": {
+    "entity": "bumn_min",
+    "person": "국영기업부 장관(2019~2025)"
+   },
+   "status": "current",
+   "source": "w_erick",
+   "note": ""
+  },
+  {
+   "id": "pt11",
+   "type": "party",
+   "a": {
+    "entity": "thohir",
+    "person": "에릭 토히르"
+   },
+   "b": {
+    "entity": "cabinet",
+    "person": "청년체육부 장관(2025.9~)"
+   },
+   "status": "current",
+   "source": "d_erick",
+   "note": ""
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "thohir",
+    "person": "에릭 토히르"
+   },
+   "b": {
+    "entity": "danantara",
+    "person": "감독위원회 위원장(2025~)"
+   },
+   "status": "current",
+   "source": "d_erick",
+   "note": "청년체육부 장관이 된 뒤에도 유지(보도)"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "thohir",
+    "person": "가리발디 토히르"
+   },
+   "b": {
+    "entity": "thohir",
+    "person": "에릭 토히르"
+   },
+   "status": "current",
+   "source": "w_erick",
+   "note": "형제. 가리발디는 아다로(알람트리) 회장"
+  },
+  {
+   "id": "pt12",
+   "type": "party",
+   "a": {
+    "entity": "rosan",
+    "person": "로산 루슬라니"
+   },
+   "b": {
+    "entity": "danantara",
+    "person": "CEO(2025.2~)"
+   },
+   "status": "current",
+   "source": "a_danantara",
+   "note": ""
+  },
+  {
+   "id": "pt13",
+   "type": "party",
+   "a": {
+    "entity": "rosan",
+    "person": "로산 루슬라니"
+   },
+   "b": {
+    "entity": "cabinet",
+    "person": "투자장관(2024~)"
+   },
+   "status": "current",
+   "source": "a_danantara",
+   "note": ""
+  },
+  {
+   "id": "pt14",
+   "type": "party",
+   "a": {
+    "entity": "luhut_fam",
+    "person": "루훗 판자이탄"
+   },
+   "b": {
+    "entity": "cabinet",
+    "person": "해양투자조정장관(2019~2024)"
+   },
+   "status": "current",
+   "source": "w_luhut",
+   "note": "TBS 에너지 우타마 창업자"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "luhut_fam",
+    "person": "루훗 판자이탄"
+   },
+   "b": {
+    "entity": "luhut_fam",
+    "person": "판두 샤흐리르"
+   },
+   "status": "current",
+   "source": "w_pandu",
+   "note": "숙질(조카)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "luhut_fam",
+    "person": "판두 샤흐리르"
+   },
+   "b": {
+    "entity": "danantara",
+    "person": "최고투자책임자(2025.2~2026.11)"
+   },
+   "status": "current",
+   "source": "m_pandu",
+   "note": "2026년 11월 30일 가족 사정으로 사임"
+  },
+  {
+   "id": "pt15",
+   "type": "party",
+   "a": {
+    "entity": "saratoga",
+    "person": "산디아가 우노"
+   },
+   "b": {
+    "entity": "cabinet",
+    "person": "관광창조경제부 장관(2020~2024)"
+   },
+   "status": "current",
+   "source": "w_sandiaga",
+   "note": ""
+  },
+  {
+   "id": "pr02",
+   "type": "partner",
+   "a": {
+    "entity": "saratoga",
+    "person": "산디아가 우노"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "status": "current",
+   "source": "w_sandiaga",
+   "note": "2019년 대선 부통령 후보(프라보워의 러닝메이트)"
+  },
+  {
+   "id": "pt16",
+   "type": "party",
+   "a": {
+    "entity": "mnc",
+    "person": "하리 타누수디브요"
+   },
+   "b": {
+    "entity": "perindo",
+    "person": "페린도당 창당·총재(2015~)"
+   },
+   "status": "current",
+   "source": "w_hary",
+   "note": ""
+  },
+  {
+   "id": "pt17",
+   "type": "party",
+   "a": {
+    "entity": "bakrie",
+    "person": "아부리잘 바크리"
+   },
+   "b": {
+    "entity": "golkar",
+    "person": "골카르당 총재(2009~2014)"
+   },
+   "status": "current",
+   "source": "w_aburizal",
+   "note": ""
+  },
+  {
+   "id": "pt18",
+   "type": "party",
+   "a": {
+    "entity": "bakrie",
+    "person": "아부리잘 바크리"
+   },
+   "b": {
+    "entity": "cabinet",
+    "person": "경제조정장관(2004~2005)·국민복지조정장관(2005~2009)"
+   },
+   "status": "current",
+   "source": "w_aburizal",
+   "note": ""
+  },
+  {
+   "id": "pt19",
+   "type": "party",
+   "a": {
+    "entity": "ctcorp",
+    "person": "차이룰 탄중"
+   },
+   "b": {
+    "entity": "cabinet",
+    "person": "경제조정장관(2014)"
+   },
+   "status": "current",
+   "source": "w_chairul",
+   "note": ""
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "salim",
+    "person": "안토니 살림"
+   },
+   "b": {
+    "entity": "salim",
+    "person": "림시오롱(수도노 살림)"
+   },
+   "status": "current",
+   "source": "w_salim",
+   "note": "부자. 림시오롱 2012년 별세"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "hartono",
+    "person": "부디 하르토노"
+   },
+   "b": {
+    "entity": "hartono",
+    "person": "마이클 하르토노"
+   },
+   "status": "current",
+   "source": "w_hartono",
+   "note": "형제"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "sinarmas",
+    "person": "에카 치프타 위자야"
+   },
+   "b": {
+    "entity": "sinarmas",
+    "person": "프랑키 위자야"
+   },
+   "status": "current",
+   "source": "w_sinarmas",
+   "note": "부자. 에카 치프타 2019년 별세"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "lippo",
+    "person": "목타르 리아디"
+   },
+   "b": {
+    "entity": "lippo",
+    "person": "제임스 리아디"
+   },
+   "status": "current",
+   "source": "w_lippo",
+   "note": "부자"
+  },
+  {
+   "id": "f09",
+   "type": "family",
+   "a": {
+    "entity": "bayan",
+    "person": "로툭콱"
+   },
+   "b": {
+    "entity": "bayan",
+    "person": "일레인 로"
+   },
+   "status": "current",
+   "source": "w_bayan",
+   "note": "부녀. 일레인 로는 바얀 22% 주주"
+  }
+ ]
+}

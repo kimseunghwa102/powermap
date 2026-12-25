@@ -1,0 +1,275 @@
+{
+"_doc": "인도네시아 기업집단. 정부 지정 명단이 없어 국부펀드(다난타라) 산하 국영기업과 가문 그룹으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-25",
+"totals": {
+"groups": 24
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "danantara",
+"rank": 1,
+"name": "다난타라(국부펀드)",
+"owner": "다난타라 인도네시아(2025년 설립, 대통령 직속 국부펀드)",
+"ownerCorp": true,
+"affiliates": 24,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "hartono",
+"rank": 2,
+"name": "하르토노 가문(자룸·BCA)",
+"owner": "부디·마이클 하르토노(드위무리아 인베스타마)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "barito",
+"rank": 3,
+"name": "프라조고 팡에스투(바리토)",
+"owner": "프라조고 팡에스투",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "sinarmas",
+"rank": 4,
+"name": "위자야 가문(시나르마스)",
+"owner": "故 에카 치프타 위자야 가문(시나르마스 퉁갈)",
+"ownerCorp": false,
+"affiliates": 11,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "astra",
+"rank": 5,
+"name": "아스트라(자딘 그룹)",
+"owner": "자딘 사이클 앤드 캐리지(싱가포르, 영국 자딘 매시선 계열)",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "salim",
+"rank": 6,
+"name": "살림 가문(인도푸드)",
+"owner": "안토니 살림(퍼스트 퍼시픽 경유)",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bayan",
+"rank": 7,
+"name": "로툭콱(바얀)",
+"owner": "로툭콱·일레인 로",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "mayapada",
+"rank": 8,
+"name": "타히르 가문(마야파다)",
+"owner": "다토 스리 타히르",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "saratoga",
+"rank": 9,
+"name": "사라토가(수랴자야·우노)",
+"owner": "에드윈 수랴자야·산디아가 우노",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "thohir",
+"rank": 10,
+"name": "토히르 가문(아다로)",
+"owner": "가리발디 토히르(아다로 스트래티직 인베스트먼츠)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "bakrie",
+"rank": 11,
+"name": "바크리 가문",
+"owner": "아부리잘 바크리 가문",
+"ownerCorp": false,
+"affiliates": 7,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "ctcorp",
+"rank": 12,
+"name": "차이룰 탄중(CT 코프)",
+"owner": "차이룰 탄중",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "agungsedayu",
+"rank": 13,
+"name": "아궁 스다유(수기안토 쿠수마)",
+"owner": "수기안토 쿠수마(아관)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "alfa",
+"rank": 14,
+"name": "조코 수산토(알파마트)",
+"owner": "조코 수산토",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "harita",
+"rank": 15,
+"name": "림 하리얀토 가문(하리타)",
+"owner": "림 하리얀토 위자야 사르워노(하리타 자야라야)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "triputra",
+"rank": 16,
+"name": "테오도르 라흐맛(트리푸트라)",
+"owner": "테오도르 라흐맛·아리니 수비안토",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "emtek",
+"rank": 17,
+"name": "사리아트마자 가문(엠텍)",
+"owner": "에디 쿠스나디 사리아트마자",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "kalbe",
+"rank": 18,
+"name": "칼베 그룹",
+"owner": "보엔자민 세티아완 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "lippo",
+"rank": 19,
+"name": "리아디 가문(리포)",
+"owner": "목타르·제임스 리아디",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "map",
+"rank": 20,
+"name": "MAP 그룹",
+"owner": "보디 위잔아르코 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "medco",
+"rank": 21,
+"name": "파니고로 가문(메드코)",
+"owner": "아리핀·힐미 파니고로",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "panin",
+"rank": 22,
+"name": "파닌 그룹",
+"owner": "무키 구나완 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "mnc",
+"rank": 23,
+"name": "하리 타누수디브요(MNC)",
+"owner": "하리 타누수디브요",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "ciputra",
+"rank": 24,
+"name": "치푸트라 가문",
+"owner": "故 치푸트라 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+}
+]
+}
