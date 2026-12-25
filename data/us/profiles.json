@@ -1,6 +1,82 @@
 {
  "_doc": "인물 파일(공개 경영·공직 정보만).",
  "sources": {
+  "wiki_lara": {
+   "name": "위키백과, 라라 트럼프",
+   "url": "https://en.wikipedia.org/wiki/Lara_Trump"
+  },
+  "wiki_tiffany": {
+   "name": "위키백과, 티파니 트럼프",
+   "url": "https://en.wikipedia.org/wiki/Tiffany_Trump"
+  },
+  "wiki_shanahan": {
+   "name": "위키백과, 니콜 섀너핸",
+   "url": "https://en.wikipedia.org/wiki/Nicole_Shanahan"
+  },
+  "wiki_stephanie": {
+   "name": "위키백과, 스테퍼니 맥마흔",
+   "url": "https://en.wikipedia.org/wiki/Stephanie_McMahon"
+  },
+  "wiki_loeffler": {
+   "name": "위키백과, 켈리 뢰플러",
+   "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler"
+  },
+  "wiki_kimbal": {
+   "name": "위키백과, 킴벌 머스크",
+   "url": "https://en.wikipedia.org/wiki/Kimbal_Musk"
+  },
+  "wiki_walton": {
+   "name": "위키백과, 월턴 가문",
+   "url": "https://en.wikipedia.org/wiki/Walton_family"
+  },
+  "wiki_ronald": {
+   "name": "위키백과, 로널드 로더",
+   "url": "https://en.wikipedia.org/wiki/Ronald_Lauder"
+  },
+  "wiki_buffett": {
+   "name": "위키백과, 워런 버핏",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+  },
+  "wiki_billford": {
+   "name": "위키백과, 빌 포드 주니어",
+   "url": "https://en.wikipedia.org/wiki/William_Clay_Ford_Jr."
+  },
+  "wiki_roberts": {
+   "name": "위키백과, 브라이언 로버츠",
+   "url": "https://en.wikipedia.org/wiki/Brian_L._Roberts"
+  },
+  "wiki_charles": {
+   "name": "위키백과, 찰스 쿠슈너",
+   "url": "https://en.wikipedia.org/wiki/Charles_Kushner"
+  },
+  "wiki_devos": {
+   "name": "위키백과, 벳시 디보스",
+   "url": "https://en.wikipedia.org/wiki/Betsy_DeVos"
+  },
+  "wiki_liz": {
+   "name": "위키백과, 리즈 체니",
+   "url": "https://en.wikipedia.org/wiki/Liz_Cheney"
+  },
+  "wiki_vance": {
+   "name": "위키백과, JD 밴스",
+   "url": "https://en.wikipedia.org/wiki/JD_Vance"
+  },
+  "wiki_sacks": {
+   "name": "위키백과, 데이비드 색스",
+   "url": "https://en.wikipedia.org/wiki/David_O._Sacks"
+  },
+  "wiki_rfk": {
+   "name": "위키백과, 로버트 F. 케네디 주니어",
+   "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr."
+  },
+  "wiki_rockefeller": {
+   "name": "위키백과, 록펠러 가문",
+   "url": "https://en.wikipedia.org/wiki/Rockefeller_family"
+  },
+  "wiki_woody": {
+   "name": "위키백과, 우디 존슨",
+   "url": "https://en.wikipedia.org/wiki/Woody_Johnson"
+  },
   "wiki_jared": {
    "name": "위키백과, 재러드 쿠슈너",
    "url": "https://en.wikipedia.org/wiki/Jared_Kushner"
@@ -92,6 +168,10 @@
   "stockanalysis": {
    "name": "Stock Analysis, 상장사 내부자·기관 보유 비율 (2026.12)",
    "url": "https://stockanalysis.com/"
+  },
+  "sec13": {
+   "name": "SEC EDGAR, 대량보유 신고 Schedule 13D·13G (2024.12~2026.12)",
+   "url": "https://www.sec.gov/edgar/search/"
   },
   "forbes": {
    "name": "Forbes, The Forbes 400 (2026)",
@@ -214,7 +294,7 @@
    "checked": true
   },
   "berkshire:워런 버핏": {
-   "role": "버크셔 해서웨이 회장(2025년 말 CEO에서 물러남, 후임 그레그 에이블)",
+   "role": "버크셔 해서웨이 회장(2025년 말 CEO에서 물러남, 후임 그레그 에이블). 2026년 12월 1일 별세, 유산(A주 38.4%)은 자녀 3명이 공동 대리",
    "holdings": [],
    "wealth": [
     {
@@ -321,6 +401,81 @@
     }
    ],
    "src": "wiki_koch",
+   "checked": true
+  },
+  "palantir:피터 틸": {
+   "role": "팔란티어 공동창업자·회장, 페이팔 공동창업자, 페이스북 첫 외부 투자자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 28위)",
+     "value": "354억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_vance",
+   "checked": true
+  },
+  "vance:JD 밴스": {
+   "role": "50대 미국 부통령(2025~, 공화당), 오하이오주 상원의원(2023~2025), 미스릴 캐피털 출신",
+   "holdings": [],
+   "src": "wiki_vance",
+   "checked": true
+  },
+  "sacks:데이비드 색스": {
+   "role": "백악관 AI·암호화폐 총괄(2025~), 페이팔 초기 COO, 크래프트 벤처스 창업자",
+   "holdings": [],
+   "src": "wiki_sacks",
+   "checked": true
+  },
+  "loeffler:켈리 뢰플러": {
+   "role": "중소기업청장(2025~), 조지아주 상원의원(2020~2021), 전 백트 CEO, 제프리 스프레처의 부인",
+   "holdings": [],
+   "src": "wiki_loeffler",
+   "checked": true
+  },
+  "devos:벳시 디보스": {
+   "role": "교육부 장관(2017~2021), 암웨이 공동창업 가문 며느리",
+   "holdings": [],
+   "src": "wiki_devos",
+   "checked": true
+  },
+  "kennedy:로버트 F. 케네디 주니어": {
+   "role": "보건복지부 장관(2025~), 2024년 무소속 대선 후보",
+   "holdings": [],
+   "src": "wiki_rfk",
+   "checked": true
+  },
+  "lauder:로널드 로더": {
+   "role": "에스티로더 창업자의 아들, 주오스트리아 대사(1986~1987), 세계유대인회의 회장",
+   "holdings": [],
+   "src": "wiki_ronald",
+   "checked": true
+  },
+  "ford:빌 포드 주니어": {
+   "role": "포드 이사회 의장, 헨리 포드의 증손자",
+   "holdings": [],
+   "src": "wiki_billford",
+   "checked": true
+  },
+  "comcast:브라이언 로버츠": {
+   "role": "컴캐스트 회장·CEO, 창업자 랠프 로버츠의 아들",
+   "holdings": [
+    "B주(의결권 33%) 전부 보유"
+   ],
+   "src": "wiki_roberts",
+   "checked": true
+  },
+  "musk:킴벌 머스크": {
+   "role": "테슬라 이사, 일론 머스크의 동생",
+   "holdings": [],
+   "src": "wiki_kimbal",
+   "checked": true
+  },
+  "johnson_jj:우디 존슨": {
+   "role": "뉴욕 제츠 구단주, 주영국 대사(2017~2021), 존슨앤드존슨 공동창업자의 증손자",
+   "holdings": [],
+   "src": "wiki_woody",
    "checked": true
   }
  }

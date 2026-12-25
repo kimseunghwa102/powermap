@@ -1,6 +1,101 @@
 {
  "sources": [
   {
+   "id": "wiki_lara",
+   "name": "위키백과, 라라 트럼프",
+   "url": "https://en.wikipedia.org/wiki/Lara_Trump"
+  },
+  {
+   "id": "wiki_tiffany",
+   "name": "위키백과, 티파니 트럼프",
+   "url": "https://en.wikipedia.org/wiki/Tiffany_Trump"
+  },
+  {
+   "id": "wiki_shanahan",
+   "name": "위키백과, 니콜 섀너핸",
+   "url": "https://en.wikipedia.org/wiki/Nicole_Shanahan"
+  },
+  {
+   "id": "wiki_stephanie",
+   "name": "위키백과, 스테퍼니 맥마흔",
+   "url": "https://en.wikipedia.org/wiki/Stephanie_McMahon"
+  },
+  {
+   "id": "wiki_loeffler",
+   "name": "위키백과, 켈리 뢰플러",
+   "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler"
+  },
+  {
+   "id": "wiki_kimbal",
+   "name": "위키백과, 킴벌 머스크",
+   "url": "https://en.wikipedia.org/wiki/Kimbal_Musk"
+  },
+  {
+   "id": "wiki_walton",
+   "name": "위키백과, 월턴 가문",
+   "url": "https://en.wikipedia.org/wiki/Walton_family"
+  },
+  {
+   "id": "wiki_ronald",
+   "name": "위키백과, 로널드 로더",
+   "url": "https://en.wikipedia.org/wiki/Ronald_Lauder"
+  },
+  {
+   "id": "wiki_buffett",
+   "name": "위키백과, 워런 버핏",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+  },
+  {
+   "id": "wiki_billford",
+   "name": "위키백과, 빌 포드 주니어",
+   "url": "https://en.wikipedia.org/wiki/William_Clay_Ford_Jr."
+  },
+  {
+   "id": "wiki_roberts",
+   "name": "위키백과, 브라이언 로버츠",
+   "url": "https://en.wikipedia.org/wiki/Brian_L._Roberts"
+  },
+  {
+   "id": "wiki_charles",
+   "name": "위키백과, 찰스 쿠슈너",
+   "url": "https://en.wikipedia.org/wiki/Charles_Kushner"
+  },
+  {
+   "id": "wiki_devos",
+   "name": "위키백과, 벳시 디보스",
+   "url": "https://en.wikipedia.org/wiki/Betsy_DeVos"
+  },
+  {
+   "id": "wiki_liz",
+   "name": "위키백과, 리즈 체니",
+   "url": "https://en.wikipedia.org/wiki/Liz_Cheney"
+  },
+  {
+   "id": "wiki_vance",
+   "name": "위키백과, JD 밴스",
+   "url": "https://en.wikipedia.org/wiki/JD_Vance"
+  },
+  {
+   "id": "wiki_sacks",
+   "name": "위키백과, 데이비드 색스",
+   "url": "https://en.wikipedia.org/wiki/David_O._Sacks"
+  },
+  {
+   "id": "wiki_rfk",
+   "name": "위키백과, 로버트 F. 케네디 주니어",
+   "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr."
+  },
+  {
+   "id": "wiki_rockefeller",
+   "name": "위키백과, 록펠러 가문",
+   "url": "https://en.wikipedia.org/wiki/Rockefeller_family"
+  },
+  {
+   "id": "wiki_woody",
+   "name": "위키백과, 우디 존슨",
+   "url": "https://en.wikipedia.org/wiki/Woody_Johnson"
+  },
+  {
    "id": "wiki_jared",
    "name": "위키백과, 재러드 쿠슈너",
    "url": "https://en.wikipedia.org/wiki/Jared_Kushner"
@@ -114,6 +209,11 @@
    "id": "stockanalysis",
    "name": "Stock Analysis, 상장사 내부자·기관 보유 비율 (2026.12)",
    "url": "https://stockanalysis.com/"
+  },
+  {
+   "id": "sec13",
+   "name": "SEC EDGAR, 대량보유 신고 Schedule 13D·13G (2024.12~2026.12)",
+   "url": "https://www.sec.gov/edgar/search/"
   },
   {
    "id": "forbes",

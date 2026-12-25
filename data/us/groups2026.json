@@ -2,7 +2,7 @@
 "_doc": "미국 오너 그룹. 미국엔 재벌 지정 제도가 없어, 창업자·가문이 의결권을 쥔 회사와 그 계열을 묶음(차등의결권 주식 포함). 지배주주 없는 회사는 그룹에 넣지 않음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-25",
 "totals": {
-"groups": 46
+"groups": 55
 },
 "sources": [],
 "extraSectors": {},
@@ -77,7 +77,7 @@
 "id": "berkshire",
 "rank": 7,
 "name": "버크셔 해서웨이(워런 버핏)",
-"owner": "워런 버핏(의결권 약 30%)",
+"owner": "워런 버핏 유산(자녀 3명 공동 대리, 의결권 29.6%)",
 "ownerCorp": false,
 "affiliates": 3,
 "assets": null,
@@ -162,8 +162,19 @@
 "cap": null
 },
 {
-"id": "marriott",
+"id": "frist",
 "rank": 15,
+"name": "프리스트 가문(HCA 헬스케어)",
+"owner": "토머스 프리스트 주니어 가문(약 34%)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "marriott",
+"rank": 16,
 "name": "메리어트 가문",
 "owner": "메리어트 가문",
 "ownerCorp": false,
@@ -174,7 +185,7 @@
 },
 {
 "id": "comcast",
-"rank": 16,
+"rank": 17,
 "name": "컴캐스트(로버츠 가문)",
 "owner": "브라이언 로버츠(B주 의결권 33%)",
 "ownerCorp": false,
@@ -185,7 +196,7 @@
 },
 {
 "id": "garcia",
-"rank": 17,
+"rank": 18,
 "name": "가르시아 가문(카바나)",
 "owner": "어니스트 가르시아 2·3세",
 "ownerCorp": false,
@@ -196,7 +207,7 @@
 },
 {
 "id": "kkr",
-"rank": 18,
+"rank": 19,
 "name": "KKR(크래비스·로버츠)",
 "owner": "헨리 크래비스·조지 로버츠",
 "ownerCorp": false,
@@ -206,8 +217,19 @@
 "cap": null
 },
 {
+"id": "duncan",
+"rank": 20,
+"name": "덩컨 가문(엔터프라이즈 프로덕츠)",
+"owner": "랜다 덩컨 윌리엄스(EPCO, 약 33%)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
 "id": "kinder",
-"rank": 19,
+"rank": 21,
 "name": "킨더 모건(리처드 킨더)",
 "owner": "리처드 킨더",
 "ownerCorp": false,
@@ -218,7 +240,7 @@
 },
 {
 "id": "murdoch",
-"rank": 20,
+"rank": 22,
 "name": "머독 가문(폭스·뉴스코프)",
 "owner": "머독 가문 신탁",
 "ownerCorp": false,
@@ -229,7 +251,7 @@
 },
 {
 "id": "ubiquiti",
-"rank": 21,
+"rank": 23,
 "name": "유비쿼티(로버트 페라)",
 "owner": "로버트 페라",
 "ownerCorp": false,
@@ -240,7 +262,7 @@
 },
 {
 "id": "ford",
-"rank": 22,
+"rank": 24,
 "name": "포드 가문",
 "owner": "포드 가문(B주 의결권 40%)",
 "ownerCorp": false,
@@ -251,7 +273,7 @@
 },
 {
 "id": "malone",
-"rank": 23,
+"rank": 25,
 "name": "리버티 그룹(존 멀론)",
 "owner": "존 멀론",
 "ownerCorp": false,
@@ -262,7 +284,7 @@
 },
 {
 "id": "nike",
-"rank": 24,
+"rank": 26,
 "name": "나이키(필 나이트 가문)",
 "owner": "필 나이트 가문(스워시 LLC)",
 "ownerCorp": false,
@@ -273,7 +295,7 @@
 },
 {
 "id": "gilbert",
-"rank": 25,
+"rank": 27,
 "name": "길버트(로켓 컴퍼니스)",
 "owner": "댄 길버트",
 "ownerCorp": false,
@@ -284,7 +306,7 @@
 },
 {
 "id": "tko",
-"rank": 26,
+"rank": 28,
 "name": "TKO 그룹(엔데버·맥마흔)",
 "owner": "엔데버(실버레이크)",
 "ownerCorp": false,
@@ -295,7 +317,7 @@
 },
 {
 "id": "lauder",
-"rank": 27,
+"rank": 29,
 "name": "로더 가문(에스티로더)",
 "owner": "로더 가문(B주)",
 "ownerCorp": false,
@@ -306,7 +328,7 @@
 },
 {
 "id": "hershey",
-"rank": 28,
+"rank": 30,
 "name": "허쉬(허쉬 트러스트)",
 "owner": "밀턴 허쉬 학교 신탁",
 "ownerCorp": false,
@@ -317,7 +339,7 @@
 },
 {
 "id": "tisch",
-"rank": 29,
+"rank": 31,
 "name": "티시 가문(로위스)",
 "owner": "티시 가문",
 "ownerCorp": false,
@@ -327,8 +349,19 @@
 "cap": null
 },
 {
+"id": "ergen",
+"rank": 32,
+"name": "어건 가문(에코스타)",
+"owner": "찰리 어건(약 51%)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
 "id": "lauren",
-"rank": 30,
+"rank": 33,
 "name": "랄프로렌 가문",
 "owner": "랄프 로런 가문(B주)",
 "ownerCorp": false,
@@ -339,7 +372,7 @@
 },
 {
 "id": "adelson",
-"rank": 31,
+"rank": 34,
 "name": "애덜슨 가문(라스베이거스 샌즈)",
 "owner": "미리엄 애덜슨 가문",
 "ownerCorp": false,
@@ -350,7 +383,7 @@
 },
 {
 "id": "tyson",
-"rank": 32,
+"rank": 35,
 "name": "타이슨 가문",
 "owner": "타이슨 가문(B주)",
 "ownerCorp": false,
@@ -360,8 +393,19 @@
 "cap": null
 },
 {
+"id": "hunt",
+"rank": 36,
+"name": "헌트 가문(J.B. 헌트)",
+"owner": "J.B. 헌트 창업 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
 "id": "symbotic",
-"rank": 33,
+"rank": 37,
 "name": "심보틱(릭 코언)",
 "owner": "릭 코언 가문",
 "ownerCorp": false,
@@ -372,7 +416,7 @@
 },
 {
 "id": "pritzker",
-"rank": 34,
+"rank": 38,
 "name": "프리츠커 가문(하얏트)",
 "owner": "프리츠커 가문(B주)",
 "ownerCorp": false,
@@ -382,8 +426,30 @@
 "cap": null
 },
 {
+"id": "gies",
+"rank": 39,
+"name": "기스(매디슨 에어)",
+"owner": "래리 기스(매디슨 인더스트리즈, 약 61%)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "frjohnson",
+"rank": 40,
+"name": "존슨 가문(프랭클린 템플턴)",
+"owner": "찰스·루퍼트 존슨 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
 "id": "harrison",
-"rank": 35,
+"rank": 41,
 "name": "해리슨 가문(코카콜라 컨솔리데이티드)",
 "owner": "J. 프랭크 해리슨 3세",
 "ownerCorp": false,
@@ -394,7 +460,7 @@
 },
 {
 "id": "penske",
-"rank": 36,
+"rank": 42,
 "name": "펜스키(로저 펜스키)",
 "owner": "로저 펜스키·미쓰이물산",
 "ownerCorp": false,
@@ -405,7 +471,7 @@
 },
 {
 "id": "brownforman",
-"rank": 37,
+"rank": 43,
 "name": "브라운포먼(브라운 가문)",
 "owner": "브라운 가문(A주 의결권)",
 "ownerCorp": false,
@@ -416,7 +482,7 @@
 },
 {
 "id": "nyt",
-"rank": 38,
+"rank": 44,
 "name": "옥스-설즈버거 가문(뉴욕타임스)",
 "owner": "옥스-설즈버거 가문 신탁(B주)",
 "ownerCorp": false,
@@ -427,7 +493,7 @@
 },
 {
 "id": "hirt",
-"rank": 39,
+"rank": 45,
 "name": "허트 가문(이리 인뎀니티)",
 "owner": "허트 가문(B주)",
 "ownerCorp": false,
@@ -437,8 +503,19 @@
 "cap": null
 },
 {
+"id": "monroe",
+"rank": 46,
+"name": "먼로(글로벌스타)",
+"owner": "제임스 먼로 3세(서모, 약 58%)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
 "id": "qxo",
-"rank": 40,
+"rank": 47,
 "name": "QXO(브래드 제이컵스)",
 "owner": "브래드 제이컵스",
 "ownerCorp": false,
@@ -448,8 +525,30 @@
 "cap": null
 },
 {
+"id": "bentley",
+"rank": 48,
+"name": "벤틀리 가문(벤틀리 시스템스)",
+"owner": "벤틀리 형제 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "stack",
+"rank": 49,
+"name": "스택 가문(딕스 스포팅굿즈)",
+"owner": "에드워드 스택 가문(약 20%)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
 "id": "usgov",
-"rank": 41,
+"rank": 50,
 "name": "미국 연방정부",
 "owner": "미국 정부(재무부·상무부)",
 "ownerCorp": true,
@@ -460,7 +559,7 @@
 },
 {
 "id": "koch",
-"rank": 42,
+"rank": 51,
 "name": "코크 가문",
 "owner": "찰스 코크·줄리아 코크 가문",
 "ownerCorp": false,
@@ -471,7 +570,7 @@
 },
 {
 "id": "mars",
-"rank": 43,
+"rank": 52,
 "name": "마스 가문",
 "owner": "마스 가문",
 "ownerCorp": false,
@@ -482,7 +581,7 @@
 },
 {
 "id": "fidelity",
-"rank": 44,
+"rank": 53,
 "name": "존슨 가문(피델리티)",
 "owner": "애비게일 존슨 가문",
 "ownerCorp": false,
@@ -493,7 +592,7 @@
 },
 {
 "id": "bloomberg",
-"rank": 45,
+"rank": 54,
 "name": "블룸버그",
 "owner": "마이클 블룸버그",
 "ownerCorp": false,
@@ -504,7 +603,7 @@
 },
 {
 "id": "cargill",
-"rank": 46,
+"rank": 55,
 "name": "카길·맥밀런 가문",
 "owner": "카길·맥밀런 가문",
 "ownerCorp": false,

@@ -407,6 +407,576 @@
    "note": "핼리버튼 CEO(1995~2000) 출신"
   },
   {
+   "id": "m06",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "에릭 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "라라 트럼프"
+   },
+   "status": "current",
+   "source": "wiki_lara",
+   "note": "2014년 결혼. 라라 트럼프는 공화당 전국위원회 공동의장(2024)"
+  },
+  {
+   "id": "m07",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "티파니 트럼프"
+   },
+   "b": {
+    "entity": "boulos",
+    "person": "마이클 불로스"
+   },
+   "status": "current",
+   "source": "wiki_tiffany",
+   "note": "2022년 결혼"
+  },
+  {
+   "id": "m08",
+   "type": "marriage",
+   "a": {
+    "entity": "alphabet",
+    "person": "세르게이 브린"
+   },
+   "b": {
+    "entity": "shanahan",
+    "person": "니콜 섀너핸"
+   },
+   "status": "divorced",
+   "source": "wiki_shanahan",
+   "note": "2018년 결혼, 2023년 이혼"
+  },
+  {
+   "id": "m09",
+   "type": "marriage",
+   "a": {
+    "entity": "tko",
+    "person": "스테퍼니 맥마흔"
+   },
+   "b": {
+    "entity": "mcmahon",
+    "person": "폴 레베스크(트리플 H)"
+   },
+   "status": "current",
+   "source": "wiki_stephanie",
+   "note": "2003년 결혼. 레베스크는 WWE 최고콘텐츠책임자"
+  },
+  {
+   "id": "m10",
+   "type": "marriage",
+   "a": {
+    "entity": "sprecher",
+    "person": "제프리 스프레처"
+   },
+   "b": {
+    "entity": "loeffler",
+    "person": "켈리 뢰플러"
+   },
+   "status": "current",
+   "source": "wiki_loeffler",
+   "note": "2004년 결혼"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "킴벌 머스크"
+   },
+   "status": "current",
+   "source": "wiki_kimbal",
+   "note": "형제. 킴벌은 테슬라 이사"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "murdoch",
+    "person": "라클런 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "제임스 머독"
+   },
+   "status": "current",
+   "source": "wiki_murdoch",
+   "note": "형제. 2025년 가문 신탁 합의로 제임스 등은 지분을 팔고 물러남"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "롭 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "짐 월턴·앨리스 월턴"
+   },
+   "status": "current",
+   "source": "wiki_walton",
+   "note": "샘 월턴의 자녀들"
+  },
+  {
+   "id": "f09",
+   "type": "family",
+   "a": {
+    "entity": "lauder",
+    "person": "레너드 로더"
+   },
+   "b": {
+    "entity": "lauder",
+    "person": "로널드 로더"
+   },
+   "status": "current",
+   "source": "wiki_ronald",
+   "note": "형제. 에스티 로더의 아들들"
+  },
+  {
+   "id": "f10",
+   "type": "family",
+   "a": {
+    "entity": "berkshire",
+    "person": "워런 버핏"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "하워드 버핏(아버지)"
+   },
+   "status": "current",
+   "source": "wiki_buffett",
+   "note": "아버지 하워드 버핏은 네브래스카주 하원의원"
+  },
+  {
+   "id": "f11",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "헨리 포드"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "빌 포드 주니어"
+   },
+   "status": "current",
+   "source": "wiki_billford",
+   "note": "증손자. 빌 포드는 포드 이사회 의장"
+  },
+  {
+   "id": "f12",
+   "type": "family",
+   "a": {
+    "entity": "comcast",
+    "person": "랠프 로버츠"
+   },
+   "b": {
+    "entity": "comcast",
+    "person": "브라이언 로버츠"
+   },
+   "status": "current",
+   "source": "wiki_roberts",
+   "note": "부자. 랠프가 컴캐스트를 세웠고 브라이언이 회장·CEO"
+  },
+  {
+   "id": "f13",
+   "type": "family",
+   "a": {
+    "entity": "kushner",
+    "person": "찰스 쿠슈너"
+   },
+   "b": {
+    "entity": "kushner",
+    "person": "재러드 쿠슈너"
+   },
+   "status": "current",
+   "source": "wiki_charles",
+   "note": "부자. 찰스 쿠슈너는 주프랑스 대사(2025~)"
+  },
+  {
+   "id": "f14",
+   "type": "family",
+   "a": {
+    "entity": "devos",
+    "person": "벳시 디보스"
+   },
+   "b": {
+    "entity": "prince",
+    "person": "에릭 프린스"
+   },
+   "status": "current",
+   "source": "wiki_devos",
+   "note": "남매"
+  },
+  {
+   "id": "f15",
+   "type": "family",
+   "a": {
+    "entity": "cheney",
+    "person": "딕 체니"
+   },
+   "b": {
+    "entity": "liz_cheney",
+    "person": "리즈 체니"
+   },
+   "status": "current",
+   "source": "wiki_liz",
+   "note": "부녀"
+  },
+  {
+   "id": "f16",
+   "type": "family",
+   "a": {
+    "entity": "ellison",
+    "person": "래리 엘리슨"
+   },
+   "b": {
+    "entity": "ellison",
+    "person": "메건 엘리슨"
+   },
+   "status": "current",
+   "source": "wiki_david",
+   "note": "부녀. 메건은 영화사 안나푸르나 창업자"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "palantir",
+    "person": "피터 틸"
+   },
+   "b": {
+    "entity": "vance",
+    "person": "JD 밴스"
+   },
+   "status": "current",
+   "source": "wiki_vance",
+   "note": "밴스는 틸의 미스릴 캐피털 출신이고, 틸이 2022년 상원 선거를 후원"
+  },
+  {
+   "id": "pr02",
+   "type": "partner",
+   "a": {
+    "entity": "palantir",
+    "person": "피터 틸"
+   },
+   "b": {
+    "entity": "sacks",
+    "person": "데이비드 색스"
+   },
+   "status": "current",
+   "source": "wiki_sacks",
+   "note": "페이팔 창업 멤버(페이팔 마피아)"
+  },
+  {
+   "id": "pr03",
+   "type": "partner",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "palantir",
+    "person": "피터 틸"
+   },
+   "status": "current",
+   "source": "wiki_sacks",
+   "note": "페이팔 공동 창업(2000년 X.com과 합병)"
+  },
+  {
+   "id": "pr04",
+   "type": "partner",
+   "a": {
+    "entity": "kennedy",
+    "person": "로버트 F. 케네디 주니어"
+   },
+   "b": {
+    "entity": "shanahan",
+    "person": "니콜 섀너핸"
+   },
+   "status": "current",
+   "source": "wiki_shanahan",
+   "note": "2024년 대선 러닝메이트"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "rockefeller",
+    "person": "존 D. 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "스탠더드 오일(엑슨모빌·셰브론의 뿌리)"
+   },
+   "status": "current",
+   "source": "wiki_rockefeller",
+   "note": "1870년 창업, 1911년 분할"
+  },
+  {
+   "id": "o06",
+   "type": "org",
+   "a": {
+    "entity": "sprecher",
+    "person": "제프리 스프레처"
+   },
+   "b": {
+    "entity": "sprecher",
+    "person": "ICE(뉴욕증권거래소 모회사) 창업"
+   },
+   "status": "current",
+   "source": "wiki_loeffler",
+   "note": "2000년 창업, 2013년 NYSE 인수"
+  },
+  {
+   "id": "pt15",
+   "type": "party",
+   "a": {
+    "entity": "vance",
+    "person": "JD 밴스"
+   },
+   "b": {
+    "entity": "us_vp",
+    "person": "50대 부통령(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_vance",
+   "note": "공화당"
+  },
+  {
+   "id": "pt16",
+   "type": "party",
+   "a": {
+    "entity": "sacks",
+    "person": "데이비드 색스"
+   },
+   "b": {
+    "entity": "us_wh",
+    "person": "백악관 AI·암호화폐 총괄(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_sacks",
+   "note": ""
+  },
+  {
+   "id": "pt17",
+   "type": "party",
+   "a": {
+    "entity": "loeffler",
+    "person": "켈리 뢰플러"
+   },
+   "b": {
+    "entity": "us_sba",
+    "person": "중소기업청장(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_loeffler",
+   "note": ""
+  },
+  {
+   "id": "pt18",
+   "type": "party",
+   "a": {
+    "entity": "loeffler",
+    "person": "켈리 뢰플러"
+   },
+   "b": {
+    "entity": "congress",
+    "person": "조지아주 상원의원(2020~2021)"
+   },
+   "status": "current",
+   "source": "wiki_loeffler",
+   "note": ""
+  },
+  {
+   "id": "pt19",
+   "type": "party",
+   "a": {
+    "entity": "kennedy",
+    "person": "로버트 F. 케네디 주니어"
+   },
+   "b": {
+    "entity": "us_hhs",
+    "person": "보건복지부 장관(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_rfk",
+   "note": ""
+  },
+  {
+   "id": "pt20",
+   "type": "party",
+   "a": {
+    "entity": "devos",
+    "person": "벳시 디보스"
+   },
+   "b": {
+    "entity": "us_education",
+    "person": "교육부 장관(2017~2021)"
+   },
+   "status": "current",
+   "source": "wiki_devos",
+   "note": ""
+  },
+  {
+   "id": "pt21",
+   "type": "party",
+   "a": {
+    "entity": "rockefeller",
+    "person": "넬슨 록펠러"
+   },
+   "b": {
+    "entity": "us_vp",
+    "person": "41대 부통령(1974~1977)"
+   },
+   "status": "current",
+   "source": "wiki_rockefeller",
+   "note": ""
+  },
+  {
+   "id": "pt22",
+   "type": "party",
+   "a": {
+    "entity": "johnson_jj",
+    "person": "우디 존슨"
+   },
+   "b": {
+    "entity": "us_state",
+    "person": "주영국 대사(2017~2021)"
+   },
+   "status": "current",
+   "source": "wiki_woody",
+   "note": ""
+  },
+  {
+   "id": "pt23",
+   "type": "party",
+   "a": {
+    "entity": "lauder",
+    "person": "로널드 로더"
+   },
+   "b": {
+    "entity": "us_state",
+    "person": "주오스트리아 대사(1986~1987)"
+   },
+   "status": "current",
+   "source": "wiki_ronald",
+   "note": ""
+  },
+  {
+   "id": "pt24",
+   "type": "party",
+   "a": {
+    "entity": "kushner",
+    "person": "찰스 쿠슈너"
+   },
+   "b": {
+    "entity": "us_state",
+    "person": "주프랑스 대사(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_charles",
+   "note": ""
+  },
+  {
+   "id": "pt25",
+   "type": "party",
+   "a": {
+    "entity": "boulos",
+    "person": "마사드 불로스"
+   },
+   "b": {
+    "entity": "us_state",
+    "person": "국무부 아프리카 담당 수석고문(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_tiffany",
+   "note": ""
+  },
+  {
+   "id": "pt26",
+   "type": "party",
+   "a": {
+    "entity": "berkshire",
+    "person": "하워드 버핏(워런 버핏의 아버지)"
+   },
+   "b": {
+    "entity": "congress",
+    "person": "하원의원(1943~1949, 1951~1953)"
+   },
+   "status": "current",
+   "source": "wiki_buffett",
+   "note": ""
+  },
+  {
+   "id": "pt27",
+   "type": "party",
+   "a": {
+    "entity": "liz_cheney",
+    "person": "리즈 체니"
+   },
+   "b": {
+    "entity": "congress",
+    "person": "하원의원(2017~2023)"
+   },
+   "status": "current",
+   "source": "wiki_liz",
+   "note": ""
+  },
+  {
+   "id": "pt28",
+   "type": "party",
+   "a": {
+    "entity": "trump",
+    "person": "라라 트럼프"
+   },
+   "b": {
+    "entity": "gop",
+    "person": "공화당 전국위원회 공동의장(2024)"
+   },
+   "status": "current",
+   "source": "wiki_lara",
+   "note": ""
+  },
+  {
+   "id": "pt29",
+   "type": "party",
+   "a": {
+    "entity": "pritzker",
+    "person": "J.B. 프리츠커"
+   },
+   "b": {
+    "entity": "dem",
+    "person": "민주당"
+   },
+   "status": "current",
+   "source": "wiki_pritzker",
+   "note": ""
+  },
+  {
+   "id": "pt30",
+   "type": "party",
+   "a": {
+    "entity": "bloomberg",
+    "person": "마이클 블룸버그"
+   },
+   "b": {
+    "entity": "dem",
+    "person": "민주당"
+   },
+   "status": "current",
+   "source": "wiki_bloomberg",
+   "note": "2020년 민주당 대선 경선 출마"
+  },
+  {
    "id": "pt14",
    "type": "party",
    "a": {

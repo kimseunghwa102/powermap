@@ -136,6 +136,142 @@
    "note": "솔트레이크시티에 본부를 둔 교회. 투자회사 엔사인 피크 어드바이저스를 운영"
   },
   {
+   "id": "congress",
+   "name": "미국 의회",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "상원·하원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_hhs",
+   "name": "미국 보건복지부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 보건복지부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_sba",
+   "name": "미국 중소기업청",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 중소기업청(SBA)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "kennedy",
+   "name": "케네디 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "로버트 F. 케네디 주니어(보건복지부 장관 2025~) 등 정치 가문",
+   "pol": true
+  },
+  {
+   "id": "shanahan",
+   "name": "니콜 섀너핸",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "변호사·투자자. 세르게이 브린과 2018년 결혼, 2023년 이혼. 2024년 대선 RFK 주니어의 러닝메이트",
+   "pol": true
+  },
+  {
+   "id": "vance",
+   "name": "JD 밴스",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "50대 부통령(2025~, 공화당). 피터 틸의 미스릴 캐피털 출신",
+   "pol": true
+  },
+  {
+   "id": "sacks",
+   "name": "데이비드 색스",
+   "kind": "family",
+   "sector": "인터넷·IT·게임",
+   "count": null,
+   "note": "페이팔 초기 COO, 크래프트 벤처스 창업자, 백악관 AI·암호화폐 총괄(2025~)",
+   "pol": true
+  },
+  {
+   "id": "sprecher",
+   "name": "제프리 스프레처(ICE)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "인터컨티넨탈 익스체인지(ICE, 뉴욕증권거래소 모회사) 창업자·CEO"
+  },
+  {
+   "id": "loeffler",
+   "name": "켈리 뢰플러",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 ICE 임원(백트 CEO), 조지아주 상원의원(2020~2021), 중소기업청장(2025~)",
+   "pol": true
+  },
+  {
+   "id": "devos",
+   "name": "디보스 가문(암웨이)",
+   "kind": "family",
+   "sector": "소비재·식품",
+   "count": null,
+   "note": "암웨이 공동창업 가문(비상장). 벳시 디보스는 교육부 장관(2017~2021)",
+   "pol": true
+  },
+  {
+   "id": "prince",
+   "name": "에릭 프린스",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "블랙워터 창업자, 벳시 디보스의 남동생"
+  },
+  {
+   "id": "rockefeller",
+   "name": "록펠러 가문",
+   "kind": "family",
+   "sector": "에너지·화학·소재",
+   "count": null,
+   "note": "존 D. 록펠러가 세운 스탠더드 오일이 엑슨모빌·셰브론의 뿌리. 넬슨 록펠러는 부통령(1974~1977)",
+   "pol": true
+  },
+  {
+   "id": "johnson_jj",
+   "name": "존슨 가문(존슨앤드존슨)",
+   "kind": "family",
+   "sector": "바이오·제약",
+   "count": null,
+   "note": "존슨앤드존슨 공동창업 가문. 우디 존슨(뉴욕 제츠 구단주)은 주영 대사(2017~2021)",
+   "pol": true
+  },
+  {
+   "id": "boulos",
+   "name": "불로스 가문",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "마사드 불로스(국무부 아프리카 담당 수석고문, 2025~)의 아들 마이클이 티파니 트럼프와 2022년 결혼",
+   "pol": true
+  },
+  {
+   "id": "liz_cheney",
+   "name": "리즈 체니",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "딕 체니의 딸, 와이오밍주 하원의원(2017~2023)",
+   "pol": true
+  },
+  {
    "id": "us_wh",
    "name": "미국 대통령·백악관",
    "kind": "family",
