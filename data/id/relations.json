@@ -422,6 +422,171 @@
    "note": ""
   },
   {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "mayapada",
+    "person": "다토 스리 타히르"
+   },
+   "b": {
+    "entity": "lippo",
+    "person": "로시 리아디"
+   },
+   "status": "current",
+   "source": "w_tahir",
+   "note": "로시 리아디는 리포 그룹 창업자 목타르 리아디의 딸. 타히르는 목타르 리아디의 사위"
+  },
+  {
+   "id": "f10",
+   "type": "family",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "조코 위도도"
+   },
+   "b": {
+    "entity": "jokowi_fam",
+    "person": "카에상 팡아렙"
+   },
+   "status": "current",
+   "source": "w_jokowi",
+   "note": "부자(막내아들)"
+  },
+  {
+   "id": "pt20",
+   "type": "party",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "카에상 팡아렙"
+   },
+   "b": {
+    "entity": "psi",
+    "person": "인도네시아 연대당 대표(2023~)"
+   },
+   "status": "current",
+   "source": "w_jokowi",
+   "note": ""
+  },
+  {
+   "id": "f11",
+   "type": "family",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "조코 위도도"
+   },
+   "b": {
+    "entity": "jokowi_fam",
+    "person": "보비 나수티온"
+   },
+   "status": "current",
+   "source": "w_jokowi",
+   "note": "사위(딸 카히양 아유의 남편). 메단 시장(2021~2024), 2024년 북수마트라 주지사 선거 당선"
+  },
+  {
+   "id": "f12",
+   "type": "family",
+   "a": {
+    "entity": "mnc",
+    "person": "하리 타누수디브요"
+   },
+   "b": {
+    "entity": "mnc",
+    "person": "안젤라 타누수디브요"
+   },
+   "status": "current",
+   "source": "w_hary",
+   "note": "부녀"
+  },
+  {
+   "id": "pt21",
+   "type": "party",
+   "a": {
+    "entity": "mnc",
+    "person": "안젤라 타누수디브요"
+   },
+   "b": {
+    "entity": "perindo",
+    "person": "페린도당 총재(2024.7~)"
+   },
+   "status": "current",
+   "source": "w_hary",
+   "note": ""
+  },
+  {
+   "id": "f13",
+   "type": "family",
+   "a": {
+    "entity": "bakrie",
+    "person": "아부리잘 바크리"
+   },
+   "b": {
+    "entity": "bakrie",
+    "person": "아닌디야 바크리"
+   },
+   "status": "current",
+   "source": "w_anindya",
+   "note": "부자. 아닌디야는 바크리 앤드 브라더스 CEO, 인도네시아 상공회의소(KADIN) 회장(2024~2029 임기)"
+  },
+  {
+   "id": "pr03",
+   "type": "partner",
+   "a": {
+    "entity": "bakrie",
+    "person": "아닌디야 바크리"
+   },
+   "b": {
+    "entity": "thohir",
+    "person": "에릭 토히르"
+   },
+   "status": "current",
+   "source": "w_anindya",
+   "note": "2022년 영국 축구단 옥스퍼드 유나이티드 공동 인수"
+  },
+  {
+   "id": "f14",
+   "type": "family",
+   "a": {
+    "entity": "saratoga",
+    "person": "에드윈 수랴자야"
+   },
+   "b": {
+    "entity": "saratoga",
+    "person": "윌리엄 수랴자야"
+   },
+   "status": "current",
+   "source": "w_edwin",
+   "note": "부자"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "saratoga",
+    "person": "윌리엄 수랴자야"
+   },
+   "b": {
+    "entity": "astra",
+    "person": "아스트라 인터내셔널 창업자"
+   },
+   "status": "current",
+   "source": "w_edwin",
+   "note": "아스트라는 지금 자딘 계열"
+  },
+  {
+   "id": "f15",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "티티엑 수하르토"
+   },
+   "status": "current",
+   "source": "w_soeharto",
+   "note": "부녀"
+  },
+  {
    "id": "f05",
    "type": "family",
    "a": {

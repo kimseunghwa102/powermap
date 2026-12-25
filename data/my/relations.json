@@ -347,6 +347,81 @@
    "note": "숙질"
   },
   {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "로스마 만소르"
+   },
+   "status": "current",
+   "source": "w_najib",
+   "note": "1987년 결혼"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "anwar",
+    "person": "안와르 이브라힘"
+   },
+   "b": {
+    "entity": "anwar",
+    "person": "완 아지자 완 이스마일"
+   },
+   "status": "current",
+   "source": "w_anwar",
+   "note": "1980년 결혼. 완 아지자는 인민정의당 초대 총재(2003~2018), 부총리(2018~2020)"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "anwar",
+    "person": "안와르 이브라힘"
+   },
+   "b": {
+    "entity": "anwar",
+    "person": "누룰 이자 안와르"
+   },
+   "status": "current",
+   "source": "w_anwar",
+   "note": "부녀. 누룰 이자는 인민정의당 부총재(2025~)"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "johor_royal",
+    "person": "술탄 이브라힘"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "라자 자리스 소피아"
+   },
+   "status": "current",
+   "source": "w_ibrahim",
+   "note": "왕비. 페락 왕실(술탄 이드리스 샤 2세의 딸) 출신"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "히샤무딘 후세인"
+   },
+   "status": "current",
+   "source": "w_najib",
+   "note": "사촌. 히샤무딘은 3대 총리 후세인 온의 아들, UMNO 부총재·국방장관 역임"
+  },
+  {
    "id": "pt15",
    "type": "party",
    "a": {
