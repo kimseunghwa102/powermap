@@ -1,0 +1,327 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "wiki_jared": {
+   "name": "위키백과, 재러드 쿠슈너",
+   "url": "https://en.wikipedia.org/wiki/Jared_Kushner"
+  },
+  "wiki_brin": {
+   "name": "위키백과, 세르게이 브린",
+   "url": "https://en.wikipedia.org/wiki/Sergey_Brin"
+  },
+  "wiki_bezos": {
+   "name": "위키백과, 제프 베이조스",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+  },
+  "wiki_kroenke": {
+   "name": "위키백과, 스탠 크롱키",
+   "url": "https://en.wikipedia.org/wiki/Stan_Kroenke"
+  },
+  "wiki_gates": {
+   "name": "위키백과, 빌 게이츠",
+   "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+  },
+  "wiki_david": {
+   "name": "위키백과, 데이비드 엘리슨",
+   "url": "https://en.wikipedia.org/wiki/David_Ellison"
+  },
+  "wiki_murdoch": {
+   "name": "위키백과, 루퍼트 머독",
+   "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch"
+  },
+  "wiki_koch": {
+   "name": "위키백과, 코크 인더스트리즈",
+   "url": "https://en.wikipedia.org/wiki/Koch_Inc."
+  },
+  "wiki_pritzker": {
+   "name": "위키백과, 프리츠커 가문",
+   "url": "https://en.wikipedia.org/wiki/Pritzker_family"
+  },
+  "wiki_trumpjr": {
+   "name": "위키백과, 도널드 트럼프 주니어",
+   "url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr."
+  },
+  "wiki_mcmahon": {
+   "name": "위키백과, 린다 맥마흔",
+   "url": "https://en.wikipedia.org/wiki/Linda_McMahon"
+  },
+  "wiki_brk": {
+   "name": "위키백과, 버크셔 해서웨이",
+   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+  },
+  "wiki_ensign": {
+   "name": "위키백과, 엔사인 피크 어드바이저스",
+   "url": "https://en.wikipedia.org/wiki/Ensign_Peak_Advisors"
+  },
+  "wiki_doge": {
+   "name": "위키백과, 정부효율부",
+   "url": "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency"
+  },
+  "wiki_trump": {
+   "name": "위키백과, 도널드 트럼프",
+   "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+  },
+  "wiki_lutnick": {
+   "name": "위키백과, 하워드 러트닉",
+   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+  },
+  "wiki_bloomberg": {
+   "name": "위키백과, 마이클 블룸버그",
+   "url": "https://en.wikipedia.org/wiki/Michael_Bloomberg"
+  },
+  "wiki_tillerson": {
+   "name": "위키백과, 렉스 틸러슨",
+   "url": "https://en.wikipedia.org/wiki/Rex_Tillerson"
+  },
+  "wiki_paulson": {
+   "name": "위키백과, 행크 폴슨",
+   "url": "https://en.wikipedia.org/wiki/Henry_Paulson"
+  },
+  "wiki_mnuchin": {
+   "name": "위키백과, 스티븐 므누신",
+   "url": "https://en.wikipedia.org/wiki/Steven_Mnuchin"
+  },
+  "wiki_cheney": {
+   "name": "위키백과, 딕 체니",
+   "url": "https://en.wikipedia.org/wiki/Dick_Cheney"
+  },
+  "wiki_intel": {
+   "name": "위키백과, 인텔",
+   "url": "https://en.wikipedia.org/wiki/Intel"
+  },
+  "stockanalysis": {
+   "name": "Stock Analysis, 상장사 내부자·기관 보유 비율 (2026.12)",
+   "url": "https://stockanalysis.com/"
+  },
+  "forbes": {
+   "name": "Forbes, The Forbes 400 (2026)",
+   "url": "https://www.forbes.com/forbes-400/"
+  },
+  "tv": {
+   "name": "TradingView, 미국 시가총액 순위 (2026.12.25)",
+   "url": "https://www.tradingview.com/markets/stocks-usa/market-movers-large-cap/"
+  }
+ },
+ "profiles": {
+  "musk:일론 머스크": {
+   "role": "테슬라 CEO, 스페이스X 창업자·CEO, 2025년 정부효율부(DOGE)를 이끎",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 1위)",
+     "value": "9,080억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "amazon:제프 베이조스": {
+   "role": "아마존 창업자·이사회 의장, 블루오리진·워싱턴포스트 소유",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 2위)",
+     "value": "3,780억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_bezos",
+   "checked": true
+  },
+  "alphabet:래리 페이지": {
+   "role": "구글 공동창업자, 알파벳 이사",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 3위)",
+     "value": "2,780억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "alphabet:세르게이 브린": {
+   "role": "구글 공동창업자, 알파벳 이사",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 5위)",
+     "value": "2,560억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_brin",
+   "checked": true
+  },
+  "dell:마이클 델": {
+   "role": "델 테크놀로지스 창업자·회장·CEO",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 4위)",
+     "value": "2,630억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "meta:마크 저커버그": {
+   "role": "메타 창업자·회장·CEO",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 6위)",
+     "value": "2,120억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "ellison:래리 엘리슨": {
+   "role": "오라클 공동창업자·회장·CTO",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 7위)",
+     "value": "2,040억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "ellison:데이비드 엘리슨": {
+   "role": "파라마운트 스카이댄스 회장·CEO(2025~), 래리 엘리슨의 아들",
+   "holdings": [],
+   "src": "wiki_david",
+   "checked": true
+  },
+  "nvidia:젠슨 황": {
+   "role": "엔비디아 공동창업자·CEO(1993~)",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 8위)",
+     "value": "1,990억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "berkshire:워런 버핏": {
+   "role": "버크셔 해서웨이 회장(2025년 말 CEO에서 물러남, 후임 그레그 에이블)",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 10위)",
+     "value": "1,440억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_brk",
+   "checked": true
+  },
+  "walton:롭 월턴 가문": {
+   "role": "월마트 창업자 샘 월턴의 장남, 전 월마트 회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 11위)",
+     "value": "1,320억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "trump:도널드 트럼프": {
+   "role": "45·47대 미국 대통령(공화당), 트럼프 미디어 대주주",
+   "holdings": [],
+   "src": "wiki_trump",
+   "checked": true
+  },
+  "kushner:재러드 쿠슈너": {
+   "role": "전 백악관 선임고문(2017~2021), 어피니티 파트너스 창업자, 이방카 트럼프의 남편",
+   "holdings": [],
+   "src": "wiki_jared",
+   "checked": true
+  },
+  "bloomberg:마이클 블룸버그": {
+   "role": "블룸버그 L.P. 창업자, 뉴욕시장(2002~2013)",
+   "holdings": [
+    "블룸버그 L.P. 약 88%"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 16위)",
+     "value": "949억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_bloomberg",
+   "checked": true
+  },
+  "pritzker:J.B. 프리츠커": {
+   "role": "일리노이 주지사(2019~, 민주당), 하얏트 창업 가문",
+   "holdings": [],
+   "src": "wiki_pritzker",
+   "checked": true
+  },
+  "lutnick:하워드 러트닉": {
+   "role": "상무부 장관(2025~), 캔터 피츠제럴드 전 CEO",
+   "holdings": [],
+   "src": "wiki_lutnick",
+   "checked": true
+  },
+  "mcmahon:린다 맥마흔": {
+   "role": "교육부 장관(2025~), WWE 공동창업자",
+   "holdings": [],
+   "src": "wiki_mcmahon",
+   "checked": true
+  },
+  "gates:빌 게이츠": {
+   "role": "마이크로소프트 공동창업자, 게이츠 재단",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 14위)",
+     "value": "1,160억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_gates",
+   "checked": true
+  },
+  "murdoch:루퍼트 머독": {
+   "role": "폭스·뉴스코프 명예회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 46위(가문))",
+     "value": "250억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_murdoch",
+   "checked": true
+  },
+  "koch:찰스 코크": {
+   "role": "코크 인더스트리즈 회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 400 2026 19위(가문))",
+     "value": "769억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "wiki_koch",
+   "checked": true
+  }
+ }
+}

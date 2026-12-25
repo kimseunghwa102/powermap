@@ -1,0 +1,129 @@
+{
+ "sources": [
+  {
+   "id": "wiki_jared",
+   "name": "위키백과, 재러드 쿠슈너",
+   "url": "https://en.wikipedia.org/wiki/Jared_Kushner"
+  },
+  {
+   "id": "wiki_brin",
+   "name": "위키백과, 세르게이 브린",
+   "url": "https://en.wikipedia.org/wiki/Sergey_Brin"
+  },
+  {
+   "id": "wiki_bezos",
+   "name": "위키백과, 제프 베이조스",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+  },
+  {
+   "id": "wiki_kroenke",
+   "name": "위키백과, 스탠 크롱키",
+   "url": "https://en.wikipedia.org/wiki/Stan_Kroenke"
+  },
+  {
+   "id": "wiki_gates",
+   "name": "위키백과, 빌 게이츠",
+   "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+  },
+  {
+   "id": "wiki_david",
+   "name": "위키백과, 데이비드 엘리슨",
+   "url": "https://en.wikipedia.org/wiki/David_Ellison"
+  },
+  {
+   "id": "wiki_murdoch",
+   "name": "위키백과, 루퍼트 머독",
+   "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch"
+  },
+  {
+   "id": "wiki_koch",
+   "name": "위키백과, 코크 인더스트리즈",
+   "url": "https://en.wikipedia.org/wiki/Koch_Inc."
+  },
+  {
+   "id": "wiki_pritzker",
+   "name": "위키백과, 프리츠커 가문",
+   "url": "https://en.wikipedia.org/wiki/Pritzker_family"
+  },
+  {
+   "id": "wiki_trumpjr",
+   "name": "위키백과, 도널드 트럼프 주니어",
+   "url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr."
+  },
+  {
+   "id": "wiki_mcmahon",
+   "name": "위키백과, 린다 맥마흔",
+   "url": "https://en.wikipedia.org/wiki/Linda_McMahon"
+  },
+  {
+   "id": "wiki_brk",
+   "name": "위키백과, 버크셔 해서웨이",
+   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+  },
+  {
+   "id": "wiki_ensign",
+   "name": "위키백과, 엔사인 피크 어드바이저스",
+   "url": "https://en.wikipedia.org/wiki/Ensign_Peak_Advisors"
+  },
+  {
+   "id": "wiki_doge",
+   "name": "위키백과, 정부효율부",
+   "url": "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency"
+  },
+  {
+   "id": "wiki_trump",
+   "name": "위키백과, 도널드 트럼프",
+   "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+  },
+  {
+   "id": "wiki_lutnick",
+   "name": "위키백과, 하워드 러트닉",
+   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+  },
+  {
+   "id": "wiki_bloomberg",
+   "name": "위키백과, 마이클 블룸버그",
+   "url": "https://en.wikipedia.org/wiki/Michael_Bloomberg"
+  },
+  {
+   "id": "wiki_tillerson",
+   "name": "위키백과, 렉스 틸러슨",
+   "url": "https://en.wikipedia.org/wiki/Rex_Tillerson"
+  },
+  {
+   "id": "wiki_paulson",
+   "name": "위키백과, 행크 폴슨",
+   "url": "https://en.wikipedia.org/wiki/Henry_Paulson"
+  },
+  {
+   "id": "wiki_mnuchin",
+   "name": "위키백과, 스티븐 므누신",
+   "url": "https://en.wikipedia.org/wiki/Steven_Mnuchin"
+  },
+  {
+   "id": "wiki_cheney",
+   "name": "위키백과, 딕 체니",
+   "url": "https://en.wikipedia.org/wiki/Dick_Cheney"
+  },
+  {
+   "id": "wiki_intel",
+   "name": "위키백과, 인텔",
+   "url": "https://en.wikipedia.org/wiki/Intel"
+  },
+  {
+   "id": "stockanalysis",
+   "name": "Stock Analysis, 상장사 내부자·기관 보유 비율 (2026.12)",
+   "url": "https://stockanalysis.com/"
+  },
+  {
+   "id": "forbes",
+   "name": "Forbes, The Forbes 400 (2026)",
+   "url": "https://www.forbes.com/forbes-400/"
+  },
+  {
+   "id": "tv",
+   "name": "TradingView, 미국 시가총액 순위 (2026.12.25)",
+   "url": "https://www.tradingview.com/markets/stocks-usa/market-movers-large-cap/"
+  }
+ ]
+}

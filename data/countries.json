@@ -18,7 +18,9 @@
   {
    "id": "us",
    "name": "미국",
-   "status": "planned"
+   "status": "ready",
+   "data": "data/us/",
+   "title": "미국 증시는 창업자와 가문이 얼마나 쥐고 있을까"
   },
   {
    "id": "cn",

@@ -1,0 +1,425 @@
+{
+ "_doc": "미국 재계·정계 혼맥·혈연·조직·정부 직책 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "이방카 트럼프"
+   },
+   "b": {
+    "entity": "kushner",
+    "person": "재러드 쿠슈너"
+   },
+   "status": "current",
+   "source": "wiki_jared",
+   "note": "2009년 결혼. 재러드 쿠슈너는 트럼프 1기 백악관 선임고문(2017~2021)"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "alphabet",
+    "person": "세르게이 브린"
+   },
+   "b": {
+    "entity": "wojcicki",
+    "person": "앤 워치츠키"
+   },
+   "status": "divorced",
+   "source": "wiki_brin",
+   "note": "2007년 결혼, 2015년 이혼. 구글 첫 사무실은 워치츠키 자매(수전)의 차고"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "amazon",
+    "person": "제프 베이조스"
+   },
+   "b": {
+    "entity": "scott",
+    "person": "매켄지 스콧"
+   },
+   "status": "divorced",
+   "source": "wiki_bezos",
+   "note": "1993년 결혼, 2019년 이혼. 베이조스는 2025년 로런 산체스와 재혼"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "walton",
+    "person": "앤 월턴 크롱키"
+   },
+   "b": {
+    "entity": "kroenke",
+    "person": "스탠 크롱키"
+   },
+   "status": "current",
+   "source": "wiki_kroenke",
+   "note": "앤 월턴 크롱키는 월마트 공동창업자 버드 월턴의 딸"
+  },
+  {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "frenchgates",
+    "person": "멀린다 프렌치 게이츠"
+   },
+   "status": "divorced",
+   "source": "wiki_gates",
+   "note": "1994년 결혼, 2021년 이혼"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "ellison",
+    "person": "래리 엘리슨"
+   },
+   "b": {
+    "entity": "ellison",
+    "person": "데이비드 엘리슨"
+   },
+   "status": "current",
+   "source": "wiki_david",
+   "note": "부자. 데이비드 엘리슨(스카이댄스 창업자)이 2025년 파라마운트를 인수해 파라마운트 스카이댄스 CEO"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "라클런 머독"
+   },
+   "status": "current",
+   "source": "wiki_murdoch",
+   "note": "부자. 라클런이 폭스·뉴스코프 회장. 2025년 가문 신탁 분쟁 합의로 라클런이 지배권"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "koch",
+    "person": "찰스 코크"
+   },
+   "b": {
+    "entity": "koch",
+    "person": "줄리아 코크(데이비드 코크의 부인)"
+   },
+   "status": "current",
+   "source": "wiki_koch",
+   "note": "찰스와 데이비드(2019년 별세) 형제가 코크 인더스트리즈를 공동 소유"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "pritzker",
+    "person": "J.B. 프리츠커"
+   },
+   "b": {
+    "entity": "pritzker",
+    "person": "페니 프리츠커"
+   },
+   "status": "current",
+   "source": "wiki_pritzker",
+   "note": "남매. 하얏트 창업 가문"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "도널드 트럼프 주니어"
+   },
+   "status": "current",
+   "source": "wiki_trumpjr",
+   "note": "부자. 트럼프 주니어는 트럼프 미디어 이사·1789 캐피털 파트너"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "amazon",
+    "person": "제프 베이조스"
+   },
+   "b": {
+    "entity": "amazon",
+    "person": "워싱턴포스트 소유"
+   },
+   "status": "current",
+   "source": "wiki_bezos",
+   "note": "2013년 개인 회사로 2억 5천만 달러에 인수"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "tko",
+    "person": "TKO 그룹"
+   },
+   "b": {
+    "entity": "mcmahon",
+    "person": "WWE(맥마흔 가문 창업)"
+   },
+   "status": "current",
+   "source": "wiki_mcmahon",
+   "note": "WWE는 2023년 UFC와 합쳐 TKO 그룹이 됨. 빈스 맥마흔은 2024년 사임"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "berkshire",
+    "person": "버크셔 해서웨이"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "BNSF·가이코 100%"
+   },
+   "status": "current",
+   "source": "wiki_brk",
+   "note": "비상장 자회사 철도·보험"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "lds",
+    "person": "후기성도 교회"
+   },
+   "b": {
+    "entity": "ensign",
+    "person": "투자회사 엔사인 피크 운영"
+   },
+   "status": "current",
+   "source": "wiki_ensign",
+   "note": "후기성도 교회 투자회사. 애플·마이크로소프트 등 수백 종목 소액 보유"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "doge",
+    "person": "정부효율부(DOGE) 이끎(2025)"
+   },
+   "status": "current",
+   "source": "wiki_doge",
+   "note": "2025년 1월 트럼프 행정부 특별공무원으로 DOGE를 이끌다 5월 말 떠남"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "us_wh",
+    "person": "45·47대 대통령"
+   },
+   "status": "current",
+   "source": "wiki_trump",
+   "note": "공화당. 2017~2021, 2025~"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "gop",
+    "person": "공화당"
+   },
+   "status": "current",
+   "source": "wiki_trump",
+   "note": ""
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "kushner",
+    "person": "재러드 쿠슈너"
+   },
+   "b": {
+    "entity": "us_wh",
+    "person": "백악관 선임고문(2017~2021)"
+   },
+   "status": "current",
+   "source": "wiki_jared",
+   "note": ""
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "lutnick",
+    "person": "하워드 러트닉"
+   },
+   "b": {
+    "entity": "us_commerce",
+    "person": "상무부 장관(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_lutnick",
+   "note": "캔터 피츠제럴드 CEO 출신"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "mcmahon",
+    "person": "린다 맥마흔"
+   },
+   "b": {
+    "entity": "us_education",
+    "person": "교육부 장관(2025~)"
+   },
+   "status": "current",
+   "source": "wiki_mcmahon",
+   "note": "WWE 공동창업자, 1기 중소기업청장"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "pritzker",
+    "person": "J.B. 프리츠커"
+   },
+   "b": {
+    "entity": "illinois",
+    "person": "일리노이 주지사(2019~, 민주당)"
+   },
+   "status": "current",
+   "source": "wiki_pritzker",
+   "note": ""
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "pritzker",
+    "person": "페니 프리츠커"
+   },
+   "b": {
+    "entity": "us_commerce",
+    "person": "상무부 장관(2013~2017)"
+   },
+   "status": "current",
+   "source": "wiki_pritzker",
+   "note": "하얏트 이사 출신"
+  },
+  {
+   "id": "pt09",
+   "type": "party",
+   "a": {
+    "entity": "bloomberg",
+    "person": "마이클 블룸버그"
+   },
+   "b": {
+    "entity": "nyc",
+    "person": "뉴욕시장(2002~2013)"
+   },
+   "status": "current",
+   "source": "wiki_bloomberg",
+   "note": "2020년 민주당 대선 경선 출마"
+  },
+  {
+   "id": "pt10",
+   "type": "party",
+   "a": {
+    "entity": "tillerson",
+    "person": "렉스 틸러슨"
+   },
+   "b": {
+    "entity": "us_state",
+    "person": "국무장관(2017~2018)"
+   },
+   "status": "current",
+   "source": "wiki_tillerson",
+   "note": "엑슨모빌 CEO(2006~2016) 출신"
+  },
+  {
+   "id": "pt11",
+   "type": "party",
+   "a": {
+    "entity": "goldman",
+    "person": "행크 폴슨"
+   },
+   "b": {
+    "entity": "us_treasury",
+    "person": "재무장관(2006~2009)"
+   },
+   "status": "current",
+   "source": "wiki_paulson",
+   "note": "골드만삭스 CEO 출신"
+  },
+  {
+   "id": "pt12",
+   "type": "party",
+   "a": {
+    "entity": "goldman",
+    "person": "스티븐 므누신"
+   },
+   "b": {
+    "entity": "us_treasury",
+    "person": "재무장관(2017~2021)"
+   },
+   "status": "current",
+   "source": "wiki_mnuchin",
+   "note": "골드만삭스 출신"
+  },
+  {
+   "id": "pt13",
+   "type": "party",
+   "a": {
+    "entity": "cheney",
+    "person": "딕 체니"
+   },
+   "b": {
+    "entity": "us_vp",
+    "person": "부통령(2001~2009)"
+   },
+   "status": "current",
+   "source": "wiki_cheney",
+   "note": "핼리버튼 CEO(1995~2000) 출신"
+  },
+  {
+   "id": "pt14",
+   "type": "party",
+   "a": {
+    "entity": "usgov",
+    "person": "미국 연방정부"
+   },
+   "b": {
+    "entity": "us_commerce",
+    "person": "인텔 지분 9.9% 취득(2025.8)"
+   },
+   "status": "current",
+   "source": "wiki_intel",
+   "note": "CHIPS법 보조금을 지분으로 바꿈"
+  }
+ ]
+}

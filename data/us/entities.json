@@ -1,0 +1,249 @@
+{
+ "_doc": "미국 가문·정치 기구. 오너 그룹은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "trump",
+   "name": "트럼프 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "도널드 트럼프(45·47대 대통령) 가문. 트럼프 미디어(DJT)·트럼프 오거니제이션",
+   "pol": true
+  },
+  {
+   "id": "kushner",
+   "name": "쿠슈너 가문",
+   "kind": "family",
+   "sector": "건설·기계",
+   "count": null,
+   "note": "부동산 쿠슈너 컴퍼니스 가문. 재러드 쿠슈너(전 백악관 선임고문, 어피니티 파트너스), 동생 조시 쿠슈너(스라이브 캐피털)",
+   "pol": true
+  },
+  {
+   "id": "wojcicki",
+   "name": "워치츠키 가문",
+   "kind": "family",
+   "sector": "인터넷·IT·게임",
+   "count": null,
+   "note": "앤 워치츠키(23andMe 공동창업자), 수전 워치츠키(유튜브 CEO 2014~2023, 2024년 별세) 자매"
+  },
+  {
+   "id": "scott",
+   "name": "매켄지 스콧",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "소설가·자선가. 제프 베이조스와 1993년 결혼, 2019년 이혼하며 아마존 지분 4%를 받음"
+  },
+  {
+   "id": "frenchgates",
+   "name": "멀린다 프렌치 게이츠",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "빌 게이츠와 1994년 결혼, 2021년 이혼. 피보털 벤처스"
+  },
+  {
+   "id": "kroenke",
+   "name": "크롱키 가문",
+   "kind": "family",
+   "sector": "엔터·미디어",
+   "count": null,
+   "note": "스탠 크롱키(크롱키 스포츠: LA 램스·아스널 등). 부인 앤 월턴 크롱키는 월마트 창업 가문"
+  },
+  {
+   "id": "mcmahon",
+   "name": "맥마흔 가문",
+   "kind": "family",
+   "sector": "엔터·미디어",
+   "count": null,
+   "note": "WWE 창업 가문. 린다 맥마흔(교육부 장관 2025~), 빈스 맥마흔(WWE 공동창업자)",
+   "pol": true
+  },
+  {
+   "id": "lutnick",
+   "name": "하워드 러트닉",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "캔터 피츠제럴드 CEO(1991~2025), 상무부 장관(2025~)",
+   "pol": true
+  },
+  {
+   "id": "ensign",
+   "name": "엔사인 피크 어드바이저스(후기성도 교회 투자회사)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "후기성도 교회(모르몬교)의 투자회사. 미국 상장주식을 13F로 공시하며, 2023년 SEC가 보유 공시 회피로 500만 달러 벌금"
+  },
+  {
+   "id": "gates",
+   "name": "빌 게이츠(마이크로소프트 공동창업자)",
+   "kind": "family",
+   "sector": "인터넷·IT·게임",
+   "count": null,
+   "note": "마이크로소프트 공동창업자(1975), 게이츠 재단"
+  },
+  {
+   "id": "tillerson",
+   "name": "렉스 틸러슨",
+   "kind": "family",
+   "sector": "에너지·화학·소재",
+   "count": null,
+   "note": "엑슨모빌 CEO(2006~2016), 국무장관(2017~2018)",
+   "pol": true
+  },
+  {
+   "id": "goldman",
+   "name": "골드만삭스 출신 관료",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "골드만삭스 CEO·임원 출신 재무장관들(행크 폴슨, 스티븐 므누신 등)",
+   "pol": true
+  },
+  {
+   "id": "cheney",
+   "name": "딕 체니",
+   "kind": "family",
+   "sector": "에너지·화학·소재",
+   "count": null,
+   "note": "핼리버튼 CEO(1995~2000), 46대 부통령(2001~2009), 2025년 별세",
+   "pol": true
+  },
+  {
+   "id": "lds",
+   "name": "예수그리스도 후기성도 교회",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "note": "솔트레이크시티에 본부를 둔 교회. 투자회사 엔사인 피크 어드바이저스를 운영"
+  },
+  {
+   "id": "us_wh",
+   "name": "미국 대통령·백악관",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "행정부 수반",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_treasury",
+   "name": "미국 재무부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 재무부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_commerce",
+   "name": "미국 상무부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 상무부. 2025년 인텔 지분 투자 집행(CHIPS 보조금 전환)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_state",
+   "name": "미국 국무부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "외교 담당 부처",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_education",
+   "name": "미국 교육부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 교육부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "doge",
+   "name": "정부효율부(DOGE)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "2025년 대통령령으로 만든 연방 지출 감축 조직",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "gop",
+   "name": "공화당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "미국 양대 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "dem",
+   "name": "민주당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "미국 양대 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "nyc",
+   "name": "뉴욕시",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "뉴욕시 정부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "illinois",
+   "name": "일리노이주",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "일리노이주 정부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "us_vp",
+   "name": "미국 부통령",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "부통령",
+   "pol": true,
+   "party": true
+  }
+ ]
+}
