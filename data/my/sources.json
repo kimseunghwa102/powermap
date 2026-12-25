@@ -1,0 +1,94 @@
+{
+ "sources": [
+  {
+   "id": "w_ibrahim",
+   "name": "위키백과, 술탄 이브라힘",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_of_Johor"
+  },
+  {
+   "id": "w_anwar",
+   "name": "위키백과, 안와르 이브라힘",
+   "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim"
+  },
+  {
+   "id": "w_khazanah",
+   "name": "위키백과, 카자나 나시오날",
+   "url": "https://en.wikipedia.org/wiki/Khazanah_Nasional"
+  },
+  {
+   "id": "w_petronas",
+   "name": "위키백과, 페트로나스",
+   "url": "https://en.wikipedia.org/wiki/Petronas"
+  },
+  {
+   "id": "w_epf",
+   "name": "위키백과, 근로자적립기금",
+   "url": "https://en.wikipedia.org/wiki/Employees_Provident_Fund_(Malaysia)"
+  },
+  {
+   "id": "w_lth",
+   "name": "위키백과, 타붕하지",
+   "url": "https://en.wikipedia.org/wiki/Tabung_Haji"
+  },
+  {
+   "id": "w_najib",
+   "name": "위키백과, 나집 라작",
+   "url": "https://en.wikipedia.org/wiki/Najib_Razak"
+  },
+  {
+   "id": "w_nazir",
+   "name": "위키백과, 나지르 라작",
+   "url": "https://en.wikipedia.org/wiki/Nazir_Razak"
+  },
+  {
+   "id": "w_zafrul",
+   "name": "위키백과, 텡쿠 자프룰 아지즈",
+   "url": "https://en.wikipedia.org/wiki/Tengku_Zafrul_Aziz"
+  },
+  {
+   "id": "w_taib",
+   "name": "위키백과, 타이브 마흐무드",
+   "url": "https://en.wikipedia.org/wiki/Abdul_Taib_Mahmud"
+  },
+  {
+   "id": "w_sepawi",
+   "name": "위키백과, 타안 홀딩스",
+   "url": "https://en.wikipedia.org/wiki/Ta_Ann_Holdings"
+  },
+  {
+   "id": "w_quek",
+   "name": "위키백과, 퀙렝찬",
+   "url": "https://en.wikipedia.org/wiki/Quek_Leng_Chan"
+  },
+  {
+   "id": "w_genting",
+   "name": "위키백과, 림콕타이",
+   "url": "https://en.wikipedia.org/wiki/Lim_Kok_Thay"
+  },
+  {
+   "id": "w_ytl",
+   "name": "위키백과, 프랜시스 여",
+   "url": "https://en.wikipedia.org/wiki/Francis_Yeoh"
+  },
+  {
+   "id": "w_kuok",
+   "name": "위키백과, 로버트 쿠옥",
+   "url": "https://en.wikipedia.org/wiki/Robert_Kuok"
+  },
+  {
+   "id": "sws",
+   "name": "Simply Wall St, 말레이시아 상장사 주주 현황 (2026.12 확인)",
+   "url": "https://simplywall.st/stocks/my"
+  },
+  {
+   "id": "forbes",
+   "name": "Forbes, Malaysia's 50 Richest 2026 (2026.4.15)",
+   "url": "https://www.forbes.com/lists/malaysia-billionaires/"
+  },
+  {
+   "id": "tv",
+   "name": "TradingView, 말레이시아 시가총액 순위 (2026.12.25)",
+   "url": "https://www.tradingview.com/markets/stocks-malaysia/market-movers-large-cap/"
+  }
+ ]
+}

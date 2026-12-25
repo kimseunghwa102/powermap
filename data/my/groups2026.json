@@ -1,0 +1,286 @@
+{
+"_doc": "말레이시아 기업집단. 정부 지정 명단이 없어 정부계 투자기관(GLIC)과 국영기업, 가문 그룹으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-25",
+"totals": {
+"groups": 25
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "khazanah",
+"rank": 1,
+"name": "카자나 나시오날",
+"owner": "재무부 법인(이사회 의장: 총리)",
+"ownerCorp": true,
+"affiliates": 8,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "pnb",
+"rank": 2,
+"name": "국민투자공사(PNB)",
+"owner": "정부 신탁기금(아마나 사함 부미푸트라)",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "petronas",
+"rank": 3,
+"name": "페트로나스",
+"owner": "말레이시아 정부(100%)",
+"ownerCorp": true,
+"affiliates": 7,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "teh",
+"rank": 4,
+"name": "테 가문(퍼블릭뱅크)",
+"owner": "故 테홍피오 가문(콘솔리데이티드 테 홀딩스)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "hongleong",
+"rank": 5,
+"name": "퀙 가문(홍릉 그룹)",
+"owner": "퀙렝찬",
+"ownerCorp": false,
+"affiliates": 7,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "sunway",
+"rank": 6,
+"name": "제프리 체아(선웨이)",
+"owner": "제프리 체아(액티브 에퀴티)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "ytl",
+"rank": 7,
+"name": "여 가문(YTL)",
+"owner": "여통레이 앤드 선즈(프랜시스 여 남매)",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "koon",
+"rank": 8,
+"name": "쿤 가문(프레스메탈)",
+"owner": "쿤포켕 남매(알파 마일스톤)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "ioi",
+"rank": 9,
+"name": "리 가문(IOI)",
+"owner": "리여초·리여셍(프로그레시브 홀딩스)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "epf",
+"rank": 10,
+"name": "근로자적립기금(EPF)",
+"owner": "재무부 산하 연금기금",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "klk",
+"rank": 11,
+"name": "리 가문(KLK·바투카완)",
+"owner": "리오이히안·리하우히안",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ananda",
+"rank": 12,
+"name": "크리슈난 가문(우사하 테가스)",
+"owner": "故 아난다 크리슈난 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "igb",
+"rank": 13,
+"name": "탄 가문(IGB)",
+"owner": "탄친남 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "genting",
+"rank": 14,
+"name": "림 가문(겐팅)",
+"owner": "림콕타이(파크뷰 매니지먼트)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "johor",
+"rank": 15,
+"name": "조호르 주정부(JCorp)",
+"owner": "조호르 코퍼레이션",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "kuok",
+"rank": 16,
+"name": "쿠옥 가문(로버트 쿠옥)",
+"owner": "쿠옥 그룹",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "chinhin",
+"rank": 17,
+"name": "차우 가문(친힌)",
+"owner": "차우벵텍",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "berjaya",
+"rank": 18,
+"name": "빈센트 탄(버자야)",
+"owner": "빈센트 탄",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "hapseng",
+"rank": 19,
+"name": "라우초쿤(합셍)",
+"owner": "라우초쿤(겍포 홀딩스)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "lth",
+"rank": 20,
+"name": "타붕하지(순례기금)",
+"owner": "총리실 산하 순례 저축기금",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "hextar",
+"rank": 21,
+"name": "옹순호(헥스타)",
+"owner": "옹순호 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "syedmokhtar",
+"rank": 22,
+"name": "사이드 목타르 알부카리",
+"owner": "사이드 목타르 알부카리(에티카·MMC)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "taib",
+"rank": 23,
+"name": "타이브 가문(사라왁)",
+"owner": "故 타이브 마흐무드 가문·사촌 압둘 하메드 세파위",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "airasia",
+"rank": 24,
+"name": "토니 페르난데스(에어아시아)",
+"owner": "토니 페르난데스·카마루딘 메라눈",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "ltat",
+"rank": 25,
+"name": "군인연금기금(LTAT)",
+"owner": "국방부 산하",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

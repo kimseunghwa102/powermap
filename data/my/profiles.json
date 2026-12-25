@@ -1,0 +1,226 @@
+{
+ "_doc": "인물 파일(공개 경영·공직 정보만).",
+ "sources": {
+  "w_ibrahim": {
+   "name": "위키백과, 술탄 이브라힘",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_of_Johor"
+  },
+  "w_anwar": {
+   "name": "위키백과, 안와르 이브라힘",
+   "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim"
+  },
+  "w_khazanah": {
+   "name": "위키백과, 카자나 나시오날",
+   "url": "https://en.wikipedia.org/wiki/Khazanah_Nasional"
+  },
+  "w_petronas": {
+   "name": "위키백과, 페트로나스",
+   "url": "https://en.wikipedia.org/wiki/Petronas"
+  },
+  "w_epf": {
+   "name": "위키백과, 근로자적립기금",
+   "url": "https://en.wikipedia.org/wiki/Employees_Provident_Fund_(Malaysia)"
+  },
+  "w_lth": {
+   "name": "위키백과, 타붕하지",
+   "url": "https://en.wikipedia.org/wiki/Tabung_Haji"
+  },
+  "w_najib": {
+   "name": "위키백과, 나집 라작",
+   "url": "https://en.wikipedia.org/wiki/Najib_Razak"
+  },
+  "w_nazir": {
+   "name": "위키백과, 나지르 라작",
+   "url": "https://en.wikipedia.org/wiki/Nazir_Razak"
+  },
+  "w_zafrul": {
+   "name": "위키백과, 텡쿠 자프룰 아지즈",
+   "url": "https://en.wikipedia.org/wiki/Tengku_Zafrul_Aziz"
+  },
+  "w_taib": {
+   "name": "위키백과, 타이브 마흐무드",
+   "url": "https://en.wikipedia.org/wiki/Abdul_Taib_Mahmud"
+  },
+  "w_sepawi": {
+   "name": "위키백과, 타안 홀딩스",
+   "url": "https://en.wikipedia.org/wiki/Ta_Ann_Holdings"
+  },
+  "w_quek": {
+   "name": "위키백과, 퀙렝찬",
+   "url": "https://en.wikipedia.org/wiki/Quek_Leng_Chan"
+  },
+  "w_genting": {
+   "name": "위키백과, 림콕타이",
+   "url": "https://en.wikipedia.org/wiki/Lim_Kok_Thay"
+  },
+  "w_ytl": {
+   "name": "위키백과, 프랜시스 여",
+   "url": "https://en.wikipedia.org/wiki/Francis_Yeoh"
+  },
+  "w_kuok": {
+   "name": "위키백과, 로버트 쿠옥",
+   "url": "https://en.wikipedia.org/wiki/Robert_Kuok"
+  },
+  "sws": {
+   "name": "Simply Wall St, 말레이시아 상장사 주주 현황 (2026.12 확인)",
+   "url": "https://simplywall.st/stocks/my"
+  },
+  "forbes": {
+   "name": "Forbes, Malaysia's 50 Richest 2026 (2026.4.15)",
+   "url": "https://www.forbes.com/lists/malaysia-billionaires/"
+  },
+  "tv": {
+   "name": "TradingView, 말레이시아 시가총액 순위 (2026.12.25)",
+   "url": "https://www.tradingview.com/markets/stocks-malaysia/market-movers-large-cap/"
+  }
+ },
+ "profiles": {
+  "johor_royal:술탄 이브라힘": {
+   "role": "조호르 술탄(2010~), 17대 말레이시아 국왕(2024~)",
+   "holdings": [
+    "버자야 애셋 12.4%(Simply Wall St, 2026.12)"
+   ],
+   "src": "w_ibrahim",
+   "checked": true
+  },
+  "johor_royal:툰쿠 이스마일": {
+   "role": "조호르 왕세자·섭정, 축구단 조호르 다룰타짐 구단주",
+   "holdings": [
+    "TMC 라이프사이언스 7.64%(Simply Wall St, 2026.12)"
+   ],
+   "src": "w_ibrahim",
+   "checked": true
+  },
+  "anwar:안와르 이브라힘": {
+   "role": "10대 총리(2022~), 재무장관 겸임, 인민정의당 총재",
+   "holdings": [],
+   "src": "w_anwar",
+   "checked": true
+  },
+  "razak:나집 라작": {
+   "role": "6대 총리(2009~2018), 1MDB 사건으로 수감",
+   "holdings": [],
+   "src": "w_najib",
+   "checked": true
+  },
+  "razak:나지르 라작": {
+   "role": "CIMB 그룹 CEO(1999~2014)·회장(2014~2018), 나집 라작의 동생",
+   "holdings": [],
+   "src": "w_nazir",
+   "checked": true
+  },
+  "zafrul:텡쿠 자프룰 아지즈": {
+   "role": "CIMB CEO(2015~2020), 재무장관(2020~2023), 투자통상산업장관(2023~2025)",
+   "holdings": [],
+   "src": "w_zafrul",
+   "checked": true
+  },
+  "kuok:로버트 쿠옥": {
+   "role": "쿠옥 그룹 창업자(PPB·샹그릴라·케리·윌마)",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 1위)",
+     "value": "136억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "w_kuok",
+   "checked": true
+  },
+  "hongleong:퀙렝찬": {
+   "role": "홍릉 그룹(말레이시아) 회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 5위)",
+     "value": "75억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "w_quek",
+   "checked": true
+  },
+  "genting:림콕타이": {
+   "role": "겐팅 그룹 회장·CEO, 창업자 림고통의 아들",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 15위)",
+     "value": "16.5억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "w_genting",
+   "checked": true
+  },
+  "ytl:프랜시스 여": {
+   "role": "YTL 그룹 회장",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 9위(남매))",
+     "value": "41억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "w_ytl",
+   "checked": true
+  },
+  "sunway:제프리 체아": {
+   "role": "선웨이 그룹 창업자·회장",
+   "holdings": [
+    "액티브 에퀴티 경유 선웨이 50.8%"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 8위)",
+     "value": "53억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "syedmokhtar:사이드 목타르 알부카리": {
+   "role": "MMC·DRB-하이콤·트레이드윈즈 등 소유",
+   "holdings": [
+    "에티카 경유 DRB-하이콤 55.9%"
+   ],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 10위)",
+     "value": "35억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "berjaya:빈센트 탄": {
+   "role": "버자야 그룹 창업자",
+   "holdings": [],
+   "wealth": [
+    {
+     "label": "순자산(포브스 말레이시아 2026 29위)",
+     "value": "9.4억 달러",
+     "src": "forbes"
+    }
+   ],
+   "src": "forbes",
+   "checked": true
+  },
+  "airasia:토니 페르난데스": {
+   "role": "에어아시아·캐피털 A 공동창업자",
+   "holdings": [],
+   "src": "forbes",
+   "checked": true
+  },
+  "taib:타이브 마흐무드": {
+   "role": "사라왁 주총리(1981~2014)·주지사(2014~2024), 2024년 별세",
+   "holdings": [],
+   "src": "w_taib",
+   "checked": true
+  }
+ }
+}

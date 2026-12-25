@@ -1,0 +1,365 @@
+{
+ "_doc": "말레이시아 재계·왕실·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "johor_royal",
+    "person": "술탄 이브라힘"
+   },
+   "b": {
+    "entity": "agong",
+    "person": "17대 국왕(2024.1.31~)"
+   },
+   "status": "current",
+   "source": "w_ibrahim",
+   "note": "조호르 술탄(2010~)"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "johor_royal",
+    "person": "술탄 이브라힘"
+   },
+   "b": {
+    "entity": "berjaya",
+    "person": "빈센트 탄"
+   },
+   "status": "current",
+   "source": "w_ibrahim",
+   "note": "버자야 애셋 공동 주주(술탄 12.4%, 버자야 코프 6.9%)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "anwar",
+    "person": "안와르 이브라힘"
+   },
+   "b": {
+    "entity": "pm",
+    "person": "10대 총리(2022.11~)"
+   },
+   "status": "current",
+   "source": "w_anwar",
+   "note": ""
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "anwar",
+    "person": "안와르 이브라힘"
+   },
+   "b": {
+    "entity": "pkr",
+    "person": "인민정의당 총재"
+   },
+   "status": "current",
+   "source": "w_anwar",
+   "note": ""
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "anwar",
+    "person": "안와르 이브라힘"
+   },
+   "b": {
+    "entity": "mof",
+    "person": "재무장관 겸임(2022~)"
+   },
+   "status": "current",
+   "source": "w_anwar",
+   "note": ""
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "khazanah",
+    "person": "카자나 나시오날"
+   },
+   "b": {
+    "entity": "pm",
+    "person": "이사회 의장: 총리"
+   },
+   "status": "current",
+   "source": "w_khazanah",
+   "note": "재무부 법인(MOF Inc.) 소유"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "petronas",
+    "person": "페트로나스"
+   },
+   "b": {
+    "entity": "pm",
+    "person": "석유개발법(1974)에 따라 총리 직속"
+   },
+   "status": "current",
+   "source": "w_petronas",
+   "note": ""
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "epf",
+    "person": "근로자적립기금"
+   },
+   "b": {
+    "entity": "mof",
+    "person": "재무부 산하"
+   },
+   "status": "current",
+   "source": "w_epf",
+   "note": ""
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "lth",
+    "person": "타붕하지"
+   },
+   "b": {
+    "entity": "pm",
+    "person": "총리실 산하 무슬림 순례 저축기금"
+   },
+   "status": "current",
+   "source": "w_lth",
+   "note": "이슬람은행 48.9%, 타카풀 30.8% 보유"
+  },
+  {
+   "id": "pt09",
+   "type": "party",
+   "a": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "b": {
+    "entity": "pm",
+    "person": "6대 총리(2009~2018)"
+   },
+   "status": "current",
+   "source": "w_najib",
+   "note": "1MDB 횡령 사건으로 2022년 수감"
+  },
+  {
+   "id": "pt10",
+   "type": "party",
+   "a": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "b": {
+    "entity": "umno",
+    "person": "UMNO 총재(2009~2018)"
+   },
+   "status": "current",
+   "source": "w_najib",
+   "note": ""
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "나지르 라작"
+   },
+   "status": "current",
+   "source": "w_nazir",
+   "note": "형제"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "razak",
+    "person": "나지르 라작"
+   },
+   "b": {
+    "entity": "khazanah",
+    "person": "CIMB 그룹 CEO(1999~2014)·회장(2014~2018)"
+   },
+   "status": "current",
+   "source": "w_nazir",
+   "note": "CIMB는 카자나 계열"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "zafrul",
+    "person": "텡쿠 자프룰 아지즈"
+   },
+   "b": {
+    "entity": "khazanah",
+    "person": "CIMB 그룹 CEO(2015~2020)"
+   },
+   "status": "current",
+   "source": "w_zafrul",
+   "note": ""
+  },
+  {
+   "id": "pt11",
+   "type": "party",
+   "a": {
+    "entity": "zafrul",
+    "person": "텡쿠 자프룰 아지즈"
+   },
+   "b": {
+    "entity": "mof",
+    "person": "재무장관(2020~2023)"
+   },
+   "status": "current",
+   "source": "w_zafrul",
+   "note": ""
+  },
+  {
+   "id": "pt12",
+   "type": "party",
+   "a": {
+    "entity": "zafrul",
+    "person": "텡쿠 자프룰 아지즈"
+   },
+   "b": {
+    "entity": "miti",
+    "person": "투자통상산업장관(2023~2025)"
+   },
+   "status": "current",
+   "source": "w_zafrul",
+   "note": ""
+  },
+  {
+   "id": "pt13",
+   "type": "party",
+   "a": {
+    "entity": "taib",
+    "person": "타이브 마흐무드"
+   },
+   "b": {
+    "entity": "sarawak_gov",
+    "person": "사라왁 주총리(1981~2014)·주지사(2014~2024)"
+   },
+   "status": "current",
+   "source": "w_taib",
+   "note": "2024년 별세. 가문이 차야 마타 사라왁 대주주"
+  },
+  {
+   "id": "pt14",
+   "type": "party",
+   "a": {
+    "entity": "taib",
+    "person": "타이브 마흐무드"
+   },
+   "b": {
+    "entity": "gps",
+    "person": "PBB(현 GPS) 총재"
+   },
+   "status": "current",
+   "source": "w_taib",
+   "note": ""
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "taib",
+    "person": "타이브 마흐무드"
+   },
+   "b": {
+    "entity": "taib",
+    "person": "압둘 하메드 세파위"
+   },
+   "status": "current",
+   "source": "w_sepawi",
+   "note": "사촌. 세파위는 타안 홀딩스 회장"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "hongleong",
+    "person": "퀙렝찬"
+   },
+   "b": {
+    "entity": "kwek_sg",
+    "person": "퀙렝벵"
+   },
+   "status": "current",
+   "source": "w_quek",
+   "note": "사촌. 싱가포르 홍릉 그룹은 별도 경영"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "genting",
+    "person": "림콕타이"
+   },
+   "b": {
+    "entity": "genting",
+    "person": "림고통(창업자)"
+   },
+   "status": "current",
+   "source": "w_genting",
+   "note": "부자. 림고통 2007년 별세"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "ytl",
+    "person": "프랜시스 여"
+   },
+   "b": {
+    "entity": "ytl",
+    "person": "여통레이(창업자)"
+   },
+   "status": "current",
+   "source": "w_ytl",
+   "note": "부자. 여통레이 2017년 별세"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "kuok",
+    "person": "로버트 쿠옥"
+   },
+   "b": {
+    "entity": "kuok",
+    "person": "쿠옥쿤홍(윌마 인터내셔널)"
+   },
+   "status": "current",
+   "source": "w_kuok",
+   "note": "숙질"
+  },
+  {
+   "id": "pt15",
+   "type": "party",
+   "a": {
+    "entity": "sarawak_gov",
+    "person": "사라왁 주정부"
+   },
+   "b": {
+    "entity": "gps",
+    "person": "GPS 집권"
+   },
+   "status": "current",
+   "source": "w_taib",
+   "note": ""
+  }
+ ]
+}

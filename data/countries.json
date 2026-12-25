@@ -63,6 +63,13 @@
    "status": "ready",
    "data": "data/in/",
    "title": "인도 증시는 가문과 국가 중 누가 쥐고 있을까"
+  },
+  {
+   "id": "my",
+   "name": "말레이시아",
+   "status": "ready",
+   "data": "data/my/",
+   "title": "말레이시아 증시는 정부와 화교 가문 중 누가 쥐고 있을까"
   }
  ]
 }

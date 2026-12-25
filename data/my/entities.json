@@ -1,0 +1,144 @@
+{
+ "_doc": "말레이시아 왕실·정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "johor_royal",
+   "name": "조호르 왕실",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "술탄 이브라힘(조호르 술탄, 17대 국왕 2024~)과 툰쿠 이스마일(왕세자·섭정). 버자야 애셋·TMC 라이프사이언스 주주",
+   "pol": true
+  },
+  {
+   "id": "razak",
+   "name": "라작 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "툰 압둘 라작(2대 총리)의 아들들. 나집 라작(6대 총리, 1MDB 사건으로 수감), 나지르 라작(CIMB 전 CEO·회장)",
+   "pol": true
+  },
+  {
+   "id": "anwar",
+   "name": "안와르 이브라힘",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "10대 총리(2022~, 인민정의당 PKR), 재무장관 겸임",
+   "pol": true
+  },
+  {
+   "id": "zafrul",
+   "name": "텡쿠 자프룰 아지즈",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "CIMB CEO(2015~2020) → 재무장관(2020~2023) → 투자통상산업장관(2023~2025)",
+   "pol": true
+  },
+  {
+   "id": "kwek_sg",
+   "name": "퀙렝벵(싱가포르 홍릉 그룹)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "싱가포르 홍릉 그룹 회장, 퀙렝찬의 사촌"
+  },
+  {
+   "id": "agong",
+   "name": "말레이시아 국왕(아공)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "9개 주 술탄이 5년씩 돌아가며 맡는 국가원수",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pm",
+   "name": "총리·총리실",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "행정부 수반. 카자나 이사회 의장, 페트로나스·타붕하지 감독",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "mof",
+   "name": "재무부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 재무부. EPF·KWAP 감독",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "miti",
+   "name": "투자통상산업부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "연방 투자통상산업부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "sarawak_gov",
+   "name": "사라왁 주정부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "사라왁 주. 아핀 은행 30%, 빈툴루 항만 27% 보유",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "umno",
+   "name": "통일말레이국민조직(UMNO)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "1957~2018 집권당. 현재 연립정부 참여",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pkr",
+   "name": "인민정의당(PKR)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "안와르 이브라힘의 정당. 2022년부터 집권 연립 주도",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "gps",
+   "name": "사라왁 정당연합(GPS)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "사라왁 집권 연합(PBB 등)",
+   "pol": true,
+   "party": true
+  }
+ ]
+}
