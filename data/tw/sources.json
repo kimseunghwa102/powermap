@@ -59,6 +59,11 @@
    "id": "djstk",
    "name": "이사·감사 지분 신고 (MoneyDJ, 푸본증권 화면, 2026.11)",
    "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zck/zck_2880.djhtm"
+  },
+  {
+   "id": "fill26",
+   "name": "이사·감사 지분 신고 (공개정보관측소, MoneyDJ 푸본증권 화면, 2026.11)",
+   "url": "https://fubon-ebrokerdj.fbs.com.tw/"
   }
  ]
 }
