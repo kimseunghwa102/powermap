@@ -1,0 +1,330 @@
+{
+"_doc": "캐나다 기업집단. 정부 지정 명단이 없어 지배 가문·창업자·외국 모회사·정부 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 29
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "lutke",
+"rank": 1,
+"name": "토비 뤼트케(쇼피파이 창업자)",
+"owner": "토비 뤼트케",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "brookfield",
+"rank": 2,
+"name": "브룩필드",
+"owner": "브루스 플랫(파트너 지배)",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "desmarais",
+"rank": 3,
+"name": "데마레 가문(파워 코퍼레이션)",
+"owner": "앙드레·폴 데마레 주니어",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "weston",
+"rank": 4,
+"name": "웨스턴 가문(조지 웨스턴)",
+"owner": "갤런 G. 웨스턴",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "couchetard",
+"rank": 5,
+"name": "쿠슈타르 창업자 4인",
+"owner": "알랭 부샤르 등",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "exxon",
+"rank": 6,
+"name": "엑손모빌(미국)",
+"owner": "엑손모빌",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "constellation",
+"rank": 7,
+"name": "컨스텔레이션(마크 레너드)",
+"owner": "마크 레너드",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "thomson",
+"rank": 8,
+"name": "톰슨 가문(우드브리지)",
+"owner": "데이비드 톰슨",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "watsa",
+"rank": 9,
+"name": "프렘 왓사(페어팩스)",
+"owner": "프렘 왓사",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "3g",
+"rank": 10,
+"name": "3G 캐피털(브라질)",
+"owner": "조르즈 파울루 레만 등",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "lundin",
+"rank": 11,
+"name": "룬딘 가문(스웨덴)",
+"owner": "룬딘 가문 신탁",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "ontario",
+"rank": 12,
+"name": "온타리오주 정부",
+"owner": "온타리오주",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "bombardier",
+"rank": 13,
+"name": "봄바르디에·보두앵 가문",
+"owner": "피에르 보두앵",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "keevil",
+"rank": 14,
+"name": "킬 가문(텍)",
+"owner": "노먼 킬",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "rogers",
+"rank": 15,
+"name": "로저스 가문",
+"owner": "에드워드 로저스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "godin",
+"rank": 16,
+"name": "세르주 고댕(CGI 창업자)",
+"owner": "세르주 고댕",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "southern",
+"rank": 17,
+"name": "서던 가문(ATCO)",
+"owner": "낸시 서던",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "martinccl",
+"rank": 18,
+"name": "마틴 가문(CCL)",
+"owner": "마틴 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "saputo",
+"rank": 19,
+"name": "사푸토 가문",
+"owner": "리노 사푸토 주니어",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "peladeau",
+"rank": 20,
+"name": "펠라도 가문(퀘베코)",
+"owner": "피에르 카를 펠라도",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "billes",
+"rank": 21,
+"name": "빌스 가문(캐나디안 타이어)",
+"owner": "빌스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "cng",
+"rank": 22,
+"name": "중국황금그룹(중국 국유)",
+"owner": "중국황금그룹",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "bausch",
+"rank": 23,
+"name": "바슈 헬스(캐나다)",
+"owner": "바슈 헬스",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "sobey",
+"rank": 24,
+"name": "소비 가문(엠파이어)",
+"owner": "소비 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "irving",
+"rank": 25,
+"name": "어빙 가문",
+"owner": "어빙 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "mccain",
+"rank": 26,
+"name": "맥케인 가문",
+"owner": "맥케인 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "pattison",
+"rank": 27,
+"name": "짐 패티슨",
+"owner": "짐 패티슨",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "federal",
+"rank": 28,
+"name": "연방 정부·국민연금",
+"owner": "캐나다 연방 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "quebec",
+"rank": 29,
+"name": "퀘벡주 정부",
+"owner": "퀘벡주",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+}
+]
+}

@@ -1,0 +1,100 @@
+Royal Bank Of Canada|RY|252.13
+Shopify|SHOP|231.56
+Toronto Dominion Bank|TD|178.30
+Enbridge|ENB|109.96
+Bank of Montreal|BMO|102.73
+Scotiabank|BNS|97.43
+Brookfield Corporation|BN|95.04
+CIBC|CM|94.90
+Canadian Natural Resources|CNQ|93.81
+Agnico Eagle Mines|AEM|86.67
+Brookfield Asset Management|BAM|83.64
+CPKC (Canadian Pacific Kansas City)|CP|81.12
+Suncor Energy|SU|78.05
+Canadian National Railway|CNI|73.97
+TC Energy|TRP|71.77
+Manulife Financial|MFC|67.59
+Wheaton Precious Metals|WPM|62.18
+Great-West Lifeco|GWO.TO|58.77
+Barrick Gold|B|58.14
+Loblaw Companies|L.TO|57.23
+Alimentation Couche-Tard|ATD.TO|56.55
+Imperial Oil|IMO|55.26
+National Bank of Canada|NA.TO|55.19
+Franco-Nevada|FNV|49.49
+Cenovus Energy|CVE|48.45
+Thomson Reuters|TRI|44.29
+Fairfax Financial|FFH.TO|43.06
+Power Corporation of Canada|POW.TO|42.24
+Constellation Software|CSU.TO|41.64
+Dollarama|DOL.TO|41.60
+Sun Life Financial|SLF|38.21
+Restaurant Brands International|QSR|36.78
+Intact Financial|IFC.TO|35.16
+Nutrien|NTR|31.78
+George Weston|WN.TO|31.18
+Fortis|FTS|30.67
+Pembina Pipeline|PBA|30.55
+Cameco|CCJ|29.46
+Celestica|CLS|28.87
+Hydro One|H.TO|24.26
+Bombardier|BBD-B.TO|24.13
+Teck Resources|TECK|23.83
+Kinross Gold|KGC|22.00
+Rogers Communications|RCI|20.89
+BCE Inc.|BCE|19.59
+WSP Global|WSP.TO|19.55
+GFL Environmental|GFL|17.57
+CGI|GIB|17.50
+Tourmaline Oil|TOU.TO|16.95
+Lundin Gold|LUG.TO|16.53
+RB Global|RBA|16.53
+First Quantum Minerals|FM.TO|16.36
+Emera|EMA.TO|16.04
+Telus|TU|16.01
+Magna International|MGA|15.73
+Lundin Mining|LUN.TO|15.25
+Pan American Silver|PAAS|13.98
+IGM Financial|IGM.TO|13.83
+Whitecap Resources|WCP.TO|13.69
+Metro|MRU.TO|13.69
+Topicus|TOI.V|13.07
+iA Financial|IAG.TO|13.03
+AltaGas|ALA.TO|12.77
+TMX Group|X.TO|12.64
+Aritzia|ATZ.TO|12.25
+CCL Industries|CCL-B.TO|11.92
+Saputo|SAP.TO|11.87
+Alamos Gold|AGI|11.64
+Keyera|KEY.TO|11.62
+Equinox Gold|EQX|11.13
+Toromont|TIH.TO|10.88
+AtkinsRéalis|ATRL.TO|10.70
+Canadian Utilities|CU.TO|10.53
+lululemon athletica|LULU|10.37
+Stantec|STN|10.07
+Quebecor|QBR-B.TO|9.96
+Iamgold|IMG.TO|9.83
+CAE Inc.|CAE|9.50
+G Mining Ventures|GMIN.TO|9.43
+Capital Power|CPX.TO|9.09
+Hudbay Minerals|HBM|8.27
+Choice Properties REIT|CHP-UN.TO|8.17
+TFI International|TFII|7.74
+Finning|FTT.TO|7.63
+BlackBerry|BB|7.62
+South Bow|SOBO|7.61
+Descartes Systems Group|DSGX|7.55
+Canadian Tire|CTC.TO|7.54
+Eldorado Gold|EGO|7.52
+China Gold International Resources|CGG.TO|7.20
+Hut 8|HUT|7.07
+Bausch + Lomb|BLCO|7.02
+Empire Company|EMP-A.TO|6.87
+Dundee Precious Metals|DPM.TO|6.76
+ATCO|ACO-X.TO|6.53
+OR Royalties|OR|6.45
+B2Gold|BTG|6.45
+FirstService|FSV|6.45
+Gildan|GIL|6.39
+Triple Flag Precious Metals|TFPM|6.33

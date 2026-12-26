@@ -1,0 +1,88 @@
+{
+ "_doc": "호주 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "albanese",
+   "name": "앨버니지",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "앤서니 앨버니지(총리, 2022~, 노동당)",
+   "pol": true
+  },
+  {
+   "id": "turnbull",
+   "name": "턴불 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "맬컴 턴불(총리, 2015~2018, 자유당). 부인 루시 턴불은 시드니 시장을 지냄",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "호주 연방 정부(총리와 장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "parliament",
+   "name": "연방 의회",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "호주 연방 하원·상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "labor",
+   "name": "노동당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도좌파 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "liberal",
+   "name": "자유당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "uap",
+   "name": "통합호주당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "클라이브 파머가 세운 정당(옛 파머 연합당)",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

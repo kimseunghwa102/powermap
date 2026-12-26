@@ -1,0 +1,129 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_forrest": {
+"name": "위키백과, 앤드루 포레스트",
+"url": "https://en.wikipedia.org/wiki/Andrew_Forrest"
+},
+"w_stokes": {
+"name": "위키백과, 케리 스톡스",
+"url": "https://en.wikipedia.org/wiki/Kerry_Stokes"
+},
+"w_rinehart": {
+"name": "위키백과, 지나 라인하트",
+"url": "https://en.wikipedia.org/wiki/Gina_Rinehart"
+},
+"w_murdoch": {
+"name": "위키백과, 루퍼트 머독",
+"url": "https://en.wikipedia.org/wiki/Rupert_Murdoch"
+},
+"w_lachlan": {
+"name": "위키백과, 라클런 머독",
+"url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch"
+},
+"w_pratt": {
+"name": "위키백과, 앤서니 프랫",
+"url": "https://en.wikipedia.org/wiki/Anthony_Pratt_(businessman)"
+},
+"w_fox": {
+"name": "위키백과, 린지 폭스",
+"url": "https://en.wikipedia.org/wiki/Lindsay_Fox"
+},
+"w_palmer": {
+"name": "위키백과, 클라이브 파머",
+"url": "https://en.wikipedia.org/wiki/Clive_Palmer"
+},
+"w_turnbull": {
+"name": "위키백과, 맬컴 턴불",
+"url": "https://en.wikipedia.org/wiki/Malcolm_Turnbull"
+},
+"w_albanese": {
+"name": "위키백과, 앤서니 앨버니지",
+"url": "https://en.wikipedia.org/wiki/Anthony_Albanese"
+},
+"w_atlassian": {
+"name": "위키백과, 아틀라시안",
+"url": "https://en.wikipedia.org/wiki/Atlassian"
+},
+"w_rea": {
+"name": "위키백과, REA 그룹",
+"url": "https://en.wikipedia.org/wiki/REA_Group"
+},
+"w_yancoal": {
+"name": "위키백과, 얀콜",
+"url": "https://en.wikipedia.org/wiki/Yancoal"
+},
+"w_mmg": {
+"name": "위키백과, MMG",
+"url": "https://en.wikipedia.org/wiki/MMG_Limited"
+},
+"w_harvey": {
+"name": "위키백과, 제리 하비",
+"url": "https://en.wikipedia.org/wiki/Gerry_Harvey"
+}
+},
+"profiles": {
+"forrest:앤드루 포레스트": {
+"role": "포테스큐 회장",
+"holdings": [
+"포테스큐 약 37%(타타망 경유)"
+],
+"src": "w_forrest",
+"checked": false
+},
+"rinehart:지나 라인하트": {
+"role": "핸콕 프로스펙팅 회장",
+"holdings": [
+"핸콕 프로스펙팅"
+],
+"src": "w_rinehart",
+"checked": false
+},
+"stokes:케리 스톡스": {
+"role": "세븐 그룹 회장",
+"holdings": [
+"세븐 그룹(ACE 경유)"
+],
+"src": "w_stokes",
+"checked": false
+},
+"murdoch:라클런 머독": {
+"role": "뉴스코프 회장",
+"holdings": [
+"뉴스코프(가족 신탁 경유)"
+],
+"src": "w_lachlan",
+"checked": false
+},
+"atlassian:마이크 캐넌브룩스": {
+"role": "아틀라시안 공동창업자·CEO",
+"holdings": [
+"아틀라시안 B주"
+],
+"src": "w_atlassian",
+"checked": false
+},
+"palmer:클라이브 파머": {
+"role": "미네랄로지 소유주, 전 하원의원",
+"holdings": [
+"미네랄로지"
+],
+"src": "w_palmer",
+"checked": false
+},
+"pratt:앤서니 프랫": {
+"role": "비지 회장",
+"holdings": [
+"비지"
+],
+"src": "w_pratt",
+"checked": false
+},
+"albanese:앤서니 앨버니지": {
+"role": "총리(2022~)",
+"holdings": [],
+"src": "w_albanese",
+"checked": false
+}
+}
+}

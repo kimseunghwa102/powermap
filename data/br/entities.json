@@ -1,0 +1,105 @@
+{
+ "_doc": "브라질 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "lula",
+   "name": "룰라",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "루이스 이나시우 룰라 다시우바(대통령, 2003~2010·2023~, 노동자당)",
+   "pol": true
+  },
+  {
+   "id": "bolsonaro",
+   "name": "보우소나루 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "자이르 보우소나루(대통령, 2019~2022, 자유당). 2025년 쿠데타 모의로 대법원 유죄 판결",
+   "pol": true
+  },
+  {
+   "id": "temer",
+   "name": "테메르",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "미셰우 테메르(대통령, 2016~2018)",
+   "pol": true
+  },
+  {
+   "id": "meirelles",
+   "name": "메이렐리스",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "엔히키 메이렐리스(중앙은행 총재 2003~2010, 재무장관 2016~2018)",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "대통령·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "브라질 연방 정부(대통령과 장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "senate",
+   "name": "상원",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "브라질 연방 상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pt",
+   "name": "노동자당(PT)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도좌파 정당. 룰라가 창당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pl",
+   "name": "자유당(PL)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "우파 정당. 보우소나루 소속",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "iurd",
+   "name": "하나님의 왕국 보편교회",
+   "kind": "family",
+   "sector": "종교계",
+   "count": null,
+   "note": "1977년 에지르 마세두가 세운 교회 조직",
+   "pol": true
+  }
+ ]
+}

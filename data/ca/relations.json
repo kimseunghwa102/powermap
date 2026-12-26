@@ -1,0 +1,410 @@
+{
+"_doc": "캐나다 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "carney",
+"person": "마크 카니"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_carney",
+"note": "총리(2025년 3월~)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "carney",
+"person": "마크 카니"
+},
+"b": {
+"entity": "liberal",
+"person": ""
+},
+"status": "current",
+"source": "w_carney",
+"note": "자유당 대표(2025~)"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "carney",
+"person": "마크 카니"
+},
+"b": {
+"entity": "brookfield",
+"person": ""
+},
+"status": "past",
+"source": "w_carney",
+"note": "브룩필드 자산운용 회장(2020~2025). 총리가 되며 물러남"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "desmarais",
+"person": "앙드레 데마레"
+},
+"b": {
+"entity": "chretien",
+"person": "프랑스 크레티앵"
+},
+"status": "current",
+"source": "w_andre",
+"note": "1981년 결혼. 프랑스는 장 크레티앵 전 총리의 딸"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "desmarais",
+"person": "폴 데마레"
+},
+"b": {
+"entity": "desmarais",
+"person": "앙드레 데마레"
+},
+"status": "current",
+"source": "w_pds",
+"note": "부자. 폴 데마레(2013년 별세)가 파워 코퍼레이션을 키움"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "desmarais",
+"person": "폴 데마레"
+},
+"b": {
+"entity": "desmarais",
+"person": "폴 데마레 주니어"
+},
+"status": "current",
+"source": "w_pds",
+"note": "부자"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "chretien",
+"person": "장 크레티앵"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_chretien",
+"note": "총리(1993~2003)"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "chretien",
+"person": "장 크레티앵"
+},
+"b": {
+"entity": "liberal",
+"person": ""
+},
+"status": "past",
+"source": "w_chretien",
+"note": "자유당 대표(1990~2003)"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "martin",
+"person": "폴 마틴"
+},
+"b": {
+"entity": "desmarais",
+"person": ""
+},
+"status": "past",
+"source": "w_martin",
+"note": "파워 코퍼레이션 임원을 지냈고, 1981년 그 계열사였던 캐나다 스팀십 라인을 인수"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "martin",
+"person": "폴 마틴"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_martin",
+"note": "총리(2003~2006)"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "mulroney",
+"person": "브라이언 멀로니"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_mulroney",
+"note": "총리(1984~1993)"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "mulroney",
+"person": "브라이언 멀로니"
+},
+"b": {
+"entity": "conservative",
+"person": ""
+},
+"status": "past",
+"source": "w_mulroney",
+"note": "진보보수당 대표"
+},
+{
+"id": "o03",
+"type": "org",
+"a": {
+"entity": "mulroney",
+"person": "브라이언 멀로니"
+},
+"b": {
+"entity": "peladeau",
+"person": ""
+},
+"status": "past",
+"source": "w_mulroney",
+"note": "퀘베코 이사회 의장을 지냄"
+},
+{
+"id": "m02",
+"type": "marriage",
+"a": {
+"entity": "weston",
+"person": "갤런 웨스턴"
+},
+"b": {
+"entity": "weston",
+"person": "힐러리 웨스턴"
+},
+"status": "current",
+"source": "w_hilary",
+"note": "1966년 결혼. 갤런 웨스턴은 2021년 별세"
+},
+{
+"id": "pt08",
+"type": "party",
+"a": {
+"entity": "weston",
+"person": "힐러리 웨스턴"
+},
+"b": {
+"entity": "crown",
+"person": ""
+},
+"status": "past",
+"source": "w_hilary",
+"note": "온타리오주 부총독(1997~2002)"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "weston",
+"person": "갤런 웨스턴"
+},
+"b": {
+"entity": "weston",
+"person": "갤런 G. 웨스턴"
+},
+"status": "current",
+"source": "w_galen",
+"note": "부자. 영국 ABF의 웨스턴 가문과 같은 집안"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "thomson",
+"person": "케네스 톰슨"
+},
+"b": {
+"entity": "thomson",
+"person": "데이비드 톰슨"
+},
+"status": "current",
+"source": "w_thomson",
+"note": "부자. 할아버지 로이 톰슨은 영국 상원의원(톰슨 오브 플리트 남작)"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "rogers",
+"person": "테드 로저스"
+},
+"b": {
+"entity": "rogers",
+"person": "에드워드 로저스"
+},
+"status": "current",
+"source": "w_edward",
+"note": "부자. 2021년 가족 간 경영권 분쟁"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "rogers",
+"person": "테드 로저스"
+},
+"b": {
+"entity": "rogers",
+"person": "마사 로저스"
+},
+"status": "current",
+"source": "w_ted",
+"note": "부녀"
+},
+{
+"id": "f07",
+"type": "family",
+"a": {
+"entity": "peladeau",
+"person": "피에르 펠라도"
+},
+"b": {
+"entity": "peladeau",
+"person": "피에르 카를 펠라도"
+},
+"status": "current",
+"source": "w_pkp",
+"note": "부자. 아버지가 퀘베코 창업"
+},
+{
+"id": "pt09",
+"type": "party",
+"a": {
+"entity": "peladeau",
+"person": "피에르 카를 펠라도"
+},
+"b": {
+"entity": "pq",
+"person": ""
+},
+"status": "past",
+"source": "w_pkp",
+"note": "퀘벡당 대표(2015~2016), 주의원"
+},
+{
+"id": "pt10",
+"type": "party",
+"a": {
+"entity": "stronach",
+"person": "벨린다 스트로낙"
+},
+"b": {
+"entity": "parliament",
+"person": ""
+},
+"status": "past",
+"source": "w_belinda",
+"note": "하원의원(2004~2008)"
+},
+{
+"id": "pt11",
+"type": "party",
+"a": {
+"entity": "stronach",
+"person": "벨린다 스트로낙"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_belinda",
+"note": "인적자원부 장관(2005~2006). 보수당에서 자유당으로 옮김"
+},
+{
+"id": "m03",
+"type": "marriage",
+"a": {
+"entity": "bombardier",
+"person": "로랑 보두앵"
+},
+"b": {
+"entity": "bombardier",
+"person": "클레르 봄바르디에"
+},
+"status": "current",
+"source": "w_beaudoin",
+"note": "봄바르디에 창업자 조제프아르망 봄바르디에의 사위. 아들 피에르 보두앵이 회장"
+},
+{
+"id": "f08",
+"type": "family",
+"a": {
+"entity": "irving",
+"person": "K.C. 어빙"
+},
+"b": {
+"entity": "irving",
+"person": "아서 어빙"
+},
+"status": "current",
+"source": "w_irving",
+"note": "부자. 아서는 어빙 오일, 형제 J.K.는 J.D. 어빙을 맡음"
+},
+{
+"id": "f09",
+"type": "family",
+"a": {
+"entity": "mccain",
+"person": "해리슨 맥케인"
+},
+"b": {
+"entity": "mccain",
+"person": "월리스 맥케인"
+},
+"status": "current",
+"source": "w_mccain",
+"note": "형제. 월리스는 분가해 메이플리프 푸드를 이끎"
+},
+{
+"id": "f10",
+"type": "family",
+"a": {
+"entity": "saputo",
+"person": "주세페 사푸토"
+},
+"b": {
+"entity": "saputo",
+"person": "리노 사푸토"
+},
+"status": "current",
+"source": "w_saputo",
+"note": "부자"
+}
+]
+}

@@ -1,0 +1,187 @@
+{
+"_doc": "호주 기업집단. 정부 지정 명단이 없어 지배 가문·창업자·외국 모회사·정부 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 16
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "atlassian",
+"rank": 1,
+"name": "아틀라시안 공동창업자",
+"owner": "마이크 캐넌브룩스·스콧 파쿼",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "forrest",
+"rank": 2,
+"name": "포레스트 가문(타타망)",
+"owner": "앤드루 포레스트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "stokes",
+"rank": 3,
+"name": "스톡스 가문(ACE)",
+"owner": "케리 스톡스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "promedicus",
+"rank": 4,
+"name": "프로메디쿠스 창업자",
+"owner": "샘 후퍼트·앤서니 홀",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "murdoch",
+"rank": 5,
+"name": "머독 가문(뉴스코프)",
+"owner": "라클런 머독",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "wisetech",
+"rank": 6,
+"name": "리처드 화이트(와이즈테크 창업자)",
+"owner": "리처드 화이트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "millner",
+"rank": 7,
+"name": "밀너 가문(솔 패츠)",
+"owner": "밀너 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "minmetals",
+"rank": 8,
+"name": "중국오광그룹(중국 국유)",
+"owner": "중국오광그룹",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "wilson",
+"rank": 9,
+"name": "윌슨 가문(리스)",
+"owner": "윌슨 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "yankuang",
+"rank": 10,
+"name": "옌쾅에너지(중국 국유)",
+"owner": "산둥에너지그룹",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "harvey",
+"rank": 11,
+"name": "하비 가문(하비 노먼)",
+"owner": "제리 하비·케이티 페이지",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "rinehart",
+"rank": 12,
+"name": "라인하트 가문(핸콕)",
+"owner": "지나 라인하트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "pratt",
+"rank": 13,
+"name": "프랫 가문(비지)",
+"owner": "앤서니 프랫",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "fox",
+"rank": 14,
+"name": "폭스 가문(린폭스)",
+"owner": "린지 폭스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "palmer",
+"rank": 15,
+"name": "클라이브 파머",
+"owner": "클라이브 파머",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "commonwealth",
+"rank": 16,
+"name": "연방 정부",
+"owner": "호주 연방 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

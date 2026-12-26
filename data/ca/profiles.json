@@ -1,0 +1,167 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_carney": {
+"name": "위키백과, 마크 카니",
+"url": "https://en.wikipedia.org/wiki/Mark_Carney"
+},
+"w_andre": {
+"name": "위키백과, 앙드레 데마레",
+"url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Desmarais"
+},
+"w_pds": {
+"name": "위키백과, 폴 데마레",
+"url": "https://en.wikipedia.org/wiki/Paul_Desmarais"
+},
+"w_chretien": {
+"name": "위키백과, 장 크레티앵",
+"url": "https://en.wikipedia.org/wiki/Jean_Chr%C3%A9tien"
+},
+"w_martin": {
+"name": "위키백과, 폴 마틴",
+"url": "https://en.wikipedia.org/wiki/Paul_Martin"
+},
+"w_mulroney": {
+"name": "위키백과, 브라이언 멀로니",
+"url": "https://en.wikipedia.org/wiki/Brian_Mulroney"
+},
+"w_hilary": {
+"name": "위키백과, 힐러리 웨스턴",
+"url": "https://en.wikipedia.org/wiki/Hilary_Weston"
+},
+"w_galen": {
+"name": "위키백과, 갤런 웨스턴",
+"url": "https://en.wikipedia.org/wiki/W._Galen_Weston"
+},
+"w_thomson": {
+"name": "위키백과, 톰슨 가문(우드브리지)",
+"url": "https://en.wikipedia.org/wiki/The_Woodbridge_Company"
+},
+"w_ted": {
+"name": "위키백과, 테드 로저스",
+"url": "https://en.wikipedia.org/wiki/Ted_Rogers"
+},
+"w_edward": {
+"name": "위키백과, 에드워드 로저스",
+"url": "https://en.wikipedia.org/wiki/Edward_Rogers_III"
+},
+"w_pkp": {
+"name": "위키백과, 피에르 카를 펠라도",
+"url": "https://en.wikipedia.org/wiki/Pierre_Karl_P%C3%A9ladeau"
+},
+"w_belinda": {
+"name": "위키백과, 벨린다 스트로낙",
+"url": "https://en.wikipedia.org/wiki/Belinda_Stronach"
+},
+"w_beaudoin": {
+"name": "위키백과, 로랑 보두앵",
+"url": "https://en.wikipedia.org/wiki/Laurent_Beaudoin"
+},
+"w_irving": {
+"name": "위키백과, 어빙 그룹",
+"url": "https://en.wikipedia.org/wiki/Irving_Group_of_Companies"
+},
+"w_mccain": {
+"name": "위키백과, 맥케인 푸드",
+"url": "https://en.wikipedia.org/wiki/McCain_Foods"
+},
+"w_saputo": {
+"name": "위키백과, 사푸토",
+"url": "https://en.wikipedia.org/wiki/Saputo_Inc."
+},
+"w_bn": {
+"name": "위키백과, 브룩필드 코퍼레이션",
+"url": "https://en.wikipedia.org/wiki/Brookfield_Corporation"
+},
+"w_imo": {
+"name": "위키백과, 임페리얼 오일",
+"url": "https://en.wikipedia.org/wiki/Imperial_Oil"
+},
+"w_hydro1": {
+"name": "위키백과, 하이드로 원",
+"url": "https://en.wikipedia.org/wiki/Hydro_One"
+},
+"w_pow": {
+"name": "위키백과, 파워 코퍼레이션",
+"url": "https://en.wikipedia.org/wiki/Power_Corporation_of_Canada"
+},
+"w_cve": {
+"name": "위키백과, 세노버스 에너지",
+"url": "https://en.wikipedia.org/wiki/Cenovus_Energy"
+}
+},
+"profiles": {
+"carney:마크 카니": {
+"role": "캐나다 총리(2025~), 전 영국·캐나다 중앙은행 총재",
+"holdings": [],
+"src": "w_carney",
+"checked": false
+},
+"desmarais:앙드레 데마레": {
+"role": "파워 코퍼레이션 전 공동 CEO",
+"holdings": [
+"파워 코퍼레이션(가문 지주회사 경유)"
+],
+"src": "w_andre",
+"checked": false
+},
+"desmarais:폴 데마레 주니어": {
+"role": "파워 코퍼레이션 회장",
+"holdings": [
+"파워 코퍼레이션(가문 지주회사 경유)"
+],
+"src": "w_pds",
+"checked": false
+},
+"thomson:데이비드 톰슨": {
+"role": "톰슨 로이터 회장, 우드브리지 회장",
+"holdings": [
+"톰슨 로이터 약 69%(우드브리지 경유)"
+],
+"src": "w_thomson",
+"checked": false
+},
+"weston:갤런 G. 웨스턴": {
+"role": "조지 웨스턴 회장 겸 CEO",
+"holdings": [
+"조지 웨스턴(가문 지주회사 경유)"
+],
+"src": "w_galen",
+"checked": false
+},
+"rogers:에드워드 로저스": {
+"role": "로저스 커뮤니케이션즈 회장",
+"holdings": [
+"로저스 컨트롤 트러스트 의결권"
+],
+"src": "w_edward",
+"checked": false
+},
+"peladeau:피에르 카를 펠라도": {
+"role": "퀘베코 CEO, 전 퀘벡당 대표",
+"holdings": [
+"퀘베코(가문 지주회사 경유)"
+],
+"src": "w_pkp",
+"checked": false
+},
+"stronach:벨린다 스트로낙": {
+"role": "전 마그나 CEO, 전 장관",
+"holdings": [],
+"src": "w_belinda",
+"checked": false
+},
+"chretien:장 크레티앵": {
+"role": "전 총리(1993~2003)",
+"holdings": [],
+"src": "w_chretien",
+"checked": false
+},
+"weston:힐러리 웨스턴": {
+"role": "전 온타리오주 부총독",
+"holdings": [],
+"src": "w_hilary",
+"checked": false
+}
+}
+}

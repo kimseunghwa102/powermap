@@ -1,0 +1,275 @@
+{
+"_doc": "브라질 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "lula",
+"person": "룰라"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_lula",
+"note": "대통령(2003~2010, 2023~)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "lula",
+"person": "룰라"
+},
+"b": {
+"entity": "pt",
+"person": ""
+},
+"status": "current",
+"source": "w_lula",
+"note": "노동자당 창당"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "bolsonaro",
+"person": "자이르 보우소나루"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_bolsonaro",
+"note": "대통령(2019~2022)"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "bolsonaro",
+"person": "자이르 보우소나루"
+},
+"b": {
+"entity": "pl",
+"person": ""
+},
+"status": "current",
+"source": "w_bolsonaro",
+"note": "자유당 소속"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "btg",
+"person": "파울루 게지스"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_guedes",
+"note": "경제장관(2019~2022). 1983년 방쿠 팍투알 공동 창업"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "mattar",
+"person": "살링 마타르"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_mattar",
+"note": "민영화 특별장관(2019~2020). 로칼리자 공동 창업자"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "itausa",
+"person": "올라부 세투발"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_olavo",
+"note": "외무장관(1985~1986), 상파울루 시장(1975~1979)"
+},
+{
+"id": "pt08",
+"type": "party",
+"a": {
+"entity": "moreirasalles",
+"person": "바우테르 모레이라 살레스"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_wms",
+"note": "재무장관(1961~1962), 주미 대사. 우니방코 창업자"
+},
+{
+"id": "pt09",
+"type": "party",
+"a": {
+"entity": "votorantim",
+"person": "주제 에르미리우 지 모라이스"
+},
+"b": {
+"entity": "senate",
+"person": ""
+},
+"status": "past",
+"source": "w_ermirio",
+"note": "상원의원, 농업장관(1963)"
+},
+{
+"id": "pt10",
+"type": "party",
+"a": {
+"entity": "meirelles",
+"person": "엔히키 메이렐리스"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_meirelles",
+"note": "재무장관(2016~2018), 중앙은행 총재(2003~2010)"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "meirelles",
+"person": "엔히키 메이렐리스"
+},
+"b": {
+"entity": "batista",
+"person": ""
+},
+"status": "past",
+"source": "w_meirelles",
+"note": "J&F 지주회사 이사회 의장(2012~2016)"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "batista",
+"person": "조에즐레이 바치스타"
+},
+"b": {
+"entity": "temer",
+"person": "미셰우 테메르"
+},
+"status": "past",
+"source": "w_joesley",
+"note": "2017년 테메르 대통령과의 대화를 녹음해 검찰에 제출(사법 거래, 보도)"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "batista",
+"person": "조에즐레이 바치스타"
+},
+"b": {
+"entity": "batista",
+"person": "웨즐레이 바치스타"
+},
+"status": "current",
+"source": "w_jbs",
+"note": "형제"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "3g",
+"person": "조르즈 파울루 레만"
+},
+"b": {
+"entity": "3g",
+"person": "마르셀 텔레스"
+},
+"status": "current",
+"source": "w_lemann",
+"note": "3G 캐피털 공동 창업(카를루스 시쿠피라와 함께)"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "moreirasalles",
+"person": "바우테르 모레이라 살레스"
+},
+"b": {
+"entity": "moreirasalles",
+"person": "페드루 모레이라 살레스"
+},
+"status": "current",
+"source": "w_wms",
+"note": "부자. 페드루는 이타우 우니방코 이사회 공동 의장"
+},
+{
+"id": "o03",
+"type": "org",
+"a": {
+"entity": "moreirasalles",
+"person": "페드루 모레이라 살레스"
+},
+"b": {
+"entity": "itausa",
+"person": ""
+},
+"status": "current",
+"source": "w_itausa",
+"note": "2008년 이타우와 우니방코 합병, 두 가문이 공동 지배"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "marinho",
+"person": "호베르투 마리뉴"
+},
+"b": {
+"entity": "marinho",
+"person": "주앙 호베르투 마리뉴"
+},
+"status": "current",
+"source": "w_globo",
+"note": "부자. 세 아들이 글로부를 공동 경영"
+},
+{
+"id": "o04",
+"type": "org",
+"a": {
+"entity": "iurd",
+"person": "에지르 마세두"
+},
+"b": {
+"entity": "macedo",
+"person": ""
+},
+"status": "current",
+"source": "w_record",
+"note": "교회 창립자 에지르 마세두가 1989년 헤지 헤코르를 인수(보도)"
+}
+]
+}

@@ -1,0 +1,245 @@
+{
+"_doc": "호주 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "rinehart",
+"person": "랭 핸콕"
+},
+"b": {
+"entity": "rinehart",
+"person": "지나 라인하트"
+},
+"status": "current",
+"source": "w_rinehart",
+"note": "부녀. 아버지가 핸콕 프로스펙팅 창업"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "murdoch",
+"person": "루퍼트 머독"
+},
+"b": {
+"entity": "murdoch",
+"person": "라클런 머독"
+},
+"status": "current",
+"source": "w_lachlan",
+"note": "부자. 2025년 가족 신탁 분쟁 정리 뒤 라클런이 지배권 승계(보도)"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "murdoch",
+"person": "키스 머독"
+},
+"b": {
+"entity": "murdoch",
+"person": "루퍼트 머독"
+},
+"status": "current",
+"source": "w_murdoch",
+"note": "부자. 키스 머독은 애들레이드 신문사 경영"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "stokes",
+"person": "케리 스톡스"
+},
+"b": {
+"entity": "stokes",
+"person": "라이언 스톡스"
+},
+"status": "current",
+"source": "w_stokes",
+"note": "부자. 라이언은 세븐 그룹 CEO"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "forrest",
+"person": "앤드루 포레스트"
+},
+"b": {
+"entity": "forrest",
+"person": "니콜라 포레스트"
+},
+"status": "past",
+"source": "w_forrest",
+"note": "1991년 결혼, 2023년 별거 발표"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "pratt",
+"person": "리처드 프랫"
+},
+"b": {
+"entity": "pratt",
+"person": "앤서니 프랫"
+},
+"status": "current",
+"source": "w_pratt",
+"note": "부자"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "fox",
+"person": "린지 폭스"
+},
+"b": {
+"entity": "fox",
+"person": "피터 폭스"
+},
+"status": "current",
+"source": "w_fox",
+"note": "부자"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "atlassian",
+"person": "마이크 캐넌브룩스"
+},
+"b": {
+"entity": "atlassian",
+"person": "스콧 파쿼"
+},
+"status": "current",
+"source": "w_atlassian",
+"note": "2002년 함께 창업"
+},
+{
+"id": "m02",
+"type": "marriage",
+"a": {
+"entity": "harvey",
+"person": "제리 하비"
+},
+"b": {
+"entity": "harvey",
+"person": "케이티 페이지"
+},
+"status": "current",
+"source": "w_harvey",
+"note": "결혼. 케이티 페이지는 하비 노먼 CEO"
+},
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "palmer",
+"person": "클라이브 파머"
+},
+"b": {
+"entity": "parliament",
+"person": ""
+},
+"status": "past",
+"source": "w_palmer",
+"note": "연방 하원의원(2013~2016)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "palmer",
+"person": "클라이브 파머"
+},
+"b": {
+"entity": "uap",
+"person": ""
+},
+"status": "current",
+"source": "w_palmer",
+"note": "정당 창당·대표"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "turnbull",
+"person": "맬컴 턴불"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_turnbull",
+"note": "총리(2015~2018)"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "turnbull",
+"person": "맬컴 턴불"
+},
+"b": {
+"entity": "liberal",
+"person": ""
+},
+"status": "past",
+"source": "w_turnbull",
+"note": "자유당 대표(2015~2018)"
+},
+{
+"id": "m03",
+"type": "marriage",
+"a": {
+"entity": "turnbull",
+"person": "맬컴 턴불"
+},
+"b": {
+"entity": "turnbull",
+"person": "루시 턴불"
+},
+"status": "current",
+"source": "w_turnbull",
+"note": "1980년 결혼. 루시는 시드니 시장(2003~2004)"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "albanese",
+"person": "앤서니 앨버니지"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_albanese",
+"note": "총리(2022~)"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "albanese",
+"person": "앤서니 앨버니지"
+},
+"b": {
+"entity": "labor",
+"person": ""
+},
+"status": "current",
+"source": "w_albanese",
+"note": "노동당 대표"
+}
+]
+}

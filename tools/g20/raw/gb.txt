@@ -1,0 +1,140 @@
+AstraZeneca|AZN|276.79
+Shell|SHEL|274.64
+HSBC|HSBC|267.64
+Linde|LIN|233.32
+Arm Holdings|ARM|197.72
+Rolls-Royce Holdings|RR.L|156.28
+Unilever|UL|141.82
+Rio Tinto|RIO|127.33
+British American Tobacco|BTI|126.59
+BP|BP|111.91
+GSK plc|GSK|99.56
+National Grid|NGG|82.05
+BAE Systems|BA.L|80.81
+RELX|RELX|74.28
+Aon|AON|69.75
+Barclays|BCS|69.45
+Lloyds Banking Group|LYG|67.96
+London Stock Exchange|LSEG.L|66.69
+Compass Group|CPG.L|62.12
+NatWest Group|NWG|60.48
+Diageo|DEO|54.78
+Standard Chartered|STAN.L|53.10
+Coca-Cola European Partners|CCEP|50.98
+Anglo American|AAL.L|43.77
+Tesco|TSCO.L|42.33
+SSE|SSE.L|41.91
+Reckitt Benckiser|RKT.L|41.31
+Haleon|HLN|41.22
+Royalty Pharma|RPRX|38.73
+Vodafone|VOD|37.88
+Imperial Brands|IMB.L|36.62
+Antofagasta|ANTO.L|36.62
+3i Group|III.L|34.72
+Willis Towers Watson|WTW|32.80
+Roivant Sciences|ROIV|31.60
+Prudential|PUK|29.89
+Aviva|AV.L|29.40
+BT Group|BT-A.L|28.07
+InterContinental Hotels Group|IHG|25.13
+TechnipFMC|FTI|24.27
+Next plc|NXT.L|21.87
+Legal & General|LGEN.L|20.57
+nVent Electric|NVT|19.64
+Summit Therapeutics|SMMT|18.08
+Halma|HLMA.L|17.59
+SEGRO|SGRO.L|16.76
+Associated British Foods|ABF.L|16.21
+Informa plc|INF.L|16.04
+Admiral Group|ADM.L|16.03
+CNH Industrial|CNH|14.97
+United Utilities|UU.L|14.49
+Airtel Africa|AAF.L|13.91
+Smith & Nephew|SNN|13.44
+Sage Group|SGE.L|13.39
+Diploma plc|DPLM.L|12.89
+Severn Trent|SVT.L|12.45
+Rentokil Initial|RTO|12.31
+Wise PLC|WISE.L|12.00
+Bunzl|BNZL.L|11.68
+Intertek|ITRK.L|11.65
+Marks & Spencer|MKS.L|11.35
+Standard Life|SDLF.L|11.31
+Endeavour Mining|EDV.TO|11.02
+Melrose Industries|MRO.L|11.01
+Pentair|PNR|10.62
+Pearson|PSO|10.30
+M&G plc|MNG.L|9.88
+Smiths Group|SMIN.L|9.73
+Centrica|CNA.L|9.43
+IMI plc|IMI.L|9.16
+Sainsbury's|SBRY.L|8.51
+Investec|INVR.L|7.97
+The Weir Group|WEIR.L|7.89
+Babcock International Group|BAB.L|7.76
+Land Securities Group|LAND.L|7.72
+Lion Finance Group PLC|BGEO.L|7.58
+Spirax-Sarco Engineering|SPX.L|7.49
+Kingfisher|KGF.L|7.29
+Croda International|CRDA.L|7.29
+Convatec Group|CTEC.L|7.18
+St. James's Place|STJ.L|6.96
+Computacenter|CCC.L|6.88
+Noble Corporation|NE|6.68
+easyJet|EZJ.L|6.57
+Pepco Group|PCO.WA|6.50
+Intermediate Capital Group (ICG)|ICG.L|6.43
+Games Workshop Group|GAW.L|6.28
+Zegona Communications|ZEG.L|6.10
+LondonMetric Property|LMP.L|6.05
+Whitbread|WTB.L|5.92
+Liberty Global|LBTYB|5.88
+British Land|BLND.L|5.82
+Balfour Beatty|BBY.L|5.75
+WPP|WPP|5.73
+Softcat|SCT.L|5.63
+Auto Trader Group|AUTO.L|5.61
+Tritax Big Box REIT|BBOX.L|5.57
+Howden Joinery|HWDN.L|5.52
+Valaris|VAL|5.42
+abrdn|ABDN.L|5.32
+Frasers Group|FRAS.L|5.29
+LivaNova|LIVN|5.29
+Bridgepoint Group|BPT.L|5.24
+Rotork|ROR.L|5.19
+Ithaca Energy|ITH.L|5.15
+Renishaw|RSW.L|5.10
+Rightmove|RMV.L|5.01
+Barratt Redrow|BTRW.L|5.00
+Persimmon|PSN.L|4.93
+Harbour Energy|HBR.L|4.85
+JD Sports Fashion|JD.L|4.68
+RS Group|RS1.L|4.66
+Hikma Pharmaceuticals|HIK.L|4.58
+Burberry|BRBY.L|4.50
+Marex Group|MRX|4.47
+IG Group|IGG.L|4.42
+Johnson Matthey|JMAT.L|4.12
+Mondi|MNDI.L|4.10
+TORM|TRMD|3.92
+Manchester United|MANU|3.88
+Drax Group|DRX.L|3.66
+Shaftesbury Capital|SHC.L|3.62
+Serco Group|SRP.L|3.58
+QinetiQ|QQ.L|3.53
+Cranswick|CWK.L|3.46
+Mitie Group|MTO.L|3.44
+The Berkeley Group|BKG.L|3.37
+Primary Health Properties|PHP.L|3.34
+Quilter|QLT.L|3.33
+Helios Towers|HTWS.L|3.28
+Greencoat UK Wind|UKW.L|3.27
+Ocado|OCDO.L|3.21
+Tate & Lyle|TATE.L|3.20
+Unite Group|UTG.L|3.19
+Hill & Smith|HILS.L|3.18
+Pennon Group|PNN.L|3.15
+Taylor Wimpey|TW.L|3.14
+ITV plc|ITV.L|3.09
+AJ Bell|AJB.L|3.08
+Jet2|JET2.L|3.05

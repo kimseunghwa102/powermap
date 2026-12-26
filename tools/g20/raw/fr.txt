@@ -1,0 +1,100 @@
+L'Oréal|OR.PA|260.59
+LVMH|MC.PA|196.21
+TotalEnergies|TTE|185.15
+Schneider Electric|SU.PA|148.49
+Safran|SAF.PA|147.05
+Hermès|RMS.PA|134.97
+Sanofi|SNY|130.14
+Air Liquide|AI.PA|126.23
+BNP Paribas|BNP.PA|112.17
+AXA|CS.PA|106.25
+Dior|CDI.PA|81.50
+EssilorLuxottica|EL.PA|78.01
+ENGIE|ENGI.PA|72.44
+Vinci|DG.PA|68.71
+Thales|HO.PA|62.35
+Société Générale|GLE.PA|53.74
+Crédit Agricole|ACA.PA|50.94
+Orange|ORA.PA|49.02
+Danone|BN.PA|45.95
+Legrand|LR.PA|38.77
+Compagnie de Saint-Gobain|SGO.PA|38.41
+Dassault Systèmes|DSY.PA|33.05
+Dassault Aviation|AM.PA|30.31
+Publicis Groupe|PUB.PA|28.29
+Veolia|VIE.PA|28.28
+Michelin|ML.PA|23.77
+Capgemini|CAP.PA|22.70
+Amundi|AMUN.PA|21.66
+Bouygues|EN.PA|20.05
+Kering|KER.PA|19.86
+Pernod Ricard|RI.PA|18.37
+Ipsen|IPN.PA|15.75
+Bureau Veritas|BVI.PA|15.54
+Unibail-Rodamco-Westfield|URW.PA|14.89
+Aéroports de Paris|ADP.PA|12.93
+Klépierre|LI.PA|12.31
+Accor|AC.PA|12.25
+Getlink|GET.PA|12.21
+bioMérieux|BIM.PA|12.17
+Bolloré|BOL.PA|12.14
+Eiffage|FGR.PA|11.78
+Rexel|RXL.PA|11.12
+Carrefour|CA.PA|10.13
+Sodexo|SW.PA|9.80
+SPIE|SPIE.PA|9.23
+Renault|RNO.PA|9.05
+Ayvens|AYV.PA|8.53
+Gaztransport & Technigaz|GTT.PA|8.17
+Scor|SCR.PA|7.52
+Abivax|ABVX|6.95
+Elis|ELIS.PA|6.72
+Technip Energies|TE.PA|6.68
+Edenred|EDEN.PA|6.26
+JCDecaux|DEC.PA|6.24
+Compagnie du Cambodge|CBDG.PA|6.18
+Covivio|COV.PA|5.54
+Compagnie de l'Odet|ODET.PA|5.50
+Gecina|GFC.PA|5.29
+Nexans|NEX.PA|4.80
+Vallourec|VK.PA|4.72
+Française des Jeux|FDJ.PA|4.72
+Alstom|ALO.PA|4.62
+Rubis|RUI.PA|4.56
+Air France-KLM|AF.PA|4.53
+Arkema|AKE.PA|4.51
+Soitec|SOI.PA|4.22
+Sopra Steria Group|SOP.PA|4.19
+L.D.C. S.A.|LOUP.PA|4.08
+Teleperformance|TEP.PA|3.96
+Wendel|MF.PA|3.60
+ALTEN|ATE.PA|3.58
+Lisi S.A.|FII.PA|3.48
+Covivio Hotels|COVH.PA|3.45
+Virbac SA|VIRP.PA|3.45
+Eurazeo|RF.PA|3.28
+Groupe SEB|SK.PA|3.18
+Rémy Cointreau|RCO.PA|3.17
+Vicat S.A.|VCT.PA|3.16
+Valeo|FR.PA|3.09
+Tikehau Capital|TKO.PA|2.96
+VusionGroup|VU.PA|2.95
+Groupe Lagardère|MMB.PA|2.87
+OVH Groupe|OVH.PA|2.85
+Constellium|CSTM|2.81
+BIC|BB.PA|2.72
+ID Logistics Group|IDL.PA|2.67
+Coface|COFA.PA|2.66
+Trigano|TRI.PA|2.66
+Pluxee|PLX.PA|2.63
+Carmila|CARM.PA|2.53
+Société Industrielle et Financière de l'Artois|ARTO.PA|2.48
+Verallia|VRLA.PA|2.47
+Exail Technologies|EXA.PA|2.36
+Imerys|NK.PA|2.30
+Eutelsat|ETL.PA|2.26
+Financière Moncey|FMONC.PA|2.09
+Altarea|ALTA.PA|2.06
+EMEIS|EMEIS.PA|1.97
+Planisware|PLNW.PA|1.94
+Vivendi|VIV.PA|1.84

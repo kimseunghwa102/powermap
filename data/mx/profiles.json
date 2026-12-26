@@ -1,0 +1,129 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_slim": {
+"name": "위키백과, 카를로스 슬림",
+"url": "https://en.wikipedia.org/wiki/Carlos_Slim"
+},
+"w_telmex": {
+"name": "위키백과, 텔멕스",
+"url": "https://en.wikipedia.org/wiki/Telmex"
+},
+"w_hank": {
+"name": "위키백과, 카를로스 앙크 곤살레스",
+"url": "https://en.wikipedia.org/wiki/Carlos_Hank_Gonz%C3%A1lez"
+},
+"w_hankrhon": {
+"name": "위키백과, 카를로스 앙크 론",
+"url": "https://en.wikipedia.org/wiki/Carlos_Hank_Rhon"
+},
+"w_femsa": {
+"name": "위키백과, 펨사",
+"url": "https://en.wikipedia.org/wiki/FEMSA"
+},
+"w_fernandez": {
+"name": "위키백과, 호세 안토니오 페르난데스 카르바할",
+"url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Fern%C3%A1ndez_Carbajal"
+},
+"w_azcarraga": {
+"name": "위키백과, 에밀리오 아스카라가 밀모",
+"url": "https://en.wikipedia.org/wiki/Emilio_Azc%C3%A1rraga_Milmo"
+},
+"w_bailleres": {
+"name": "위키백과, 알베르토 바예레스",
+"url": "https://en.wikipedia.org/wiki/Alberto_Bailleres"
+},
+"w_bimbo": {
+"name": "위키백과, 그루포 빔보",
+"url": "https://en.wikipedia.org/wiki/Grupo_Bimbo"
+},
+"w_sheinbaum": {
+"name": "위키백과, 클라우디아 셰인바움",
+"url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
+},
+"w_amlo": {
+"name": "위키백과, 로페스 오브라도르",
+"url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+},
+"w_salinasg": {
+"name": "위키백과, 카를로스 살리나스 데고르타리",
+"url": "https://en.wikipedia.org/wiki/Carlos_Salinas_de_Gortari"
+},
+"w_larrea": {
+"name": "위키백과, 헤르만 라레아",
+"url": "https://en.wikipedia.org/wiki/Germ%C3%A1n_Larrea_Mota-Velasco"
+},
+"w_walmex": {
+"name": "위키백과, 월멕스",
+"url": "https://en.wikipedia.org/wiki/Walmart_de_M%C3%A9xico_y_Centroam%C3%A9rica"
+},
+"w_salinas": {
+"name": "위키백과, 리카르도 살리나스 플리에고",
+"url": "https://en.wikipedia.org/wiki/Ricardo_Salinas_Pliego"
+}
+},
+"profiles": {
+"slim:카를로스 슬림": {
+"role": "그루포 카르소 명예회장",
+"holdings": [
+"아메리카 모빌·카르소·인부르사(가문 지분)"
+],
+"src": "w_slim",
+"checked": false
+},
+"larrea:헤르만 라레아": {
+"role": "그루포 멕시코 회장",
+"holdings": [
+"그루포 멕시코"
+],
+"src": "w_larrea",
+"checked": false
+},
+"bailleres:알레한드로 바예레스": {
+"role": "그루포 발 회장",
+"holdings": [
+"페뇰레스·GNP(그루포 발 경유)"
+],
+"src": "w_bailleres",
+"checked": false
+},
+"femsa:호세 안토니오 페르난데스 카르바할": {
+"role": "펨사 회장",
+"holdings": [
+"펨사(기술위원회 신탁 경유)"
+],
+"src": "w_fernandez",
+"checked": false
+},
+"hank:카를로스 앙크 곤살레스(바노르테 회장)": {
+"role": "바노르테 이사회 의장",
+"holdings": [
+"바노르테"
+],
+"src": "w_hankrhon",
+"checked": false
+},
+"azcarraga:에밀리오 아스카라가 진": {
+"role": "텔레비사 회장",
+"holdings": [
+"텔레비사"
+],
+"src": "w_azcarraga",
+"checked": false
+},
+"sheinbaum:클라우디아 셰인바움": {
+"role": "멕시코 대통령(2024~)",
+"holdings": [],
+"src": "w_sheinbaum",
+"checked": false
+},
+"salinas:리카르도 살리나스 플리에고": {
+"role": "그루포 살리나스 회장",
+"holdings": [
+"그루포 살리나스"
+],
+"src": "w_salinas",
+"checked": false
+}
+}
+}

@@ -1,0 +1,80 @@
+UniCredit|UCG.MI|131.28
+Enel|ENEL.MI|107.31
+Intesa Sanpaolo|ISP.MI|107.25
+ENI|ENI.MI|74.30
+Generali|G.MI|73.81
+Ferrari|RACE.MI|72.88
+Poste Italiane|PST.MI|42.68
+Leonardo|LDO.MI|37.88
+Banca Monte dei Paschi di Siena|BMPS.MI|35.95
+Prysmian Group|PRY.MI|33.69
+BPER Banca|BPE.MI|28.28
+Bending Spoons|BSP|27.12
+Banco BPM|BAMI.MI|23.27
+Mediobanca|MB.MI|23.06
+Unipol Assicurazioni|UNI.MI|23.05
+Snam|SRG.MI|21.67
+Terna|TRN.MI|20.52
+Banca Mediolanum|BMED.MI|16.92
+FinecoBank|FBK.MI|14.20
+Telecom Italia|TIT.MI|13.78
+Technoprobe|TPRO.MI|13.52
+Recordati|REC.MI|11.76
+Saipem|SPM.MI|11.17
+Prada|1913.HK|10.78
+Moncler|MONC.MI|10.46
+Italgas|IG.MI|10.09
+Davide Campari-Milano|CPR.MI|9.00
+Edison|EDNR.MI|8.52
+Buzzi Unicem|BZU.MI|8.36
+Credito Emiliano|CE.MI|7.67
+De' Longhi|DLG.MI|7.66
+INWIT|INW.MI|7.64
+Pirelli|PIRC.MI|7.51
+A2A|A2A.MI|7.35
+Lottomatica Group|LTMC.MI|7.22
+Banca Generali|BGN.MI|6.94
+SOL S.p.A.|SOL.MI|6.46
+Fincantieri|FCT.MI|5.82
+Hera Group|HER.MI|5.80
+Nexi|NEXI.MI|5.62
+Reply|REY.MI|5.57
+Azimut Holding|AZM.MI|5.40
+Maire Tecnimont|MAIRE.MI|5.30
+Brunello Cucinelli|BC.MI|5.20
+Interpump Group|IP.MI|4.67
+ACEA|ACE.MI|4.67
+Amplifon|AMP.MI|4.52
+Danieli|DAN.MI|4.37
+DiaSorin|DIA.MI|4.21
+Stevanato Group|STVN|4.19
+Iveco Group|IVG.MI|4.10
+ERG|ERG.MI|3.77
+Carel Industries|CRL.MI|3.55
+Brembo|BRE.MI|3.55
+ENAV|ENAV.MI|3.48
+Technogym|TGYM.MI|3.28
+Iren|IRE.MI|3.20
+Cementir|CEM.MI|2.64
+Ermenegildo Zegna|ZGN|2.62
+Webuild|WBD.MI|2.51
+B.F. S.p.A.|BFG.MI|2.49
+Anima Holding|ANIM.MI|2.32
+Avio|AVIO.MI|2.22
+Banco di Desio e della Brianza|BDB.MI|2.17
+El.En.|ELN.MI|1.56
+OVS|OVS.MI|1.50
+Comer Industries|COM.MI|1.50
+Intercos|ICOS.MI|1.47
+SeSa|SES.MI|1.42
+Moltiply Group|MOL.MI|1.42
+Sanlorenzo|SL.MI|1.42
+Cembre|CMB.MI|1.40
+MFE-Mediaforeurope|MFEA.MI|1.36
+Industrie De Nora|DNR.MI|1.33
+Rai Way|RWAY.MI|1.32
+GVS|GVS.MI|1.32
+NewPrinces|NWL.MI|1.22
+Italmobiliare|ITM.MI|1.21
+Ariston Holding|ARIS.MI|1.10
+Juventus|JUVE.MI|1.07

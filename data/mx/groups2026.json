@@ -1,0 +1,165 @@
+{
+"_doc": "멕시코 기업집단. 정부 지정 명단이 없어 지배 가문·연방 정부·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 14
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "slim",
+"rank": 1,
+"name": "슬림 가문",
+"owner": "카를로스 슬림",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "larrea",
+"rank": 2,
+"name": "라레아 가문(그루포 멕시코)",
+"owner": "헤르만 라레아",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "femsa",
+"rank": 3,
+"name": "가르사·페르난데스 가문(펨사)",
+"owner": "호세 안토니오 페르난데스 카르바할",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "walmart",
+"rank": 4,
+"name": "월마트(미국)",
+"owner": "월마트",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bailleres",
+"rank": 5,
+"name": "바예레스 가문(그루포 발)",
+"owner": "알레한드로 바예레스",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "hank",
+"rank": 6,
+"name": "앙크 가문(바노르테)",
+"owner": "카를로스 앙크 곤살레스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "arca",
+"rank": 7,
+"name": "아르카 창업 가문",
+"owner": "바라간·페르난데스·아리스페 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "servitje",
+"rank": 8,
+"name": "세르비체 가문(빔보)",
+"owner": "다니엘 세르비체",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "kimberly",
+"rank": 9,
+"name": "킴벌리클라크(미국)",
+"owner": "킴벌리클라크",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "gruma",
+"rank": 10,
+"name": "곤살레스 모레노 가문(그루마)",
+"owner": "곤살레스 모레노 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "beckmann",
+"rank": 11,
+"name": "베크만 가문(쿠에르보)",
+"owner": "후안 베크만 비달",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "azcarraga",
+"rank": 12,
+"name": "아스카라가 가문(텔레비사)",
+"owner": "에밀리오 아스카라가 진",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "salinas",
+"rank": 13,
+"name": "리카르도 살리나스",
+"owner": "리카르도 살리나스 플리에고",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "state",
+"rank": 14,
+"name": "연방 정부",
+"owner": "멕시코 연방 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

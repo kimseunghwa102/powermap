@@ -1,0 +1,87 @@
+{
+ "_doc": "멕시코 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "sheinbaum",
+   "name": "셰인바움",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "클라우디아 셰인바움(대통령, 2024~, 모레나)",
+   "pol": true
+  },
+  {
+   "id": "amlo",
+   "name": "로페스 오브라도르",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "안드레스 마누엘 로페스 오브라도르(대통령, 2018~2024, 모레나)",
+   "pol": true
+  },
+  {
+   "id": "salinasg",
+   "name": "살리나스 데고르타리",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "카를로스 살리나스 데고르타리(대통령, 1988~1994, 제도혁명당)",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "대통령·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "멕시코 연방 정부(대통령과 장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "morena",
+   "name": "모레나",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "국가재건운동. 로페스 오브라도르가 창당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pri",
+   "name": "제도혁명당(PRI)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "2000년까지 71년간 집권한 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pan",
+   "name": "국민행동당(PAN)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파 정당",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

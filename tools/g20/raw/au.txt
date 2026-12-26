@@ -1,0 +1,99 @@
+BHP Group|BHP.AX|193.76
+Commonwealth Bank|CBA.AX|175.75
+Westpac Banking|WBC.AX|75.55
+ANZ Bank|ANZ.AX|74.80
+National Australia Bank|NAB.AX|72.82
+CSL|CSL.AX|62.58
+Macquarie Group|MQG.AX|58.16
+Wesfarmers|WES.AX|55.85
+Woodside Energy|WDS.AX|40.96
+Goodman Group|GMG.AX|39.51
+Telstra|TLS.AX|38.13
+Atlassian|TEAM|32.40
+Transurban|TCL.AX|30.97
+Woolworths Group|WOW.AX|29.17
+Fortescue|FMG.AX|28.93
+QBE Insurance|QBE.AX|28.19
+Aristocrat|ALL.AX|27.06
+Seven Group Holdings|SGH.AX|22.19
+Northern Star|NST.AX|21.39
+Coles Group|COL.AX|21.30
+Brambles|BXB.AX|20.94
+Santos|STO.AX|20.32
+Computershare|CPU.AX|19.25
+Pro Medicus|PME.AX|18.32
+Evolution Mining|EVN.AX|17.03
+Suncorp|SUN.AX|14.97
+Insurance Australia Group|IAG.AX|14.47
+Origin Energy|ORG.AX|13.99
+REA Group|REA.AX|13.84
+South32|S32.AX|13.71
+WiseTech Global|WTC.AX|13.18
+Scentre Group|SCG.AX|12.42
+Washington H. Soul Pattinson|SOL.AX|12.28
+Lynas|LYC.AX|10.59
+Genesis Minerals|GMD.AX|10.18
+BlueScope Steel|BSL.AX|10.11
+Medibank|MPL.AX|9.75
+Qantas Airways|QAN.AX|9.75
+MMG Limited|1208.HK|9.65
+APA Group|APA.AX|9.49
+ASX|ASX.AX|9.41
+Ramsay Health Care|RHC.AX|8.59
+Codan|CDA.AX|8.46
+The Lottery Corporation|TLC.AX|8.10
+Vicinity Centres|VCX.AX|7.75
+Sonic Healthcare|SHL.AX|7.51
+Stockland|SGP.AX|7.26
+CAR Group (Carsales)|CAR.AX|7.05
+Cochlear|COH.AX|7.01
+Orica|ORI.AX|7.00
+Technology One|TNE.AX|6.83
+Reece Group|REH.AX|6.79
+NEXTDC|NXT.AX|6.60
+Charter Hall Group|CHC.AX|6.52
+GPT Group|GPT.AX|6.18
+Pilbara Minerals|PLS.AX|5.98
+IREN (Iris Energy)|IREN|5.83
+Mineral Resources|MIN.AX|5.75
+Australian Foundation Investment Company|AFI.AX|5.61
+TPG Telecom|TPG.AX|5.58
+Perseus Mining|PRU.AX|5.58
+ALS Global|ALQ.AX|5.55
+Yancoal|YAL.AX|5.52
+Ampol|ALD.AX|5.25
+JB Hi-Fi|JBH.AX|5.22
+Challenger|CGF.AX|5.17
+Mirvac Group|MGR.AX|5.00
+Greatland Resources|GGP.L|5.00
+Ramelius Resources|RMS.AX|4.83
+Capricorn Metals|CMM.AX|4.75
+Argo Investments|ARG.AX|4.67
+Whitehaven Coal|WHC.AX|4.56
+Dexus|DXS.AX|4.56
+Cleanaway Waste Management|CWY.AX|4.44
+Ansell|ANN.AX|4.31
+Aurizon Holdings|AZJ.AX|4.26
+Steadfast Group|SDF.AX|4.18
+AGL Energy|AGL.AX|4.12
+Bendigo and Adelaide Bank|BEN.AX|3.89
+Atlas Arteria|ALX.AX|3.86
+HUB24|HUB.AX|3.84
+L1 Group|L1G.AX|3.81
+Vault Minerals|VAU.AX|3.79
+Westgold Resources|WGX.AX|3.76
+Endeavour Group|EDV.AX|3.72
+Treasury Wine Estates|TWE.AX|3.56
+Worley|WOR.AX|3.49
+Downer EDI|DOW.AX|3.46
+AMP|AMP.AX|3.37
+Regis Resources|RRL.AX|3.33
+Predictive Discovery|PDI.AX|3.25
+Harvey Norman|HVN.AX|3.22
+Seek|SEK.AX|3.20
+New Hope Corporation|NHC.AX|3.18
+West African Resources|WAF.AX|3.11
+Bank of Queensland|BOQ.AX|3.00
+Telix Pharmaceuticals|TLX.AX|2.92
+Breville Group|BRG.AX|2.89
+Eagers Automotive|APE.AX|2.89

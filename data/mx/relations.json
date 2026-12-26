@@ -1,0 +1,260 @@
+{
+"_doc": "멕시코 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "sheinbaum",
+"person": "클라우디아 셰인바움"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_sheinbaum",
+"note": "대통령(2024~)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "sheinbaum",
+"person": "클라우디아 셰인바움"
+},
+"b": {
+"entity": "morena",
+"person": ""
+},
+"status": "current",
+"source": "w_sheinbaum",
+"note": "모레나 소속"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "amlo",
+"person": "로페스 오브라도르"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_amlo",
+"note": "대통령(2018~2024)"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "amlo",
+"person": "로페스 오브라도르"
+},
+"b": {
+"entity": "morena",
+"person": ""
+},
+"status": "current",
+"source": "w_amlo",
+"note": "모레나 창당"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "salinasg",
+"person": "카를로스 살리나스 데고르타리"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_salinasg",
+"note": "대통령(1988~1994)"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "salinasg",
+"person": "카를로스 살리나스 데고르타리"
+},
+"b": {
+"entity": "pri",
+"person": ""
+},
+"status": "past",
+"source": "w_salinasg",
+"note": "제도혁명당 소속"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "slim",
+"person": "카를로스 슬림"
+},
+"b": {
+"entity": "salinasg",
+"person": ""
+},
+"status": "current",
+"source": "w_telmex",
+"note": "1990년 살리나스 정부가 국영 통신사 텔멕스를 슬림 컨소시엄에 민영화"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "slim",
+"person": "카를로스 슬림"
+},
+"b": {
+"entity": "slim",
+"person": "카를로스 슬림 도미트"
+},
+"status": "current",
+"source": "w_slim",
+"note": "부자. 아들이 아메리카 모빌·카르소 회장"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "hank",
+"person": "카를로스 앙크 곤살레스(1927~2001)"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_hank",
+"note": "멕시코주 지사(1969~1975), 멕시코시티 시장(1976~1982), 장관"
+},
+{
+"id": "pt08",
+"type": "party",
+"a": {
+"entity": "hank",
+"person": "카를로스 앙크 곤살레스(1927~2001)"
+},
+"b": {
+"entity": "pri",
+"person": ""
+},
+"status": "past",
+"source": "w_hank",
+"note": "제도혁명당 핵심 정치인"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "hank",
+"person": "카를로스 앙크 곤살레스(1927~2001)"
+},
+"b": {
+"entity": "hank",
+"person": "카를로스 앙크 론"
+},
+"status": "current",
+"source": "w_hankrhon",
+"note": "부자"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "hank",
+"person": "카를로스 앙크 론"
+},
+"b": {
+"entity": "hank",
+"person": "카를로스 앙크 곤살레스(바노르테 회장)"
+},
+"status": "current",
+"source": "w_hankrhon",
+"note": "부자. 할아버지와 같은 이름"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "femsa",
+"person": "호세 안토니오 페르난데스 카르바할"
+},
+"b": {
+"entity": "femsa",
+"person": "에바 가르사 라게라"
+},
+"status": "current",
+"source": "w_fernandez",
+"note": "결혼. 장인 에우헤니오 가르사 라게라가 펨사를 이끎"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "azcarraga",
+"person": "에밀리오 아스카라가 밀모"
+},
+"b": {
+"entity": "azcarraga",
+"person": "에밀리오 아스카라가 진"
+},
+"status": "current",
+"source": "w_azcarraga",
+"note": "부자"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "azcarraga",
+"person": "에밀리오 아스카라가 밀모"
+},
+"b": {
+"entity": "pri",
+"person": ""
+},
+"status": "past",
+"source": "w_azcarraga",
+"note": "\"나는 PRI의 병사\"라고 말한 일로 유명(보도)"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "bailleres",
+"person": "알베르토 바예레스"
+},
+"b": {
+"entity": "bailleres",
+"person": "알레한드로 바예레스"
+},
+"status": "current",
+"source": "w_bailleres",
+"note": "부자. 알베르토는 2022년 별세"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "servitje",
+"person": "로렌소 세르비체"
+},
+"b": {
+"entity": "servitje",
+"person": "다니엘 세르비체"
+},
+"status": "current",
+"source": "w_bimbo",
+"note": "부자. 로렌소가 빔보 공동 창업"
+}
+]
+}

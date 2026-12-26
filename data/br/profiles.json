@@ -1,0 +1,136 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_petro": {
+"name": "위키백과, 페트로브라스",
+"url": "https://en.wikipedia.org/wiki/Petrobras"
+},
+"w_itausa": {
+"name": "위키백과, 이타우사",
+"url": "https://en.wikipedia.org/wiki/Ita%C3%BAsa"
+},
+"w_olavo": {
+"name": "위키백과, 올라부 세투발",
+"url": "https://en.wikipedia.org/wiki/Olavo_Setubal"
+},
+"w_wms": {
+"name": "위키백과, 바우테르 모레이라 살레스",
+"url": "https://en.wikipedia.org/wiki/Walther_Moreira_Salles"
+},
+"w_lemann": {
+"name": "위키백과, 조르즈 파울루 레만",
+"url": "https://en.wikipedia.org/wiki/Jorge_Paulo_Lemann"
+},
+"w_jbs": {
+"name": "위키백과, JBS",
+"url": "https://en.wikipedia.org/wiki/JBS_S.A."
+},
+"w_joesley": {
+"name": "위키백과, 조에즐레이 바치스타",
+"url": "https://en.wikipedia.org/wiki/Joesley_Batista"
+},
+"w_meirelles": {
+"name": "위키백과, 엔히키 메이렐리스",
+"url": "https://en.wikipedia.org/wiki/Henrique_Meirelles"
+},
+"w_guedes": {
+"name": "위키백과, 파울루 게지스",
+"url": "https://en.wikipedia.org/wiki/Paulo_Guedes"
+},
+"w_mattar": {
+"name": "위키백과, 살링 마타르",
+"url": "https://en.wikipedia.org/wiki/Salim_Mattar"
+},
+"w_lula": {
+"name": "위키백과, 룰라",
+"url": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
+},
+"w_bolsonaro": {
+"name": "위키백과, 자이르 보우소나루",
+"url": "https://en.wikipedia.org/wiki/Jair_Bolsonaro"
+},
+"w_globo": {
+"name": "위키백과, 그루푸 글로부",
+"url": "https://en.wikipedia.org/wiki/Grupo_Globo"
+},
+"w_odebrecht": {
+"name": "위키백과, 오데브레시트",
+"url": "https://en.wikipedia.org/wiki/Novonor"
+},
+"w_record": {
+"name": "위키백과, 헤지 헤코르",
+"url": "https://en.wikipedia.org/wiki/RecordTV"
+},
+"w_ermirio": {
+"name": "위키백과, 주제 에르미리우 지 모라이스",
+"url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Erm%C3%ADrio_de_Moraes"
+},
+"w_ambev": {
+"name": "위키백과, 암베브",
+"url": "https://en.wikipedia.org/wiki/Ambev"
+},
+"w_cpfl": {
+"name": "위키백과, CPFL 에네르지아",
+"url": "https://en.wikipedia.org/wiki/CPFL_Energia"
+}
+},
+"profiles": {
+"lula:룰라": {
+"role": "브라질 대통령(2023~)",
+"holdings": [],
+"src": "w_lula",
+"checked": false
+},
+"batista:조에즐레이 바치스타": {
+"role": "J&F 공동 소유주",
+"holdings": [
+"JBS(J&F 경유)"
+],
+"src": "w_joesley",
+"checked": false
+},
+"3g:조르즈 파울루 레만": {
+"role": "3G 캐피털 공동 창업자",
+"holdings": [
+"AB 인베브 → 암베브(3G 주주 경유)"
+],
+"src": "w_lemann",
+"checked": false
+},
+"btg:파울루 게지스": {
+"role": "전 경제장관, 방쿠 팍투알 공동 창업자",
+"holdings": [],
+"src": "w_guedes",
+"checked": false
+},
+"moreirasalles:페드루 모레이라 살레스": {
+"role": "이타우 우니방코 이사회 공동 의장",
+"holdings": [
+"이타우 우니방코(IUPAR 경유)",
+"CBMM"
+],
+"src": "w_wms",
+"checked": false
+},
+"meirelles:엔히키 메이렐리스": {
+"role": "전 재무장관",
+"holdings": [],
+"src": "w_meirelles",
+"checked": false
+},
+"bolsonaro:자이르 보우소나루": {
+"role": "전 대통령(2019~2022)",
+"holdings": [],
+"src": "w_bolsonaro",
+"checked": false
+},
+"macedo:에지르 마세두": {
+"role": "하나님의 왕국 보편교회 창립자, 헤지 헤코르 소유주(보도)",
+"holdings": [
+"헤지 헤코르"
+],
+"src": "w_record",
+"checked": false
+}
+}
+}

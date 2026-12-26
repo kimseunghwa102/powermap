@@ -1,0 +1,94 @@
+{
+"sources": [
+{
+"id": "w_petro",
+"name": "위키백과, 페트로브라스",
+"url": "https://en.wikipedia.org/wiki/Petrobras"
+},
+{
+"id": "w_itausa",
+"name": "위키백과, 이타우사",
+"url": "https://en.wikipedia.org/wiki/Ita%C3%BAsa"
+},
+{
+"id": "w_olavo",
+"name": "위키백과, 올라부 세투발",
+"url": "https://en.wikipedia.org/wiki/Olavo_Setubal"
+},
+{
+"id": "w_wms",
+"name": "위키백과, 바우테르 모레이라 살레스",
+"url": "https://en.wikipedia.org/wiki/Walther_Moreira_Salles"
+},
+{
+"id": "w_lemann",
+"name": "위키백과, 조르즈 파울루 레만",
+"url": "https://en.wikipedia.org/wiki/Jorge_Paulo_Lemann"
+},
+{
+"id": "w_jbs",
+"name": "위키백과, JBS",
+"url": "https://en.wikipedia.org/wiki/JBS_S.A."
+},
+{
+"id": "w_joesley",
+"name": "위키백과, 조에즐레이 바치스타",
+"url": "https://en.wikipedia.org/wiki/Joesley_Batista"
+},
+{
+"id": "w_meirelles",
+"name": "위키백과, 엔히키 메이렐리스",
+"url": "https://en.wikipedia.org/wiki/Henrique_Meirelles"
+},
+{
+"id": "w_guedes",
+"name": "위키백과, 파울루 게지스",
+"url": "https://en.wikipedia.org/wiki/Paulo_Guedes"
+},
+{
+"id": "w_mattar",
+"name": "위키백과, 살링 마타르",
+"url": "https://en.wikipedia.org/wiki/Salim_Mattar"
+},
+{
+"id": "w_lula",
+"name": "위키백과, 룰라",
+"url": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
+},
+{
+"id": "w_bolsonaro",
+"name": "위키백과, 자이르 보우소나루",
+"url": "https://en.wikipedia.org/wiki/Jair_Bolsonaro"
+},
+{
+"id": "w_globo",
+"name": "위키백과, 그루푸 글로부",
+"url": "https://en.wikipedia.org/wiki/Grupo_Globo"
+},
+{
+"id": "w_odebrecht",
+"name": "위키백과, 오데브레시트",
+"url": "https://en.wikipedia.org/wiki/Novonor"
+},
+{
+"id": "w_record",
+"name": "위키백과, 헤지 헤코르",
+"url": "https://en.wikipedia.org/wiki/RecordTV"
+},
+{
+"id": "w_ermirio",
+"name": "위키백과, 주제 에르미리우 지 모라이스",
+"url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Erm%C3%ADrio_de_Moraes"
+},
+{
+"id": "w_ambev",
+"name": "위키백과, 암베브",
+"url": "https://en.wikipedia.org/wiki/Ambev"
+},
+{
+"id": "w_cpfl",
+"name": "위키백과, CPFL 에네르지아",
+"url": "https://en.wikipedia.org/wiki/CPFL_Energia"
+}
+]
+}

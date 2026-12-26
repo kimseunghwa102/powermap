@@ -270,6 +270,78 @@
     "rel": 19,
     "mar": 3
    }
+  },
+  {
+   "id": "ca",
+   "name": "캐나다",
+   "status": "ready",
+   "data": "data/ca/",
+   "title": "캐나다 증시는 어떤 가문이 쥐고 있을까",
+   "iso3": "CAN",
+   "en": "CANADA",
+   "lat": 45.42,
+   "lon": -75.7,
+   "capital": "오타와",
+   "n": {
+    "co": 107,
+    "stk": 19,
+    "rel": 27,
+    "mar": 3
+   }
+  },
+  {
+   "id": "au",
+   "name": "호주",
+   "status": "ready",
+   "data": "data/au/",
+   "title": "호주 증시는 어떤 가문이 쥐고 있을까",
+   "iso3": "AUS",
+   "en": "AUSTRALIA",
+   "lat": -35.28,
+   "lon": 149.13,
+   "capital": "캔버라",
+   "n": {
+    "co": 105,
+    "stk": 5,
+    "rel": 16,
+    "mar": 3
+   }
+  },
+  {
+   "id": "br",
+   "name": "브라질",
+   "status": "ready",
+   "data": "data/br/",
+   "title": "브라질 증시는 어떤 가문과 국가가 쥐고 있을까",
+   "iso3": "BRA",
+   "en": "BRAZIL",
+   "lat": -15.79,
+   "lon": -47.88,
+   "capital": "브라질리아",
+   "n": {
+    "co": 63,
+    "stk": 16,
+    "rel": 18,
+    "mar": 0
+   }
+  },
+  {
+   "id": "mx",
+   "name": "멕시코",
+   "status": "ready",
+   "data": "data/mx/",
+   "title": "멕시코 증시는 어떤 가문이 쥐고 있을까",
+   "iso3": "MEX",
+   "en": "MEXICO",
+   "lat": 19.43,
+   "lon": -99.13,
+   "capital": "멕시코시티",
+   "n": {
+    "co": 35,
+    "stk": 6,
+    "rel": 17,
+    "mar": 1
+   }
   }
  ]
 }

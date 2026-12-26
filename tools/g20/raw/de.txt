@@ -1,0 +1,100 @@
+SAP|SAP|236.64
+Siemens|SIE.DE|215.82
+Allianz SE|ALV.DE|192.91
+Deutsche Telekom|DTE.DE|149.49
+Siemens Energy|ENR.DE|123.12
+Munich RE (Münchener Rück)|MUV2.DE|80.32
+Merck KGaA|MRK.DE|71.86
+DHL Group (Deutsche Post)|DHL.DE|69.65
+Infineon|IFX.DE|68.60
+Deutsche Börse|DB1.DE|61.99
+Deutsche Bank|DBK.DE|59.82
+Bayer|BAYN.DE|58.78
+Siemens Healthineers|SHL.DE|55.08
+E.ON|EOAN.DE|53.79
+RWE|RWE.DE|50.56
+Porsche|P911.DE|46.84
+BASF|BAS.DE|46.26
+Rheinmetall|RHM.DE|41.11
+Mercedes-Benz|MBG.DE|40.46
+Talanx|TLX.DE|39.09
+Daimler Truck|DTG.DE|38.86
+Commerzbank|CBK.DE|38.60
+Hannover Rück|HNR1.DE|38.53
+BMW|BMW.DE|38.37
+Henkel|HEN3.DE|37.55
+Volkswagen|VOW3.DE|37.30
+Heidelberg Materials|HEI.DE|32.31
+Fresenius|FRE.DE|31.45
+Adidas|ADS.DE|29.46
+Hochtief|HOT.DE|28.68
+Hapag-Lloyd|HLAG.DE|24.50
+EnBW Energie|EBK.DE|22.45
+BioNTech|BNTX|20.65
+Traton|8TRA.DE|19.86
+MTU Aero Engines|MTX.DE|18.99
+Sartorius|SRT.DE|17.94
+Knorr-Bremse|KBX.DE|17.27
+Beiersdorf|BEI.DE|17.23
+Continental|CON.DE|16.87
+Uniper|UN0.DE|16.55
+Vonovia|VNA.DE|16.29
+DWS Group|DWS.DE|14.69
+Symrise|SY1.DE|14.05
+Delivery Hero|DHER.DE|12.99
+GEA Group|G1A.DE|12.62
+INNIO N.V.|INIO|11.97
+Hensoldt|HAG.DE|11.82
+Lufthansa|LHA.DE|11.50
+Fresenius Medical Care|FME.DE|11.23
+Nordex|NDX1.DE|10.34
+Evonik Industries|EVK.DE|9.34
+Brenntag|BNR.DE|8.45
+Porsche SE|PAH3.DE|8.11
+CTS Eventim|EVD.DE|7.77
+HELLA|HLE.DE|7.69
+Rational AG|RAA.DE|7.67
+Deutsche Wohnen|DWNI.DE|7.31
+Thyssenkrupp|TKA.DE|7.16
+Zalando|ZAL.DE|6.92
+Nemetschek|NEM.DE|6.70
+Scout24|G24.DE|6.46
+Fraport|FRA.DE|6.33
+TKMS|TKMS.DE|6.08
+Aurubis|NDA.DE|5.68
+Schaeffler|SHA0.DE|5.51
+IONOS Group|IOS.DE|5.51
+1&1|1U1.DE|5.51
+Springer Nature|SPG.DE|5.32
+Fuchs Petrolub|FPE.DE|5.22
+United Internet|UTDI.DE|5.18
+Bechtle|BC8.DE|4.91
+OHB SE|OHB.DE|4.81
+LEG Immobilien|LEG.DE|4.75
+Birkenstock|BIRK|4.67
+KION Group|KGX.DE|4.47
+RENK Group|R3NK.DE|4.15
+Wacker Chemie|WCH.DE|4.02
+Sixt|SIX2.DE|3.95
+TUI|TUI1.DE|3.91
+AUTO1|AG1.DE|3.69
+Aixtron|AIXA.DE|3.66
+Fielmann|FIE.DE|3.63
+Krones|KRN.DE|3.62
+SCHOTT Pharma|1SXP.DE|3.61
+Freenet|FNTN.DE|3.53
+Aumovio SE|AMV0.DE|3.18
+Salzgitter|SZG.DE|3.10
+Carl Zeiss Meditec|AFX.DE|3.09
+flatexDEGIRO|FTK.DE|2.95
+PUMA|PUM.DE|2.90
+Mainova|MNV6.DE|2.89
+HUGO BOSS|BOSS.DE|2.78
+Ottobock|OBCK.DE|2.64
+Ströer|SAX.DE|2.62
+TAG Immobilien|TEG.DE|2.52
+DEUTZ|DEZ.DE|2.48
+K+S|SDF.DE|2.42
+Ceconomy|CEC.DE|2.40
+Südzucker|SZU.DE|2.37
+Jenoptik|JEN.DE|2.28

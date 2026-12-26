@@ -1,0 +1,135 @@
+{
+ "_doc": "캐나다 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "carney",
+   "name": "카니",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "마크 카니(총리, 2025~, 자유당). 캐나다·영국 중앙은행 총재, 브룩필드 자산운용 회장(2020~2025)을 지냄",
+   "pol": true
+  },
+  {
+   "id": "chretien",
+   "name": "크레티앵 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "장 크레티앵(총리, 1993~2003, 자유당)",
+   "pol": true
+  },
+  {
+   "id": "mulroney",
+   "name": "멀로니 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "브라이언 멀로니(총리, 1984~1993, 진보보수당, 2024년 별세). 딸 캐럴라인은 온타리오주 장관",
+   "pol": true
+  },
+  {
+   "id": "martin",
+   "name": "마틴 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "폴 마틴(총리, 2003~2006, 자유당). 해운사 캐나다 스팀십 라인을 소유했음",
+   "pol": true
+  },
+  {
+   "id": "stronach",
+   "name": "스트로낙 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "프랭크 스트로낙(마그나 창업자), 딸 벨린다 스트로낙(하원의원, 장관 2005~2006)",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "캐나다 연방 정부(총리와 장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "parliament",
+   "name": "하원",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "캐나다 연방 하원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "senate",
+   "name": "상원",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "캐나다 연방 상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "crown",
+   "name": "총독·부총독",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "국왕 대리인(연방 총독, 주 부총독)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "liberal",
+   "name": "자유당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "conservative",
+   "name": "보수당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파 정당(옛 진보보수당 포함)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pq",
+   "name": "퀘벡당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "퀘벡 분리주의 정당(주 정당)",
+   "pol": true,
+   "party": true
+  }
+ ]
+}
