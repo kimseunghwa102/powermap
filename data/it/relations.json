@@ -1,0 +1,286 @@
+{
+"_doc": "이탈리아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "agnelli",
+"person": "잔니 아녤리"
+},
+"b": {
+"entity": "agnelli",
+"person": "수잔나 아녤리"
+},
+"status": "current",
+"source": "w_susanna",
+"note": "남매"
+},
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "agnelli",
+"person": "잔니 아녤리"
+},
+"b": {
+"entity": "senato",
+"person": "종신 상원의원(1991~2003)"
+},
+"status": "current",
+"source": "w_gianni",
+"note": "피아트 회장(1966~1996)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "agnelli",
+"person": "수잔나 아녤리"
+},
+"b": {
+"entity": "palazzochigi",
+"person": "외무장관(1995~1996)"
+},
+"status": "current",
+"source": "w_susanna",
+"note": "이탈리아 최초 여성 외무장관"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "agnelli",
+"person": "잔니 아녤리"
+},
+"b": {
+"entity": "agnelli",
+"person": "마르게리타 아녤리"
+},
+"status": "current",
+"source": "w_margherita",
+"note": "부녀"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "agnelli",
+"person": "마르게리타 아녤리"
+},
+"b": {
+"entity": "agnelli",
+"person": "알랭 엘칸"
+},
+"status": "divorced",
+"source": "w_margherita",
+"note": "1975년 결혼, 1981년 이혼. 아들이 존 엘칸"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "agnelli",
+"person": "마르게리타 아녤리"
+},
+"b": {
+"entity": "agnelli",
+"person": "존 엘칸"
+},
+"status": "current",
+"source": "w_elkann",
+"note": "모자. 존 엘칸은 엑소르 CEO·스텔란티스 회장. 상속을 놓고 법적 분쟁(보도)"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "berlusconi",
+"person": "실비오 베를루스코니"
+},
+"b": {
+"entity": "palazzochigi",
+"person": "총리(1994~1995, 2001~2006, 2008~2011)"
+},
+"status": "current",
+"source": "w_berlusconi",
+"note": "2023년 별세"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "berlusconi",
+"person": "실비오 베를루스코니"
+},
+"b": {
+"entity": "fi",
+"person": "전진이탈리아 창당(1994)"
+},
+"status": "current",
+"source": "w_berlusconi"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "berlusconi",
+"person": "실비오 베를루스코니"
+},
+"b": {
+"entity": "berlusconi",
+"person": "마리나 베를루스코니"
+},
+"status": "current",
+"source": "w_marina",
+"note": "부녀. 마리나는 핀인베스트·몬다도리 회장"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "berlusconi",
+"person": "실비오 베를루스코니"
+},
+"b": {
+"entity": "berlusconi",
+"person": "피에르실비오 베를루스코니"
+},
+"status": "current",
+"source": "w_marina",
+"note": "부자. 피에르실비오는 MFE CEO"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "meloni",
+"person": "조르자 멜로니"
+},
+"b": {
+"entity": "palazzochigi",
+"person": "총리(2022.10~)"
+},
+"status": "current",
+"source": "w_meloni"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "meloni",
+"person": "조르자 멜로니"
+},
+"b": {
+"entity": "fdi",
+"person": "이탈리아의 형제들 대표(2014~)"
+},
+"status": "current",
+"source": "w_meloni"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "berlusconi",
+"person": "실비오 베를루스코니"
+},
+"b": {
+"entity": "meloni",
+"person": "조르자 멜로니"
+},
+"status": "current",
+"source": "w_meloni",
+"note": "전진이탈리아가 멜로니 연립정부에 참여(2022~)"
+},
+{
+"id": "m02",
+"type": "marriage",
+"a": {
+"entity": "prada",
+"person": "미우치아 프라다"
+},
+"b": {
+"entity": "prada",
+"person": "파트리치오 베르텔리"
+},
+"status": "current",
+"source": "w_prada",
+"note": "1987년 결혼. 함께 프라다를 키움"
+},
+{
+"id": "m03",
+"type": "marriage",
+"a": {
+"entity": "caltagirone",
+"person": "아추라 칼타지로네"
+},
+"b": {
+"entity": "caltagirone",
+"person": "피에르 페르디난도 카시니"
+},
+"status": "divorced",
+"source": "w_casini",
+"note": "2007년 결혼, 이후 결별. 카시니는 하원의장(2001~2006)을 지낸 정치인"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "caltagirone",
+"person": "피에르 페르디난도 카시니"
+},
+"b": {
+"entity": "senato",
+"person": "상원의원(2013~)"
+},
+"status": "current",
+"source": "w_casini"
+},
+{
+"id": "pt08",
+"type": "party",
+"a": {
+"entity": "mef",
+"person": "경제재무부"
+},
+"b": {
+"entity": "palazzochigi",
+"person": "정부 부처"
+},
+"status": "current",
+"source": "w_cdp",
+"note": "CDP를 거쳐 에니·스남·테르나·포스테·핀칸티에리 지분 관리"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "delvecchio",
+"person": "레오나르도 델 베키오"
+},
+"b": {
+"entity": "delvecchio",
+"person": "레오나르도 마리아 델 베키오"
+},
+"status": "current",
+"source": "w_delvecchio",
+"note": "부자. 델핀 상속인 8명 중 1명"
+},
+{
+"id": "f07",
+"type": "family",
+"a": {
+"entity": "ferrero",
+"person": "미켈레 페레로"
+},
+"b": {
+"entity": "ferrero",
+"person": "조반니 페레로"
+},
+"status": "current",
+"source": "w_ferrero",
+"note": "부자. 조반니는 페레로 회장"
+}
+]
+}

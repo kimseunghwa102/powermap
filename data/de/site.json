@@ -1,0 +1,33 @@
+{
+ "example": [
+  "porsche",
+  "schroeder"
+ ],
+ "groupSrcNote": "독일엔 정부가 지정한 기업집단 명단이 없어요. 지배 가문(포르쉐·피에히, 콴트, 셰플러, 메르크, 헨켈 등), 재단(보쉬·칼 자이스), 연방·주정부 기준으로 묶었어요.",
+ "lead": "독일 본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 지멘스 계열을 빼면 폭스바겐을 쥔 포르쉐·피에히 가문, BMW의 콴트 남매, 셰플러·메르크·헨켈 같은 가문과 연방·주정부가 대주주로 버티고 있어요.",
+ "heroCap": "혼인과 혈연, 총리·주정부·정당 직책으로 이어진 독일 재계 가문과 정치. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "포르쉐·피에히 가문은 창업자 페르디난트 포르쉐의 딸 루이제가 안톤 피에히와 결혼해 두 가문이 됐어요. 셰플러 가문의 마리아엘리자베트 셰플러는 독일산업연맹 회장을 지낸 위르겐 투만과 결혼했어요.",
+ "s6t": "{n}개 재계 집안이 총리·주정부·정당과 이어져요",
+ "s6p": "니더작센 주총리는 폭스바겐 감독이사회에 앉고, 슈뢰더 전 총리는 니더작센 주총리 시절 폭스바겐 감독이사였어요. 메르츠 총리는 블랙록 독일 감독이사회 의장을 지냈고, 콴트 가문은 기민당 고액 후원으로 알려졌어요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "포르쉐 SE는 폭스바겐 지분 약 32%(의결권 53%)를, 니더작센주는 약 12%를 가져요. 연방정부와 KfW는 도이치텔레콤 약 31%, DHL 약 17%, 코메르츠방크 약 12%, 유니퍼 99%를 가져요. 비율은 공시 시점 기준 대략값이에요.",
+ "cur": " 달러",
+ "sizeScale": 1526,
+ "topN": 100,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 26일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 26일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: CompaniesMarketCap(2026년 12월 26일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: CompaniesMarketCap 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">독일 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 독일 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 112곳:</b> CompaniesMarketCap 기준 독일에 본사를 둔 상장사 중 시가총액 상위 100곳 (10억 달러 미만 제외), 다른 나라에 본사를 둔 관련 상장사 1곳(에어버스), 비상장 주요 회사 11곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 독일엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. CompaniesMarketCap에 잡힌 독일 본사 상장사 368곳(합계 2,788억 달러) 중 이번에 넣은 100곳이 가치의 약 96%예요. 해외에 상장한 독일 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 26일 시세(CompaniesMarketCap, 미국 달러)예요.</li>\n<li><b>기업집단 25곳:</b> 지멘스 계열, 포르쉐·피에히 가문(폭스바겐), 탈랑크스(HDI), 메르크 가문, 콴트·클라텐 가문(BMW), 헨켈 가문, 주정부·지자체, 퀴네 가문(하파크로이트), 셰플러 가문, 슈트뤼크만 형제(바이오엔테크), 틸레 가문(크노르브렘제), 헤르츠 가문(바이어스도르프)이에요.</li>\n<li><b>지분 52건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 19건(혼인 3건), 인물 파일 9명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>독일만의 특징</h2><ul><li><b>가문 지배:</b> 폭스바겐(포르쉐·피에히), BMW(콴트·클라텐), 셰플러·콘티넨탈(셰플러), 메르크, 헨켈처럼 창업 가문이 의결권을 쥔 대기업이 많아요.</li><li><b>재단 소유:</b> 보쉬(로베르트 보쉬 재단), 칼 자이스(칼 자이스 재단), ZF(체펠린 재단), 베텔스만처럼 재단이 대주주인 비상장 대기업이 있어요.</li><li><b>국가 지분:</b> 연방정부·KfW가 도이치텔레콤·DHL·코메르츠방크·유니퍼·에어버스에, 주정부가 폭스바겐(니더작센)·EnBW(바덴뷔르템베르크)·프라포트(헤센)에 지분을 가져요.</li><li><b>비상장 유통 대기업:</b> 알디(알브레히트 가문)와 리들(슈바르츠 그룹)은 상장하지 않았어요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 메르츠 총리(블랙록 독일 출신), 슈뢰더 전 총리(니더작센 주총리·폭스바겐 감독이사), 니더작센주의 폭스바겐 감독이사 자리, 셰플러 가문과 결혼한 위르겐 투만(독일산업연맹 회장), 콴트 가문의 기민당 기부(보도)예요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 독일판 첫 공개: 기업 112곳, 기업집단 25곳, 지분 52건, 관계 19건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://companiesmarketcap.com/germany/largest-companies-in-germany-by-market-cap/\" target=\"_blank\" rel=\"noopener\">CompaniesMarketCap, 독일 시가총액 순위 (2026년 12월 26일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Porsche_SE\" target=\"_blank\" rel=\"noopener\">위키백과, 포르쉐 SE</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ferdinand_Pi%C3%ABch\" target=\"_blank\" rel=\"noopener\">위키백과, 페르디난트 피에히</a></li><li><a href=\"https://en.wikipedia.org/wiki/Wolfgang_Porsche\" target=\"_blank\" rel=\"noopener\">위키백과, 볼프강 포르쉐</a></li><li><a href=\"https://en.wikipedia.org/wiki/Quandt_family\" target=\"_blank\" rel=\"noopener\">위키백과, 콴트 가문</a></li><li><a href=\"https://en.wikipedia.org/wiki/Stefan_Quandt\" target=\"_blank\" rel=\"noopener\">위키백과, 슈테판 콴트</a></li><li><a href=\"https://en.wikipedia.org/wiki/Susanne_Klatten\" target=\"_blank\" rel=\"noopener\">위키백과, 수잔네 클라텐</a></li><li><a href=\"https://en.wikipedia.org/wiki/Maria-Elisabeth_Schaeffler\" target=\"_blank\" rel=\"noopener\">위키백과, 마리아엘리자베트 셰플러</a></li><li><a href=\"https://en.wikipedia.org/wiki/J%C3%BCrgen_Thumann\" target=\"_blank\" rel=\"noopener\">위키백과, 위르겐 투만</a></li><li><a href=\"https://en.wikipedia.org/wiki/Friedrich_Merz\" target=\"_blank\" rel=\"noopener\">위키백과, 프리드리히 메르츠</a></li><li><a href=\"https://en.wikipedia.org/wiki/Gerhard_Schr%C3%B6der\" target=\"_blank\" rel=\"noopener\">위키백과, 게르하르트 슈뢰더</a></li><li><a href=\"https://en.wikipedia.org/wiki/Volkswagen_Group\" target=\"_blank\" rel=\"noopener\">위키백과, 폭스바겐 그룹</a></li><li><a href=\"https://en.wikipedia.org/wiki/Aldi\" target=\"_blank\" rel=\"noopener\">위키백과, 알디</a></li><li><a href=\"https://en.wikipedia.org/wiki/Friede_Springer\" target=\"_blank\" rel=\"noopener\">위키백과, 프리데 슈프링어</a></li><li><a href=\"https://en.wikipedia.org/wiki/Liz_Mohn\" target=\"_blank\" rel=\"noopener\">위키백과, 리즈 몬</a></li><li><a href=\"https://en.wikipedia.org/wiki/Henkel\" target=\"_blank\" rel=\"noopener\">위키백과, 헨켈</a></li><li><a href=\"https://en.wikipedia.org/wiki/Merck_Group\" target=\"_blank\" rel=\"noopener\">위키백과, 메르크 그룹</a></li><li><a href=\"https://en.wikipedia.org/wiki/Klaus-Michael_K%C3%BChne\" target=\"_blank\" rel=\"noopener\">위키백과, 클라우스미하엘 퀴네</a></li><li><a href=\"https://en.wikipedia.org/wiki/Robert_Bosch_GmbH\" target=\"_blank\" rel=\"noopener\">위키백과, 로베르트 보쉬</a></li><li><a href=\"https://en.wikipedia.org/wiki/Dieter_Schwarz\" target=\"_blank\" rel=\"noopener\">위키백과, 디터 슈바르츠</a></li><li><a href=\"https://en.wikipedia.org/wiki/Deutsche_Telekom\" target=\"_blank\" rel=\"noopener\">위키백과, 도이치텔레콤</a></li></ul>"
+}

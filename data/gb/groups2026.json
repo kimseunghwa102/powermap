@@ -1,0 +1,121 @@
+{
+"_doc": "영국 기업집단. 정부 지정 명단이 없어 지배 가문·지주회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 10
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "softbank",
+"rank": 1,
+"name": "소프트뱅크 그룹(일본)",
+"owner": "손정의(소프트뱅크 그룹)",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "반도체",
+"cap": null
+},
+{
+"id": "luksic",
+"rank": 2,
+"name": "루크식 가문(안토파가스타)",
+"owner": "칠레 루크식 가문(메탈인베스트)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "weston",
+"rank": 3,
+"name": "웨스턴 가문(ABF)",
+"owner": "위팅턴 인베스트먼츠(가필드 웨스턴 재단이 대주주)",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "agnelli",
+"rank": 4,
+"name": "아녤리 가문(엑소르, 이탈리아)",
+"owner": "엑소르(존 엘칸)",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "bharti",
+"rank": 5,
+"name": "바르티 그룹(인도)",
+"owner": "수닐 바르티 미탈",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "ashley",
+"rank": 6,
+"name": "마이크 애슐리(프레이저스)",
+"owner": "마이크 애슐리",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ineos",
+"rank": 7,
+"name": "짐 랫클리프(이네오스)",
+"owner": "짐 랫클리프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "bamford",
+"rank": 8,
+"name": "뱀퍼드 가문(JCB)",
+"owner": "앤서니 뱀퍼드",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "dyson",
+"rank": 9,
+"name": "다이슨 가문",
+"owner": "제임스 다이슨",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "가전·전자",
+"cap": null
+},
+{
+"id": "swire",
+"rank": 10,
+"name": "스와이어 가문",
+"owner": "스와이어 가문(존 스와이어 앤드 선스)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+}
+]
+}

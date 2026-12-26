@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" id="fnt"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
-<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw','vn','hk','cn','sg','in','us','my','id'].indexOf(cc)<0)cc='kr';try{if(sessionStorage.getItem('pm-warp')&&location.hash!=='#gate')document.documentElement.classList.add('warping')}catch(e){}var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}try{var l=document.getElementById('fnt'),on=function(){l.media='all'};if(l.sheet)on();else l.addEventListener('load',on)}catch(e){}})();</script>
+<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw','vn','hk','cn','sg','in','us','my','id','gb','fr','de','it','ca','au','br','mx','ar','ru','sa','tr','za'].indexOf(cc)<0)cc='kr';try{if(sessionStorage.getItem('pm-warp')&&location.hash!=='#gate')document.documentElement.classList.add('warping')}catch(e){}var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}try{var l=document.getElementById('fnt'),on=function(){l.media='all'};if(l.sheet)on();else l.addEventListener('load',on)}catch(e){}})();</script>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f5f5f7,#000);--bg2:light-dark(#fbfbfd,#0d0d0f);--card:light-dark(#fff,#1c1c1e);--chip:light-dark(#f0f0f3,#2c2c2e);
@@ -325,7 +325,7 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
  <div class="hud tl"><div class="ttl">파워맵<small>GLOBAL POWER NETWORK · ORBITAL VIEW</small></div></div>
  <div class="hud tr"><div>UPLINK <span class="blink">●</span> <span id="gclk">--:--:--</span> UTC</div><div class="dim">ORBIT ALT 35,786 KM · GEO</div><div>SIGNAL<span class="bar"><i></i></span></div><div class="dim" id="gcur">CURSOR ---.-- / ---.--</div></div>
  <div class="boot" id="gboot"></div>
- <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="11개 나라 기업·그룹·인물 검색" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
+ <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="모든 나라 기업·그룹·인물 검색" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
  <div class="hud bl"><div class="dim">대상을 끌어서 돌리고, 나라를 누르면 조준해요</div><div class="dim">DRAG · ROTATE ＋ TAP · LOCK ＋ ENTER</div></div>
  <div class="list" id="glist" role="listbox" aria-label="나라 목록"><h3><span>TARGETS</span><span id="gcnt"></span></h3></div>
  <div class="lock" id="glock" aria-live="polite"><div class="rd"><span class="amb">● LOCK ACQUIRED</span><b id="glname"></b><span class="dim" id="glsub"></span></div><button class="go" id="ggo">진입 ▸</button></div>
@@ -424,7 +424,7 @@ const photo=id=>MY[id]||(PH[id]&&PH[id].file);
 const j=u=>{const P=window.__pre,p=P&&P[u];if(p)delete P[u];return(p||fetch(u)).then(r=>r.json())};
 const jo=v=>()=>v;
 
-let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',TWSE:'대만증권거래소',HOSE:'호찌민증권거래소',HNX:'하노이증권거래소',UPCOM:'베트남 장외시장(UPCoM)',HKEX:'홍콩거래소',SGX:'싱가포르거래소',NSE:'인도국립증권거래소',NYSE:'뉴욕증권거래소',NASDAQ:'나스닥',MYX:'부르사 말레이시아',IDX:'인도네시아증권거래소',SSE:'상하이증권거래소',SZSE:'선전증권거래소',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
+let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',TWSE:'대만증권거래소',HOSE:'호찌민증권거래소',HNX:'하노이증권거래소',UPCOM:'베트남 장외시장(UPCoM)',HKEX:'홍콩거래소',SGX:'싱가포르거래소',NSE:'인도국립증권거래소',NYSE:'뉴욕증권거래소',NASDAQ:'나스닥',MYX:'부르사 말레이시아',IDX:'인도네시아증권거래소',SSE:'상하이증권거래소',SZSE:'선전증권거래소',LSE:'런던증권거래소',EPA:'유로넥스트 파리',XETRA:'독일증권거래소(제트라)',MIL:'밀라노증권거래소',AMS:'유로넥스트 암스테르담',WSE:'바르샤바증권거래소',VIE:'빈증권거래소',SIX:'스위스증권거래소',TSX:'토론토증권거래소',TSXV:'TSX 벤처',NEO:'캐나다 증권거래소',ASX:'호주증권거래소',B3:'브라질증권거래소(B3)',BMV:'멕시코증권거래소',BYMA:'부에노스아이레스증권거래소',MOEX:'모스크바거래소',TADAWUL:'사우디증권거래소(타다울)',BIST:'보르사 이스탄불',JSE:'요하네스버그증권거래소',USL:'미국 상장',EXT:'해외 본사 상장사',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
 const I2S={'반도체':'전자','2차전지':'에너지·화학','바이오·제약':'바이오','자동차':'자동차·기계','조선·방산·항공':'자동차·기계','금융':'금융','전력·전선':'철강·소재','지주·종합':'기타','인터넷·IT·게임':'플랫폼·IT','통신':'플랫폼·IT','에너지·화학·소재':'에너지·화학','운송·물류':'운송·항공','건설·기계':'건설','소비재·식품':'식품·소비재','엔터·미디어':'미디어','로봇':'전자','가전·전자':'전자','기타':'기타'};
 function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'),j(BASE+'profiles.json').catch(jo({profiles:{},sources:{}})),j(BASE+'photos.json').catch(jo({photos:{}})),j(BASE+'companies.json').catch(jo({companies:[],industries:{},owners:{list:[]}})),j(BASE+'stakes.json').catch(jo({holders:{},stakes:[]})),j(BASE+'site.json').catch(jo({})),j(BASE+'sources.json').catch(jo({sources:[]})),j(BASE+'groups2026.json').catch(jo({groups:[],totals:{},sources:[],extraSectors:{}}))]).then(([E,R,P,F,C,ST,SI,RSR,GG])=>{STK=ST;SITE=SI||{};
   S={...E.sectors,...(GG.extraSectors||{})};ents=E.entities;rels=R.relations;PR=P.profiles||{};PS={};(RSR.sources||[]).forEach(x=>PS[x.id]=x);Object.assign(PS,P.sources||{});PH=F.photos||{};IND=C.industries||{};CS=C.source||{};asOf=C.asOf||'';FS=(C.owners&&C.owners.source)||{};G26=GG;
@@ -870,7 +870,7 @@ function warpShow(lab,mode,px){const[iso,nm]=String(lab).split('|');const w=warp
 function warpOut(d){const w=document.getElementById('warpin');document.documentElement.classList.remove('warping');if(!w){document.body.classList.remove('warpin');return}
  setTimeout(()=>{w.querySelector('span').textContent='LINK OK · NETWORK DECRYPTED';w.classList.add('done');
   setTimeout(()=>{w.classList.add('out');document.body.classList.remove('warpin')},RM?0:260);setTimeout(()=>w.remove(),RM?50:1200)},RM?0:d)}
-/* 통합 검색: 11개 나라 기업·그룹·인물 */
+/* 통합 검색: 모든 나라 기업·그룹·인물 */
 let SX=null,SXp=null;const TY={c:'기업',g:'그룹',p:'인물',h:'주주'};
 function sxLoad(){if(SXp)return SXp;SXp=fetch('data/search.json').then(r=>r.json()).then(d=>{SX=(d.rows||[]).map(r=>({cc:r[0],id:r[1],t:r[2],n:r[3],a:r[4]||'',s:r[5]||'',k:(r[3]+' '+(r[4]||'')).toLowerCase()}));return SX}).catch(()=>{SXp=null;return[]});return SXp}
 function sxFind(q){q=q.trim().toLowerCase();if(!q||!SX)return[];const ex=[],st=[],inc=[];

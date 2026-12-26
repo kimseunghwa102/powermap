@@ -1,0 +1,33 @@
+{
+ "example": [
+  "agnelli",
+  "meloni"
+ ],
+ "groupSrcNote": "이탈리아엔 정부가 지정한 기업집단 명단이 없어요. 지배 가문(아녤리·베를루스코니·델 베키오·칼타지로네 등)과 국가(경제재무부·예금대출공사 CDP) 기준으로 묶었어요.",
+ "lead": "이탈리아 본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 국가(경제재무부·CDP)가 에넬·에니·포스테·레오나르도·스남·테르나를 쥐어 가장 크고, 아녤리 가문(엑소르)이 페라리·스텔란티스를 거느려요.",
+ "heroCap": "혼인과 혈연, 총리·의회 직책으로 이어진 이탈리아 재계 가문과 정치. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "잔니 아녤리는 종신 상원의원, 동생 수잔나 아녤리는 외무장관을 지냈어요. 베를루스코니는 미디어 그룹(메디아셋)을 일군 뒤 총리를 네 번 맡았고, 칼타지로네 가문의 아추라는 하원의장을 지낸 카시니와 결혼했다 헤어졌어요.",
+ "s6t": "{n}개 재계 집안이 총리·의회·정당과 이어져요",
+ "s6p": "베를루스코니 가문은 전진이탈리아를 세워 지금 멜로니 연립정부에 참여해요. 경제재무부와 예금대출공사(CDP)는 에너지·전력망·우정·방산 대기업의 최대주주예요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "예금대출공사(CDP)는 에니 약 28%, 포스테 약 35%, 핀칸티에리 약 71%를, 경제재무부는 에넬 약 24%, 레오나르도 약 30%를 가져요. 엑소르는 페라리 약 24%, 스텔란티스 약 15%, 유벤투스 약 64%를 가져요. 비율은 공시 시점 기준 대략값이에요.",
+ "cur": " 달러",
+ "sizeScale": 2750,
+ "topN": 80,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 26일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 26일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: CompaniesMarketCap(2026년 12월 26일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: CompaniesMarketCap 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">이탈리아 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 이탈리아 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 90곳:</b> CompaniesMarketCap 기준 이탈리아에 본사를 둔 상장사 중 시가총액 상위 80곳 (10억 달러 미만 제외), 다른 나라에 본사를 둔 관련 상장사 2곳(엑소르, 스텔란티스), 비상장 주요 회사 8곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 이탈리아엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. CompaniesMarketCap에 잡힌 이탈리아 본사 상장사 158곳(합계 1,235억 달러) 중 이번에 넣은 80곳이 가치의 약 98%예요. 해외에 상장한 이탈리아 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 26일 시세(CompaniesMarketCap, 미국 달러)예요.</li>\n<li><b>기업집단 17곳:</b> 이탈리아 국가(경제재무부·CDP), 아녤리 가문(엑소르), 도리스 가문(메디올라눔), 프라다 가문, 가라볼리아 가문(캄파리), 드롱기 가문, 브루넬로 쿠치넬리, 봄바세이 가문(브렘보), 칼타지로네 가문, 제냐 가문, 살리니 가문(웨빌드), 베를루스코니 가문(핀인베스트)이에요.</li>\n<li><b>지분 40건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 19건(혼인 3건), 인물 파일 8명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>이탈리아만의 특징</h2><ul><li><b>국가 지분:</b> 경제재무부(MEF)와 예금대출공사(CDP)가 에넬·에니·포스테·레오나르도·스남·테르나·핀칸티에리의 최대주주예요.</li><li><b>가문 지주회사:</b> 아녤리 가문은 조반니 아녤리 BV → 엑소르 → 페라리·스텔란티스·유벤투스로, 베를루스코니 가문은 핀인베스트 → MFE·메디올라눔으로 지분이 이어져요.</li><li><b>은행 재편:</b> 델핀(델 베키오 가문)과 칼타지로네 가문이 제네랄리·MPS의 주요주주이고, MPS는 2025년 메디오방카를 인수했어요(보도).</li><li><b>비상장 가문 기업:</b> 페레로, 아르마니, 베네통(에디치오네)은 상장하지 않았어요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 잔니 아녤리(종신 상원의원)와 수잔나 아녤리(외무장관), 실비오 베를루스코니(총리 4회, 전진이탈리아 창당), 멜로니 총리, 칼타지로네 가문과 결혼했던 카시니(전 하원의장)예요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 이탈리아판 첫 공개: 기업 90곳, 기업집단 17곳, 지분 40건, 관계 19건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://companiesmarketcap.com/italy/largest-companies-in-italy-by-market-cap/\" target=\"_blank\" rel=\"noopener\">CompaniesMarketCap, 이탈리아 시가총액 순위 (2026년 12월 26일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Agnelli_family\" target=\"_blank\" rel=\"noopener\">위키백과, 아녤리 가문</a></li><li><a href=\"https://en.wikipedia.org/wiki/Gianni_Agnelli\" target=\"_blank\" rel=\"noopener\">위키백과, 잔니 아녤리</a></li><li><a href=\"https://en.wikipedia.org/wiki/Susanna_Agnelli\" target=\"_blank\" rel=\"noopener\">위키백과, 수잔나 아녤리</a></li><li><a href=\"https://en.wikipedia.org/wiki/John_Elkann\" target=\"_blank\" rel=\"noopener\">위키백과, 존 엘칸</a></li><li><a href=\"https://en.wikipedia.org/wiki/Margherita_Agnelli\" target=\"_blank\" rel=\"noopener\">위키백과, 마르게리타 아녤리</a></li><li><a href=\"https://en.wikipedia.org/wiki/Silvio_Berlusconi\" target=\"_blank\" rel=\"noopener\">위키백과, 실비오 베를루스코니</a></li><li><a href=\"https://en.wikipedia.org/wiki/Marina_Berlusconi\" target=\"_blank\" rel=\"noopener\">위키백과, 마리나 베를루스코니</a></li><li><a href=\"https://en.wikipedia.org/wiki/Giorgia_Meloni\" target=\"_blank\" rel=\"noopener\">위키백과, 조르자 멜로니</a></li><li><a href=\"https://en.wikipedia.org/wiki/Leonardo_Del_Vecchio\" target=\"_blank\" rel=\"noopener\">위키백과, 레오나르도 델 베키오</a></li><li><a href=\"https://en.wikipedia.org/wiki/Miuccia_Prada\" target=\"_blank\" rel=\"noopener\">위키백과, 미우치아 프라다</a></li><li><a href=\"https://en.wikipedia.org/wiki/Marco_Tronchetti_Provera\" target=\"_blank\" rel=\"noopener\">위키백과, 마르코 트론케티 프로베라</a></li><li><a href=\"https://en.wikipedia.org/wiki/Giorgio_Armani\" target=\"_blank\" rel=\"noopener\">위키백과, 조르조 아르마니</a></li><li><a href=\"https://en.wikipedia.org/wiki/Giovanni_Ferrero\" target=\"_blank\" rel=\"noopener\">위키백과, 조반니 페레로</a></li><li><a href=\"https://en.wikipedia.org/wiki/Benetton_Group\" target=\"_blank\" rel=\"noopener\">위키백과, 베네통 그룹</a></li><li><a href=\"https://en.wikipedia.org/wiki/Francesco_Gaetano_Caltagirone\" target=\"_blank\" rel=\"noopener\">위키백과, 프란체스코 가에타노 칼타지로네</a></li><li><a href=\"https://en.wikipedia.org/wiki/Pier_Ferdinando_Casini\" target=\"_blank\" rel=\"noopener\">위키백과, 피에르 페르디난도 카시니</a></li><li><a href=\"https://en.wikipedia.org/wiki/Cassa_Depositi_e_Prestiti\" target=\"_blank\" rel=\"noopener\">위키백과, CDP</a></li><li><a href=\"https://en.wikipedia.org/wiki/Banca_Monte_dei_Paschi_di_Siena\" target=\"_blank\" rel=\"noopener\">위키백과, 몬테데이파스키디시에나</a></li></ul>"
+}

@@ -1,0 +1,286 @@
+{
+"_doc": "독일 기업집단. 정부 지정 명단이 없어 지배 가문·재단·연방·주정부 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 25
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "siemens",
+"rank": 1,
+"name": "지멘스 계열",
+"owner": "지멘스 AG(분산 소유)",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "porsche",
+"rank": 2,
+"name": "포르쉐·피에히 가문(폭스바겐)",
+"owner": "포르쉐·피에히 가문(포르쉐 SE 의결권 100%)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "allianzmr",
+"rank": 3,
+"name": "탈랑크스(HDI)",
+"owner": "HDI 상호보험",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "merck",
+"rank": 4,
+"name": "메르크 가문",
+"owner": "E. 메르크 KG(메르크 가문)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "quandt",
+"rank": 5,
+"name": "콴트·클라텐 가문(BMW)",
+"owner": "슈테판 콴트·수잔네 클라텐",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "henkel",
+"rank": 6,
+"name": "헨켈 가문",
+"owner": "헨켈 가문 지분 공동관리 협약",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "laender",
+"rank": 7,
+"name": "주정부·지자체",
+"owner": "바덴뷔르템베르크주·헤센주·프랑크푸르트시 등",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "kuehne",
+"rank": 8,
+"name": "퀴네 가문(하파크로이트)",
+"owner": "클라우스미하엘 퀴네(퀴네 홀딩)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "schaeffler",
+"rank": 9,
+"name": "셰플러 가문",
+"owner": "마리아엘리자베트 셰플러투만·게오르크 셰플러",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "struengmann",
+"rank": 10,
+"name": "슈트뤼크만 형제(바이오엔테크)",
+"owner": "안드레아스·토마스 슈트뤼크만(아토스)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "thiele",
+"rank": 11,
+"name": "틸레 가문(크노르브렘제)",
+"owner": "故 하인츠 헤르만 틸레 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "herz",
+"rank": 12,
+"name": "헤르츠 가문(바이어스도르프)",
+"owner": "막싱베스트(헤르츠 가문, 치보 소유)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bund",
+"rank": 13,
+"name": "독일 연방정부",
+"owner": "연방정부·KfW(재건은행)",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "dommermuth",
+"rank": 14,
+"name": "랄프 돔머무트(유나이티드 인터넷)",
+"owner": "랄프 돔머무트",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "schulenberg",
+"rank": 15,
+"name": "클라우스페터 슐렌베르크(CTS 이벤팀)",
+"owner": "클라우스페터 슐렌베르크",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "zeiss",
+"rank": 16,
+"name": "칼 자이스 재단",
+"owner": "칼 자이스 재단",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "가전·전자",
+"cap": null
+},
+{
+"id": "sixt",
+"rank": 17,
+"name": "식스트 가문",
+"owner": "식스트 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "fielmann",
+"rank": 18,
+"name": "필만 가문",
+"owner": "마르크 필만 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "naeder",
+"rank": 19,
+"name": "네더 가문(오토복)",
+"owner": "한스 게오르크 네더",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "bosch",
+"rank": 20,
+"name": "보쉬 재단",
+"owner": "로베르트 보쉬 재단",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "albrecht",
+"rank": 21,
+"name": "알브레히트 가문(알디)",
+"owner": "알브레히트 가문 재단",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "schwarz",
+"rank": 22,
+"name": "디터 슈바르츠(리들)",
+"owner": "디터 슈바르츠 재단",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "mohn",
+"rank": 23,
+"name": "몬 가문(베텔스만)",
+"owner": "베텔스만 재단·몬 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "springer",
+"rank": 24,
+"name": "슈프링어 가문",
+"owner": "프리데 슈프링어",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "reimann",
+"rank": 25,
+"name": "라이만 가문(JAB)",
+"owner": "라이만 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+}
+]
+}

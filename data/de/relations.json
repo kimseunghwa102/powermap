@@ -1,0 +1,283 @@
+{
+"_doc": "독일 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "porsche",
+"person": "페르디난트 포르쉐"
+},
+"b": {
+"entity": "porsche",
+"person": "페리 포르쉐"
+},
+"status": "current",
+"source": "w_porsche",
+"note": "부자. 페르디난트 포르쉐가 폭스바겐 비틀 설계"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "porsche",
+"person": "페르디난트 포르쉐"
+},
+"b": {
+"entity": "porsche",
+"person": "루이제 피에히"
+},
+"status": "current",
+"source": "w_piech",
+"note": "부녀. 루이제가 피에히 가문으로 출가(안톤 피에히와 결혼)"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "porsche",
+"person": "루이제 포르쉐"
+},
+"b": {
+"entity": "porsche",
+"person": "안톤 피에히"
+},
+"status": "current",
+"source": "w_piech",
+"note": "1928년 결혼. 포르쉐·피에히 두 가문의 뿌리"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "porsche",
+"person": "루이제 피에히"
+},
+"b": {
+"entity": "porsche",
+"person": "페르디난트 피에히"
+},
+"status": "current",
+"source": "w_piech",
+"note": "모자. 페르디난트 피에히는 폭스바겐 회장(1993~2002)"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "porsche",
+"person": "페리 포르쉐"
+},
+"b": {
+"entity": "porsche",
+"person": "볼프강 포르쉐"
+},
+"status": "current",
+"source": "w_wporsche",
+"note": "부자. 볼프강은 포르쉐 SE 감독이사회 의장"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "niedersachsen",
+"person": "니더작센 주총리"
+},
+"b": {
+"entity": "porsche",
+"person": "폭스바겐 감독이사회 이사(주정부 몫)"
+},
+"status": "current",
+"source": "w_vw",
+"note": "폭스바겐법으로 주정부가 주요 결정 거부권"
+},
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "quandt",
+"person": "슈테판 콴트"
+},
+"b": {
+"entity": "cdu",
+"person": "콴트 가문, 기민당에 69만 유로 기부(2013, 보도)"
+},
+"status": "current",
+"source": "w_cdudon"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "quandt",
+"person": "슈테판 콴트"
+},
+"b": {
+"entity": "quandt",
+"person": "수잔네 클라텐"
+},
+"status": "current",
+"source": "w_klatten",
+"note": "남매. 아버지 헤르베르트 콴트가 1959년 BMW를 살림"
+},
+{
+"id": "m02",
+"type": "marriage",
+"a": {
+"entity": "schaeffler",
+"person": "마리아엘리자베트 셰플러"
+},
+"b": {
+"entity": "schaeffler",
+"person": "위르겐 투만"
+},
+"status": "current",
+"source": "w_thumann",
+"note": "2014년 결혼. 투만은 독일산업연맹(BDI) 회장(2005~2008)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "schaeffler",
+"person": "위르겐 투만"
+},
+"b": {
+"entity": "bdi",
+"person": "회장(2005~2008)"
+},
+"status": "current",
+"source": "w_thumann"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "schaeffler",
+"person": "마리아엘리자베트 셰플러"
+},
+"b": {
+"entity": "schaeffler",
+"person": "게오르크 셰플러"
+},
+"status": "current",
+"source": "w_schaeffler",
+"note": "모자. 셰플러 가문 공동 대주주"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "merz",
+"person": "프리드리히 메르츠"
+},
+"b": {
+"entity": "kanzleramt",
+"person": "연방총리(2025.5~)"
+},
+"status": "current",
+"source": "w_merz"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "merz",
+"person": "프리드리히 메르츠"
+},
+"b": {
+"entity": "cdu",
+"person": "기민당 대표(2022~)"
+},
+"status": "current",
+"source": "w_merz"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "schroeder",
+"person": "게르하르트 슈뢰더"
+},
+"b": {
+"entity": "kanzleramt",
+"person": "연방총리(1998~2005)"
+},
+"status": "current",
+"source": "w_schroeder"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "schroeder",
+"person": "게르하르트 슈뢰더"
+},
+"b": {
+"entity": "spd",
+"person": "사민당 대표(1999~2004)"
+},
+"status": "current",
+"source": "w_schroeder"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "schroeder",
+"person": "게르하르트 슈뢰더"
+},
+"b": {
+"entity": "niedersachsen",
+"person": "니더작센 주총리(1990~1998), 폭스바겐 감독이사"
+},
+"status": "current",
+"source": "w_schroeder"
+},
+{
+"id": "f07",
+"type": "family",
+"a": {
+"entity": "albrecht",
+"person": "카를 알브레히트"
+},
+"b": {
+"entity": "albrecht",
+"person": "테오 알브레히트"
+},
+"status": "current",
+"source": "w_aldi",
+"note": "형제. 1961년 알디 북(테오)·남(카를)으로 나눔"
+},
+{
+"id": "m03",
+"type": "marriage",
+"a": {
+"entity": "springer",
+"person": "악셀 슈프링어"
+},
+"b": {
+"entity": "springer",
+"person": "프리데 슈프링어"
+},
+"status": "current",
+"source": "w_springer",
+"note": "1978년 결혼. 악셀 슈프링어 사후 프리데가 회사를 이끎"
+},
+{
+"id": "f08",
+"type": "family",
+"a": {
+"entity": "mohn",
+"person": "라인하르트 몬"
+},
+"b": {
+"entity": "mohn",
+"person": "리즈 몬"
+},
+"status": "current",
+"source": "w_mohn",
+"note": "부부(1982년 결혼). 리즈 몬은 베텔스만 재단 부회장"
+}
+]
+}

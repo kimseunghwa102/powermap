@@ -1,0 +1,198 @@
+{
+"_doc": "이탈리아 기업집단. 정부 지정 명단이 없어 지배 가문·국가(경제재무부·CDP) 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 17
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "mef",
+"rank": 1,
+"name": "이탈리아 국가(경제재무부·CDP)",
+"owner": "경제재무부(MEF)·예금대출공사(CDP)",
+"ownerCorp": true,
+"affiliates": 12,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "agnelli",
+"rank": 2,
+"name": "아녤리 가문(엑소르)",
+"owner": "존 엘칸(조반니 아녤리 BV)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "doris",
+"rank": 3,
+"name": "도리스 가문(메디올라눔)",
+"owner": "도리스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "prada",
+"rank": 4,
+"name": "프라다 가문",
+"owner": "미우치아 프라다·파트리치오 베르텔리",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "garavoglia",
+"rank": 5,
+"name": "가라볼리아 가문(캄파리)",
+"owner": "라그핀(가라볼리아 가문)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "delonghi",
+"rank": 6,
+"name": "드롱기 가문",
+"owner": "드롱기 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "가전·전자",
+"cap": null
+},
+{
+"id": "cucinelli",
+"rank": 7,
+"name": "브루넬로 쿠치넬리",
+"owner": "브루넬로 쿠치넬리",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bombassei",
+"rank": 8,
+"name": "봄바세이 가문(브렘보)",
+"owner": "봄바세이 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "caltagirone",
+"rank": 9,
+"name": "칼타지로네 가문",
+"owner": "프란체스코 가에타노 칼타지로네",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "zegna",
+"rank": 10,
+"name": "제냐 가문",
+"owner": "제냐 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "salini",
+"rank": 11,
+"name": "살리니 가문(웨빌드)",
+"owner": "피에트로 살리니",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "berlusconi",
+"rank": 12,
+"name": "베를루스코니 가문(핀인베스트)",
+"owner": "마리나·피에르실비오 베를루스코니",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "pesenti",
+"rank": 13,
+"name": "페센티 가문",
+"owner": "카를로 페센티",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "delvecchio",
+"rank": 14,
+"name": "델 베키오 가문(델핀)",
+"owner": "故 레오나르도 델 베키오 가문(델핀)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ferrero",
+"rank": 15,
+"name": "페레로 가문",
+"owner": "조반니 페레로",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "armani",
+"rank": 16,
+"name": "아르마니(재단)",
+"owner": "조르조 아르마니 재단",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "benetton",
+"rank": 17,
+"name": "베네통 가문",
+"owner": "베네통 가문(에디치오네)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+}
+]
+}

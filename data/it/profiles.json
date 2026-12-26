@@ -1,0 +1,137 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_agnelli": {
+"name": "위키백과, 아녤리 가문",
+"url": "https://en.wikipedia.org/wiki/Agnelli_family"
+},
+"w_gianni": {
+"name": "위키백과, 잔니 아녤리",
+"url": "https://en.wikipedia.org/wiki/Gianni_Agnelli"
+},
+"w_susanna": {
+"name": "위키백과, 수잔나 아녤리",
+"url": "https://en.wikipedia.org/wiki/Susanna_Agnelli"
+},
+"w_elkann": {
+"name": "위키백과, 존 엘칸",
+"url": "https://en.wikipedia.org/wiki/John_Elkann"
+},
+"w_margherita": {
+"name": "위키백과, 마르게리타 아녤리",
+"url": "https://en.wikipedia.org/wiki/Margherita_Agnelli"
+},
+"w_berlusconi": {
+"name": "위키백과, 실비오 베를루스코니",
+"url": "https://en.wikipedia.org/wiki/Silvio_Berlusconi"
+},
+"w_marina": {
+"name": "위키백과, 마리나 베를루스코니",
+"url": "https://en.wikipedia.org/wiki/Marina_Berlusconi"
+},
+"w_meloni": {
+"name": "위키백과, 조르자 멜로니",
+"url": "https://en.wikipedia.org/wiki/Giorgia_Meloni"
+},
+"w_delvecchio": {
+"name": "위키백과, 레오나르도 델 베키오",
+"url": "https://en.wikipedia.org/wiki/Leonardo_Del_Vecchio"
+},
+"w_prada": {
+"name": "위키백과, 미우치아 프라다",
+"url": "https://en.wikipedia.org/wiki/Miuccia_Prada"
+},
+"w_tronchetti": {
+"name": "위키백과, 마르코 트론케티 프로베라",
+"url": "https://en.wikipedia.org/wiki/Marco_Tronchetti_Provera"
+},
+"w_armani": {
+"name": "위키백과, 조르조 아르마니",
+"url": "https://en.wikipedia.org/wiki/Giorgio_Armani"
+},
+"w_ferrero": {
+"name": "위키백과, 조반니 페레로",
+"url": "https://en.wikipedia.org/wiki/Giovanni_Ferrero"
+},
+"w_benetton": {
+"name": "위키백과, 베네통 그룹",
+"url": "https://en.wikipedia.org/wiki/Benetton_Group"
+},
+"w_caltagirone": {
+"name": "위키백과, 프란체스코 가에타노 칼타지로네",
+"url": "https://en.wikipedia.org/wiki/Francesco_Gaetano_Caltagirone"
+},
+"w_casini": {
+"name": "위키백과, 피에르 페르디난도 카시니",
+"url": "https://en.wikipedia.org/wiki/Pier_Ferdinando_Casini"
+},
+"w_cdp": {
+"name": "위키백과, CDP",
+"url": "https://en.wikipedia.org/wiki/Cassa_Depositi_e_Prestiti"
+},
+"w_mps": {
+"name": "위키백과, 몬테데이파스키디시에나",
+"url": "https://en.wikipedia.org/wiki/Banca_Monte_dei_Paschi_di_Siena"
+}
+},
+"profiles": {
+"agnelli:존 엘칸": {
+"role": "엑소르 CEO, 스텔란티스·페라리 회장",
+"holdings": [
+"엑소르(조반니 아녤리 BV 경유)"
+],
+"src": "w_elkann",
+"checked": false
+},
+"agnelli:잔니 아녤리": {
+"role": "전 피아트 회장, 종신 상원의원(2003년 별세)",
+"holdings": [],
+"src": "w_gianni",
+"checked": false
+},
+"berlusconi:마리나 베를루스코니": {
+"role": "핀인베스트·몬다도리 회장",
+"holdings": [
+"핀인베스트(가문)"
+],
+"src": "w_marina",
+"checked": false
+},
+"berlusconi:실비오 베를루스코니": {
+"role": "전 총리(2023년 별세)",
+"holdings": [],
+"src": "w_berlusconi",
+"checked": false
+},
+"meloni:조르자 멜로니": {
+"role": "총리(2022~)",
+"holdings": [],
+"src": "w_meloni",
+"checked": false
+},
+"prada:미우치아 프라다": {
+"role": "프라다 공동 CEO 겸 크리에이티브 디렉터",
+"holdings": [
+"프라다(PRA 홀딩 경유)"
+],
+"src": "w_prada",
+"checked": false
+},
+"ferrero:조반니 페레로": {
+"role": "페레로 회장",
+"holdings": [
+"페레로(비상장)"
+],
+"src": "w_ferrero",
+"checked": false
+},
+"caltagirone:프란체스코 가에타노 칼타지로네": {
+"role": "칼타지로네 그룹 회장",
+"holdings": [
+"제네랄리·MPS 주요주주(보도)"
+],
+"src": "w_caltagirone",
+"checked": false
+}
+}
+}

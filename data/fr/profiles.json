@@ -1,0 +1,181 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_arnault": {
+"name": "위키백과, 베르나르 아르노",
+"url": "https://en.wikipedia.org/wiki/Bernard_Arnault"
+},
+"w_delphine": {
+"name": "위키백과, 델핀 아르노",
+"url": "https://en.wikipedia.org/wiki/Delphine_Arnault"
+},
+"w_antoine": {
+"name": "위키백과, 앙투안 아르노",
+"url": "https://en.wikipedia.org/wiki/Antoine_Arnault"
+},
+"w_niel": {
+"name": "위키백과, 그자비에 닐",
+"url": "https://en.wikipedia.org/wiki/Xavier_Niel"
+},
+"w_fbm": {
+"name": "위키백과, 프랑수아즈 베탕쿠르 메이예르",
+"url": "https://en.wikipedia.org/wiki/Fran%C3%A7oise_Bettencourt_Meyers"
+},
+"w_liliane": {
+"name": "위키백과, 릴리안 베탕쿠르",
+"url": "https://en.wikipedia.org/wiki/Liliane_Bettencourt"
+},
+"w_fhp": {
+"name": "위키백과, 프랑수아앙리 피노",
+"url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois-Henri_Pinault"
+},
+"w_serge": {
+"name": "위키백과, 세르주 다쏘",
+"url": "https://en.wikipedia.org/wiki/Serge_Dassault"
+},
+"w_olivier": {
+"name": "위키백과, 올리비에 다쏘",
+"url": "https://en.wikipedia.org/wiki/Olivier_Dassault"
+},
+"w_marcel": {
+"name": "위키백과, 마르셀 다쏘",
+"url": "https://en.wikipedia.org/wiki/Marcel_Dassault"
+},
+"w_mbouygues": {
+"name": "위키백과, 마르탱 부이그",
+"url": "https://en.wikipedia.org/wiki/Martin_Bouygues"
+},
+"w_sarkozy": {
+"name": "위키백과, 니콜라 사르코지",
+"url": "https://en.wikipedia.org/wiki/Nicolas_Sarkozy"
+},
+"w_bruni": {
+"name": "위키백과, 카를라 브루니",
+"url": "https://en.wikipedia.org/wiki/Carla_Bruni"
+},
+"w_macron": {
+"name": "위키백과, 에마뉘엘 마크롱",
+"url": "https://en.wikipedia.org/wiki/Emmanuel_Macron"
+},
+"w_bollore": {
+"name": "위키백과, 뱅상 볼로레",
+"url": "https://en.wikipedia.org/wiki/Vincent_Bollor%C3%A9"
+},
+"w_axel": {
+"name": "위키백과, 악셀 뒤마",
+"url": "https://en.wikipedia.org/wiki/Axel_Dumas"
+},
+"w_saade": {
+"name": "위키백과, 로돌프 사데",
+"url": "https://en.wikipedia.org/wiki/Rodolphe_Saad%C3%A9"
+},
+"w_lvmh": {
+"name": "위키백과, LVMH",
+"url": "https://en.wikipedia.org/wiki/LVMH"
+},
+"w_thales": {
+"name": "위키백과, 탈레스",
+"url": "https://en.wikipedia.org/wiki/Thales_Group"
+},
+"w_ape": {
+"name": "위키백과, 국가지분청(APE)",
+"url": "https://en.wikipedia.org/wiki/Agence_des_participations_de_l%27%C3%89tat"
+},
+"w_wertheimer": {
+"name": "위키백과, 알랭 베르트하이머",
+"url": "https://en.wikipedia.org/wiki/Alain_Wertheimer"
+},
+"w_mulliez": {
+"name": "위키백과, 제라르 뮬리에즈",
+"url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Mulliez"
+}
+},
+"profiles": {
+"arnault:베르나르 아르노": {
+"role": "LVMH 회장 겸 CEO",
+"holdings": [
+"LVMH 약 49%(가문, 아가슈·크리스챤 디올 경유)"
+],
+"src": "w_arnault",
+"checked": false
+},
+"arnault:델핀 아르노": {
+"role": "크리스챤 디올 쿠튀르 회장 겸 CEO",
+"holdings": [],
+"src": "w_delphine",
+"checked": false
+},
+"bettencourt:프랑수아즈 베탕쿠르 메이예르": {
+"role": "로레알 이사, 가문 지주회사 테티스 회장",
+"holdings": [
+"로레알 약 35%(가문)"
+],
+"src": "w_fbm",
+"checked": false
+},
+"pinault:프랑수아앙리 피노": {
+"role": "케링 회장, 아르테미스 대표",
+"holdings": [
+"케링 약 42%(아르테미스)"
+],
+"src": "w_fhp",
+"checked": false
+},
+"dassault:세르주 다쏘": {
+"role": "전 다쏘 그룹 회장, 전 상원의원(2018년 별세)",
+"holdings": [],
+"src": "w_serge",
+"checked": false
+},
+"bouygues:마르탱 부이그": {
+"role": "부이그 회장",
+"holdings": [
+"부이그 약 2할(SCDM)"
+],
+"src": "w_mbouygues",
+"checked": false
+},
+"bollore:뱅상 볼로레": {
+"role": "볼로레 그룹 창업 가문 3세",
+"holdings": [
+"볼로레·비방디(오데 경유)"
+],
+"src": "w_bollore",
+"checked": false
+},
+"macron:에마뉘엘 마크롱": {
+"role": "대통령(2017~)",
+"holdings": [],
+"src": "w_macron",
+"checked": false
+},
+"sarkozy:니콜라 사르코지": {
+"role": "전 대통령(2007~2012)",
+"holdings": [],
+"src": "w_sarkozy",
+"checked": false
+},
+"hermes:악셀 뒤마": {
+"role": "에르메스 CEO",
+"holdings": [],
+"src": "w_axel",
+"checked": false
+},
+"saade:로돌프 사데": {
+"role": "CMA CGM 회장 겸 CEO",
+"holdings": [
+"CMA CGM(비상장)"
+],
+"src": "w_saade",
+"checked": false
+},
+"niel:그자비에 닐": {
+"role": "일리아드 창업자",
+"holdings": [
+"일리아드(비상장)"
+],
+"src": "w_niel",
+"checked": false
+}
+}
+}

@@ -1,0 +1,178 @@
+{
+"_doc": "영국 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "sunak",
+"person": "리시 수낙"
+},
+"b": {
+"entity": "govt",
+"person": "총리(2022.10~2024.7)"
+},
+"status": "current",
+"source": "w_sunak"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "sunak",
+"person": "리시 수낙"
+},
+"b": {
+"entity": "conservative",
+"person": "보수당 대표(2022~2024)"
+},
+"status": "current",
+"source": "w_sunak"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "sunak",
+"person": "리시 수낙"
+},
+"b": {
+"entity": "sunak",
+"person": "악샤타 무르티"
+},
+"status": "current",
+"source": "w_murty",
+"note": "2009년 결혼. 악샤타 무르티는 인도 인포시스 공동창업자 N. R. 나라야나 무르티의 딸"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "bamford",
+"person": "앤서니 뱀퍼드"
+},
+"b": {
+"entity": "lords",
+"person": "상원의원(2013~, 보수당)"
+},
+"status": "current",
+"source": "w_bamford",
+"note": "보수당 고액 후원자로 알려짐"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "bamford",
+"person": "앤서니 뱀퍼드"
+},
+"b": {
+"entity": "conservative",
+"person": "보수당 상원의원·후원자"
+},
+"status": "current",
+"source": "w_bamford"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "bamford",
+"person": "앤서니 뱀퍼드"
+},
+"b": {
+"entity": "bamford",
+"person": "조 뱀퍼드"
+},
+"status": "current",
+"source": "w_bamford",
+"note": "부자. 창업자 조지프 시릴 뱀퍼드의 아들이 앤서니"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "sainsbury",
+"person": "데이비드 세인즈버리"
+},
+"b": {
+"entity": "labour",
+"person": "과학 담당 정무차관(1998~2006), 노동당 후원자"
+},
+"status": "current",
+"source": "w_sainsbury"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "sainsbury",
+"person": "데이비드 세인즈버리"
+},
+"b": {
+"entity": "lords",
+"person": "상원의원(1997~, 노동당)"
+},
+"status": "current",
+"source": "w_sainsbury"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "weston",
+"person": "개리 웨스턴"
+},
+"b": {
+"entity": "weston",
+"person": "조지 웨스턴"
+},
+"status": "current",
+"source": "w_abf",
+"note": "부자. 조지 웨스턴은 ABF CEO"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "ineos",
+"person": "짐 랫클리프"
+},
+"b": {
+"entity": "ashley",
+"person": "마이크 애슐리"
+},
+"status": "current",
+"source": "w_manu",
+"note": "둘 다 영국 프로축구 구단 지분 보유(랫클리프는 맨체스터 유나이티드 약 29%)"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "ineos",
+"person": "짐 랫클리프"
+},
+"b": {
+"entity": "govt",
+"person": "2018년 기사 작위"
+},
+"status": "current",
+"source": "w_ratcliffe"
+},
+{
+"id": "pt08",
+"type": "party",
+"a": {
+"entity": "dyson",
+"person": "제임스 다이슨"
+},
+"b": {
+"entity": "govt",
+"person": "2007년 기사 작위"
+},
+"status": "current",
+"source": "w_dyson"
+}
+]
+}

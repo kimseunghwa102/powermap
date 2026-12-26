@@ -1,0 +1,264 @@
+{
+"_doc": "프랑스 기업집단. 정부 지정 명단이 없어 지배 가문·국가(APE) 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 23
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "arnault",
+"rank": 1,
+"name": "아르노 가문(LVMH)",
+"owner": "베르나르 아르노(아가슈 경유)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bettencourt",
+"rank": 2,
+"name": "베탕쿠르 메이예르 가문(로레알)",
+"owner": "프랑수아즈 베탕쿠르 메이예르(테티스)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "hermes",
+"rank": 3,
+"name": "에르메스 가문",
+"owner": "뒤마·퓌에슈·게랑 가문(H51)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "etat",
+"rank": 4,
+"name": "프랑스 국가(APE)",
+"owner": "프랑스 정부(국가지분청 APE·공공투자은행 BPI·공공금고 CDC)",
+"ownerCorp": true,
+"affiliates": 6,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "creditagricole",
+"rank": 5,
+"name": "크레디아그리콜 지역은행",
+"owner": "크레디아그리콜 지역은행 39곳(SAS 뤼 라 보에티)",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "dassault",
+"rank": 6,
+"name": "다쏘 가문",
+"owner": "다쏘 가문(GIMD)",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "bollore",
+"rank": 7,
+"name": "볼로레 가문",
+"owner": "뱅상 볼로레·얀닉 볼로레(오데)",
+"ownerCorp": false,
+"affiliates": 7,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "bouygues",
+"rank": 8,
+"name": "부이그 가문",
+"owner": "마르탱·올리비에 부이그(SCDM)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "pinault",
+"rank": 9,
+"name": "피노 가문(케링)",
+"owner": "프랑수아 피노·프랑수아앙리 피노(아르테미스)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ricard",
+"rank": 10,
+"name": "리카르 가문",
+"owner": "리카르 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "beaufour",
+"rank": 11,
+"name": "보푸르 가문(입센)",
+"owner": "메이로이(보푸르 가문)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "bellon",
+"rank": 12,
+"name": "벨롱 가문(소덱소)",
+"owner": "벨롱 SA",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "서비스·인력",
+"cap": null
+},
+{
+"id": "merieux",
+"rank": 13,
+"name": "메리외 가문",
+"owner": "메리외 연구소",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "decaux",
+"rank": 14,
+"name": "드코 가문",
+"owner": "JC드코 홀딩",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "wendel",
+"rank": 15,
+"name": "방델 가문",
+"owner": "방델 참여(방델 가문)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "heriard",
+"rank": 16,
+"name": "에리아르 뒤브뢰유 가문",
+"owner": "오르파르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "vicat",
+"rank": 17,
+"name": "비카 가문",
+"owner": "비카 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "bich",
+"rank": 18,
+"name": "비크 가문",
+"owner": "비크 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "saade",
+"rank": 19,
+"name": "사데 가문(CMA CGM)",
+"owner": "로돌프 사데",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "mulliez",
+"rank": 20,
+"name": "뮬리에즈 가문",
+"owner": "뮬리에즈 가문 협회(AFM)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "niel",
+"rank": 21,
+"name": "그자비에 닐(일리아드)",
+"owner": "그자비에 닐",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "wertheimer",
+"rank": 22,
+"name": "베르트하이머 가문(샤넬)",
+"owner": "알랭·제라르 베르트하이머",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "rothschild",
+"rank": 23,
+"name": "로스차일드 가문",
+"owner": "로스차일드 가문(콩코르디아)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

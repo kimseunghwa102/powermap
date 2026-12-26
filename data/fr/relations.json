@@ -1,0 +1,431 @@
+{
+"_doc": "프랑스 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "arnault",
+"person": "베르나르 아르노"
+},
+"b": {
+"entity": "arnault",
+"person": "엘렌 메르시에"
+},
+"status": "current",
+"source": "w_arnault",
+"note": "1991년 결혼(재혼). 엘렌 메르시에는 캐나다 출신 피아니스트"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "arnault",
+"person": "베르나르 아르노"
+},
+"b": {
+"entity": "arnault",
+"person": "델핀 아르노"
+},
+"status": "current",
+"source": "w_delphine",
+"note": "부녀. 델핀은 크리스챤 디올 쿠튀르 회장 겸 CEO"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "arnault",
+"person": "베르나르 아르노"
+},
+"b": {
+"entity": "arnault",
+"person": "앙투안 아르노"
+},
+"status": "current",
+"source": "w_antoine",
+"note": "부자. 앙투안은 크리스챤 디올 SE CEO"
+},
+{
+"id": "m02",
+"type": "marriage",
+"a": {
+"entity": "arnault",
+"person": "앙투안 아르노"
+},
+"b": {
+"entity": "arnault",
+"person": "나탈리아 보디아노바"
+},
+"status": "current",
+"source": "w_antoine",
+"note": "2020년 결혼. 보디아노바는 러시아 출신 모델"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "arnault",
+"person": "델핀 아르노"
+},
+"b": {
+"entity": "niel",
+"person": "그자비에 닐"
+},
+"status": "current",
+"source": "w_niel",
+"note": "오랜 동반자(보도). 그자비에 닐은 통신사 일리아드 창업자"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "bettencourt",
+"person": "릴리안 베탕쿠르"
+},
+"b": {
+"entity": "bettencourt",
+"person": "프랑수아즈 베탕쿠르 메이예르"
+},
+"status": "current",
+"source": "w_fbm",
+"note": "모녀. 로레알 창업자 외젠 슈엘러의 딸이 릴리안"
+},
+{
+"id": "m03",
+"type": "marriage",
+"a": {
+"entity": "bettencourt",
+"person": "프랑수아즈 베탕쿠르 메이예르"
+},
+"b": {
+"entity": "bettencourt",
+"person": "장피에르 메이예르"
+},
+"status": "current",
+"source": "w_fbm",
+"note": "1984년 결혼. 장피에르 메이예르는 로레알 이사회 부의장"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "pinault",
+"person": "프랑수아 피노"
+},
+"b": {
+"entity": "pinault",
+"person": "프랑수아앙리 피노"
+},
+"status": "current",
+"source": "w_fhp",
+"note": "부자. 프랑수아앙리는 케링 회장"
+},
+{
+"id": "m04",
+"type": "marriage",
+"a": {
+"entity": "pinault",
+"person": "프랑수아앙리 피노"
+},
+"b": {
+"entity": "pinault",
+"person": "셀마 헤이엑"
+},
+"status": "current",
+"source": "w_fhp",
+"note": "2009년 결혼. 셀마 헤이엑은 멕시코 출신 배우"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "dassault",
+"person": "마르셀 다쏘"
+},
+"b": {
+"entity": "dassault",
+"person": "세르주 다쏘"
+},
+"status": "current",
+"source": "w_serge",
+"note": "부자. 마르셀 다쏘는 다쏘항공 창업자"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "dassault",
+"person": "세르주 다쏘"
+},
+"b": {
+"entity": "dassault",
+"person": "올리비에 다쏘"
+},
+"status": "current",
+"source": "w_olivier",
+"note": "부자"
+},
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "dassault",
+"person": "세르주 다쏘"
+},
+"b": {
+"entity": "senat",
+"person": "상원의원(2004~2017, 우파)"
+},
+"status": "current",
+"source": "w_serge"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "dassault",
+"person": "올리비에 다쏘"
+},
+"b": {
+"entity": "assemblee",
+"person": "하원의원(2002~2021, 공화당)"
+},
+"status": "current",
+"source": "w_olivier",
+"note": "2021년 헬기 사고로 사망"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "dassault",
+"person": "마르셀 다쏘"
+},
+"b": {
+"entity": "assemblee",
+"person": "하원의원(1951~1955, 1958~1986)"
+},
+"status": "current",
+"source": "w_marcel"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "dassault",
+"person": "세르주 다쏘"
+},
+"b": {
+"entity": "lr",
+"person": "공화당(옛 UMP) 소속"
+},
+"status": "current",
+"source": "w_serge"
+},
+{
+"id": "pr02",
+"type": "partner",
+"a": {
+"entity": "bouygues",
+"person": "마르탱 부이그"
+},
+"b": {
+"entity": "sarkozy",
+"person": "니콜라 사르코지"
+},
+"status": "current",
+"source": "w_mbouygues",
+"note": "마르탱 부이그는 사르코지 아들 루이의 대부(보도)"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "sarkozy",
+"person": "니콜라 사르코지"
+},
+"b": {
+"entity": "elysee",
+"person": "대통령(2007~2012)"
+},
+"status": "current",
+"source": "w_sarkozy"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "sarkozy",
+"person": "니콜라 사르코지"
+},
+"b": {
+"entity": "lr",
+"person": "UMP 대표(2004~2007, 2014~2015)"
+},
+"status": "current",
+"source": "w_sarkozy"
+},
+{
+"id": "m05",
+"type": "marriage",
+"a": {
+"entity": "sarkozy",
+"person": "니콜라 사르코지"
+},
+"b": {
+"entity": "sarkozy",
+"person": "카를라 브루니"
+},
+"status": "current",
+"source": "w_bruni",
+"note": "2008년 결혼. 카를라 브루니는 이탈리아 타이어 회사 CEAT 창업 가문(브루니 테데스키) 출신"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "macron",
+"person": "에마뉘엘 마크롱"
+},
+"b": {
+"entity": "elysee",
+"person": "대통령(2017~)"
+},
+"status": "current",
+"source": "w_macron"
+},
+{
+"id": "pt08",
+"type": "party",
+"a": {
+"entity": "macron",
+"person": "에마뉘엘 마크롱"
+},
+"b": {
+"entity": "renaissance",
+"person": "르네상스(앙마르슈) 창당(2016)"
+},
+"status": "current",
+"source": "w_macron"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "macron",
+"person": "에마뉘엘 마크롱"
+},
+"b": {
+"entity": "rothschild",
+"person": "로스차일드 은행 투자은행가(2008~2012)"
+},
+"status": "current",
+"source": "w_macron"
+},
+{
+"id": "pt09",
+"type": "party",
+"a": {
+"entity": "macron",
+"person": "에마뉘엘 마크롱"
+},
+"b": {
+"entity": "govt",
+"person": "경제장관(2014~2016)"
+},
+"status": "current",
+"source": "w_macron"
+},
+{
+"id": "pt10",
+"type": "party",
+"a": {
+"entity": "etat",
+"person": "국가지분청(APE)"
+},
+"b": {
+"entity": "govt",
+"person": "경제재무부 산하"
+},
+"status": "current",
+"source": "w_ape",
+"note": "오랑주·엔지·에어버스·르노·사프란·탈레스 등 지분 관리"
+},
+{
+"id": "f07",
+"type": "family",
+"a": {
+"entity": "hermes",
+"person": "장루이 뒤마"
+},
+"b": {
+"entity": "hermes",
+"person": "악셀 뒤마"
+},
+"status": "current",
+"source": "w_axel",
+"note": "숙질(삼촌·조카). 악셀 뒤마는 에르메스 CEO"
+},
+{
+"id": "f08",
+"type": "family",
+"a": {
+"entity": "bollore",
+"person": "뱅상 볼로레"
+},
+"b": {
+"entity": "bollore",
+"person": "얀닉 볼로레"
+},
+"status": "current",
+"source": "w_bollore",
+"note": "부자. 얀닉은 볼로레 그룹 회장"
+},
+{
+"id": "f09",
+"type": "family",
+"a": {
+"entity": "bollore",
+"person": "뱅상 볼로레"
+},
+"b": {
+"entity": "bollore",
+"person": "시릴 볼로레"
+},
+"status": "current",
+"source": "w_bollore",
+"note": "부자. 시릴은 볼로레 SE CEO"
+},
+{
+"id": "f10",
+"type": "family",
+"a": {
+"entity": "wertheimer",
+"person": "알랭 베르트하이머"
+},
+"b": {
+"entity": "wertheimer",
+"person": "제라르 베르트하이머"
+},
+"status": "current",
+"source": "w_wertheimer",
+"note": "형제(샤넬 공동 소유)"
+},
+{
+"id": "f11",
+"type": "family",
+"a": {
+"entity": "saade",
+"person": "자크 사데"
+},
+"b": {
+"entity": "saade",
+"person": "로돌프 사데"
+},
+"status": "current",
+"source": "w_saade",
+"note": "부자. 자크 사데가 CMA CGM 창업"
+}
+]
+}

@@ -1,0 +1,98 @@
+{
+ "_doc": "프랑스 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "macron",
+   "name": "마크롱",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "에마뉘엘 마크롱(대통령, 2017~). 대통령이 되기 전 로스차일드 은행가",
+   "pol": true
+  },
+  {
+   "id": "sarkozy",
+   "name": "사르코지 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "니콜라 사르코지(대통령, 2007~2012)",
+   "pol": true
+  },
+  {
+   "id": "elysee",
+   "name": "대통령실(엘리제궁)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "프랑스 대통령",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "프랑스 정부(총리와 장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "senat",
+   "name": "상원",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "프랑스 상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "assemblee",
+   "name": "하원(국민의회)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "프랑스 하원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "lr",
+   "name": "공화당(LR)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파 정당(옛 UMP)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "renaissance",
+   "name": "르네상스",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "마크롱이 세운 중도 정당(옛 앙마르슈)",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

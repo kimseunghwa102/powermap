@@ -1,0 +1,69 @@
+{
+ "_doc": "이탈리아 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "meloni",
+   "name": "멜로니",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "조르자 멜로니(총리, 2022~, 이탈리아의 형제들)",
+   "pol": true
+  },
+  {
+   "id": "palazzochigi",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "이탈리아 정부(총리와 장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "senato",
+   "name": "상원",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "이탈리아 상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "fi",
+   "name": "전진이탈리아(FI)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "실비오 베를루스코니가 1994년 세운 정당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "fdi",
+   "name": "이탈리아의 형제들(FdI)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "멜로니의 우파 정당. 2022년부터 집권",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_porsche": {
+"name": "위키백과, 포르쉐 SE",
+"url": "https://en.wikipedia.org/wiki/Porsche_SE"
+},
+"w_piech": {
+"name": "위키백과, 페르디난트 피에히",
+"url": "https://en.wikipedia.org/wiki/Ferdinand_Pi%C3%ABch"
+},
+"w_wporsche": {
+"name": "위키백과, 볼프강 포르쉐",
+"url": "https://en.wikipedia.org/wiki/Wolfgang_Porsche"
+},
+"w_quandt": {
+"name": "위키백과, 콴트 가문",
+"url": "https://en.wikipedia.org/wiki/Quandt_family"
+},
+"w_cdudon": {
+"name": "위키백과, 슈테판 콴트",
+"url": "https://en.wikipedia.org/wiki/Stefan_Quandt"
+},
+"w_klatten": {
+"name": "위키백과, 수잔네 클라텐",
+"url": "https://en.wikipedia.org/wiki/Susanne_Klatten"
+},
+"w_schaeffler": {
+"name": "위키백과, 마리아엘리자베트 셰플러",
+"url": "https://en.wikipedia.org/wiki/Maria-Elisabeth_Schaeffler"
+},
+"w_thumann": {
+"name": "위키백과, 위르겐 투만",
+"url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Thumann"
+},
+"w_merz": {
+"name": "위키백과, 프리드리히 메르츠",
+"url": "https://en.wikipedia.org/wiki/Friedrich_Merz"
+},
+"w_schroeder": {
+"name": "위키백과, 게르하르트 슈뢰더",
+"url": "https://en.wikipedia.org/wiki/Gerhard_Schr%C3%B6der"
+},
+"w_vw": {
+"name": "위키백과, 폭스바겐 그룹",
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Group"
+},
+"w_aldi": {
+"name": "위키백과, 알디",
+"url": "https://en.wikipedia.org/wiki/Aldi"
+},
+"w_springer": {
+"name": "위키백과, 프리데 슈프링어",
+"url": "https://en.wikipedia.org/wiki/Friede_Springer"
+},
+"w_mohn": {
+"name": "위키백과, 리즈 몬",
+"url": "https://en.wikipedia.org/wiki/Liz_Mohn"
+},
+"w_henkel": {
+"name": "위키백과, 헨켈",
+"url": "https://en.wikipedia.org/wiki/Henkel"
+},
+"w_merck": {
+"name": "위키백과, 메르크 그룹",
+"url": "https://en.wikipedia.org/wiki/Merck_Group"
+},
+"w_kuehne": {
+"name": "위키백과, 클라우스미하엘 퀴네",
+"url": "https://en.wikipedia.org/wiki/Klaus-Michael_K%C3%BChne"
+},
+"w_bosch": {
+"name": "위키백과, 로베르트 보쉬",
+"url": "https://en.wikipedia.org/wiki/Robert_Bosch_GmbH"
+},
+"w_schwarz": {
+"name": "위키백과, 디터 슈바르츠",
+"url": "https://en.wikipedia.org/wiki/Dieter_Schwarz"
+},
+"w_dtag": {
+"name": "위키백과, 도이치텔레콤",
+"url": "https://en.wikipedia.org/wiki/Deutsche_Telekom"
+}
+},
+"profiles": {
+"porsche:볼프강 포르쉐": {
+"role": "포르쉐 SE·포르쉐 AG 감독이사회 의장",
+"holdings": [
+"포르쉐 SE(가문 공동)"
+],
+"src": "w_wporsche",
+"checked": false
+},
+"quandt:슈테판 콴트": {
+"role": "BMW 감독이사회 부의장",
+"holdings": [
+"BMW(누나와 합쳐 약 47%)"
+],
+"src": "w_cdudon",
+"checked": false
+},
+"quandt:수잔네 클라텐": {
+"role": "알타나 소유주, BMW 감독이사",
+"holdings": [
+"BMW",
+"알타나 100%"
+],
+"src": "w_klatten",
+"checked": false
+},
+"schaeffler:게오르크 셰플러": {
+"role": "셰플러 감독이사회 의장",
+"holdings": [
+"셰플러·콘티넨탈(가문)"
+],
+"src": "w_schaeffler",
+"checked": false
+},
+"merz:프리드리히 메르츠": {
+"role": "연방총리(2025~)",
+"holdings": [],
+"src": "w_merz",
+"checked": false
+},
+"schroeder:게르하르트 슈뢰더": {
+"role": "전 연방총리(1998~2005)",
+"holdings": [],
+"src": "w_schroeder",
+"checked": false
+},
+"kuehne:클라우스미하엘 퀴네": {
+"role": "퀴네 홀딩 소유주",
+"holdings": [
+"하파크로이트 30%"
+],
+"src": "w_kuehne",
+"checked": false
+},
+"schwarz:디터 슈바르츠": {
+"role": "슈바르츠 그룹 소유주",
+"holdings": [
+"리들·카우플란트(비상장)"
+],
+"src": "w_schwarz",
+"checked": false
+},
+"springer:프리데 슈프링어": {
+"role": "악셀 슈프링어 대주주",
+"holdings": [],
+"src": "w_springer",
+"checked": false
+}
+}
+}

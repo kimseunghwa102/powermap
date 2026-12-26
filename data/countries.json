@@ -198,6 +198,78 @@
     "rel": 44,
     "mar": 2
    }
+  },
+  {
+   "id": "gb",
+   "name": "영국",
+   "status": "ready",
+   "data": "data/gb/",
+   "title": "영국 증시는 어떤 가문과 외국 대주주가 쥐고 있을까",
+   "iso3": "GBR",
+   "en": "UNITED KINGDOM",
+   "lat": 51.51,
+   "lon": -0.13,
+   "capital": "런던",
+   "n": {
+    "co": 145,
+    "stk": 15,
+    "rel": 12,
+    "mar": 1
+   }
+  },
+  {
+   "id": "fr",
+   "name": "프랑스",
+   "status": "ready",
+   "data": "data/fr/",
+   "title": "프랑스 증시는 몇 개의 가문과 국가가 쥐고 있을까",
+   "iso3": "FRA",
+   "en": "FRANCE",
+   "lat": 48.86,
+   "lon": 2.35,
+   "capital": "파리",
+   "n": {
+    "co": 113,
+    "stk": 41,
+    "rel": 29,
+    "mar": 5
+   }
+  },
+  {
+   "id": "de",
+   "name": "독일",
+   "status": "ready",
+   "data": "data/de/",
+   "title": "독일 증시는 어떤 가문과 국가가 쥐고 있을까",
+   "iso3": "DEU",
+   "en": "GERMANY",
+   "lat": 52.52,
+   "lon": 13.4,
+   "capital": "베를린",
+   "n": {
+    "co": 112,
+    "stk": 52,
+    "rel": 19,
+    "mar": 3
+   }
+  },
+  {
+   "id": "it",
+   "name": "이탈리아",
+   "status": "ready",
+   "data": "data/it/",
+   "title": "이탈리아 증시는 어떤 가문과 국가가 쥐고 있을까",
+   "iso3": "ITA",
+   "en": "ITALY",
+   "lat": 41.9,
+   "lon": 12.5,
+   "capital": "로마",
+   "n": {
+    "co": 90,
+    "stk": 40,
+    "rel": 19,
+    "mar": 3
+   }
   }
  ]
 }

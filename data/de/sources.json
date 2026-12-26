@@ -1,0 +1,104 @@
+{
+"sources": [
+{
+"id": "w_porsche",
+"name": "위키백과, 포르쉐 SE",
+"url": "https://en.wikipedia.org/wiki/Porsche_SE"
+},
+{
+"id": "w_piech",
+"name": "위키백과, 페르디난트 피에히",
+"url": "https://en.wikipedia.org/wiki/Ferdinand_Pi%C3%ABch"
+},
+{
+"id": "w_wporsche",
+"name": "위키백과, 볼프강 포르쉐",
+"url": "https://en.wikipedia.org/wiki/Wolfgang_Porsche"
+},
+{
+"id": "w_quandt",
+"name": "위키백과, 콴트 가문",
+"url": "https://en.wikipedia.org/wiki/Quandt_family"
+},
+{
+"id": "w_cdudon",
+"name": "위키백과, 슈테판 콴트",
+"url": "https://en.wikipedia.org/wiki/Stefan_Quandt"
+},
+{
+"id": "w_klatten",
+"name": "위키백과, 수잔네 클라텐",
+"url": "https://en.wikipedia.org/wiki/Susanne_Klatten"
+},
+{
+"id": "w_schaeffler",
+"name": "위키백과, 마리아엘리자베트 셰플러",
+"url": "https://en.wikipedia.org/wiki/Maria-Elisabeth_Schaeffler"
+},
+{
+"id": "w_thumann",
+"name": "위키백과, 위르겐 투만",
+"url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Thumann"
+},
+{
+"id": "w_merz",
+"name": "위키백과, 프리드리히 메르츠",
+"url": "https://en.wikipedia.org/wiki/Friedrich_Merz"
+},
+{
+"id": "w_schroeder",
+"name": "위키백과, 게르하르트 슈뢰더",
+"url": "https://en.wikipedia.org/wiki/Gerhard_Schr%C3%B6der"
+},
+{
+"id": "w_vw",
+"name": "위키백과, 폭스바겐 그룹",
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Group"
+},
+{
+"id": "w_aldi",
+"name": "위키백과, 알디",
+"url": "https://en.wikipedia.org/wiki/Aldi"
+},
+{
+"id": "w_springer",
+"name": "위키백과, 프리데 슈프링어",
+"url": "https://en.wikipedia.org/wiki/Friede_Springer"
+},
+{
+"id": "w_mohn",
+"name": "위키백과, 리즈 몬",
+"url": "https://en.wikipedia.org/wiki/Liz_Mohn"
+},
+{
+"id": "w_henkel",
+"name": "위키백과, 헨켈",
+"url": "https://en.wikipedia.org/wiki/Henkel"
+},
+{
+"id": "w_merck",
+"name": "위키백과, 메르크 그룹",
+"url": "https://en.wikipedia.org/wiki/Merck_Group"
+},
+{
+"id": "w_kuehne",
+"name": "위키백과, 클라우스미하엘 퀴네",
+"url": "https://en.wikipedia.org/wiki/Klaus-Michael_K%C3%BChne"
+},
+{
+"id": "w_bosch",
+"name": "위키백과, 로베르트 보쉬",
+"url": "https://en.wikipedia.org/wiki/Robert_Bosch_GmbH"
+},
+{
+"id": "w_schwarz",
+"name": "위키백과, 디터 슈바르츠",
+"url": "https://en.wikipedia.org/wiki/Dieter_Schwarz"
+},
+{
+"id": "w_dtag",
+"name": "위키백과, 도이치텔레콤",
+"url": "https://en.wikipedia.org/wiki/Deutsche_Telekom"
+}
+]
+}

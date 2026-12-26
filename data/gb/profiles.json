@@ -1,0 +1,104 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_sunak": {
+"name": "위키백과, 리시 수낙",
+"url": "https://en.wikipedia.org/wiki/Rishi_Sunak"
+},
+"w_murty": {
+"name": "위키백과, 악샤타 무르티",
+"url": "https://en.wikipedia.org/wiki/Akshata_Murty"
+},
+"w_bamford": {
+"name": "위키백과, 앤서니 뱀퍼드",
+"url": "https://en.wikipedia.org/wiki/Anthony_Bamford,_Baron_Bamford"
+},
+"w_sainsbury": {
+"name": "위키백과, 데이비드 세인즈버리",
+"url": "https://en.wikipedia.org/wiki/David_Sainsbury,_Baron_Sainsbury_of_Turville"
+},
+"w_abf": {
+"name": "위키백과, ABF",
+"url": "https://en.wikipedia.org/wiki/Associated_British_Foods"
+},
+"w_ratcliffe": {
+"name": "위키백과, 짐 랫클리프",
+"url": "https://en.wikipedia.org/wiki/Jim_Ratcliffe"
+},
+"w_dyson": {
+"name": "위키백과, 제임스 다이슨",
+"url": "https://en.wikipedia.org/wiki/James_Dyson"
+},
+"w_ashley": {
+"name": "위키백과, 마이크 애슐리",
+"url": "https://en.wikipedia.org/wiki/Mike_Ashley_(businessman)"
+},
+"w_anto": {
+"name": "위키백과, 안토파가스타",
+"url": "https://en.wikipedia.org/wiki/Antofagasta_plc"
+},
+"w_swire": {
+"name": "위키백과, 스와이어 그룹",
+"url": "https://en.wikipedia.org/wiki/Swire_Group"
+},
+"w_manu": {
+"name": "위키백과, 맨체스터 유나이티드",
+"url": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+}
+},
+"profiles": {
+"sunak:리시 수낙": {
+"role": "전 총리(2022~2024), 하원의원",
+"holdings": [],
+"src": "w_sunak",
+"checked": false
+},
+"bamford:앤서니 뱀퍼드": {
+"role": "JCB 회장, 상원의원",
+"holdings": [
+"JCB(비상장)"
+],
+"src": "w_bamford",
+"checked": false
+},
+"sainsbury:데이비드 세인즈버리": {
+"role": "전 과학 담당 정무차관, 상원의원",
+"holdings": [],
+"src": "w_sainsbury",
+"checked": false
+},
+"weston:조지 웨스턴": {
+"role": "ABF CEO",
+"holdings": [
+"ABF(위팅턴 인베스트먼츠 경유)"
+],
+"src": "w_abf",
+"checked": false
+},
+"ineos:짐 랫클리프": {
+"role": "이네오스 회장",
+"holdings": [
+"이네오스(비상장)",
+"맨체스터 유나이티드 약 29%"
+],
+"src": "w_ratcliffe",
+"checked": false
+},
+"dyson:제임스 다이슨": {
+"role": "다이슨 창업자",
+"holdings": [
+"다이슨(비상장)"
+],
+"src": "w_dyson",
+"checked": false
+},
+"ashley:마이크 애슐리": {
+"role": "프레이저스 그룹 창업자",
+"holdings": [
+"프레이저스 그룹 약 70%대"
+],
+"src": "w_ashley",
+"checked": false
+}
+}
+}

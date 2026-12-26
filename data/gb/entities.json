@@ -1,0 +1,78 @@
+{
+ "_doc": "영국 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "sunak",
+   "name": "수낙 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "리시 수낙(전 총리, 2022~2024)과 부인 악샤타 무르티",
+   "pol": true
+  },
+  {
+   "id": "sainsbury",
+   "name": "세인즈버리 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "세인즈버리 슈퍼마켓 창업 가문. 데이비드 세인즈버리는 노동당 정부 장관을 지냄",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "영국 정부(총리와 내각)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "lords",
+   "name": "상원",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "영국 의회 상원(귀족원)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "conservative",
+   "name": "보수당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "영국 보수당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "labour",
+   "name": "노동당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "영국 노동당. 2024년 7월부터 집권",
+   "pol": true,
+   "party": true
+  }
+ ]
+}
