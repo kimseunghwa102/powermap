@@ -42,8 +42,20 @@
 "url": "https://en.wikipedia.org/wiki/Swire_Group"
 },
 "w_manu": {
-"name": "위키백과, 맨체스터 유나이티드",
-"url": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+"name": "위키백과, 맨체스터 유나이티드 소유 구조",
+"url": "https://en.wikipedia.org/wiki/Ownership_of_Manchester_United_F.C."
+},
+"w_hikma": {
+"name": "위키백과, 히크마 제약",
+"url": "https://en.wikipedia.org/wiki/Hikma_Pharmaceuticals"
+},
+"w_jd": {
+"name": "위키백과, JD 스포츠",
+"url": "https://en.wikipedia.org/wiki/JD_Sports"
+},
+"w_ccep": {
+"name": "위키백과, 코카콜라 유로퍼시픽 파트너스",
+"url": "https://en.wikipedia.org/wiki/Coca-Cola_Europacific_Partners"
 }
 },
 "profiles": {

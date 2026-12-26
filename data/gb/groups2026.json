@@ -2,7 +2,7 @@
 "_doc": "영국 기업집단. 정부 지정 명단이 없어 지배 가문·지주회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 10
+"groups": 17
 },
 "sources": [],
 "extraSectors": {},
@@ -19,8 +19,41 @@
 "cap": null
 },
 {
-"id": "luksic",
+"id": "qatar",
 "rank": 2,
+"name": "카타르투자청(카타르 국부펀드)",
+"owner": "카타르투자청",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "daurella",
+"rank": 3,
+"name": "다우렐라 가문(코베가, 스페인)",
+"owner": "다우렐라 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "eand",
+"rank": 4,
+"name": "이앤드(UAE, 옛 에티살랏)",
+"owner": "이앤드",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "luksic",
+"rank": 5,
 "name": "루크식 가문(안토파가스타)",
 "owner": "칠레 루크식 가문(메탈인베스트)",
 "ownerCorp": false,
@@ -31,7 +64,7 @@
 },
 {
 "id": "weston",
-"rank": 3,
+"rank": 6,
 "name": "웨스턴 가문(ABF)",
 "owner": "위팅턴 인베스트먼츠(가필드 웨스턴 재단이 대주주)",
 "ownerCorp": true,
@@ -42,7 +75,7 @@
 },
 {
 "id": "agnelli",
-"rank": 4,
+"rank": 7,
 "name": "아녤리 가문(엑소르, 이탈리아)",
 "owner": "엑소르(존 엘칸)",
 "ownerCorp": true,
@@ -53,7 +86,7 @@
 },
 {
 "id": "bharti",
-"rank": 5,
+"rank": 8,
 "name": "바르티 그룹(인도)",
 "owner": "수닐 바르티 미탈",
 "ownerCorp": false,
@@ -63,8 +96,19 @@
 "cap": null
 },
 {
+"id": "malone",
+"rank": 9,
+"name": "존 말론(리버티 글로벌)",
+"owner": "존 말론",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
 "id": "ashley",
-"rank": 6,
+"rank": 10,
 "name": "마이크 애슐리(프레이저스)",
 "owner": "마이크 애슐리",
 "ownerCorp": false,
@@ -74,8 +118,41 @@
 "cap": null
 },
 {
+"id": "pentland",
+"rank": 11,
+"name": "루빈 가문(펜틀랜드)",
+"owner": "스티븐 루빈",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "darwazah",
+"rank": 12,
+"name": "다르와자 가문(히크마)",
+"owner": "다르와자 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "glazer",
+"rank": 13,
+"name": "글레이저 가문(맨체스터 유나이티드)",
+"owner": "글레이저 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
 "id": "ineos",
-"rank": 7,
+"rank": 14,
 "name": "짐 랫클리프(이네오스)",
 "owner": "짐 랫클리프",
 "ownerCorp": false,
@@ -86,7 +163,7 @@
 },
 {
 "id": "bamford",
-"rank": 8,
+"rank": 15,
 "name": "뱀퍼드 가문(JCB)",
 "owner": "앤서니 뱀퍼드",
 "ownerCorp": false,
@@ -97,7 +174,7 @@
 },
 {
 "id": "dyson",
-"rank": 9,
+"rank": 16,
 "name": "다이슨 가문",
 "owner": "제임스 다이슨",
 "ownerCorp": false,
@@ -108,7 +185,7 @@
 },
 {
 "id": "swire",
-"rank": 10,
+"rank": 17,
 "name": "스와이어 가문",
 "owner": "스와이어 가문(존 스와이어 앤드 선스)",
 "ownerCorp": false,

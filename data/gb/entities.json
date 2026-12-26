@@ -73,6 +73,15 @@
    "note": "영국 노동당. 2024년 7월부터 집권",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "ratcliffe",
+   "name": "짐 랫클리프",
+   "kind": "family",
+   "sector": "재계",
+   "count": null,
+   "note": "짐 랫클리프(이네오스 창업자, 2024년 맨체스터 유나이티드 지분 인수)",
+   "pol": true
   }
  ]
 }

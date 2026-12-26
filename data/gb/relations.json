@@ -173,6 +173,36 @@
 },
 "status": "current",
 "source": "w_dyson"
+},
+{
+"id": "o30",
+"type": "org",
+"a": {
+"entity": "ratcliffe",
+"person": "짐 랫클리프"
+},
+"b": {
+"entity": "ineos",
+"person": ""
+},
+"status": "current",
+"source": "w_manu",
+"note": "이네오스 창업자·회장"
+},
+{
+"id": "o31",
+"type": "org",
+"a": {
+"entity": "ratcliffe",
+"person": "짐 랫클리프"
+},
+"b": {
+"entity": "glazer",
+"person": ""
+},
+"status": "current",
+"source": "w_manu",
+"note": "2024년 맨체스터 유나이티드 지분 약 29%를 인수해 글레이저 가문과 공동 소유"
 }
 ]
 }
