@@ -2,7 +2,7 @@
 "_doc": "멕시코 기업집단. 정부 지정 명단이 없어 지배 가문·연방 정부·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 14
+"groups": 23
 },
 "sources": [],
 "extraSectors": {},
@@ -13,7 +13,7 @@
 "name": "슬림 가문",
 "owner": "카를로스 슬림",
 "ownerCorp": false,
-"affiliates": 3,
+"affiliates": 5,
 "assets": null,
 "sector": "통신",
 "cap": null
@@ -24,7 +24,7 @@
 "name": "라레아 가문(그루포 멕시코)",
 "owner": "헤르만 라레아",
 "ownerCorp": false,
-"affiliates": 1,
+"affiliates": 2,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -57,7 +57,7 @@
 "name": "바예레스 가문(그루포 발)",
 "owner": "알레한드로 바예레스",
 "ownerCorp": false,
-"affiliates": 4,
+"affiliates": 6,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -96,8 +96,30 @@
 "cap": null
 },
 {
-"id": "kimberly",
+"id": "alfa",
 "rank": 9,
+"name": "가르사 사다 가문(알파)",
+"owner": "가르사 사다 가문",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "vigil",
+"rank": 10,
+"name": "비힐 가문(인두스트리아스 CH)",
+"owner": "루피노 비힐 곤살레스 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "kimberly",
+"rank": 11,
 "name": "킴벌리클라크(미국)",
 "owner": "킴벌리클라크",
 "ownerCorp": true,
@@ -107,8 +129,19 @@
 "cap": null
 },
 {
+"id": "chedraui",
+"rank": 12,
+"name": "체드라우이 가문",
+"owner": "체드라우이 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
 "id": "gruma",
-"rank": 10,
+"rank": 13,
 "name": "곤살레스 모레노 가문(그루마)",
 "owner": "곤살레스 모레노 가문",
 "ownerCorp": false,
@@ -118,8 +151,30 @@
 "cap": null
 },
 {
+"id": "vinci",
+"rank": 14,
+"name": "뱅시(프랑스)",
+"owner": "뱅시 공항",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "soriana",
+"rank": 15,
+"name": "마르틴 브링가스 가문(소리아나)",
+"owner": "마르틴 브링가스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
 "id": "beckmann",
-"rank": 11,
+"rank": 16,
 "name": "베크만 가문(쿠에르보)",
 "owner": "후안 베크만 비달",
 "ownerCorp": false,
@@ -129,19 +184,63 @@
 "cap": null
 },
 {
+"id": "senderos",
+"rank": 17,
+"name": "센데로스 가문(KUO)",
+"owner": "센데로스 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "delvalle",
+"rank": 18,
+"name": "델바예 가문(칼루스)",
+"owner": "안토니오 델바예 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "lacomer",
+"rank": 19,
+"name": "곤살레스 노바 가문(라코메르)",
+"owner": "곤살레스 노바 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "losada",
+"rank": 20,
+"name": "로사다 가문(히간테)",
+"owner": "앙헬 로사다 모레노",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
 "id": "azcarraga",
-"rank": 12,
+"rank": 21,
 "name": "아스카라가 가문(텔레비사)",
 "owner": "에밀리오 아스카라가 진",
 "ownerCorp": false,
-"affiliates": 1,
+"affiliates": 2,
 "assets": null,
 "sector": "엔터·미디어",
 "cap": null
 },
 {
 "id": "salinas",
-"rank": 13,
+"rank": 22,
 "name": "리카르도 살리나스",
 "owner": "리카르도 살리나스 플리에고",
 "ownerCorp": false,
@@ -152,7 +251,7 @@
 },
 {
 "id": "state",
-"rank": 14,
+"rank": 23,
 "name": "연방 정부",
 "owner": "멕시코 연방 정부",
 "ownerCorp": true,

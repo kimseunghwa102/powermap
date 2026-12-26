@@ -2,7 +2,7 @@
 "_doc": "브라질 기업집단. 정부 지정 명단이 없어 지배 가문·연방·주 정부·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 32
+"groups": 46
 },
 "sources": [],
 "extraSectors": {},
@@ -13,7 +13,7 @@
 "name": "연방 정부",
 "owner": "브라질 연방 정부",
 "ownerCorp": true,
-"affiliates": 6,
+"affiliates": 8,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -24,7 +24,7 @@
 "name": "세투발·빌렐라 가문(이타우사)",
 "owner": "세투발·빌렐라 가문",
 "ownerCorp": false,
-"affiliates": 2,
+"affiliates": 3,
 "assets": null,
 "sector": "금융",
 "cap": null
@@ -41,8 +41,19 @@
 "cap": null
 },
 {
-"id": "batista",
+"id": "btg",
 "rank": 4,
+"name": "BTG 팍투알 파트너(에스테베스)",
+"owner": "안드레 에스테베스",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "batista",
+"rank": 5,
 "name": "바치스타 가문(J&F)",
 "owner": "조에즐레이·웨즐레이 바치스타",
 "ownerCorp": false,
@@ -53,7 +64,7 @@
 },
 {
 "id": "3g",
-"rank": 5,
+"rank": 6,
 "name": "3G 캐피털(레만·텔레스·시쿠피라)",
 "owner": "조르즈 파울루 레만",
 "ownerCorp": false,
@@ -63,30 +74,30 @@
 "cap": null
 },
 {
-"id": "btg",
-"rank": 6,
-"name": "BTG 팍투알 파트너(에스테베스)",
-"owner": "안드레 에스테베스",
-"ownerCorp": false,
-"affiliates": 1,
+"id": "states",
+"rank": 7,
+"name": "주 정부",
+"owner": "상파울루·미나스제라이스·파라나·산타카타리나주",
+"ownerCorp": true,
+"affiliates": 8,
 "assets": null,
-"sector": "금융",
+"sector": "전력·전선",
 "cap": null
 },
 {
-"id": "santander",
-"rank": 7,
-"name": "산탄데르(스페인)",
-"owner": "방코 산탄데르",
-"ownerCorp": true,
-"affiliates": 1,
+"id": "bradesco",
+"rank": 8,
+"name": "브라데스쿠 재단",
+"owner": "브라데스쿠 재단(시다지 지 데우스)",
+"ownerCorp": false,
+"affiliates": 4,
 "assets": null,
 "sector": "금융",
 "cap": null
 },
 {
 "id": "weg",
-"rank": 8,
+"rank": 9,
 "name": "WEG 창업 가문",
 "owner": "보이트·다시우바·베르닝하우스 가문",
 "ownerCorp": false,
@@ -96,30 +107,8 @@
 "cap": null
 },
 {
-"id": "states",
-"rank": 9,
-"name": "주 정부",
-"owner": "상파울루·미나스제라이스·파라나·산타카타리나주",
-"ownerCorp": true,
-"affiliates": 5,
-"assets": null,
-"sector": "전력·전선",
-"cap": null
-},
-{
-"id": "bradesco",
-"rank": 10,
-"name": "브라데스쿠 재단",
-"owner": "브라데스쿠 재단(시다지 지 데우스)",
-"ownerCorp": false,
-"affiliates": 2,
-"assets": null,
-"sector": "금융",
-"cap": null
-},
-{
 "id": "telefonica",
-"rank": 11,
+"rank": 10,
 "name": "텔레포니카(스페인)",
 "owner": "텔레포니카",
 "ownerCorp": true,
@@ -129,19 +118,19 @@
 "cap": null
 },
 {
-"id": "klabin",
-"rank": 12,
-"name": "클라빈 가문",
-"owner": "클라빈 이르망스",
-"ownerCorp": false,
+"id": "santander",
+"rank": 11,
+"name": "산탄데르(스페인)",
+"owner": "방코 산탄데르",
+"ownerCorp": true,
 "affiliates": 1,
 "assets": null,
-"sector": "에너지·화학·소재",
+"sector": "금융",
 "cap": null
 },
 {
 "id": "moll",
-"rank": 13,
+"rank": 12,
 "name": "몰 가문(헤지 도르)",
 "owner": "조르즈 몰",
 "ownerCorp": false,
@@ -151,25 +140,36 @@
 "cap": null
 },
 {
-"id": "feffer",
+"id": "cosan",
+"rank": 13,
+"name": "후벤스 오메투(코잔)",
+"owner": "후벤스 오메투",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "gerdau",
 "rank": 14,
+"name": "제르다우 가문",
+"owner": "제르다우 요한페터 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "feffer",
+"rank": 15,
 "name": "페페르 가문(수자누)",
 "owner": "페페르 가문",
 "ownerCorp": false,
 "affiliates": 1,
 "assets": null,
 "sector": "에너지·화학·소재",
-"cap": null
-},
-{
-"id": "cosan",
-"rank": 15,
-"name": "후벤스 오메투(코잔)",
-"owner": "후벤스 오메투",
-"ownerCorp": false,
-"affiliates": 3,
-"assets": null,
-"sector": "지주·종합",
 "cap": null
 },
 {
@@ -195,14 +195,14 @@
 "cap": null
 },
 {
-"id": "gerdau",
+"id": "botelho",
 "rank": 18,
-"name": "제르다우 가문",
-"owner": "제르다우 요한페터 가문",
+"name": "보텔류 가문(에네르지자)",
+"owner": "보텔류 가문",
 "ownerCorp": false,
-"affiliates": 1,
+"affiliates": 3,
 "assets": null,
-"sector": "에너지·화학·소재",
+"sector": "전력·전선",
 "cap": null
 },
 {
@@ -228,19 +228,8 @@
 "cap": null
 },
 {
-"id": "botelho",
-"rank": 21,
-"name": "보텔류 가문(에네르지자)",
-"owner": "보텔류 가문",
-"ownerCorp": false,
-"affiliates": 1,
-"assets": null,
-"sector": "전력·전선",
-"cap": null
-},
-{
 "id": "steinbruch",
-"rank": 22,
+"rank": 21,
 "name": "스테인브루크 가문(CSN)",
 "owner": "벤자민 스테인브루크",
 "ownerCorp": false,
@@ -251,7 +240,7 @@
 },
 {
 "id": "garfinkel",
-"rank": 23,
+"rank": 22,
 "name": "가르핑켈 가문(포르투 세구루)",
 "owner": "자이미 가르핑켈",
 "ownerCorp": false,
@@ -261,8 +250,85 @@
 "cap": null
 },
 {
-"id": "frias",
+"id": "naturgy",
+"rank": 23,
+"name": "나투르지(스페인)",
+"owner": "나투르지",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "isa",
 "rank": 24,
+"name": "ISA(콜롬비아)",
+"owner": "인테르코넥시온 엘렉트리카",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "votorantim",
+"rank": 25,
+"name": "에르미리우 지 모라이스 가문",
+"owner": "에르미리우 지 모라이스 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "iberdrola",
+"rank": 26,
+"name": "이베르드롤라(스페인, 네오에네르지아)",
+"owner": "이베르드롤라",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "klabin",
+"rank": 27,
+"name": "클라빈 가문",
+"owner": "클라빈 이르망스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "queiroz",
+"rank": 28,
+"name": "케이로스 가문(이페라)",
+"owner": "주앙 아우베스 지 케이로스 필류",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "equatorial",
+"rank": 29,
+"name": "에콰토리알 계열",
+"owner": "에콰토리알",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "frias",
+"rank": 30,
 "name": "프리아스 가문(UOL·폴랴)",
 "owner": "루이스 프리아스",
 "ownerCorp": false,
@@ -273,7 +339,7 @@
 },
 {
 "id": "menin",
-"rank": 25,
+"rank": 31,
 "name": "메닌 가문(인테르)",
 "owner": "후벤스 메닌",
 "ownerCorp": false,
@@ -283,8 +349,41 @@
 "cap": null
 },
 {
+"id": "mateus",
+"rank": 32,
+"name": "이우송 마테우스",
+"owner": "이우송 마테우스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "horn",
+"rank": 33,
+"name": "엘리 오른(시렐라)",
+"owner": "엘리 오른",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "logemann",
+"rank": 34,
+"name": "로게만 가문(SLC)",
+"owner": "로게만 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
 "id": "trajano",
-"rank": 26,
+"rank": 35,
 "name": "트라자누 가문(마가지니 루이자)",
 "owner": "루이자 트라자누",
 "ownerCorp": false,
@@ -294,8 +393,74 @@
 "cap": null
 },
 {
+"id": "jereissati",
+"rank": 36,
+"name": "제레이사치 가문(이과테미)",
+"owner": "제레이사치 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "natura",
+"rank": 37,
+"name": "나투라 창업자(세아브라·레아우·파수스)",
+"owner": "루이스 세아브라",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ternium",
+"rank": 38,
+"name": "테르니움(테친트, 아르헨티나 로카 가문)",
+"owner": "테르니움",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "randon",
+"rank": 39,
+"name": "한동 가문(프라슬리)",
+"owner": "한동 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "saomartinho",
+"rank": 40,
+"name": "오메투 가문(상마르치뉴)",
+"owner": "주앙 길례르미 오메투 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "diasbranco",
+"rank": 41,
+"name": "지아스 브랑쿠 가문",
+"owner": "지아스 브랑쿠 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
 "id": "marinho",
-"rank": 27,
+"rank": 42,
 "name": "마리뉴 가문(글로부)",
 "owner": "마리뉴 형제",
 "ownerCorp": false,
@@ -305,19 +470,8 @@
 "cap": null
 },
 {
-"id": "votorantim",
-"rank": 28,
-"name": "에르미리우 지 모라이스 가문",
-"owner": "에르미리우 지 모라이스 가문",
-"ownerCorp": false,
-"affiliates": 1,
-"assets": null,
-"sector": "지주·종합",
-"cap": null
-},
-{
 "id": "safra",
-"rank": 29,
+"rank": 43,
 "name": "사프라 가문",
 "owner": "사프라 가문",
 "ownerCorp": false,
@@ -328,7 +482,7 @@
 },
 {
 "id": "moreirasalles",
-"rank": 30,
+"rank": 44,
 "name": "모레이라 살레스 가문",
 "owner": "페드루 모레이라 살레스",
 "ownerCorp": false,
@@ -339,7 +493,7 @@
 },
 {
 "id": "odebrecht",
-"rank": 31,
+"rank": 45,
 "name": "오데브레시트 가문",
 "owner": "오데브레시트 가문",
 "ownerCorp": false,
@@ -350,7 +504,7 @@
 },
 {
 "id": "macedo",
-"rank": 32,
+"rank": 46,
 "name": "에지르 마세두",
 "owner": "에지르 마세두",
 "ownerCorp": false,

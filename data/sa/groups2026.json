@@ -2,7 +2,7 @@
 "_doc": "사우디 기업집단. 정부 지정 명단이 없어 국가(정부·공공투자기금 PIF)와 지배 가문·외국 주주 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 11
+"groups": 22
 },
 "sources": [],
 "extraSectors": {},
@@ -13,7 +13,7 @@
 "name": "국가(정부·PIF)",
 "owner": "사우디 정부·공공투자기금",
 "ownerCorp": true,
-"affiliates": 17,
+"affiliates": 24,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -24,7 +24,7 @@
 "name": "알라지히 가문",
 "owner": "알라지히 가문",
 "ownerCorp": false,
-"affiliates": 1,
+"affiliates": 2,
 "assets": null,
 "sector": "금융",
 "cap": null
@@ -57,31 +57,31 @@
 "name": "알왈리드 빈탈랄 왕자(킹덤 홀딩)",
 "owner": "알왈리드 빈탈랄",
 "ownerCorp": false,
-"affiliates": 1,
+"affiliates": 2,
 "assets": null,
 "sector": "지주·종합",
 "cap": null
 },
 {
-"id": "arabbank",
+"id": "almarai",
 "rank": 6,
+"name": "알마라이 창업 가문·사볼라",
+"owner": "술탄 빈무함마드 알카비르 왕자 등",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "arabbank",
+"rank": 7,
 "name": "아랍은행(요르단)",
 "owner": "아랍은행",
 "ownerCorp": true,
 "affiliates": 1,
 "assets": null,
 "sector": "금융",
-"cap": null
-},
-{
-"id": "almarai",
-"rank": 7,
-"name": "알마라이 창업 가문·사볼라",
-"owner": "술탄 빈무함마드 알카비르 왕자 등",
-"ownerCorp": false,
-"affiliates": 1,
-"assets": null,
-"sector": "소비재·식품",
 "cap": null
 },
 {
@@ -96,8 +96,129 @@
 "cap": null
 },
 {
-"id": "binladin",
+"id": "aldrees",
 "rank": 9,
+"name": "알드리스 가문",
+"owner": "알드리스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "alfozan",
+"rank": 10,
+"name": "알포잔 가문",
+"owner": "압둘라티프 알포잔 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "jamjoom",
+"rank": 11,
+"name": "잠줌 가문",
+"owner": "잠줌 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "zain",
+"rank": 12,
+"name": "자인(쿠웨이트)",
+"owner": "자인 그룹",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "kamel",
+"rank": 13,
+"name": "살레 카멜 가문(달라 알바라카)",
+"owner": "살레 카멜 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "fakeeh",
+"rank": 14,
+"name": "파키 가문",
+"owner": "파키 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "alhokair",
+"rank": 15,
+"name": "알호카이르 가문",
+"owner": "파와즈 알호카이르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "bindawood",
+"rank": 16,
+"name": "빈다우드 가문",
+"owner": "빈다우드 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "othaim",
+"rank": 17,
+"name": "알오사임 가문",
+"owner": "압둘라 알오사임 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "albabtain",
+"rank": 18,
+"name": "알밥테인 가문",
+"owner": "알밥테인 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "alkhorayef",
+"rank": 19,
+"name": "알코라예프 가문",
+"owner": "알코라예프 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "binladin",
+"rank": 20,
 "name": "빈라덴 가문",
 "owner": "빈라덴 가문",
 "ownerCorp": false,
@@ -108,7 +229,7 @@
 },
 {
 "id": "olayan",
-"rank": 10,
+"rank": 21,
 "name": "올라얀 가문",
 "owner": "루브나 올라얀",
 "ownerCorp": false,
@@ -119,7 +240,7 @@
 },
 {
 "id": "jameel",
-"rank": 11,
+"rank": 22,
 "name": "자밀 가문",
 "owner": "자밀 가문",
 "ownerCorp": false,

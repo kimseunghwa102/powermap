@@ -44,6 +44,42 @@
 "w_koza": {
 "name": "위키백과, 코자 이페크",
 "url": "https://en.wikipedia.org/wiki/Koza-%C4%B0pek_Holding"
+},
+"w_dogan": {
+"name": "위키백과, 아이든 도안",
+"url": "https://en.wikipedia.org/wiki/Ayd%C4%B1n_Do%C4%9Fan"
+},
+"w_vuslat": {
+"name": "위키백과, 부슬라트 도안 사반즈",
+"url": "https://en.wikipedia.org/wiki/Vuslat_Do%C4%9Fan_Sabanc%C4%B1"
+},
+"w_hanzade": {
+"name": "위키백과, 한자데 도안 보이네르",
+"url": "https://en.wikipedia.org/wiki/Hanzade_Do%C4%9Fan_Boyner"
+},
+"w_kaspi": {
+"name": "카스피, 헵시부라다 인수 발표(2025)",
+"url": "https://ir.kaspi.kz/"
+},
+"w_ulker": {
+"name": "위키백과, 이을드즈 홀딩",
+"url": "https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1z_Holding"
+},
+"w_dogus": {
+"name": "위키백과, 도우시 그룹",
+"url": "https://en.wikipedia.org/wiki/Do%C4%9Fu%C5%9F_Group"
+},
+"w_borusan": {
+"name": "위키백과, 보루산 홀딩",
+"url": "https://en.wikipedia.org/wiki/Borusan_Holding"
+},
+"w_ecza": {
+"name": "위키백과, 엑자즈바시 홀딩",
+"url": "https://en.wikipedia.org/wiki/Eczac%C4%B1ba%C5%9F%C4%B1_Holding"
+},
+"w_petkim": {
+"name": "위키백과, 페트킴",
+"url": "https://en.wikipedia.org/wiki/Petkim"
 }
 },
 "profiles": {
@@ -81,6 +117,42 @@
 "role": "전 재무장관",
 "holdings": [],
 "src": "w_albayrak",
+"checked": false
+},
+"dogan:아이든 도안": {
+"role": "도안 홀딩 창업자·명예회장",
+"holdings": [
+"도안 홀딩(가문 지분 약 64%)"
+],
+"src": "w_dogan",
+"checked": false
+},
+"esas:알리 사반즈": {
+"role": "페가수스항공 회장",
+"holdings": [
+"에사스 홀딩"
+],
+"src": "w_vuslat",
+"checked": false
+},
+"yildiz:무라트 윌케르": {
+"role": "이을드즈 홀딩 회장",
+"holdings": [
+"윌케르 비스퀴(이을드즈 경유)"
+],
+"src": "w_ulker",
+"checked": false
+},
+"dogus:페리트 샤헨크": {
+"role": "도우시 그룹 회장",
+"holdings": [],
+"src": "w_dogus",
+"checked": false
+},
+"kaspi:한자데 도안 보이네르": {
+"role": "헵시부라다 창업자",
+"holdings": [],
+"src": "w_hanzade",
 "checked": false
 }
 }

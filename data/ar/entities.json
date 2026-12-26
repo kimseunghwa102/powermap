@@ -82,6 +82,15 @@
    "note": "마크리가 세운 중도우파 정당",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "perezc",
+   "name": "그레고리오 페레스 콤판크",
+   "kind": "family",
+   "sector": "재계",
+   "count": null,
+   "note": "그레고리오 페레스 콤판크(1934~). 옛 페레스 콤판크 그룹 창업자, 몰리노스 지배 가문 수장",
+   "pol": true
   }
  ]
 }

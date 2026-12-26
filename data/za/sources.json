@@ -64,6 +64,31 @@
 "id": "w_telkom",
 "name": "위키백과, 텔콤",
 "url": "https://en.wikipedia.org/wiki/Telkom_(South_Africa)"
+},
+{
+"id": "w_jonas",
+"name": "위키백과, 음체비시 요나스",
+"url": "https://en.wikipedia.org/wiki/Mcebisi_Jonas"
+},
+{
+"id": "w_manuel",
+"name": "위키백과, 트레버 마누엘",
+"url": "https://en.wikipedia.org/wiki/Trevor_Manuel"
+},
+{
+"id": "w_copelyn",
+"name": "위키백과, 조니 코펠린",
+"url": "https://en.wikipedia.org/wiki/Johnny_Copelyn"
+},
+{
+"id": "w_anglo",
+"name": "위키백과, 쿰바 철광석",
+"url": "https://en.wikipedia.org/wiki/Kumba_Iron_Ore"
+},
+{
+"id": "w_cafm",
+"name": "위키백과, 아프리카축구연맹",
+"url": "https://en.wikipedia.org/wiki/Confederation_of_African_Football"
 }
 ]
 }

@@ -64,6 +64,24 @@
    "note": "집권 여당",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "shamalov",
+   "name": "샤말로프 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "니콜라이 샤말로프(로시야 은행 주주)와 아들 키릴(전 시부르 주주)",
+   "pol": true
+  },
+  {
+   "id": "kovalchuk",
+   "name": "코발추크 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "유리 코발추크(로시야 은행 최대주주)",
+   "pol": true
   }
  ]
 }

@@ -2,7 +2,7 @@
 "_doc": "남아공 기업집단. 정부 지정 명단이 없어 지배 가문(루퍼트·오펜하이머·모체페 등), 국가(국영기업·공공투자공사), 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 10
+"groups": 12
 },
 "sources": [],
 "extraSectors": {},
@@ -68,14 +68,36 @@
 "name": "루퍼트 가문",
 "owner": "요한 루퍼트",
 "ownerCorp": false,
-"affiliates": 2,
+"affiliates": 3,
 "assets": null,
 "sector": "지주·종합",
 "cap": null
 },
 {
-"id": "state",
+"id": "anglo",
 "rank": 7,
+"name": "앵글로아메리칸(영국)",
+"owner": "앵글로아메리칸",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "ackerman",
+"rank": 8,
+"name": "애커먼 가문",
+"owner": "애커먼 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "state",
+"rank": 9,
 "name": "국가(국영기업·PIC)",
 "owner": "남아공 정부",
 "ownerCorp": true,
@@ -85,8 +107,19 @@
 "cap": null
 },
 {
+"id": "hci",
+"rank": 10,
+"name": "HCI(코펠린·의류노조 투자회사)",
+"owner": "조니 코펠린",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
 "id": "motsepe",
-"rank": 8,
+"rank": 11,
 "name": "모체페 가문",
 "owner": "패트리스 모체페",
 "ownerCorp": false,
@@ -96,19 +129,8 @@
 "cap": null
 },
 {
-"id": "ackerman",
-"rank": 9,
-"name": "애커먼 가문",
-"owner": "애커먼 가문",
-"ownerCorp": false,
-"affiliates": 1,
-"assets": null,
-"sector": "소비재·식품",
-"cap": null
-},
-{
 "id": "oppenheimer",
-"rank": 10,
+"rank": 12,
 "name": "오펜하이머 가문",
 "owner": "니키 오펜하이머",
 "ownerCorp": false,

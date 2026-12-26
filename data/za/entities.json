@@ -54,6 +54,33 @@
    "note": "제1야당. 2024년부터 연립정부 참여",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "jonas",
+   "name": "음체비시 요나스",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 재무부 차관(2014~2016), MTN 회장(2022~)",
+   "pol": true
+  },
+  {
+   "id": "manuel",
+   "name": "트레버 마누엘",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 재무장관(1996~2009), 올드뮤추얼 회장(2016~)",
+   "pol": true
+  },
+  {
+   "id": "copelyn",
+   "name": "조니 코펠린",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 아프리카민족회의 국회의원(1994~1997), HCI 최고경영자",
+   "pol": true
   }
  ]
 }

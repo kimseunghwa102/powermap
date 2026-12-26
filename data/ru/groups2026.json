@@ -2,7 +2,7 @@
 "_doc": "러시아 기업집단. 정부 지정 명단이 없어 국가와 지배 재벌(공개 보도 기준) 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 12
+"groups": 23
 },
 "sources": [],
 "extraSectors": {},
@@ -13,7 +13,7 @@
 "name": "국가(연방 정부)",
 "owner": "러시아 연방 정부",
 "ownerCorp": true,
-"affiliates": 9,
+"affiliates": 33,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -57,7 +57,7 @@
 "name": "타타르스탄 공화국",
 "owner": "타타르스탄 정부",
 "ownerCorp": true,
-"affiliates": 1,
+"affiliates": 3,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -74,8 +74,30 @@
 "cap": null
 },
 {
-"id": "guryev",
+"id": "yevtushenkov",
 "rank": 7,
+"name": "옙투셴코프(AFK 시스테마)",
+"owner": "블라디미르 옙투셴코프",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "kantor",
+"rank": 8,
+"name": "칸토르(아크론)",
+"owner": "뱌체슬라프 칸토르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "guryev",
+"rank": 9,
 "name": "구리예프 가문(포스아그로)",
 "owner": "구리예프 가문",
 "ownerCorp": false,
@@ -86,18 +108,29 @@
 },
 {
 "id": "mordashov",
-"rank": 8,
+"rank": 10,
 "name": "모르다쇼프(세베르스탈)",
 "owner": "알렉세이 모르다쇼프",
 "ownerCorp": false,
-"affiliates": 1,
+"affiliates": 2,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
 },
 {
+"id": "gordeev",
+"rank": 11,
+"name": "고르데예프(PIK)",
+"owner": "세르게이 고르데예프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
 "id": "lisin",
-"rank": 9,
+"rank": 12,
 "name": "리신(NLMK)",
 "owner": "블라디미르 리신",
 "ownerCorp": false,
@@ -107,19 +140,107 @@
 "cap": null
 },
 {
-"id": "yevtushenkov",
-"rank": 10,
-"name": "옙투셴코프(AFK 시스테마)",
-"owner": "블라디미르 옙투셴코프",
+"id": "rashnikov",
+"rank": 13,
+"name": "라시니코프(MMK)",
+"owner": "빅토르 라시니코프",
 "ownerCorp": false,
 "affiliates": 1,
 "assets": null,
-"sector": "통신",
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "deripaska",
+"rank": 14,
+"name": "데리파스카(En+·루살)",
+"owner": "올레크 데리파스카",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "evraz",
+"rank": 15,
+"name": "에브라즈 주주(아브라모비치·아브라모프 등)",
+"owner": "로만 아브라모비치 등",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "avdeev",
+"rank": 16,
+"name": "압데예프(모스크바 신용은행)",
+"owner": "로만 압데예프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "babaev",
+"rank": 17,
+"name": "바바예프 가문(체르키조보)",
+"owner": "바바예프 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "zyuzin",
+"rank": 18,
+"name": "쥬진(메첼)",
+"owner": "이고르 쥬진",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "pumpyansky",
+"rank": 19,
+"name": "품퍈스키(TMK)",
+"owner": "드미트리 품퍈스키",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "gutseriev",
+"rank": 20,
+"name": "구체리예프 가문(사프마르)",
+"owner": "미하일 구체리예프",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "rotenberg",
+"rank": 21,
+"name": "로텐베르크 가문",
+"owner": "아르카디 로텐베르크",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
 "cap": null
 },
 {
 "id": "timchenko",
-"rank": 11,
+"rank": 22,
 "name": "팀첸코(볼가 그룹)",
 "owner": "겐나디 팀첸코",
 "ownerCorp": false,
@@ -130,7 +251,7 @@
 },
 {
 "id": "alfa",
-"rank": 12,
+"rank": 23,
 "name": "알파 그룹",
 "owner": "미하일 프리드만 등",
 "ownerCorp": false,

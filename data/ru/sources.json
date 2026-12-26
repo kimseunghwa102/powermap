@@ -84,6 +84,36 @@
 "id": "w_fridman",
 "name": "위키백과, 미하일 프리드만",
 "url": "https://en.wikipedia.org/wiki/Mikhail_Fridman"
+},
+{
+"id": "w_shamalov",
+"name": "위키백과, 키릴 샤말로프",
+"url": "https://en.wikipedia.org/wiki/Kirill_Shamalov"
+},
+{
+"id": "w_rotenberg",
+"name": "위키백과, 아르카디 로텐베르크",
+"url": "https://en.wikipedia.org/wiki/Arkady_Rotenberg"
+},
+{
+"id": "w_deripaska",
+"name": "위키백과, 올레크 데리파스카",
+"url": "https://en.wikipedia.org/wiki/Oleg_Deripaska"
+},
+{
+"id": "w_kovalchuk",
+"name": "위키백과, 유리 코발추크",
+"url": "https://en.wikipedia.org/wiki/Yury_Kovalchuk"
+},
+{
+"id": "w_mostotrest",
+"name": "위키백과, 모스토트레스트",
+"url": "https://en.wikipedia.org/wiki/Mostotrest"
+},
+{
+"id": "w_kostin",
+"name": "위키백과, 안드레이 코스틴",
+"url": "https://en.wikipedia.org/wiki/Andrey_Kostin"
 }
 ]
 }

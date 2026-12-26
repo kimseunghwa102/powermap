@@ -52,6 +52,26 @@
 "w_telkom": {
 "name": "위키백과, 텔콤",
 "url": "https://en.wikipedia.org/wiki/Telkom_(South_Africa)"
+},
+"w_jonas": {
+"name": "위키백과, 음체비시 요나스",
+"url": "https://en.wikipedia.org/wiki/Mcebisi_Jonas"
+},
+"w_manuel": {
+"name": "위키백과, 트레버 마누엘",
+"url": "https://en.wikipedia.org/wiki/Trevor_Manuel"
+},
+"w_copelyn": {
+"name": "위키백과, 조니 코펠린",
+"url": "https://en.wikipedia.org/wiki/Johnny_Copelyn"
+},
+"w_anglo": {
+"name": "위키백과, 쿰바 철광석",
+"url": "https://en.wikipedia.org/wiki/Kumba_Iron_Ore"
+},
+"w_cafm": {
+"name": "위키백과, 아프리카축구연맹",
+"url": "https://en.wikipedia.org/wiki/Confederation_of_African_Football"
 }
 },
 "profiles": {
@@ -89,6 +109,26 @@
 "쇼프라이트"
 ],
 "src": "w_wiese",
+"checked": false
+},
+"hci:조니 코펠린": {
+"role": "HCI 최고경영자, 전 국회의원",
+"holdings": [
+"HCI"
+],
+"src": "w_copelyn",
+"checked": false
+},
+"jonas:음체비시 요나스": {
+"role": "MTN 그룹 회장",
+"holdings": [],
+"src": "w_jonas",
+"checked": false
+},
+"manuel:트레버 마누엘": {
+"role": "올드뮤추얼 회장",
+"holdings": [],
+"src": "w_manuel",
 "checked": false
 }
 }

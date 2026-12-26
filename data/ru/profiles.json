@@ -68,6 +68,30 @@
 "w_fridman": {
 "name": "위키백과, 미하일 프리드만",
 "url": "https://en.wikipedia.org/wiki/Mikhail_Fridman"
+},
+"w_shamalov": {
+"name": "위키백과, 키릴 샤말로프",
+"url": "https://en.wikipedia.org/wiki/Kirill_Shamalov"
+},
+"w_rotenberg": {
+"name": "위키백과, 아르카디 로텐베르크",
+"url": "https://en.wikipedia.org/wiki/Arkady_Rotenberg"
+},
+"w_deripaska": {
+"name": "위키백과, 올레크 데리파스카",
+"url": "https://en.wikipedia.org/wiki/Oleg_Deripaska"
+},
+"w_kovalchuk": {
+"name": "위키백과, 유리 코발추크",
+"url": "https://en.wikipedia.org/wiki/Yury_Kovalchuk"
+},
+"w_mostotrest": {
+"name": "위키백과, 모스토트레스트",
+"url": "https://en.wikipedia.org/wiki/Mostotrest"
+},
+"w_kostin": {
+"name": "위키백과, 안드레이 코스틴",
+"url": "https://en.wikipedia.org/wiki/Andrey_Kostin"
 }
 },
 "profiles": {
@@ -127,6 +151,38 @@
 "폴류스(가문 재단, 보도)"
 ],
 "src": "w_kerimov",
+"checked": false
+},
+"state:세르게이 체메조프": {
+"role": "로스텍 CEO",
+"holdings": [],
+"src": "w_chemezov",
+"checked": false
+},
+"state:안드레이 코스틴": {
+"role": "VTB 은행 회장",
+"holdings": [],
+"src": "w_kostin",
+"checked": false
+},
+"deripaska:올레크 데리파스카": {
+"role": "En+·루살 창업자",
+"holdings": [
+"En+ 그룹(약 35%, 보도)"
+],
+"src": "w_deripaska",
+"checked": false
+},
+"rotenberg:아르카디 로텐베르크": {
+"role": "기업인",
+"holdings": [],
+"src": "w_rotenberg",
+"checked": false
+},
+"kovalchuk:유리 코발추크": {
+"role": "로시야 은행 최대주주",
+"holdings": [],
+"src": "w_kovalchuk",
 "checked": false
 }
 }

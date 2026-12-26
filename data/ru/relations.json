@@ -165,6 +165,66 @@
 "status": "past",
 "source": "w_alekperov",
 "note": "소련 석유가스산업부 제1차관(1990~1991). 2022년 루코일 대표 사임"
+},
+{
+"id": "m10",
+"type": "marriage",
+"a": {
+"entity": "shamalov",
+"person": "키릴 샤말로프"
+},
+"b": {
+"entity": "putin",
+"person": "카테리나 티호노바"
+},
+"status": "uncertain",
+"source": "w_shamalov",
+"note": "2013년 결혼, 2018년 이혼 보도. 크렘린은 티호노바와 대통령의 관계를 확인하지 않음"
+},
+{
+"id": "pr10",
+"type": "partner",
+"a": {
+"entity": "rotenberg",
+"person": "아르카디 로텐베르크"
+},
+"b": {
+"entity": "putin",
+"person": "블라디미르 푸틴"
+},
+"status": "current",
+"source": "w_rotenberg",
+"note": "어린 시절 유도를 함께 한 친구로 알려짐(보도)"
+},
+{
+"id": "pr11",
+"type": "partner",
+"a": {
+"entity": "kovalchuk",
+"person": "유리 코발추크"
+},
+"b": {
+"entity": "putin",
+"person": "블라디미르 푸틴"
+},
+"status": "current",
+"source": "w_kovalchuk",
+"note": "1990년대 별장 협동조합(오제로) 공동 설립(보도)"
+},
+{
+"id": "o10",
+"type": "org",
+"a": {
+"entity": "rotenberg",
+"person": "아르카디 로텐베르크"
+},
+"b": {
+"entity": "rotenberg",
+"person": ""
+},
+"status": "past",
+"source": "w_mostotrest",
+"note": "모스토트레스트 대주주였음(보도)"
 }
 ]
 }

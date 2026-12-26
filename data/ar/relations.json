@@ -165,6 +165,36 @@
 "status": "current",
 "source": "w_techint",
 "note": "부자. 할아버지 아고스티노 로카가 1945년 테친트 창업"
+},
+{
+"id": "f20",
+"type": "family",
+"a": {
+"entity": "perezc",
+"person": "그레고리오 페레스 콤판크"
+},
+"b": {
+"entity": "perezcompanc",
+"person": "루이스 페레스 콤판크"
+},
+"status": "current",
+"source": "w_perezcompanc",
+"note": "부자. 아들 루이스가 몰리노스 회장"
+},
+{
+"id": "o20",
+"type": "org",
+"a": {
+"entity": "elsztain",
+"person": "에두아르도 엘스타인"
+},
+"b": {
+"entity": "elsztain",
+"person": ""
+},
+"status": "current",
+"source": "w_cresud",
+"note": "크레수드가 IRSA의 지배주주"
 }
 ]
 }

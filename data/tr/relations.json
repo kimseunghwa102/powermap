@@ -195,6 +195,111 @@
 "status": "past",
 "source": "w_koza",
 "note": "튀르크 알튼(옛 코자 알튼)은 2016년부터 정부 기관(예금보험기금 TMSF)이 관리"
+},
+{
+"id": "m03",
+"type": "marriage",
+"a": {
+"entity": "dogan",
+"person": "부슬라트 도안"
+},
+"b": {
+"entity": "esas",
+"person": "알리 사반즈"
+},
+"status": "current",
+"source": "w_vuslat",
+"note": "부슬라트 도안 사반즈(아이든 도안의 딸)와 페가수스 회장 알리 사반즈의 혼인"
+},
+{
+"id": "f05",
+"type": "family",
+"a": {
+"entity": "dogan",
+"person": "아이든 도안"
+},
+"b": {
+"entity": "dogan",
+"person": "부슬라트 도안 사반즈"
+},
+"status": "current",
+"source": "w_dogan",
+"note": "부녀. 부슬라트는 휘리예트 신문 대표를 지냄"
+},
+{
+"id": "f06",
+"type": "family",
+"a": {
+"entity": "dogan",
+"person": "아이든 도안"
+},
+"b": {
+"entity": "kaspi",
+"person": "한자데 도안 보이네르"
+},
+"status": "current",
+"source": "w_hanzade",
+"note": "부녀. 한자데가 헵시부라다를 창업했고 2025년 카스피가 경영권을 인수"
+},
+{
+"id": "f07",
+"type": "family",
+"a": {
+"entity": "yildiz",
+"person": "사비트 윌케르"
+},
+"b": {
+"entity": "yildiz",
+"person": "무라트 윌케르"
+},
+"status": "current",
+"source": "w_ulker",
+"note": "부자. 무라트 윌케르가 이을드즈 홀딩 회장"
+},
+{
+"id": "f08",
+"type": "family",
+"a": {
+"entity": "dogus",
+"person": "아이훈 샤헨크"
+},
+"b": {
+"entity": "dogus",
+"person": "페리트 샤헨크"
+},
+"status": "current",
+"source": "w_dogus",
+"note": "부자. 페리트 샤헨크가 도우시 그룹 회장"
+},
+{
+"id": "f09",
+"type": "family",
+"a": {
+"entity": "borusan",
+"person": "아시르 코자브익"
+},
+"b": {
+"entity": "borusan",
+"person": "아흐메트 코자브익"
+},
+"status": "current",
+"source": "w_borusan",
+"note": "부자. 보루산 창업 가문"
+},
+{
+"id": "f10",
+"type": "family",
+"a": {
+"entity": "eczacibasi",
+"person": "네자트 엑자즈바시"
+},
+"b": {
+"entity": "eczacibasi",
+"person": "뷜렌트 엑자즈바시"
+},
+"status": "current",
+"source": "w_ecza",
+"note": "부자. 엑자즈바시 그룹 창업 가문"
 }
 ]
 }

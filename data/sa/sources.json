@@ -49,6 +49,21 @@
 "id": "w_kingdom",
 "name": "위키백과, 킹덤 홀딩",
 "url": "https://en.wikipedia.org/wiki/Kingdom_Holding_Company"
+},
+{
+"id": "w_tadawul",
+"name": "위키백과, 사우디 증권거래소",
+"url": "https://en.wikipedia.org/wiki/Saudi_Exchange"
+},
+{
+"id": "w_dallah",
+"name": "위키백과, 달라 알바라카",
+"url": "https://en.wikipedia.org/wiki/Dallah_Al-Baraka"
+},
+{
+"id": "w_alhokair",
+"name": "위키백과, 파와즈 알호카이르",
+"url": "https://en.wikipedia.org/wiki/Fawaz_Alhokair_Group"
 }
 ]
 }

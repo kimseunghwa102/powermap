@@ -60,6 +60,26 @@
 "w_salinas": {
 "name": "위키백과, 리카르도 살리나스 플리에고",
 "url": "https://en.wikipedia.org/wiki/Ricardo_Salinas_Pliego"
+},
+"w_alfa": {
+"name": "위키백과, 알파(멕시코)",
+"url": "https://en.wikipedia.org/wiki/Alfa_(Mexican_company)"
+},
+"w_gmxt": {
+"name": "위키백과, 그루포 멕시코",
+"url": "https://en.wikipedia.org/wiki/Grupo_M%C3%A9xico"
+},
+"w_oma": {
+"name": "위키백과, OMA",
+"url": "https://en.wikipedia.org/wiki/Grupo_Aeroportuario_Centro_Norte"
+},
+"w_orbia": {
+"name": "위키백과, 오르비아",
+"url": "https://en.wikipedia.org/wiki/Orbia"
+},
+"w_gph": {
+"name": "위키백과, 엘팔라시오 데이에로",
+"url": "https://en.wikipedia.org/wiki/El_Palacio_de_Hierro"
 }
 },
 "profiles": {

@@ -120,6 +120,66 @@
 "status": "current",
 "source": "w_pic",
 "note": "PIC는 정부 공무원연금을 운용하는 국영 투자사"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "jonas",
+"person": "음체비시 요나스"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_jonas",
+"note": "재무부 차관(2014~2016). MTN 그룹 회장(2022~)"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "manuel",
+"person": "트레버 마누엘"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_manuel",
+"note": "재무장관(1996~2009). 올드뮤추얼 회장(2016~)"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "copelyn",
+"person": "조니 코펠린"
+},
+"b": {
+"entity": "anc",
+"person": ""
+},
+"status": "past",
+"source": "w_copelyn",
+"note": "아프리카민족회의 국회의원(1994~1997)"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "copelyn",
+"person": "조니 코펠린"
+},
+"b": {
+"entity": "hci",
+"person": ""
+},
+"status": "current",
+"source": "w_copelyn",
+"note": "HCI 최고경영자. HCI는 의류노조(SACTWU) 투자회사에서 출발"
 }
 ]
 }

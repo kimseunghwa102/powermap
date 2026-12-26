@@ -2,7 +2,7 @@
 "_doc": "아르헨티나 기업집단. 정부 지정 명단이 없어 지배 가문·국가·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-26",
 "totals": {
-"groups": 12
+"groups": 17
 },
 "sources": [],
 "extraSectors": {},
@@ -13,7 +13,7 @@
 "name": "연방 정부",
 "owner": "아르헨티나 연방 정부",
 "ownerCorp": true,
-"affiliates": 2,
+"affiliates": 3,
 "assets": null,
 "sector": "에너지·화학·소재",
 "cap": null
@@ -30,25 +30,25 @@
 "cap": null
 },
 {
-"id": "galicia",
+"id": "clarin",
 "rank": 3,
+"name": "클라린·핀테크(텔레콤)",
+"owner": "엑토르 마그네토·다비드 마르티네스",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "galicia",
+"rank": 4,
 "name": "에스카사니·아예르사·브라운 가문(갈리시아)",
 "owner": "에스카사니 가문 등",
 "ownerCorp": false,
 "affiliates": 1,
 "assets": null,
 "sector": "금융",
-"cap": null
-},
-{
-"id": "clarin",
-"rank": 4,
-"name": "클라린·핀테크(텔레콤)",
-"owner": "엑토르 마그네토·다비드 마르티네스",
-"ownerCorp": false,
-"affiliates": 2,
-"assets": null,
-"sector": "통신",
 "cap": null
 },
 {
@@ -85,8 +85,19 @@
 "cap": null
 },
 {
-"id": "madanes",
+"id": "elsztain",
 "rank": 8,
+"name": "에두아르도 엘스타인(IRSA)",
+"owner": "에두아르도 엘스타인",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "madanes",
+"rank": 9,
 "name": "마다네스 가문(알루아르)",
 "owner": "마다네스 가문",
 "ownerCorp": false,
@@ -97,7 +108,7 @@
 },
 {
 "id": "intercement",
-"rank": 9,
+"rank": 10,
 "name": "인테르시멘트(브라질 모타 가문)",
 "owner": "인테르시멘트",
 "ownerCorp": true,
@@ -107,10 +118,32 @@
 "cap": null
 },
 {
-"id": "elsztain",
-"rank": 10,
-"name": "에두아르도 엘스타인(IRSA)",
-"owner": "에두아르도 엘스타인",
+"id": "perezcompanc",
+"rank": 11,
+"name": "페레스 콤판크 가문(몰리노스)",
+"owner": "루이스 페레스 콤판크",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bdbrasil",
+"rank": 12,
+"name": "방쿠 두 브라질(브라질 국영)",
+"owner": "방쿠 두 브라질",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "costantini",
+"rank": 13,
+"name": "에두아르도 코스탄티니(콘술타티오)",
+"owner": "에두아르도 코스탄티니",
 "ownerCorp": false,
 "affiliates": 1,
 "assets": null,
@@ -118,8 +151,30 @@
 "cap": null
 },
 {
+"id": "naturgy",
+"rank": 14,
+"name": "나투르지(스페인)",
+"owner": "나투르지",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "holcim",
+"rank": 15,
+"name": "올심(스위스)",
+"owner": "올심",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
 "id": "eurnekian",
-"rank": 11,
+"rank": 16,
 "name": "에두아르도 에우르네키안",
 "owner": "에두아르도 에우르네키안",
 "ownerCorp": false,
@@ -130,7 +185,7 @@
 },
 {
 "id": "macri",
-"rank": 12,
+"rank": 17,
 "name": "마크리 가문",
 "owner": "마크리 가문",
 "ownerCorp": false,
