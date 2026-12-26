@@ -712,6 +712,7 @@ const cv=document.getElementById('gcv'),ctx=cv.getContext('2d'),RM=matchMedia('(
 const $g=id=>document.getElementById(id),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let W=0,H=0,R=0,cx=0,cy=0,dpr=1,proj,path,land=null,rot=[-112,-18,0],sel=null,lockA=0,drag=null,moved=0,run=false,anim=null,warp=0,t0=performance.now(),cur=null,LIST=[],stars=[],pulse=0;
 const grat=d3.geoGraticule10();
+const BOOT=(()=>{try{const k=Object.keys(window.__pre||{}).map(u=>(u.match(/^data\/([a-z]{2})\//)||[])[1]).find(Boolean);if(k)return k}catch(e){}try{return localStorage.getItem('pm-cc')||'kr'}catch(e){return 'kr'}})();
 function fmt(v,p,n){return Math.abs(v).toFixed(2)+(v>=0?p:n)}
 function size(){dpr=Math.min(2,devicePixelRatio||1);W=G.clientWidth;H=G.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
  const mob=W<=820;R=mob?Math.min(W*.44,H*.27):Math.min(W*.27,H*.38);cx=mob?W/2:W*.43;cy=mob?H*.42:H*.52;
@@ -766,10 +767,10 @@ function aim(id){const c=LIST.find(x=>x.id===id);if(!c)return;if(sel===id&&lockA
 function enter(id){if(warp)return;const t=performance.now();G.classList.add('warp');
  const st=()=>{const k=Math.min(1,(performance.now()-t)/650);warp=k;if(k<1)requestAnimationFrame(st);else go(id)};RM?go(id):st()}
 function go(id){try{localStorage.setItem('pm-cc',id)}catch(e){}
- if(typeof LOADED!=='undefined'&&id!==LOADED){location.hash='#home';location.reload();return}
+ if(id!==BOOT){location.hash='#home';location.reload();return}
  history.pushState(null,'','#home');close();if(typeof route==='function')route()}
 function open(){if(run)return;document.body.classList.add('gate');G.classList.remove('warp');warp=0;size();run=true;requestAnimationFrame(loop);
- const cc=(typeof LOADED!=='undefined'&&LOADED)||(()=>{try{return localStorage.getItem('pm-cc')}catch(e){return null}})();
+ const cc=BOOT;
  if(cc&&LIST.length&&!sel)setTimeout(()=>aim(cc),500)}
 function close(){run=false;document.body.classList.remove('gate')}
 window.openGate=open;window.closeGate=close;
@@ -792,7 +793,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)run=false;e
 // 나라 목록과 지형
 fetch('data/countries.json').then(r=>r.json()).then(M=>{
  LIST=(M.countries||[]).filter(c=>c.status==='ready'&&c.lat!=null).map((c,i)=>({...c,i}));list();boot();
- if(run){const cc=(typeof LOADED!=='undefined'&&LOADED)||null;if(cc)setTimeout(()=>aim(cc),600)}});
+ if(run&&!sel)setTimeout(()=>aim(BOOT),600)});
 const ld=document.createElement('script');ld.src='https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js';ld.async=true;
 ld.onload=()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(r=>r.json()).then(t=>{land=topojson.feature(t,t.objects.land)}).catch(()=>{});document.head.appendChild(ld);
 const h=(location.hash||'').slice(1);if(h===''||h==='gate')open();
