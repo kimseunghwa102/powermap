@@ -1,0 +1,34 @@
+Aselsan|ASELS.IS|32.18
+QNB Finansbank|QNBTR.IS|14.10
+Tüpraş|TUPRS.IS|12.88
+Garanti BBVA|GARAN.IS|11.36
+BİM Birleşik Mağazalar|BIMAS.IS|9.01
+Turkish Airlines|THYAO.IS|8.96
+ENKA|ENKAI.IS|8.95
+Koç Holding|KCHOL.IS|8.83
+Türkiye İş Bankası|ISCTR.IS|6.58
+Akbank|AKBNK.IS|5.94
+Halkbank|HALKB.IS|5.41
+Yapı Kredi|YKBNK.IS|5.40
+Coca-Cola İçecek|CCOLA.IS|4.13
+Ford Otosan|FROTO.IS|4.10
+Erdemir|EREGL.IS|4.06
+Turkcell|TCELL.IS|3.49
+VakıfBank|VAKBN.IS|3.44
+Sabancı Holding|SAHOL.IS|2.98
+İsdemir|ISDMR.IS|2.88
+Tofaş|TOASO.IS|2.77
+Türk Telekom|TTKOM.IS|2.76
+Enerjisa Enerji|ENJSA.IS|2.39
+Türk Altın İşletmeleri|TRALT.IS|2.02
+TAV Airports|TAVHL.IS|1.98
+Şişecam|SISE.IS|1.81
+Gübretaş|GUBRF.IS|1.66
+Anadolu Efes|AEFES.IS|1.63
+Pegasus Airlines|PGSUS.IS|1.58
+OYAK Çimento|OYAKC.IS|1.53
+Aksa Enerji|AKSEN.IS|1.45
+Migros|MGROS.IS|1.39
+Sasa Polyester|SASA.IS|1.28
+QNB Finansleasing|QNBFK.IS|1.21
+Türkiye Kalkınma ve Yatırım Bankası|KLNMA.IS|1.08

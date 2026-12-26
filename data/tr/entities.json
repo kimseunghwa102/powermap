@@ -1,0 +1,59 @@
+{
+ "_doc": "튀르키예 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "erdogan",
+   "name": "에르도안 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "레제프 타이이프 에르도안(대통령 2014~, 총리 2003~2014, 정의개발당)",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "대통령·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "튀르키예 대통령과 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "akp",
+   "name": "정의개발당(AKP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "집권 여당. 에르도안이 창당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "chp",
+   "name": "공화인민당(CHP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "아타튀르크가 세운 제1야당",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

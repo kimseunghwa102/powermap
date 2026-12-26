@@ -1,0 +1,95 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_ramaphosa": {
+"name": "위키백과, 시릴 라마포사",
+"url": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
+},
+"w_motsepe": {
+"name": "위키백과, 패트리스 모체페",
+"url": "https://en.wikipedia.org/wiki/Patrice_Motsepe"
+},
+"w_rupert": {
+"name": "위키백과, 요한 루퍼트",
+"url": "https://en.wikipedia.org/wiki/Johann_Rupert"
+},
+"w_naspers": {
+"name": "위키백과, 내스퍼스",
+"url": "https://en.wikipedia.org/wiki/Naspers"
+},
+"w_firstrand": {
+"name": "위키백과, 퍼스트랜드",
+"url": "https://en.wikipedia.org/wiki/FirstRand"
+},
+"w_opp": {
+"name": "위키백과, 오펜하이머 가문",
+"url": "https://en.wikipedia.org/wiki/Oppenheimer_family"
+},
+"w_wiese": {
+"name": "위키백과, 크리스토 비세",
+"url": "https://en.wikipedia.org/wiki/Christo_Wiese"
+},
+"w_pic": {
+"name": "위키백과, 공공투자공사",
+"url": "https://en.wikipedia.org/wiki/Public_Investment_Corporation"
+},
+"w_vodacom": {
+"name": "위키백과, 보다콤",
+"url": "https://en.wikipedia.org/wiki/Vodacom"
+},
+"w_sbk": {
+"name": "위키백과, 스탠더드은행",
+"url": "https://en.wikipedia.org/wiki/Standard_Bank"
+},
+"w_capitec": {
+"name": "위키백과, 캐피텍 은행",
+"url": "https://en.wikipedia.org/wiki/Capitec_Bank"
+},
+"w_pnp": {
+"name": "위키백과, 픽앤페이",
+"url": "https://en.wikipedia.org/wiki/Pick_n_Pay_Stores"
+},
+"w_telkom": {
+"name": "위키백과, 텔콤",
+"url": "https://en.wikipedia.org/wiki/Telkom_(South_Africa)"
+}
+},
+"profiles": {
+"ramaphosa:시릴 라마포사": {
+"role": "대통령(2018~), 전 MTN 회장",
+"holdings": [],
+"src": "w_ramaphosa",
+"checked": false
+},
+"motsepe:패트리스 모체페": {
+"role": "ARM 회장, 아프리칸 레인보우 캐피털 창업",
+"holdings": [
+"ARM(약 40%)"
+],
+"src": "w_motsepe",
+"checked": false
+},
+"rupert:요한 루퍼트": {
+"role": "렘그로·리치몬트 회장",
+"holdings": [
+"렘그로(의결권 지배)"
+],
+"src": "w_rupert",
+"checked": false
+},
+"oppenheimer:니키 오펜하이머": {
+"role": "오펜하이머 제너레이션스",
+"holdings": [],
+"src": "w_opp",
+"checked": false
+},
+"wiese:크리스토 비세": {
+"role": "쇼프라이트 전 회장",
+"holdings": [
+"쇼프라이트"
+],
+"src": "w_wiese",
+"checked": false
+}
+}
+}

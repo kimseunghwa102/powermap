@@ -1,0 +1,69 @@
+{
+ "_doc": "러시아 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227"
+ },
+ "entities": [
+  {
+   "id": "putin",
+   "name": "푸틴",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "블라디미르 푸틴(대통령 2000~2008·2012~, 총리 2008~2012)",
+   "pol": true
+  },
+  {
+   "id": "govt",
+   "name": "대통령·정부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "러시아 연방 대통령실과 정부(총리·장관)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "fedcouncil",
+   "name": "연방평의회(상원)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "러시아 연방 상원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "duma",
+   "name": "국가두마",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "러시아 연방 하원",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "ur",
+   "name": "통합러시아당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "집권 여당",
+   "pol": true,
+   "party": true
+  }
+ ]
+}

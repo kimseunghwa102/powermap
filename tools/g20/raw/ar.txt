@@ -1,0 +1,16 @@
+MercadoLibre|MELI.US|77.55
+YPF|YPF|14.85
+Grupo Financiero Galicia|GGAL|5.41
+Telecom Argentina|TEO|5.28
+Pampa Energía|PAM|3.88
+Banco Macro|BMA|3.75
+Transportadora de Gas del Sur|TGS|3.64
+BBVA Argentina|BBAR|2.04
+Ternium Argentina|TXAR.BA|1.95
+Central Puerto|CEPU|1.85
+Aluar|ALUA.BA|1.57
+Loma Negra|LOMA|1.14
+IRSA|IRS|1.00
+Celulosa Argentina|CELU.BA|0.94
+Edenor|EDN|0.71
+Grupo Supervielle|SUPV|0.52

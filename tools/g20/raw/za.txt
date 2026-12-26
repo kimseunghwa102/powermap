@@ -1,0 +1,39 @@
+AngloGold Ashanti|ANG.JO|38.54
+Gold Fields|GFI.JO|32.37
+Naspers|NPN.JO|30.21
+Capitec Bank|CPI.JO|30.11
+FirstRand|FSR.JO|28.04
+Standard Bank Group|SBK.JO|26.56
+MTN Group|MTN.JO|23.35
+Vodacom|VOD.JO|21.56
+Discovery|DSY.JO|11.44
+Shoprite|SHP.JO|11.00
+Sanlam|SLM.JO|9.79
+Impala Platinum|IMP.JO|9.62
+Bid Corp|BID.JO|9.36
+Harmony Gold|HAR.JO|9.22
+OUTsurance Group|OUT.JO|9.12
+Nedbank|NED.JO|7.41
+Sasol|SOL.JO|7.07
+Remgro|REM.JO|6.60
+Sibanye-Stillwater|SSW.JO|6.22
+Bidvest|BVT.JO|4.92
+Aspen Pharmacare|APN.JO|4.55
+Pepkor|PPH.JO|3.94
+Old Mutual|OMU.JO|3.61
+Growthpoint Properties|GRT.JO|3.10
+Santam|SNT.JO|3.08
+Clicks Group|CLS.JO|2.84
+Momentum Metropolitan|MTM.JO|2.77
+Exxaro Resources|EXX.JO|2.60
+Tiger Brands|TBS.JO|2.59
+Mr Price Group|MRP.JO|2.36
+Redefine Properties|RDF.JO|2.35
+Telkom SA|TKG.JO|2.11
+Ninety One|N91.L|1.99
+DRDGOLD|DRD.JO|1.95
+Fortress REIT|FFB.JO|1.88
+African Rainbow Minerals|ARI.JO|1.70
+AVI|AVI.JO|1.64
+Dis-Chem Pharmacies|DCP.JO|1.15
+Pick n Pay|PIK.JO|1.12

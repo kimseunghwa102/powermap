@@ -1,0 +1,125 @@
+{
+"_doc": "남아공 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "ramaphosa",
+"person": "시릴 라마포사"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_ramaphosa",
+"note": "대통령(2018~)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "ramaphosa",
+"person": "시릴 라마포사"
+},
+"b": {
+"entity": "anc",
+"person": ""
+},
+"status": "current",
+"source": "w_ramaphosa",
+"note": "아프리카민족회의 대표(2017~)"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "ramaphosa",
+"person": "시릴 라마포사"
+},
+"b": {
+"entity": "motsepe",
+"person": "촐로포 모체페"
+},
+"status": "current",
+"source": "w_ramaphosa",
+"note": "1996년 결혼. 촐로포는 패트리스 모체페의 누나"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "motsepe",
+"person": "패트리스 모체페"
+},
+"b": {
+"entity": "motsepe",
+"person": "촐로포 모체페"
+},
+"status": "current",
+"source": "w_motsepe",
+"note": "남매"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "rupert",
+"person": "안톤 루퍼트"
+},
+"b": {
+"entity": "rupert",
+"person": "요한 루퍼트"
+},
+"status": "current",
+"source": "w_rupert",
+"note": "부자. 안톤 루퍼트가 렘브란트 그룹 창업"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "oppenheimer",
+"person": "해리 오펜하이머"
+},
+"b": {
+"entity": "oppenheimer",
+"person": "니키 오펜하이머"
+},
+"status": "current",
+"source": "w_opp",
+"note": "부자. 앵글로아메리칸·드비어스를 3대째 경영"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "ackerman",
+"person": "레이먼드 애커먼"
+},
+"b": {
+"entity": "ackerman",
+"person": "개러스 애커먼"
+},
+"status": "current",
+"source": "w_pnp",
+"note": "부자. 레이먼드가 픽앤페이 창업"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "state",
+"person": ""
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_pic",
+"note": "PIC는 정부 공무원연금을 운용하는 국영 투자사"
+}
+]
+}

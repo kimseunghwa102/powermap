@@ -1,0 +1,87 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_erdogan": {
+"name": "위키백과, 레제프 타이이프 에르도안",
+"url": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
+},
+"w_albayrak": {
+"name": "위키백과, 베라트 알바이라크",
+"url": "https://en.wikipedia.org/wiki/Berat_Albayrak"
+},
+"w_bayraktar": {
+"name": "위키백과, 셀추크 바이락타르",
+"url": "https://en.wikipedia.org/wiki/Sel%C3%A7uk_Bayraktar"
+},
+"w_tvf": {
+"name": "위키백과, 튀르키예 국부펀드",
+"url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_Wealth_Fund"
+},
+"w_isbank": {
+"name": "위키백과, 이시은행",
+"url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1"
+},
+"w_koc": {
+"name": "위키백과, 코치 가문",
+"url": "https://en.wikipedia.org/wiki/Ko%C3%A7_family"
+},
+"w_sabanci": {
+"name": "위키백과, 사반즈 가문",
+"url": "https://en.wikipedia.org/wiki/Sabanc%C4%B1_family"
+},
+"w_aselsan": {
+"name": "위키백과, 아셀산",
+"url": "https://en.wikipedia.org/wiki/Aselsan"
+},
+"w_anadolu": {
+"name": "위키백과, 아나돌루 그룹",
+"url": "https://en.wikipedia.org/wiki/Anadolu_Group"
+},
+"w_esas": {
+"name": "위키백과, 에사스 홀딩",
+"url": "https://en.wikipedia.org/wiki/Esas_Holding"
+},
+"w_koza": {
+"name": "위키백과, 코자 이페크",
+"url": "https://en.wikipedia.org/wiki/Koza-%C4%B0pek_Holding"
+}
+},
+"profiles": {
+"erdogan:레제프 타이이프 에르도안": {
+"role": "대통령(2014~), 국부펀드 이사회 의장",
+"holdings": [],
+"src": "w_erdogan",
+"checked": false
+},
+"koc:외메르 코치": {
+"role": "코치 홀딩 회장",
+"holdings": [
+"코치 홀딩(가문 지분)"
+],
+"src": "w_koc",
+"checked": false
+},
+"sabanci:귈레르 사반즈": {
+"role": "사반즈 홀딩 회장",
+"holdings": [
+"사반즈 홀딩(가문 지분)"
+],
+"src": "w_sabanci",
+"checked": false
+},
+"baykar:셀추크 바이락타르": {
+"role": "바이카르 이사회 의장",
+"holdings": [
+"바이카르"
+],
+"src": "w_bayraktar",
+"checked": false
+},
+"calik:베라트 알바이라크": {
+"role": "전 재무장관",
+"holdings": [],
+"src": "w_albayrak",
+"checked": false
+}
+}
+}

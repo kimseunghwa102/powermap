@@ -1,0 +1,170 @@
+{
+"_doc": "러시아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "putin",
+"person": "블라디미르 푸틴"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_putin",
+"note": "대통령(2000~2008, 2012~), 총리(2008~2012)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "state",
+"person": "이고르 세친"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_sechin",
+"note": "부총리(2008~2012). 2012년부터 로스네프트 CEO"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "state",
+"person": "게르만 그레프"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_gref",
+"note": "경제개발무역부 장관(2000~2007). 2007년부터 스베르방크 CEO"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "state",
+"person": "알렉세이 밀레르"
+},
+"b": {
+"entity": "putin",
+"person": ""
+},
+"status": "current",
+"source": "w_miller",
+"note": "2001년부터 가스프롬 CEO. 1990년대 상트페테르부르크 시청에서 푸틴과 함께 근무"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "state",
+"person": "세르게이 체메조프"
+},
+"b": {
+"entity": "putin",
+"person": ""
+},
+"status": "current",
+"source": "w_chemezov",
+"note": "로스테크 CEO. 1980년대 동독 드레스덴에서 푸틴과 함께 근무(보도)"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "potanin",
+"person": "블라디미르 포타닌"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_potanin",
+"note": "제1부총리(1996~1997)"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "kerimov",
+"person": "술레이만 케리모프"
+},
+"b": {
+"entity": "fedcouncil",
+"person": ""
+},
+"status": "current",
+"source": "w_kerimov",
+"note": "연방평의회 의원(다게스탄 대표, 2008~)"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "kerimov",
+"person": "술레이만 케리모프"
+},
+"b": {
+"entity": "duma",
+"person": ""
+},
+"status": "past",
+"source": "w_kerimov",
+"note": "국가두마 의원(1999~2007)"
+},
+{
+"id": "o03",
+"type": "org",
+"a": {
+"entity": "timchenko",
+"person": "겐나디 팀첸코"
+},
+"b": {
+"entity": "putin",
+"person": ""
+},
+"status": "current",
+"source": "w_timchenko",
+"note": "2014년 미국 재무부가 푸틴 측근으로 지목해 제재"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "timchenko",
+"person": "겐나디 팀첸코"
+},
+"b": {
+"entity": "mikhelson",
+"person": "레오니트 미헬손"
+},
+"status": "current",
+"source": "w_novatek",
+"note": "노바텍·시부르 공동 대주주"
+},
+{
+"id": "pt07",
+"type": "party",
+"a": {
+"entity": "alekperov",
+"person": "바기트 알렉페로프"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_alekperov",
+"note": "소련 석유가스산업부 제1차관(1990~1991). 2022년 루코일 대표 사임"
+}
+]
+}

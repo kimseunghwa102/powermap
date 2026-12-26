@@ -1,0 +1,132 @@
+{
+"_doc": "사우디 기업집단. 정부 지정 명단이 없어 국가(정부·공공투자기금 PIF)와 지배 가문·외국 주주 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 11
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(정부·PIF)",
+"owner": "사우디 정부·공공투자기금",
+"ownerCorp": true,
+"affiliates": 17,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "alrajhi",
+"rank": 2,
+"name": "알라지히 가문",
+"owner": "알라지히 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "alhabib",
+"rank": 3,
+"name": "알하비브 가문",
+"owner": "술라이만 알하비브",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "hsbc",
+"rank": 4,
+"name": "HSBC(영국)",
+"owner": "HSBC",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "alwaleed",
+"rank": 5,
+"name": "알왈리드 빈탈랄 왕자(킹덤 홀딩)",
+"owner": "알왈리드 빈탈랄",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "arabbank",
+"rank": 6,
+"name": "아랍은행(요르단)",
+"owner": "아랍은행",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "almarai",
+"rank": 7,
+"name": "알마라이 창업 가문·사볼라",
+"owner": "술탄 빈무함마드 알카비르 왕자 등",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "bupa",
+"rank": 8,
+"name": "부파(영국)",
+"owner": "부파",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "binladin",
+"rank": 9,
+"name": "빈라덴 가문",
+"owner": "빈라덴 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "olayan",
+"rank": 10,
+"name": "올라얀 가문",
+"owner": "루브나 올라얀",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "jameel",
+"rank": 11,
+"name": "자밀 가문",
+"owner": "자밀 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+}
+]
+}

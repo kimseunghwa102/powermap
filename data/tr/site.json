@@ -1,0 +1,33 @@
+{
+ "example": [
+  "koc",
+  "erdogan"
+ ],
+ "groupSrcNote": "튀르키예엔 정부가 지정한 기업집단 명단이 없어요. 지배 가문(코치·사반즈·아나돌루 등), 국가(국부펀드·재무부), 군 관련 재단(TSKGV·OYAK), 외국 모회사 기준으로 묶었어요.",
+ "lead": "튀르키예 본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 국부펀드가 튀르키예항공·할크방크·튀르크 텔레콤을, 군 재단이 아셀산(방산)과 에르데미르(철강)를 갖고, 코치·사반즈 가문이 민간 대기업을 이끌어요.",
+ "heroCap": "혼인과 대통령·정당으로 이어진 튀르키예 재계 가문과 정치. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "드론 회사 바이카르의 셀추크 바이락타르와 전 재무장관 베라트 알바이라크는 에르도안 대통령의 사위예요. 사반즈 가문은 페가수스항공의 에사스 홀딩으로 분가했어요.",
+ "s6t": "{n}개 재계 집안이 대통령·정당과 이어져요",
+ "s6p": "에르도안 대통령은 국부펀드 이사회 의장이고, 제1야당 공화인민당은 아타튀르크가 남긴 이시은행 지분 약 28%의 권리를 행사해요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "국부펀드가 할크방크 91%·튀르크 텔레콤 약 62%·튀르키예항공 49%, 군 강화재단이 아셀산 74%, OYAK가 에르데미르 49%를 가져요. 코치 홀딩은 튀프라시 51%(지주회사 경유)·야프크레디 61%예요. 비율은 공시 시점 기준 대략값이에요.",
+ "cur": " 달러",
+ "sizeScale": 11218,
+ "topN": 34,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 26일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 26일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: CompaniesMarketCap(2026년 12월 26일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: CompaniesMarketCap 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">튀르키예 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 튀르키예 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 40곳:</b> CompaniesMarketCap 기준 튀르키예에 본사를 둔 상장사 중 시가총액 상위 34곳 (10억 달러 미만 제외), 비상장 주요 회사 6곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 튀르키예엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. CompaniesMarketCap에 잡힌 튀르키예 본사 상장사 48곳(합계 184억 달러) 중 이번에 넣은 34곳이 가치의 약 98%예요. 해외에 상장한 튀르키예 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 26일 시세(CompaniesMarketCap, 미국 달러)예요.</li>\n<li><b>기업집단 18곳:</b> 코치 가문, 군 강화재단(TSKGV), 국가(국부펀드·재무부), QNB(카타르), BBVA(스페인), 사반즈 가문, 톱바시 가문(빔), 타라 가문(엔카), OYAK(군인연금), 이시은행 그룹, 아나돌루 그룹(야즈즈·외질한 가문), ADP(프랑스 공항공사)이에요.</li>\n<li><b>지분 25건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 13건(혼인 2건), 인물 파일 5명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>튀르키예만의 특징</h2><ul><li><b>국가와 군:</b> 국부펀드(TVF)와 재무부가 은행·항공·통신을, 군 강화재단(TSKGV)과 군인연금(OYAK)이 방산·철강·시멘트를 가져요.</li><li><b>가문 재벌(홀딩):</b> 코치(정유·자동차·은행·가전)와 사반즈(은행·에너지·시멘트)가 양대 재벌이고, 외국 자동차 회사와 합작사를 50:50 가깝게 나눠 가져요.</li><li><b>정당 지분:</b> 공화인민당이 아타튀르크의 유언에 따라 이시은행 지분 권리를 행사하는 특이한 구조예요.</li><li><b>외국 은행:</b> 가란티(스페인 BBVA), QNB 핀스방크(카타르)는 외국 은행이 지배해요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 에르도안 대통령(국부펀드 의장)과 사위 셀추크 바이락타르(바이카르)·베라트 알바이라크(전 재무장관, 찰르크 홀딩 CEO 출신), 이시은행 지분을 가진 공화인민당이에요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 튀르키예판 첫 공개: 기업 40곳, 기업집단 18곳, 지분 25건, 관계 13건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://companiesmarketcap.com/turkey/largest-companies-in-turkey-by-market-cap/\" target=\"_blank\" rel=\"noopener\">CompaniesMarketCap, 튀르키예 시가총액 순위 (2026년 12월 26일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan\" target=\"_blank\" rel=\"noopener\">위키백과, 레제프 타이이프 에르도안</a></li><li><a href=\"https://en.wikipedia.org/wiki/Berat_Albayrak\" target=\"_blank\" rel=\"noopener\">위키백과, 베라트 알바이라크</a></li><li><a href=\"https://en.wikipedia.org/wiki/Sel%C3%A7uk_Bayraktar\" target=\"_blank\" rel=\"noopener\">위키백과, 셀추크 바이락타르</a></li><li><a href=\"https://en.wikipedia.org/wiki/T%C3%BCrkiye_Wealth_Fund\" target=\"_blank\" rel=\"noopener\">위키백과, 튀르키예 국부펀드</a></li><li><a href=\"https://en.wikipedia.org/wiki/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1\" target=\"_blank\" rel=\"noopener\">위키백과, 이시은행</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ko%C3%A7_family\" target=\"_blank\" rel=\"noopener\">위키백과, 코치 가문</a></li><li><a href=\"https://en.wikipedia.org/wiki/Sabanc%C4%B1_family\" target=\"_blank\" rel=\"noopener\">위키백과, 사반즈 가문</a></li><li><a href=\"https://en.wikipedia.org/wiki/Aselsan\" target=\"_blank\" rel=\"noopener\">위키백과, 아셀산</a></li><li><a href=\"https://en.wikipedia.org/wiki/Anadolu_Group\" target=\"_blank\" rel=\"noopener\">위키백과, 아나돌루 그룹</a></li><li><a href=\"https://en.wikipedia.org/wiki/Esas_Holding\" target=\"_blank\" rel=\"noopener\">위키백과, 에사스 홀딩</a></li><li><a href=\"https://en.wikipedia.org/wiki/Koza-%C4%B0pek_Holding\" target=\"_blank\" rel=\"noopener\">위키백과, 코자 이페크</a></li></ul>"
+}

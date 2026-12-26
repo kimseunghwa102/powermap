@@ -1,0 +1,69 @@
+{
+"sources": [
+{
+"id": "w_ramaphosa",
+"name": "위키백과, 시릴 라마포사",
+"url": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
+},
+{
+"id": "w_motsepe",
+"name": "위키백과, 패트리스 모체페",
+"url": "https://en.wikipedia.org/wiki/Patrice_Motsepe"
+},
+{
+"id": "w_rupert",
+"name": "위키백과, 요한 루퍼트",
+"url": "https://en.wikipedia.org/wiki/Johann_Rupert"
+},
+{
+"id": "w_naspers",
+"name": "위키백과, 내스퍼스",
+"url": "https://en.wikipedia.org/wiki/Naspers"
+},
+{
+"id": "w_firstrand",
+"name": "위키백과, 퍼스트랜드",
+"url": "https://en.wikipedia.org/wiki/FirstRand"
+},
+{
+"id": "w_opp",
+"name": "위키백과, 오펜하이머 가문",
+"url": "https://en.wikipedia.org/wiki/Oppenheimer_family"
+},
+{
+"id": "w_wiese",
+"name": "위키백과, 크리스토 비세",
+"url": "https://en.wikipedia.org/wiki/Christo_Wiese"
+},
+{
+"id": "w_pic",
+"name": "위키백과, 공공투자공사",
+"url": "https://en.wikipedia.org/wiki/Public_Investment_Corporation"
+},
+{
+"id": "w_vodacom",
+"name": "위키백과, 보다콤",
+"url": "https://en.wikipedia.org/wiki/Vodacom"
+},
+{
+"id": "w_sbk",
+"name": "위키백과, 스탠더드은행",
+"url": "https://en.wikipedia.org/wiki/Standard_Bank"
+},
+{
+"id": "w_capitec",
+"name": "위키백과, 캐피텍 은행",
+"url": "https://en.wikipedia.org/wiki/Capitec_Bank"
+},
+{
+"id": "w_pnp",
+"name": "위키백과, 픽앤페이",
+"url": "https://en.wikipedia.org/wiki/Pick_n_Pay_Stores"
+},
+{
+"id": "w_telkom",
+"name": "위키백과, 텔콤",
+"url": "https://en.wikipedia.org/wiki/Telkom_(South_Africa)"
+}
+]
+}

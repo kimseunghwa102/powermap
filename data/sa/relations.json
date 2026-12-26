@@ -1,0 +1,140 @@
+{
+"_doc": "사우디아라비아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "mbs",
+"person": "무함마드 빈살만"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_mbs",
+"note": "왕세자(2017~), 총리(2022~)"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "mbs",
+"person": "무함마드 빈살만"
+},
+"b": {
+"entity": "state",
+"person": ""
+},
+"status": "current",
+"source": "w_pif",
+"note": "공공투자기금 이사회 의장"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "salman",
+"person": "살만 국왕"
+},
+"b": {
+"entity": "mbs",
+"person": "무함마드 빈살만"
+},
+"status": "current",
+"source": "w_mbs",
+"note": "부자"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "salman",
+"person": "살만 국왕"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_salman",
+"note": "국왕(2015~)"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "alwaleed",
+"person": "알왈리드 빈탈랄"
+},
+"b": {
+"entity": "salman",
+"person": "살만 국왕"
+},
+"status": "current",
+"source": "w_alwaleed",
+"note": "조카–삼촌. 둘 다 초대 국왕 압둘아지즈의 후손"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "alwaleed",
+"person": "알왈리드 빈탈랄"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_purge",
+"note": "2017년 반부패 조사로 리야드 리츠칼턴 호텔에 구금됐다 합의 후 풀려남(보도)"
+},
+{
+"id": "o03",
+"type": "org",
+"a": {
+"entity": "alwaleed",
+"person": "알왈리드 빈탈랄"
+},
+"b": {
+"entity": "state",
+"person": ""
+},
+"status": "current",
+"source": "w_kingdom",
+"note": "2022년 PIF가 킹덤 홀딩 지분 약 17% 인수"
+},
+{
+"id": "o04",
+"type": "org",
+"a": {
+"entity": "binladin",
+"person": "바크르 빈라덴"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_binladin",
+"note": "2017년 반부패 조사로 구금, 이후 그룹 지분 일부가 국가로 이전(보도)"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "olayan",
+"person": "술라이만 올라얀"
+},
+"b": {
+"entity": "olayan",
+"person": "루브나 올라얀"
+},
+"status": "current",
+"source": "w_olayan",
+"note": "부녀. 아버지가 올라얀 그룹 창업"
+}
+]
+}

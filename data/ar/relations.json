@@ -1,0 +1,170 @@
+{
+"_doc": "아르헨티나 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "milei",
+"person": "하비에르 밀레이"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_milei",
+"note": "대통령(2023~)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "milei",
+"person": "하비에르 밀레이"
+},
+"b": {
+"entity": "lla",
+"person": ""
+},
+"status": "current",
+"source": "w_milei",
+"note": "자유전진당 대표"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "milei",
+"person": "하비에르 밀레이"
+},
+"b": {
+"entity": "eurnekian",
+"person": ""
+},
+"status": "past",
+"source": "w_milei",
+"note": "정치 입문 전 코르포라시온 아메리카 수석 이코노미스트"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "macripol",
+"person": "마우리시오 마크리"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_macri",
+"note": "대통령(2015~2019)"
+},
+{
+"id": "pt04",
+"type": "party",
+"a": {
+"entity": "macripol",
+"person": "마우리시오 마크리"
+},
+"b": {
+"entity": "pro",
+"person": ""
+},
+"status": "current",
+"source": "w_macri",
+"note": "공화국제안당 창당"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "macri",
+"person": "프랑코 마크리"
+},
+"b": {
+"entity": "macripol",
+"person": "마우리시오 마크리"
+},
+"status": "current",
+"source": "w_franco",
+"note": "부자. 아버지가 소크마 그룹 창업(2019년 별세)"
+},
+{
+"id": "pt05",
+"type": "party",
+"a": {
+"entity": "kirchner",
+"person": "크리스티나 페르난데스 데키르치네르"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_cfk",
+"note": "대통령(2007~2015), 부통령(2019~2023)"
+},
+{
+"id": "pt06",
+"type": "party",
+"a": {
+"entity": "kirchner",
+"person": "크리스티나 페르난데스 데키르치네르"
+},
+"b": {
+"entity": "pj",
+"person": ""
+},
+"status": "current",
+"source": "w_cfk",
+"note": "정의당 대표"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "kirchner",
+"person": "크리스티나 페르난데스 데키르치네르"
+},
+"b": {
+"entity": "state",
+"person": ""
+},
+"status": "past",
+"source": "w_ypf",
+"note": "2012년 정부가 렙솔 소유 YPF 지분 51%를 국유화"
+},
+{
+"id": "o03",
+"type": "org",
+"a": {
+"entity": "clarin",
+"person": "엑토르 마그네토"
+},
+"b": {
+"entity": "kirchner",
+"person": ""
+},
+"status": "past",
+"source": "w_medialaw",
+"note": "2009년 방송법을 둘러싸고 키르치네르 정부와 장기 분쟁"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "rocca",
+"person": "로베르토 로카"
+},
+"b": {
+"entity": "rocca",
+"person": "파올로 로카"
+},
+"status": "current",
+"source": "w_techint",
+"note": "부자. 할아버지 아고스티노 로카가 1945년 테친트 창업"
+}
+]
+}

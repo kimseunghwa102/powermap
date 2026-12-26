@@ -1,0 +1,75 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_mbs": {
+"name": "위키백과, 무함마드 빈살만",
+"url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman"
+},
+"w_pif": {
+"name": "위키백과, 공공투자기금",
+"url": "https://en.wikipedia.org/wiki/Public_Investment_Fund"
+},
+"w_aramco": {
+"name": "위키백과, 사우디 아람코",
+"url": "https://en.wikipedia.org/wiki/Saudi_Aramco"
+},
+"w_alwaleed": {
+"name": "위키백과, 알왈리드 빈탈랄",
+"url": "https://en.wikipedia.org/wiki/Al-Waleed_bin_Talal"
+},
+"w_purge": {
+"name": "위키백과, 2017년 사우디 반부패 숙청",
+"url": "https://en.wikipedia.org/wiki/2017%E2%80%932019_Saudi_Arabian_purge"
+},
+"w_binladin": {
+"name": "위키백과, 사우디 빈라덴 그룹",
+"url": "https://en.wikipedia.org/wiki/Saudi_Binladin_Group"
+},
+"w_rajhi": {
+"name": "위키백과, 알라지히 은행",
+"url": "https://en.wikipedia.org/wiki/Al-Rajhi_Bank"
+},
+"w_olayan": {
+"name": "위키백과, 루브나 올라얀",
+"url": "https://en.wikipedia.org/wiki/Lubna_Olayan"
+},
+"w_salman": {
+"name": "위키백과, 살만 국왕",
+"url": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia"
+},
+"w_kingdom": {
+"name": "위키백과, 킹덤 홀딩",
+"url": "https://en.wikipedia.org/wiki/Kingdom_Holding_Company"
+}
+},
+"profiles": {
+"mbs:무함마드 빈살만": {
+"role": "왕세자 겸 총리, PIF 이사회 의장",
+"holdings": [],
+"src": "w_mbs",
+"checked": false
+},
+"alwaleed:알왈리드 빈탈랄": {
+"role": "킹덤 홀딩 회장",
+"holdings": [
+"킹덤 홀딩 약 78%"
+],
+"src": "w_alwaleed",
+"checked": false
+},
+"olayan:루브나 올라얀": {
+"role": "올라얀 그룹 이사회 의장",
+"holdings": [
+"올라얀 그룹"
+],
+"src": "w_olayan",
+"checked": false
+},
+"salman:살만 국왕": {
+"role": "국왕(2015~)",
+"holdings": [],
+"src": "w_salman",
+"checked": false
+}
+}
+}

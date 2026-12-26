@@ -1,0 +1,121 @@
+{
+"_doc": "남아공 기업집단. 정부 지정 명단이 없어 지배 가문(루퍼트·오펜하이머·모체페 등), 국가(국영기업·공공투자공사), 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 10
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "naspers",
+"rank": 1,
+"name": "내스퍼스(쿠스 베커)",
+"owner": "내스퍼스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "icbc",
+"rank": 2,
+"name": "ICBC(중국)",
+"owner": "중국공상은행",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "vodafone",
+"rank": 3,
+"name": "보다폰(영국)",
+"owner": "보다폰",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "sanlam",
+"rank": 4,
+"name": "산람 그룹",
+"owner": "산람",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "wiese",
+"rank": 5,
+"name": "비세 가문",
+"owner": "크리스토 비세",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "rupert",
+"rank": 6,
+"name": "루퍼트 가문",
+"owner": "요한 루퍼트",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "state",
+"rank": 7,
+"name": "국가(국영기업·PIC)",
+"owner": "남아공 정부",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "motsepe",
+"rank": 8,
+"name": "모체페 가문",
+"owner": "패트리스 모체페",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "ackerman",
+"rank": 9,
+"name": "애커먼 가문",
+"owner": "애커먼 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "oppenheimer",
+"rank": 10,
+"name": "오펜하이머 가문",
+"owner": "니키 오펜하이머",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+}
+]
+}

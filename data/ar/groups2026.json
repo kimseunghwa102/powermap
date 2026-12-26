@@ -1,0 +1,143 @@
+{
+"_doc": "아르헨티나 기업집단. 정부 지정 명단이 없어 지배 가문·국가·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "연방 정부",
+"owner": "아르헨티나 연방 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "mindlin",
+"rank": 2,
+"name": "마르셀로 민들린(팜파)",
+"owner": "마르셀로 민들린",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "galicia",
+"rank": 3,
+"name": "에스카사니·아예르사·브라운 가문(갈리시아)",
+"owner": "에스카사니 가문 등",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "clarin",
+"rank": 4,
+"name": "클라린·핀테크(텔레콤)",
+"owner": "엑토르 마그네토·다비드 마르티네스",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "brito",
+"rank": 5,
+"name": "브리토 가문(마크로)",
+"owner": "호르헤 파블로 브리토",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "bbva",
+"rank": 6,
+"name": "BBVA(스페인)",
+"owner": "BBVA",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "rocca",
+"rank": 7,
+"name": "로카 가문(테친트)",
+"owner": "파올로 로카",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "madanes",
+"rank": 8,
+"name": "마다네스 가문(알루아르)",
+"owner": "마다네스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "intercement",
+"rank": 9,
+"name": "인테르시멘트(브라질 모타 가문)",
+"owner": "인테르시멘트",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "elsztain",
+"rank": 10,
+"name": "에두아르도 엘스타인(IRSA)",
+"owner": "에두아르도 엘스타인",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "eurnekian",
+"rank": 11,
+"name": "에두아르도 에우르네키안",
+"owner": "에두아르도 에우르네키안",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "macri",
+"rank": 12,
+"name": "마크리 가문",
+"owner": "마크리 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+}
+]
+}

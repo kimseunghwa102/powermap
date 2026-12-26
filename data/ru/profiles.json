@@ -1,0 +1,133 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_putin": {
+"name": "위키백과, 블라디미르 푸틴",
+"url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+},
+"w_sechin": {
+"name": "위키백과, 이고르 세친",
+"url": "https://en.wikipedia.org/wiki/Igor_Sechin"
+},
+"w_gref": {
+"name": "위키백과, 게르만 그레프",
+"url": "https://en.wikipedia.org/wiki/Herman_Gref"
+},
+"w_miller": {
+"name": "위키백과, 알렉세이 밀레르",
+"url": "https://en.wikipedia.org/wiki/Alexei_Miller"
+},
+"w_chemezov": {
+"name": "위키백과, 세르게이 체메조프",
+"url": "https://en.wikipedia.org/wiki/Sergey_Chemezov"
+},
+"w_potanin": {
+"name": "위키백과, 블라디미르 포타닌",
+"url": "https://en.wikipedia.org/wiki/Vladimir_Potanin"
+},
+"w_kerimov": {
+"name": "위키백과, 술레이만 케리모프",
+"url": "https://en.wikipedia.org/wiki/Suleyman_Kerimov"
+},
+"w_timchenko": {
+"name": "위키백과, 겐나디 팀첸코",
+"url": "https://en.wikipedia.org/wiki/Gennady_Timchenko"
+},
+"w_mikhelson": {
+"name": "위키백과, 레오니트 미헬손",
+"url": "https://en.wikipedia.org/wiki/Leonid_Mikhelson"
+},
+"w_novatek": {
+"name": "위키백과, 노바텍",
+"url": "https://en.wikipedia.org/wiki/Novatek"
+},
+"w_nornickel": {
+"name": "위키백과, 노릴스크 니켈",
+"url": "https://en.wikipedia.org/wiki/Norilsk_Nickel"
+},
+"w_alekperov": {
+"name": "위키백과, 바기트 알렉페로프",
+"url": "https://en.wikipedia.org/wiki/Vagit_Alekperov"
+},
+"w_mordashov": {
+"name": "위키백과, 알렉세이 모르다쇼프",
+"url": "https://en.wikipedia.org/wiki/Alexei_Mordashov"
+},
+"w_rosneft": {
+"name": "위키백과, 로스네프트",
+"url": "https://en.wikipedia.org/wiki/Rosneft"
+},
+"w_sber": {
+"name": "위키백과, 스베르방크",
+"url": "https://en.wikipedia.org/wiki/Sberbank_of_Russia"
+},
+"w_tatneft": {
+"name": "위키백과, 타트네프트",
+"url": "https://en.wikipedia.org/wiki/Tatneft"
+},
+"w_fridman": {
+"name": "위키백과, 미하일 프리드만",
+"url": "https://en.wikipedia.org/wiki/Mikhail_Fridman"
+}
+},
+"profiles": {
+"putin:블라디미르 푸틴": {
+"role": "러시아 대통령",
+"holdings": [],
+"src": "w_putin",
+"checked": false
+},
+"state:이고르 세친": {
+"role": "로스네프트 CEO, 전 부총리",
+"holdings": [],
+"src": "w_sechin",
+"checked": false
+},
+"state:게르만 그레프": {
+"role": "스베르방크 CEO, 전 경제장관",
+"holdings": [],
+"src": "w_gref",
+"checked": false
+},
+"potanin:블라디미르 포타닌": {
+"role": "인테로스 회장, 노릴스크 니켈 CEO",
+"holdings": [
+"노릴스크 니켈 약 37%(인테로스 경유)"
+],
+"src": "w_potanin",
+"checked": false
+},
+"mikhelson:레오니트 미헬손": {
+"role": "노바텍 회장",
+"holdings": [
+"노바텍 약 25%"
+],
+"src": "w_mikhelson",
+"checked": false
+},
+"timchenko:겐나디 팀첸코": {
+"role": "볼가 그룹 소유주",
+"holdings": [
+"노바텍 약 23%"
+],
+"src": "w_timchenko",
+"checked": false
+},
+"mordashov:알렉세이 모르다쇼프": {
+"role": "세베르스탈 회장",
+"holdings": [
+"세베르스탈 약 77%"
+],
+"src": "w_mordashov",
+"checked": false
+},
+"kerimov:술레이만 케리모프": {
+"role": "연방평의회 의원",
+"holdings": [
+"폴류스(가문 재단, 보도)"
+],
+"src": "w_kerimov",
+"checked": false
+}
+}
+}

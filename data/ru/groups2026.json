@@ -1,0 +1,143 @@
+{
+"_doc": "러시아 기업집단. 정부 지정 명단이 없어 국가와 지배 재벌(공개 보도 기준) 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(연방 정부)",
+"owner": "러시아 연방 정부",
+"ownerCorp": true,
+"affiliates": 9,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "alekperov",
+"rank": 2,
+"name": "알렉페로프(루코일)",
+"owner": "바기트 알렉페로프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "mikhelson",
+"rank": 3,
+"name": "미헬손(노바텍)",
+"owner": "레오니트 미헬손",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "potanin",
+"rank": 4,
+"name": "포타닌(인테로스)",
+"owner": "블라디미르 포타닌",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "tatarstan",
+"rank": 5,
+"name": "타타르스탄 공화국",
+"owner": "타타르스탄 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "kerimov",
+"rank": 6,
+"name": "케리모프 가문(폴류스)",
+"owner": "케리모프 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "guryev",
+"rank": 7,
+"name": "구리예프 가문(포스아그로)",
+"owner": "구리예프 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "mordashov",
+"rank": 8,
+"name": "모르다쇼프(세베르스탈)",
+"owner": "알렉세이 모르다쇼프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "lisin",
+"rank": 9,
+"name": "리신(NLMK)",
+"owner": "블라디미르 리신",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "yevtushenkov",
+"rank": 10,
+"name": "옙투셴코프(AFK 시스테마)",
+"owner": "블라디미르 옙투셴코프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "timchenko",
+"rank": 11,
+"name": "팀첸코(볼가 그룹)",
+"owner": "겐나디 팀첸코",
+"ownerCorp": false,
+"affiliates": 0,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "alfa",
+"rank": 12,
+"name": "알파 그룹",
+"owner": "미하일 프리드만 등",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

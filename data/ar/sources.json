@@ -1,0 +1,59 @@
+{
+"sources": [
+{
+"id": "w_milei",
+"name": "위키백과, 하비에르 밀레이",
+"url": "https://en.wikipedia.org/wiki/Javier_Milei"
+},
+{
+"id": "w_macri",
+"name": "위키백과, 마우리시오 마크리",
+"url": "https://en.wikipedia.org/wiki/Mauricio_Macri"
+},
+{
+"id": "w_franco",
+"name": "위키백과, 프랑코 마크리",
+"url": "https://en.wikipedia.org/wiki/Franco_Macri"
+},
+{
+"id": "w_cfk",
+"name": "위키백과, 크리스티나 페르난데스 데키르치네르",
+"url": "https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner"
+},
+{
+"id": "w_ypf",
+"name": "위키백과, YPF",
+"url": "https://en.wikipedia.org/wiki/YPF"
+},
+{
+"id": "w_eurnekian",
+"name": "위키백과, 에두아르도 에우르네키안",
+"url": "https://en.wikipedia.org/wiki/Eduardo_Eurnekian"
+},
+{
+"id": "w_mindlin",
+"name": "위키백과, 팜파 에네르히아",
+"url": "https://en.wikipedia.org/wiki/Pampa_Energ%C3%ADa"
+},
+{
+"id": "w_clarin",
+"name": "위키백과, 그루포 클라린",
+"url": "https://en.wikipedia.org/wiki/Grupo_Clar%C3%ADn"
+},
+{
+"id": "w_techint",
+"name": "위키백과, 테친트",
+"url": "https://en.wikipedia.org/wiki/Techint"
+},
+{
+"id": "w_galperin",
+"name": "위키백과, 마르코스 갈페린",
+"url": "https://en.wikipedia.org/wiki/Marcos_Galperin"
+},
+{
+"id": "w_medialaw",
+"name": "위키백과, 아르헨티나 방송법(2009)",
+"url": "https://en.wikipedia.org/wiki/Audiovisual_Communication_Services_Law"
+}
+]
+}

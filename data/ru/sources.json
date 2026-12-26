@@ -1,0 +1,89 @@
+{
+"sources": [
+{
+"id": "w_putin",
+"name": "위키백과, 블라디미르 푸틴",
+"url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+},
+{
+"id": "w_sechin",
+"name": "위키백과, 이고르 세친",
+"url": "https://en.wikipedia.org/wiki/Igor_Sechin"
+},
+{
+"id": "w_gref",
+"name": "위키백과, 게르만 그레프",
+"url": "https://en.wikipedia.org/wiki/Herman_Gref"
+},
+{
+"id": "w_miller",
+"name": "위키백과, 알렉세이 밀레르",
+"url": "https://en.wikipedia.org/wiki/Alexei_Miller"
+},
+{
+"id": "w_chemezov",
+"name": "위키백과, 세르게이 체메조프",
+"url": "https://en.wikipedia.org/wiki/Sergey_Chemezov"
+},
+{
+"id": "w_potanin",
+"name": "위키백과, 블라디미르 포타닌",
+"url": "https://en.wikipedia.org/wiki/Vladimir_Potanin"
+},
+{
+"id": "w_kerimov",
+"name": "위키백과, 술레이만 케리모프",
+"url": "https://en.wikipedia.org/wiki/Suleyman_Kerimov"
+},
+{
+"id": "w_timchenko",
+"name": "위키백과, 겐나디 팀첸코",
+"url": "https://en.wikipedia.org/wiki/Gennady_Timchenko"
+},
+{
+"id": "w_mikhelson",
+"name": "위키백과, 레오니트 미헬손",
+"url": "https://en.wikipedia.org/wiki/Leonid_Mikhelson"
+},
+{
+"id": "w_novatek",
+"name": "위키백과, 노바텍",
+"url": "https://en.wikipedia.org/wiki/Novatek"
+},
+{
+"id": "w_nornickel",
+"name": "위키백과, 노릴스크 니켈",
+"url": "https://en.wikipedia.org/wiki/Norilsk_Nickel"
+},
+{
+"id": "w_alekperov",
+"name": "위키백과, 바기트 알렉페로프",
+"url": "https://en.wikipedia.org/wiki/Vagit_Alekperov"
+},
+{
+"id": "w_mordashov",
+"name": "위키백과, 알렉세이 모르다쇼프",
+"url": "https://en.wikipedia.org/wiki/Alexei_Mordashov"
+},
+{
+"id": "w_rosneft",
+"name": "위키백과, 로스네프트",
+"url": "https://en.wikipedia.org/wiki/Rosneft"
+},
+{
+"id": "w_sber",
+"name": "위키백과, 스베르방크",
+"url": "https://en.wikipedia.org/wiki/Sberbank_of_Russia"
+},
+{
+"id": "w_tatneft",
+"name": "위키백과, 타트네프트",
+"url": "https://en.wikipedia.org/wiki/Tatneft"
+},
+{
+"id": "w_fridman",
+"name": "위키백과, 미하일 프리드만",
+"url": "https://en.wikipedia.org/wiki/Mikhail_Fridman"
+}
+]
+}

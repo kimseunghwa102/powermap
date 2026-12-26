@@ -1,0 +1,200 @@
+{
+"_doc": "튀르키예 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+"relations": [
+{
+"id": "pt01",
+"type": "party",
+"a": {
+"entity": "erdogan",
+"person": "레제프 타이이프 에르도안"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "current",
+"source": "w_erdogan",
+"note": "대통령(2014~), 총리(2003~2014)"
+},
+{
+"id": "pt02",
+"type": "party",
+"a": {
+"entity": "erdogan",
+"person": "레제프 타이이프 에르도안"
+},
+"b": {
+"entity": "akp",
+"person": ""
+},
+"status": "current",
+"source": "w_erdogan",
+"note": "정의개발당 창당·대표"
+},
+{
+"id": "o01",
+"type": "org",
+"a": {
+"entity": "erdogan",
+"person": "레제프 타이이프 에르도안"
+},
+"b": {
+"entity": "state",
+"person": ""
+},
+"status": "current",
+"source": "w_tvf",
+"note": "국부펀드(TVF) 이사회 의장(2018~)"
+},
+{
+"id": "m01",
+"type": "marriage",
+"a": {
+"entity": "baykar",
+"person": "셀추크 바이락타르"
+},
+"b": {
+"entity": "erdogan",
+"person": "쉬메이예 에르도안"
+},
+"status": "current",
+"source": "w_bayraktar",
+"note": "2016년 결혼. 바이락타르는 드론 회사 바이카르 이사회 의장"
+},
+{
+"id": "m02",
+"type": "marriage",
+"a": {
+"entity": "calik",
+"person": "베라트 알바이라크"
+},
+"b": {
+"entity": "erdogan",
+"person": "에스라 에르도안"
+},
+"status": "current",
+"source": "w_albayrak",
+"note": "2004년 결혼"
+},
+{
+"id": "pt03",
+"type": "party",
+"a": {
+"entity": "calik",
+"person": "베라트 알바이라크"
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_albayrak",
+"note": "에너지장관(2015~2018), 재무장관(2018~2020). 그 전 찰르크 홀딩 CEO(2007~2013)"
+},
+{
+"id": "o02",
+"type": "org",
+"a": {
+"entity": "isbank",
+"person": ""
+},
+"b": {
+"entity": "chp",
+"person": ""
+},
+"status": "current",
+"source": "w_isbank",
+"note": "아타튀르크가 남긴 이시은행 지분(약 28%)의 권리를 공화인민당이 행사"
+},
+{
+"id": "f01",
+"type": "family",
+"a": {
+"entity": "koc",
+"person": "베흐비 코치"
+},
+"b": {
+"entity": "koc",
+"person": "라흐미 코치"
+},
+"status": "current",
+"source": "w_koc",
+"note": "부자. 베흐비 코치가 1926년 창업"
+},
+{
+"id": "f02",
+"type": "family",
+"a": {
+"entity": "koc",
+"person": "라흐미 코치"
+},
+"b": {
+"entity": "koc",
+"person": "외메르 코치"
+},
+"status": "current",
+"source": "w_koc",
+"note": "부자. 외메르가 코치 홀딩 회장"
+},
+{
+"id": "f03",
+"type": "family",
+"a": {
+"entity": "sabanci",
+"person": "사크프 사반즈"
+},
+"b": {
+"entity": "sabanci",
+"person": "귈레르 사반즈"
+},
+"status": "current",
+"source": "w_sabanci",
+"note": "삼촌–조카. 귈레르가 사반즈 홀딩 회장"
+},
+{
+"id": "f04",
+"type": "family",
+"a": {
+"entity": "sabanci",
+"person": "하즈 외메르 사반즈"
+},
+"b": {
+"entity": "esas",
+"person": "셰브켓 사반즈"
+},
+"status": "current",
+"source": "w_esas",
+"note": "부자(분가). 셰브켓 사반즈 가문의 에사스 홀딩이 페가수스 대주주"
+},
+{
+"id": "pr01",
+"type": "partner",
+"a": {
+"entity": "anadolu",
+"person": "카밀 야즈즈"
+},
+"b": {
+"entity": "anadolu",
+"person": "이제트 외질한"
+},
+"status": "current",
+"source": "w_anadolu",
+"note": "1950년대 함께 창업한 두 가문이 공동 경영"
+},
+{
+"id": "o03",
+"type": "org",
+"a": {
+"entity": "state",
+"person": ""
+},
+"b": {
+"entity": "govt",
+"person": ""
+},
+"status": "past",
+"source": "w_koza",
+"note": "튀르크 알튼(옛 코자 알튼)은 2016년부터 정부 기관(예금보험기금 TMSF)이 관리"
+}
+]
+}

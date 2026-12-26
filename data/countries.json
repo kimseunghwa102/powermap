@@ -342,6 +342,96 @@
     "rel": 17,
     "mar": 1
    }
+  },
+  {
+   "id": "ar",
+   "name": "아르헨티나",
+   "status": "ready",
+   "data": "data/ar/",
+   "title": "아르헨티나 경제는 어떤 가문과 국가가 쥐고 있을까",
+   "iso3": "ARG",
+   "en": "ARGENTINA",
+   "lat": -34.6,
+   "lon": -58.38,
+   "capital": "부에노스아이레스",
+   "n": {
+    "co": 21,
+    "stk": 7,
+    "rel": 11,
+    "mar": 0
+   }
+  },
+  {
+   "id": "ru",
+   "name": "러시아",
+   "status": "ready",
+   "data": "data/ru/",
+   "title": "러시아 경제는 국가와 어떤 재벌이 쥐고 있을까",
+   "iso3": "RUS",
+   "en": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.62,
+   "capital": "모스크바",
+   "n": {
+    "co": 23,
+    "stk": 14,
+    "rel": 11,
+    "mar": 0
+   }
+  },
+  {
+   "id": "sa",
+   "name": "사우디아라비아",
+   "status": "ready",
+   "data": "data/sa/",
+   "title": "사우디 경제는 국가와 어떤 가문이 쥐고 있을까",
+   "iso3": "SAU",
+   "en": "SAUDI ARABIA",
+   "lat": 24.71,
+   "lon": 46.68,
+   "capital": "리야드",
+   "n": {
+    "co": 42,
+    "stk": 19,
+    "rel": 9,
+    "mar": 0
+   }
+  },
+  {
+   "id": "tr",
+   "name": "튀르키예",
+   "status": "ready",
+   "data": "data/tr/",
+   "title": "튀르키예 경제는 어떤 가문과 국가가 쥐고 있을까",
+   "iso3": "TUR",
+   "en": "TÜRKIYE",
+   "lat": 39.93,
+   "lon": 32.86,
+   "capital": "앙카라",
+   "n": {
+    "co": 40,
+    "stk": 25,
+    "rel": 13,
+    "mar": 2
+   }
+  },
+  {
+   "id": "za",
+   "name": "남아공",
+   "status": "ready",
+   "data": "data/za/",
+   "title": "남아공 경제는 어떤 가문과 국가가 쥐고 있을까",
+   "iso3": "ZAF",
+   "en": "SOUTH AFRICA",
+   "lat": -25.75,
+   "lon": 28.19,
+   "capital": "프리토리아",
+   "n": {
+    "co": 45,
+    "stk": 10,
+    "rel": 8,
+    "mar": 1
+   }
   }
  ]
 }

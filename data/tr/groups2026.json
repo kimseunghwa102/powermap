@@ -1,0 +1,209 @@
+{
+"_doc": "튀르키예 기업집단. 정부 지정 명단이 없어 지배 가문(코치·사반즈 등), 국가(국부펀드·재무부), 군 관련 재단, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-26",
+"totals": {
+"groups": 18
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "koc",
+"rank": 1,
+"name": "코치 가문",
+"owner": "외메르 코치",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "tskgv",
+"rank": 2,
+"name": "군 강화재단(TSKGV)",
+"owner": "튀르키예군 강화재단",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "state",
+"rank": 3,
+"name": "국가(국부펀드·재무부)",
+"owner": "튀르키예 정부",
+"ownerCorp": true,
+"affiliates": 10,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "qnb",
+"rank": 4,
+"name": "QNB(카타르)",
+"owner": "카타르국립은행",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "bbva",
+"rank": 5,
+"name": "BBVA(스페인)",
+"owner": "BBVA",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "sabanci",
+"rank": 6,
+"name": "사반즈 가문",
+"owner": "귈레르 사반즈",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "topbas",
+"rank": 7,
+"name": "톱바시 가문(빔)",
+"owner": "톱바시 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "tara",
+"rank": 8,
+"name": "타라 가문(엔카)",
+"owner": "타라 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "oyak",
+"rank": 9,
+"name": "OYAK(군인연금)",
+"owner": "OYAK",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "isbank",
+"rank": 10,
+"name": "이시은행 그룹",
+"owner": "이시은행(연금재단·공화인민당 지분)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "anadolu",
+"rank": 11,
+"name": "아나돌루 그룹(야즈즈·외질한 가문)",
+"owner": "야즈즈·외질한 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "adp",
+"rank": 12,
+"name": "ADP(프랑스 공항공사)",
+"owner": "파리공항공사",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "esas",
+"rank": 13,
+"name": "에사스 홀딩(셰브켓 사반즈 가문)",
+"owner": "셰브켓 사반즈 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "kazanci",
+"rank": 14,
+"name": "카잔즈 가문(악사)",
+"owner": "카잔즈 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "erdemoglu",
+"rank": 15,
+"name": "에르데모을루 가문(사사)",
+"owner": "에르데모을루 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "baykar",
+"rank": 16,
+"name": "바이락타르 가문(바이카르)",
+"owner": "셀추크 바이락타르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "calik",
+"rank": 17,
+"name": "찰르크 가문",
+"owner": "아흐메트 찰르크",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "limak",
+"rank": 18,
+"name": "리막 가문",
+"owner": "니하트 외즈데미르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+}
+]
+}

@@ -1,0 +1,87 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_milei": {
+"name": "위키백과, 하비에르 밀레이",
+"url": "https://en.wikipedia.org/wiki/Javier_Milei"
+},
+"w_macri": {
+"name": "위키백과, 마우리시오 마크리",
+"url": "https://en.wikipedia.org/wiki/Mauricio_Macri"
+},
+"w_franco": {
+"name": "위키백과, 프랑코 마크리",
+"url": "https://en.wikipedia.org/wiki/Franco_Macri"
+},
+"w_cfk": {
+"name": "위키백과, 크리스티나 페르난데스 데키르치네르",
+"url": "https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner"
+},
+"w_ypf": {
+"name": "위키백과, YPF",
+"url": "https://en.wikipedia.org/wiki/YPF"
+},
+"w_eurnekian": {
+"name": "위키백과, 에두아르도 에우르네키안",
+"url": "https://en.wikipedia.org/wiki/Eduardo_Eurnekian"
+},
+"w_mindlin": {
+"name": "위키백과, 팜파 에네르히아",
+"url": "https://en.wikipedia.org/wiki/Pampa_Energ%C3%ADa"
+},
+"w_clarin": {
+"name": "위키백과, 그루포 클라린",
+"url": "https://en.wikipedia.org/wiki/Grupo_Clar%C3%ADn"
+},
+"w_techint": {
+"name": "위키백과, 테친트",
+"url": "https://en.wikipedia.org/wiki/Techint"
+},
+"w_galperin": {
+"name": "위키백과, 마르코스 갈페린",
+"url": "https://en.wikipedia.org/wiki/Marcos_Galperin"
+},
+"w_medialaw": {
+"name": "위키백과, 아르헨티나 방송법(2009)",
+"url": "https://en.wikipedia.org/wiki/Audiovisual_Communication_Services_Law"
+}
+},
+"profiles": {
+"milei:하비에르 밀레이": {
+"role": "아르헨티나 대통령(2023~)",
+"holdings": [],
+"src": "w_milei",
+"checked": false
+},
+"rocca:파올로 로카": {
+"role": "테친트 그룹 회장, 테나리스 CEO",
+"holdings": [
+"테나리스·테르니움(산파우스티노 경유)"
+],
+"src": "w_techint",
+"checked": false
+},
+"mindlin:마르셀로 민들린": {
+"role": "팜파 에네르히아 회장",
+"holdings": [
+"팜파 에네르히아"
+],
+"src": "w_mindlin",
+"checked": false
+},
+"eurnekian:에두아르도 에우르네키안": {
+"role": "코르포라시온 아메리카 회장",
+"holdings": [
+"코르포라시온 아메리카"
+],
+"src": "w_eurnekian",
+"checked": false
+},
+"macripol:마우리시오 마크리": {
+"role": "전 대통령(2015~2019)",
+"holdings": [],
+"src": "w_macri",
+"checked": false
+}
+}
+}
