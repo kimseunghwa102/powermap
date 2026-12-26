@@ -457,7 +457,7 @@ function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'
 let BASE='data/kr/',COUNTRIES=[],CUR=null,LOADED=null;
 function showSoon(c){$('soonT').textContent=`${c.name} 파워맵은 준비 중이에요`;const r=COUNTRIES.find(x=>x.status==='ready');$('soonBack').textContent=`${r?r.name:'한국'} 파워맵 보기`;if(location.hash!=='#soon')history.pushState(null,'','#soon');route()}
 function ccInit(){
-  j('data/countries.json').then(M=>{
+  fetch('data/countries.json',{cache:'no-cache'}).then(r=>r.json()).then(M=>{
     COUNTRIES=M.countries||[];let cc=null;try{cc=localStorage.getItem('pm-cc')}catch(e){}
     const ready=COUNTRIES.find(c=>c.status==='ready');CUR=COUNTRIES.find(c=>c.id===cc)||ready;
     $('cc').innerHTML=COUNTRIES.map(c=>`<option value="${esc(c.id)}">${esc(c.name)}${c.status==='ready'?'':' · 준비 중'}</option>`).join('');$('cc').value=CUR.id;
@@ -872,7 +872,7 @@ function warpOut(d){const w=document.getElementById('warpin');document.documentE
   setTimeout(()=>{w.classList.add('out');document.body.classList.remove('warpin')},RM?0:260);setTimeout(()=>w.remove(),RM?50:1200)},RM?0:d)}
 /* 통합 검색: 모든 나라 기업·그룹·인물 */
 let SX=null,SXp=null;const TY={c:'기업',g:'그룹',p:'인물',h:'주주'};
-function sxLoad(){if(SXp)return SXp;SXp=fetch('data/search.json').then(r=>r.json()).then(d=>{SX=(d.rows||[]).map(r=>({cc:r[0],id:r[1],t:r[2],n:r[3],a:r[4]||'',s:r[5]||'',k:(r[3]+' '+(r[4]||'')).toLowerCase()}));return SX}).catch(()=>{SXp=null;return[]});return SXp}
+function sxLoad(){if(SXp)return SXp;SXp=fetch('data/search.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{SX=(d.rows||[]).map(r=>({cc:r[0],id:r[1],t:r[2],n:r[3],a:r[4]||'',s:r[5]||'',k:(r[3]+' '+(r[4]||'')).toLowerCase()}));return SX}).catch(()=>{SXp=null;return[]});return SXp}
 function sxFind(q){q=q.trim().toLowerCase();if(!q||!SX)return[];const ex=[],st=[],inc=[];
  for(const x of SX){const n=x.n.toLowerCase();if(n===q||x.a.toLowerCase().split(' ').includes(q))ex.push(x);else if(n.startsWith(q))st.push(x);else if(x.k.includes(q))inc.push(x);if(ex.length+st.length>40)break}
  const o={g:0,p:1,c:2,h:3},srt=a=>a.sort((u,v)=>o[u.t]-o[v.t]);return[...srt(ex),...srt(st),...inc].slice(0,40)}
@@ -921,7 +921,7 @@ addEventListener('keydown',e=>{if(!run)return;if(e.target&&e.target.id==='gq')re
 addEventListener('resize',()=>run&&size());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)run=false;else if(document.body.classList.contains('gate')){run=true;requestAnimationFrame(loop)}});
 // 나라 목록과 지형
-fetch('data/countries.json').then(r=>r.json()).then(M=>{
+fetch('data/countries.json',{cache:'no-cache'}).then(r=>r.json()).then(M=>{
  LIST=(M.countries||[]).filter(c=>c.status==='ready'&&c.lat!=null).map((c,i)=>({...c,i}));list();boot();
  const me=LIST.find(c=>c.id===BOOT),ht=document.getElementById('hTitle');if(me&&ht)ht.dataset.k=`${me.iso3} · ${me.en} · ${fmt(me.lat,'N','S')} ${fmt(me.lon,'E','W')}`;
  if(run&&!sel)setTimeout(()=>aim(BOOT),600)});
