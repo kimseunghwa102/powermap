@@ -853,12 +853,12 @@ function warpOut(d){const w=document.getElementById('warpin');document.documentE
   setTimeout(()=>{w.classList.add('out');document.body.classList.remove('warpin')},RM?0:260);setTimeout(()=>w.remove(),RM?50:1200)},RM?0:d)}
 /* 나라 화면 → 관제 화면: 들어온 순서를 거꾸로 */
 function exitTo(){if(run)return;const c=LIST.find(x=>x.id===BOOT);if(RM||!c){open();return}
- const lab=c.iso3+'|'+c.name;warpShow(lab,'rev');
+ document.body.classList.add('warpin');
  setTimeout(()=>{sel=c.id;lockA=1;anim=null;rot=[-c.lon,-Math.max(-50,Math.min(50,c.lat)),0];
   $g('glname').textContent=c.name;$g('glsub').textContent=`${c.iso3} · ${c.capital} · 기업 ${c.n.co.toLocaleString()} · 지분 ${c.n.stk.toLocaleString()}`;
   document.querySelectorAll('#glist .tg').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===c.id));
-  open(1);const w=document.getElementById('warpin');w&&w.classList.add('out');document.body.classList.remove('warpin');setTimeout(()=>w&&w.remove(),900);
-  const t=performance.now(),D=1100;const st=()=>{const k=Math.min(1,(performance.now()-t)/D),e=1-k;warp=e*e*(3-2*e);if(k<1)requestAnimationFrame(st);else{warp=0;G.classList.remove('warp')}};st()},620)}
+  open(1);document.body.classList.remove('warpin');G.animate&&G.animate([{opacity:0},{opacity:1}],{duration:450,easing:'ease-out'});
+  const t=performance.now(),D=1200;const st=()=>{const k=Math.min(1,(performance.now()-t)/D),e=1-k;warp=e*e*(3-2*e);if(k<1)requestAnimationFrame(st);else{warp=0;G.classList.remove('warp')}};st()},380)}
 function open(back){if(run)return;document.body.classList.add('gate');if(back){G.classList.add('warp');warp=1}else{G.classList.remove('warp');warp=0}size();run=true;requestAnimationFrame(loop);
  const cc=BOOT;
  if(cc&&LIST.length&&!sel)setTimeout(()=>aim(cc),500)}
