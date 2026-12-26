@@ -83,6 +83,12 @@
    "credit": "Presidential Advisory Council · Public domain · 위키미디어 공용",
    "url": "https://commons.wikimedia.org/wiki/File:Dato_Sri_Tahir.png",
    "license": "Public domain"
+  },
+  "dSRTG:산디아가 우노": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Wagub_Sandi.jpg/120px-Wagub_Sandi.jpg",
+   "credit": "Government of Jakarta Special Region · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Wagub_Sandi.jpg",
+   "license": "Public domain"
   }
  },
  "_doc": "인물 사진. key = 인물 id(그룹id:이름), file = 위키미디어 공용 썸네일 주소, credit = 저작자·라이선스. 영어 위키백과 대표 이미지 중 위키미디어 공용의 자유 이용 사진(퍼블릭 도메인·CC BY·CC BY-SA 등)만 넣음(2026.12.22 확인)."

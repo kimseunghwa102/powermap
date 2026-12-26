@@ -11,6 +11,24 @@
    "credit": "Consulate General of the United States, Ho Chi Minh City · Public domain · 위키미디어 공용",
    "url": "https://commons.wikimedia.org/wiki/File:Nguy%E1%BB%85n_T%E1%BA%A5n_D%C5%A9ng_in_2026.jpg",
    "license": "Public domain"
+  },
+  "cpv:쩐타인먼(Trần Thanh Mẫn)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Tran_Thanh_Man_29012026.jpg/120px-Tran_Thanh_Man_29012026.jpg",
+   "credit": "European Council · Attribution · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Tran_Thanh_Man_29012026.jpg",
+   "license": "Attribution"
+  },
+  "cpv:판반장(Phan Văn Giang)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Vietnam_Minister_of_National_Defense_Phan_V%C4%83n_Giang_%28Phan_Van_Giang%29_at_the_Pentagon%2C_USA_on_September_9%2C_2024_%28cropped%29.jpg/120px-Vietnam_Minister_of_National_Defense_Phan_V%C4%83n_Giang_%28Phan_Van_Giang%29_at_the_Pentagon%2C_USA_on_September_9%2C_2024_%28cropped%29.jpg",
+   "credit": "U.S. Secretary of Defense · Public domain · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Vietnam_Minister_of_National_Defense_Phan_V%C4%83n_Giang_%28Phan_Van_Giang%29_at_the_Pentagon%2C_USA_on_September_9%2C_2024_%28cropped%29.jpg",
+   "license": "Public domain"
+  },
+  "mwg:응우옌득따이(Nguyễn Đức Tài)": {
+   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nguyen_Duc_Tai.jpg/120px-Nguyen_Duc_Tai.jpg",
+   "credit": "Mobile World Investment Corporation · CC BY-SA 4.0 · 위키미디어 공용",
+   "url": "https://commons.wikimedia.org/wiki/File:Nguyen_Duc_Tai.jpg",
+   "license": "CC BY-SA 4.0"
   }
  },
  "_doc": "인물 사진. key = 인물 id(그룹id:이름), file = 위키미디어 공용 썸네일 주소, credit = 저작자·라이선스. 영어 위키백과 대표 이미지 중 위키미디어 공용의 자유 이용 사진(퍼블릭 도메인·CC BY·CC BY-SA 등)만 넣음(2026.12.22 확인)."
