@@ -94,6 +94,11 @@
    "id": "tv",
    "name": "TradingView, 싱가포르 시가총액 순위 (2026.12.22)",
    "url": "https://www.tradingview.com/markets/stocks-singapore/market-movers-large-cap/"
+  },
+  {
+   "id": "ms26",
+   "name": "MarketScreener, 싱가포르 상장사 주주 목록 (2026.12 조회)",
+   "url": "https://www.marketscreener.com/"
   }
  ]
 }
