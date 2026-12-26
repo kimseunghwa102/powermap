@@ -83,6 +83,7 @@ h3{font:600 13px var(--f);color:var(--mute);margin:22px 0 8px;letter-spacing:0}
 .av img{width:100%;height:100%;object-fit:cover}
 .av.s{width:44px;height:44px;font-size:14px;border-width:2px}
 .pb{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+a.pbtn{text-decoration:none}#photoUrlF input{border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:6px 10px;font:13px var(--f)}
 .pbtn{border:0;background:var(--chip);color:var(--acc);border-radius:980px;padding:6px 14px;font:500 13px var(--f);cursor:pointer;min-height:32px;display:inline-flex;align-items:center;transition:background .2s}
 .pbtn:hover{background:color-mix(in srgb,var(--acc) 14%,var(--chip))}
 .id{font:500 12px var(--f);color:var(--mute);letter-spacing:0}
@@ -647,7 +648,7 @@ function file(){
     const hold=(f.holdings&&f.holdings.length)?f.holdings:p.cos.map(x=>comp[x].name);
     c.innerHTML=`<div class="id">${p.code} · 인물 파일${p.name.startsWith('故')?' · 작고':''}</div>
     <div class="who" style="margin-top:10px">${avatar(p)}<div><h2>${esc(p.name)}</h2><div style="margin-top:6px">${o.t==='company'?coHTML(o):embHTML(o)}</div>
-      <div class="pb"><label class="pbtn" for="photoIn" tabindex="0">사진 넣기</label>${MY[p.id]?'<button class="pbtn" id="photoDel">사진 빼기</button>':''}</div>${!MY[p.id]&&PH[p.id]&&PH[p.id].credit?`<div style="font-size:11px;color:var(--mute);margin-top:4px">사진: ${PH[p.id].url?`<a href="${esc(PH[p.id].url)}" target="_blank" rel="noopener">${esc(PH[p.id].credit)}</a>`:esc(PH[p.id].credit)}</div>`:''}</div></div>
+      <div class="pb"><a class="pbtn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(p.name.replace(/\s*[(（].*/,'')+' '+(orgOf(p.org)||{}).name)}">사진 보기 ↗</a><label class="pbtn" for="photoIn" tabindex="0">파일로 넣기</label><button class="pbtn" id="photoUrlB">주소로 넣기</button>${MY[p.id]?'<button class="pbtn" id="photoDel">사진 빼기</button>':''}</div><div class="pb" id="photoUrlF" hidden><input id="photoUrl" type="url" placeholder="이미지 주소(https://…)" style="flex:1;min-width:0"><button class="pbtn" id="photoUrlOk">넣기</button></div><div style="font-size:11px;color:var(--mute);margin-top:4px">직접 넣은 사진은 이 브라우저에만 저장되고 사이트에는 올라가지 않아요.</div>${!MY[p.id]&&PH[p.id]&&PH[p.id].credit?`<div style="font-size:11px;color:var(--mute);margin-top:4px">사진: ${PH[p.id].url?`<a href="${esc(PH[p.id].url)}" target="_blank" rel="noopener">${esc(PH[p.id].credit)}</a>`:esc(PH[p.id].credit)}</div>`:''}</div></div>
     <dl class="kv"><dt>소속</dt><dd>${esc(o.name)}</dd>${p.head?`<dt>${esc(SITE.headLabel||'동일인')}</dt><dd>${esc(byId[p.head].name)} (${esc(SITE.rankBadge||'재계')} ${byId[p.head].rank}위)${SITE.headLabel?'':' 총수'}</dd>`:''}<dt>직책</dt><dd>${esc(f.role||'정보 없음')}</dd>
     <dt>보유 주식</dt><dd>${hold.length?`<div class="chips">${hold.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`:'정보 없음'}</dd>
     ${(f.wealth||[]).map(x=>`<dt>${esc(x.label)}</dt><dd><span class="w">${esc(x.value)}</span></dd>`).join('')}
@@ -657,6 +658,8 @@ function file(){
     stkHTML(p.id,null)+(p.rels.length?'<h3>혼인·혈연·직책 링크</h3>'+p.rels.map(r=>{const ot=r.a.pid===p.id?r.b:r.a,t=rT(r);return `<button class="lnk" data-id="${esc(ot.pid)}"><span class="badge ${r.status==='divorced'?'d':(t==='marriage'?'g':'ok')}">${r.status==='divorced'?'이혼':TL[t]}</span><b>${esc(ot.person)}</b>${embHTML(byId[ot.entity])}${r.uncertain?'<span class="badge">판독 불확실</span>':''}${r.note?`<small style="flex-basis:100%">${esc(r.note)}</small>`:''}</button>`}).join(''):'')+
     srcLine([f.src,...(f.wealth||[]).map(x=>x.src),PR[p.id]&&!f.src&&!f.wealth?'press':null],p.forbes&&!fw?[FS]:[])+'<div class="src">보유 주식은 공시된 주요 상장사만 적었고 지분율은 생략했어요. 주소·사생활 정보는 담지 않아요.</div>';
     $('photoDel')&&($('photoDel').onclick=()=>{delete MY[sel];saveMy();setPhotos();file()});
+    $('photoUrlB')&&($('photoUrlB').onclick=()=>{const f=$('photoUrlF');f.hidden=!f.hidden;if(!f.hidden)$('photoUrl').focus()});
+    $('photoUrlOk')&&($('photoUrlOk').onclick=()=>{const u=$('photoUrl').value.trim(),id=sel;if(!/^https:\/\/\S+$/.test(u)||!people[id])return;const im=new Image();im.onload=()=>{MY[id]=u;saveMy();setPhotos();file()};im.onerror=()=>{$('photoUrl').value='';$('photoUrl').placeholder='이미지를 불러오지 못했어요. 다른 주소를 넣어 주세요'};im.src=u});
   }
   c.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const id=b.dataset.id;pick(id);focus(id)});
 }
