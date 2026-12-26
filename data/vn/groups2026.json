@@ -41,8 +41,30 @@
 "cap": null
 },
 {
-"id": "techcombank",
+"id": "state",
 "rank": 4,
+"name": "기타 국영 기업",
+"owner": "베트남 정부(재정부·SCIC)",
+"ownerCorp": true,
+"affiliates": 25,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "masan",
+"rank": 5,
+"name": "마산 그룹",
+"owner": "응우옌당꽝(Nguyễn Đăng Quang)",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "techcombank",
+"rank": 6,
 "name": "테크콤뱅크 그룹",
 "owner": "호흥아인(Hồ Hùng Anh)",
 "ownerCorp": false,
@@ -52,19 +74,8 @@
 "cap": null
 },
 {
-"id": "masan",
-"rank": 5,
-"name": "마산 그룹",
-"owner": "응우옌당꽝(Nguyễn Đăng Quang)",
-"ownerCorp": false,
-"affiliates": 3,
-"assets": null,
-"sector": "소비재·식품",
-"cap": null
-},
-{
 "id": "vpbank",
-"rank": 6,
+"rank": 7,
 "name": "VP뱅크 그룹",
 "owner": "응오찌중(Ngô Chí Dũng)",
 "ownerCorp": false,
@@ -75,7 +86,7 @@
 },
 {
 "id": "sovico",
-"rank": 7,
+"rank": 8,
 "name": "소비코 그룹",
 "owner": "응우옌티프엉타오(Nguyễn Thị Phương Thảo)",
 "ownerCorp": false,
@@ -86,7 +97,7 @@
 },
 {
 "id": "viettel",
-"rank": 8,
+"rank": 9,
 "name": "비엣텔·군 소유 기업",
 "owner": "베트남 국방부",
 "ownerCorp": true,
@@ -97,7 +108,7 @@
 },
 {
 "id": "mwg",
-"rank": 9,
+"rank": 10,
 "name": "모바일월드 그룹",
 "owner": "응우옌득따이(Nguyễn Đức Tài)",
 "ownerCorp": false,
@@ -108,7 +119,7 @@
 },
 {
 "id": "hoaphat",
-"rank": 10,
+"rank": 11,
 "name": "호아팟 그룹",
 "owner": "쩐딘롱(Trần Đình Long)",
 "ownerCorp": false,
@@ -119,7 +130,7 @@
 },
 {
 "id": "vrg",
-"rank": 11,
+"rank": 12,
 "name": "베트남고무그룹(국영)",
 "owner": "베트남 정부(재정부)",
 "ownerCorp": true,
@@ -129,23 +140,12 @@
 "cap": null
 },
 {
-"id": "state",
-"rank": 12,
-"name": "기타 국영 기업",
-"owner": "베트남 정부(재정부·SCIC)",
-"ownerCorp": true,
-"affiliates": 18,
-"assets": null,
-"sector": "운송·물류",
-"cap": null
-},
-{
 "id": "fpt",
 "rank": 13,
 "name": "FPT 그룹",
 "owner": "쯔엉자빈(Trương Gia Bình)",
 "ownerCorp": false,
-"affiliates": 3,
+"affiliates": 4,
 "assets": null,
 "sector": "인터넷·IT·게임",
 "cap": null
@@ -195,25 +195,25 @@
 "cap": null
 },
 {
-"id": "becamex",
+"id": "petrolimex",
 "rank": 18,
+"name": "페트롤리멕스(국영)",
+"owner": "베트남 정부(재정부)",
+"ownerCorp": true,
+"affiliates": 11,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "becamex",
+"rank": 19,
 "name": "베카멕스 그룹",
 "owner": "빈즈엉 지역 공기업(호찌민시)",
 "ownerCorp": true,
 "affiliates": 4,
 "assets": null,
 "sector": "건설·기계",
-"cap": null
-},
-{
-"id": "petrolimex",
-"rank": 19,
-"name": "페트롤리멕스(국영)",
-"owner": "베트남 정부(재정부)",
-"ownerCorp": true,
-"affiliates": 10,
-"assets": null,
-"sector": "에너지·화학·소재",
 "cap": null
 },
 {

@@ -211,6 +211,11 @@
    "url": "https://stockanalysis.com/"
   },
   {
+   "id": "sws",
+   "name": "Simply Wall St, 미국 상장사 주주 현황 (2026.12)",
+   "url": "https://simplywall.st/stocks/us"
+  },
+  {
    "id": "sec13",
    "name": "SEC EDGAR, 대량보유 신고 Schedule 13D·13G (2024.12~2026.12)",
    "url": "https://www.sec.gov/edgar/search/"

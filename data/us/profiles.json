@@ -169,6 +169,10 @@
    "name": "Stock Analysis, 상장사 내부자·기관 보유 비율 (2026.12)",
    "url": "https://stockanalysis.com/"
   },
+  "sws": {
+   "name": "Simply Wall St, 미국 상장사 주주 현황 (2026.12)",
+   "url": "https://simplywall.st/stocks/us"
+  },
   "sec13": {
    "name": "SEC EDGAR, 대량보유 신고 Schedule 13D·13G (2024.12~2026.12)",
    "url": "https://www.sec.gov/edgar/search/"
@@ -211,7 +215,9 @@
   },
   "alphabet:래리 페이지": {
    "role": "구글 공동창업자, 알파벳 이사",
-   "holdings": [],
+   "holdings": [
+    "알파벳 A주 3.16%(Simply Wall St, 2026.12)"
+   ],
    "wealth": [
     {
      "label": "순자산(포브스 400 2026 3위)",
@@ -282,7 +288,9 @@
   },
   "nvidia:젠슨 황": {
    "role": "엔비디아 공동창업자·CEO(1993~)",
-   "holdings": [],
+   "holdings": [
+    "엔비디아 3.37%(Simply Wall St, 2026.12)"
+   ],
    "wealth": [
     {
      "label": "순자산(포브스 400 2026 8위)",
