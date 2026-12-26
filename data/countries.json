@@ -6,77 +6,198 @@
    "name": "한국",
    "status": "ready",
    "data": "data/kr/",
-   "title": "한국 경제는 몇 개의 집안이 쥐고 있을까"
+   "title": "한국 경제는 몇 개의 집안이 쥐고 있을까",
+   "iso3": "KOR",
+   "en": "REPUBLIC OF KOREA",
+   "lat": 37.57,
+   "lon": 126.98,
+   "capital": "서울",
+   "n": {
+    "co": 200,
+    "stk": 445,
+    "rel": 141,
+    "mar": 108
+   }
   },
   {
    "id": "jp",
    "name": "일본",
    "status": "ready",
    "data": "data/jp/",
-   "title": "일본 경제는 어떤 계열과 가문이 쥐고 있을까"
+   "title": "일본 경제는 어떤 계열과 가문이 쥐고 있을까",
+   "iso3": "JPN",
+   "en": "JAPAN",
+   "lat": 35.68,
+   "lon": 139.69,
+   "capital": "도쿄",
+   "n": {
+    "co": 1552,
+    "stk": 633,
+    "rel": 39,
+    "mar": 23
+   }
   },
   {
    "id": "us",
    "name": "미국",
    "status": "ready",
    "data": "data/us/",
-   "title": "미국 증시는 창업자와 가문이 얼마나 쥐고 있을까"
+   "title": "미국 증시는 창업자와 가문이 얼마나 쥐고 있을까",
+   "iso3": "USA",
+   "en": "UNITED STATES",
+   "lat": 38.9,
+   "lon": -77.04,
+   "capital": "워싱턴 D.C.",
+   "n": {
+    "co": 699,
+    "stk": 129,
+    "rel": 66,
+    "mar": 10
+   }
   },
   {
    "id": "cn",
    "name": "중국",
    "status": "ready",
    "data": "data/cn/",
-   "title": "중국 경제는 국가와 창업자 중 누가 쥐고 있을까"
+   "title": "중국 경제는 국가와 창업자 중 누가 쥐고 있을까",
+   "iso3": "CHN",
+   "en": "CHINA",
+   "lat": 39.9,
+   "lon": 116.4,
+   "capital": "베이징",
+   "n": {
+    "co": 5227,
+    "stk": 745,
+    "rel": 103,
+    "mar": 0
+   }
   },
   {
    "id": "vn",
    "name": "베트남",
    "status": "ready",
    "data": "data/vn/",
-   "title": "베트남 경제는 어떤 그룹과 국가가 쥐고 있을까"
+   "title": "베트남 경제는 어떤 그룹과 국가가 쥐고 있을까",
+   "iso3": "VNM",
+   "en": "VIET NAM",
+   "lat": 21.03,
+   "lon": 105.85,
+   "capital": "하노이",
+   "n": {
+    "co": 686,
+    "stk": 440,
+    "rel": 18,
+    "mar": 1
+   }
   },
   {
    "id": "tw",
    "name": "대만",
    "status": "ready",
    "data": "data/tw/",
-   "title": "대만 경제는 어떤 가문과 국가 지분이 쥐고 있을까"
+   "title": "대만 경제는 어떤 가문과 국가 지분이 쥐고 있을까",
+   "iso3": "TWN",
+   "en": "TAIWAN",
+   "lat": 25.03,
+   "lon": 121.56,
+   "capital": "타이베이",
+   "n": {
+    "co": 1083,
+    "stk": 576,
+    "rel": 30,
+    "mar": 18
+   }
   },
   {
    "id": "hk",
    "name": "홍콩",
    "status": "ready",
    "data": "data/hk/",
-   "title": "홍콩 증시는 누가 쥐고 있을까"
+   "title": "홍콩 증시는 누가 쥐고 있을까",
+   "iso3": "HKG",
+   "en": "HONG KONG",
+   "lat": 22.32,
+   "lon": 114.17,
+   "capital": "홍콩",
+   "n": {
+    "co": 2364,
+    "stk": 715,
+    "rel": 58,
+    "mar": 6
+   }
   },
   {
    "id": "sg",
    "name": "싱가포르",
    "status": "ready",
    "data": "data/sg/",
-   "title": "싱가포르 증시는 국가와 가문 중 누가 쥐고 있을까"
+   "title": "싱가포르 증시는 국가와 가문 중 누가 쥐고 있을까",
+   "iso3": "SGP",
+   "en": "SINGAPORE",
+   "lat": 1.35,
+   "lon": 103.82,
+   "capital": "싱가포르",
+   "n": {
+    "co": 480,
+    "stk": 125,
+    "rel": 16,
+    "mar": 2
+   }
   },
   {
    "id": "in",
    "name": "인도",
    "status": "ready",
    "data": "data/in/",
-   "title": "인도 증시는 가문과 국가 중 누가 쥐고 있을까"
+   "title": "인도 증시는 가문과 국가 중 누가 쥐고 있을까",
+   "iso3": "IND",
+   "en": "INDIA",
+   "lat": 28.61,
+   "lon": 77.21,
+   "capital": "뉴델리",
+   "n": {
+    "co": 1071,
+    "stk": 504,
+    "rel": 24,
+    "mar": 7
+   }
   },
   {
    "id": "my",
    "name": "말레이시아",
    "status": "ready",
    "data": "data/my/",
-   "title": "말레이시아 증시는 정부와 화교 가문 중 누가 쥐고 있을까"
+   "title": "말레이시아 증시는 정부와 화교 가문 중 누가 쥐고 있을까",
+   "iso3": "MYS",
+   "en": "MALAYSIA",
+   "lat": 3.14,
+   "lon": 101.69,
+   "capital": "쿠알라룸푸르",
+   "n": {
+    "co": 305,
+    "stk": 581,
+    "rel": 29,
+    "mar": 3
+   }
   },
   {
    "id": "id",
    "name": "인도네시아",
    "status": "ready",
    "data": "data/id/",
-   "title": "인도네시아 증시는 국부펀드와 가문 중 누가 쥐고 있을까"
+   "title": "인도네시아 증시는 국부펀드와 가문 중 누가 쥐고 있을까",
+   "iso3": "IDN",
+   "en": "INDONESIA",
+   "lat": -6.21,
+   "lon": 106.85,
+   "capital": "자카르타",
+   "n": {
+    "co": 259,
+    "stk": 458,
+    "rel": 44,
+    "mar": 2
+   }
   }
  ]
 }
