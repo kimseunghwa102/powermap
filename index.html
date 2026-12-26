@@ -725,6 +725,7 @@ function route(){
   if(ok!=='map')window.scrollTo(0,0);
 }
 addEventListener('hashchange',route);
+window.__has=id=>{try{return!!(comp[id]||people[id]||byId[id]||(typeof HN!=='undefined'&&HN[id]))}catch(e){return false}};
 function openMap(id,m){if(m&&!N)mode=m;if(location.hash!=='#map')history.pushState(null,'','#map');route();if(m&&m!==mode)setMode(m);if(id)setTimeout(()=>{pick(id);focus(id)},80)}
 function nbars(el,arr,val,lab,max,color){$(el).innerHTML=arr.map(x=>`<button class="bar" data-id="${esc(x.id)}"><span>${esc(x.name)}</span><i style="width:${Math.max(2,val(x)/max*100)}%;background:${color?color(x):col(x)}"></i><b style="font-size:13px;white-space:nowrap">${lab(x)}</b></button>`).join('');
   $(el).onclick=e=>{const b=e.target.closest('.bar');if(b)openMap(b.dataset.id)}}
@@ -882,7 +883,7 @@ function sxShow(){const q=$g('gq').value,ul=$g('ghits');if(!q.trim()){ul.innerHT
 function sxGo(x){if(!x)return;try{sessionStorage.setItem('pm-open',x.id)}catch(e){}$g('ghits').innerHTML='';$g('gq').blur();
  if(sel===x.cc&&lockA>=.9){enter(x.cc);return}aim(x.cc);setTimeout(()=>enter(x.cc),RM?0:950)}
 function openPending(){let id=null;try{id=sessionStorage.getItem('pm-open');sessionStorage.removeItem('pm-open')}catch(e){}if(!id)return;const t=performance.now();
- const tr=()=>{let ok=false;try{ok=typeof comp!=='undefined'&&!!(comp[id]||people[id]||byId[id]||(typeof HN!=='undefined'&&HN[id]))}catch(e){}
+ const tr=()=>{const ok=typeof window.__has==='function'&&window.__has(id);
   if(ok&&typeof openMap==='function'){openMap(id);return}if(performance.now()-t<15000)setTimeout(tr,200)};setTimeout(tr,RM?0:700)}
 $g('gq').addEventListener('focus',()=>sxLoad());$g('gq').addEventListener('input',sxShow);
 $g('ghits').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sxGo($g('ghits')._hs[+b.dataset.i])});
