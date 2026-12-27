@@ -20,7 +20,7 @@ var LOC={ko:'ko-KR',en:'en-US',vi:'vi-VN',es:'es-ES',zh:'zh-CN',ja:'ja-JP',id:'i
 document.documentElement.lang=L==='zh'?'zh-Hans':L;
 var I={t:{},u:{},c:{},p:{}},NM={},KEYS=null,RX=null;
 var CUR={'원':'KRW','달러':'USD','$':'USD','엔':'JPY','위안':'CNY','동':'VND','대만달러':'TWD','홍콩달러':'HKD','싱가포르달러':'SGD','루피':'INR','링깃':'MYR','루피아':'IDR'};
-var MONEY=/(\d[\d,]*(?:\.\d+)?)\s?(조|억)\s?(대만달러|홍콩달러|싱가포르달러|루피아|달러|원|엔|위안|루피|링깃|\$|동(?![가-힣]))?/g;
+var MONEY=/(\d[\d,]*(?:\.\d+)?)\s?(조|억)(?:\s?(대만달러|홍콩달러|싱가포르달러|루피아|달러|원|엔|위안|루피|링깃|\$|동(?![가-힣])))?/g;
 function money(v,code){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:code||'KRW',notation:'compact',maximumFractionDigits:1}).format(v)}catch(e){return String(v)}}
 function pad(n){return String(n).padStart(2,'0')}
 function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
@@ -40,7 +40,7 @@ function walk(root){if(L==='ko')return;if(root.nodeType===1&&FL.acceptNode(root)
 var ready=L==='ko'?Promise.resolve():Promise.all([fetch('data/i18n/'+L+'.json').then(function(r){return r.json()}),fetch('data/i18n/names.json').then(function(r){return r.json()})]).then(function(x){I=x[0];NM=x[1];
  KEYS=Object.keys(I.t).filter(function(k){return k.length>=2}).sort(function(a,b){return b.length-a.length});RX=new RegExp(KEYS.map(esc).join('|'),'g');
  var go=function(){walk(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3){if(/[가-힣]/.test(a.data))a.data=tr(a.data)}else if(a.nodeType===1)walk(a)}}}).observe(document.body,{childList:true,subtree:true});
-  document.title=tr('파워맵')+' · '+(I.p.title||'').replace('{c}','').replace(/[?？]/,'').trim()};
+  document.title='PowerMap'};
  if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}).catch(function(e){console.warn('i18n',e)});
 window.PMI={L:L,tr:tr,tp:tp,ln:ln,money:money,ready:ready,c:function(id){return (I.c||{})[id]},LS:LS,NAMES:{ko:'한국어',en:'English',vi:'Tiếng Việt',es:'Español',zh:'中文',ja:'日本語',id:'Bahasa Indonesia'}};
 })();</script>
@@ -505,7 +505,7 @@ function ccInit(){
     COUNTRIES=M.countries||[];if(LANG!=='ko')COUNTRIES.forEach(c=>{const x=PMI.c(c.id);if(x){c.name=x[0];c.capital=x[1]}});let cc=null;try{cc=localStorage.getItem('pm-cc')}catch(e){}
     const ready=COUNTRIES.find(c=>c.status==='ready');CUR=COUNTRIES.find(c=>c.id===cc)||ready;
     $('cc').innerHTML=COUNTRIES.map(c=>`<option value="${esc(c.id)}">${esc(c.name)}${c.status==='ready'?'':' · 준비 중'}</option>`).join('');$('cc').value=CUR.id;
-    const use=CUR.status==='ready'?CUR:ready;BASE=use.data;LOADED=use.id;if(LANG!=='ko')$('hTitle').textContent=tp('title',{c:use.name});else if(use.title)$('hTitle').textContent=use.title;
+    const use=CUR.status==='ready'?CUR:ready;BASE=use.data;LOADED=use.id;if(LANG!=='ko'){$('hTitle').textContent=tp('title',{c:use.name});document.title='PowerMap · '+use.name}else if(use.title)$('hTitle').textContent=use.title;
     loadData();if(CUR.status!=='ready')setTimeout(()=>showSoon(CUR),0);
   }).catch(()=>loadData());
 }
