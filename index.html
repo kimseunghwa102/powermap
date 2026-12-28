@@ -999,7 +999,7 @@ function build(){cv=$w('wgc');ctx=cv.getContext('2d');
  cv.addEventListener('touchend',()=>{if(pinch){pinch=null;drag=null}},{passive:true});
  panel()}
 function size(){if(!cv)return;dpr=Math.min(2,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
- const mob=W<=820;R=mob?Math.min(W*.34,H*.32):Math.min((W-640)*.36,H*.34);R=Math.max(R,110);cx=mob?W/2:250+(W-250-370)/2;cy=mob?H*.5:H*.5;
+ const mob=W<=820;R=mob?Math.min(W*.33,H*.28):Math.min((W-640)*.36,H*.34);R=Math.max(R,110);cx=mob?W/2:250+(W-250-370)/2;cy=mob?H*.6:H*.5;
  proj=d3.geoOrthographic().translate([cx,cy]).clipAngle(90).precision(.7);path=d3.geoPath(proj,ctx);
  stars=Array.from({length:Math.round(W*H/7000)},()=>[Math.random()*W,Math.random()*H,Math.random()*.8+.2])}
 const front=(lon,lat)=>d3.geoDistance([lon,lat],[-rot[0],-rot[1]])<1.55;
@@ -1078,7 +1078,7 @@ function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.
  if(!cv.width)size();draw(now);requestAnimationFrame(loop)}
 function show(){if(!D){init();return}if(!$w('wgPanel').onclick)$w('wgPanel').onclick=click;if(run)return;run=true;size();requestAnimationFrame(loop)}
 function hide(){run=false}
-return{init,show,hide,pickC,pickF,dive,_s:()=>({rot,selC,anim:!!anim,run,z})}})();
+return{init,show,hide,pickC,pickF,dive}})();
 /*/WG:JS*/
 }
 </script>
