@@ -167,6 +167,1426 @@
    "note": "국가 자산 지주회사(슈퍼펀드)가 PPC·헬레니크 에너지·아테네 공항 지분을 관리"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 카롤 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 페르디난드 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카롤 2세의 아버지 페르디난드 1세 (위키데이터)",
+   "wd": [
+    "Q212897",
+    "Q57165"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 카롤 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 에든버러의 마리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카롤 2세의 어머니 에든버러의 마리아 (위키데이터)",
+   "wd": [
+    "Q212897",
+    "Q57666"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 미하이 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 카롤 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하이 1세의 아버지 카롤 2세 (위키데이터)",
+   "wd": [
+    "Q930013",
+    "Q212897"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 크리스티안 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 1세의 아버지 크리스티안 9세 (위키데이터)",
+   "wd": [
+    "Q17142",
+    "Q151305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "덴마크의 안나마리아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프레데리크 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 안나마리아의 아버지 프레데리크 9세 (위키데이터)",
+   "wd": [
+    "Q564889",
+    "Q151312"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "덴마크의 안나마리아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 안나마리아의 어머니 스웨덴의 잉리드 (위키데이터)",
+   "wd": [
+    "Q564889",
+    "Q163010"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "그리스 왕세자 파블로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "덴마크의 안나마리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스 왕세자 파블로스의 어머니 덴마크의 안나마리아 (위키데이터)",
+   "wd": [
+    "Q381700",
+    "Q564889"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 파블로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 2세의 아버지 파블로스 (위키데이터)",
+   "wd": [
+    "Q151773",
+    "Q155394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 하노버의 프레데리키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 2세의 어머니 하노버의 프레데리키 (위키데이터)",
+   "wd": [
+    "Q151773",
+    "Q61351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "그리스 왕세자 파블로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스 왕세자 파블로스의 아버지 콘스탄티노스 2세 (위키데이터)",
+   "wd": [
+    "Q381700",
+    "Q151773"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 1세의 아버지 요르요스 1세 (위키데이터)",
+   "wd": [
+    "Q152099",
+    "Q17142"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 1세의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q152099",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 2세의 아버지 콘스탄티노스 1세 (위키데이터)",
+   "wd": [
+    "Q152935",
+    "Q152099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 알렉산드로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드로스의 아버지 콘스탄티노스 1세 (위키데이터)",
+   "wd": [
+    "Q151742",
+    "Q152099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 엘레니"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 엘레니의 아버지 콘스탄티노스 1세 (위키데이터)",
+   "wd": [
+    "Q162177",
+    "Q152099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 파블로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파블로스의 아버지 콘스탄티노스 1세 (위키데이터)",
+   "wd": [
+    "Q155394",
+    "Q152099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 이레네"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 이레네의 아버지 콘스탄티노스 1세 (위키데이터)",
+   "wd": [
+    "Q236770",
+    "Q152099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 알렉산드로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드로스의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q151742",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "펠리페 6세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 6세의 어머니 스페인 왕비 소피아 (위키데이터)",
+   "wd": [
+    "Q191045",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 2세의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q152935",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 1세의 어머니 헤센카셀의 루이세 (위키데이터)",
+   "wd": [
+    "Q17142",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스의 아버지 요르요스 1세 (위키데이터)",
+   "wd": [
+    "Q170396",
+    "Q17142"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 니콜라오스의 아버지 요르요스 1세 (위키데이터)",
+   "wd": [
+    "Q170160",
+    "Q17142"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 안드레아스의 아버지 요르요스 1세 (위키데이터)",
+   "wd": [
+    "Q156531",
+    "Q17142"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 하노버의 프레데리키"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 에른스트 아우구스트 폰 하노버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하노버의 프레데리키의 아버지 에른스트 아우구스트 폰 하노버 (위키데이터)",
+   "wd": [
+    "Q61351",
+    "Q57672"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 하노버의 프레데리키"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 빅토리아 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하노버의 프레데리키의 어머니 프로이센의 빅토리아 루이제 (위키데이터)",
+   "wd": [
+    "Q61351",
+    "Q57529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "스페인 왕비 소피아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 하노버의 프레데리키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 왕비 소피아의 어머니 하노버의 프레데리키 (위키데이터)",
+   "wd": [
+    "Q156548",
+    "Q61351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아 대공 블라디미르 알렉산드로비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘레나 블라디미로브나 여대공의 아버지 러시아 대공 블라디미르 알렉산드로비치 (위키데이터)",
+   "wd": [
+    "Q232483",
+    "Q312819"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 메클렌부르크슈베린의 마리 대공비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘레나 블라디미로브나 여대공의 어머니 메클렌부르크슈베린의 마리 대공비 (위키데이터)",
+   "wd": [
+    "Q232483",
+    "Q231463"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 마리나의 어머니 엘레나 블라디미로브나 여대공 (위키데이터)",
+   "wd": [
+    "Q170184",
+    "Q232483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "팔마데마요르카 공작 부인 크리스티나"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "팔마데마요르카 공작 부인 크리스티나의 어머니 스페인 왕비 소피아 (위키데이터)",
+   "wd": [
+    "Q230580",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아 대공 콘스탄틴 니콜라예비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 올가 콘스탄티노브나의 아버지 러시아 대공 콘스탄틴 니콜라예비치 (위키데이터)",
+   "wd": [
+    "Q155178",
+    "Q446724"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "루고 공작 부인 엘레나"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루고 공작 부인 엘레나의 어머니 스페인 왕비 소피아 (위키데이터)",
+   "wd": [
+    "Q54386",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 미하이 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 엘레니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하이 1세의 어머니 그리스와 덴마크의 공주 엘레니 (위키데이터)",
+   "wd": [
+    "Q930013",
+    "Q162177"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "마리샹탈 밀러"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "로버트 워런 밀러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리샹탈 밀러의 아버지 로버트 워런 밀러 (위키데이터)",
+   "wd": [
+    "Q243049",
+    "Q3436533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "마리샹탈 밀러"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "María Clara Pesantes"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리샹탈 밀러의 어머니 María Clara Pesantes (위키데이터)",
+   "wd": [
+    "Q243049",
+    "Q75288553"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 Princess Alexandra of Saxe-Altenburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 올가 콘스탄티노브나의 어머니 Princess Alexandra of Saxe-Altenburg (위키데이터)",
+   "wd": [
+    "Q155178",
+    "Q57950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q170396",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 니콜라오스의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q170160",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 안드레아스의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q156531",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립의 아버지 그리스와 덴마크의 왕자 안드레아스 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q156531"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립의 어머니 바텐베르크 공녀 앨리스 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q116062"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 파블로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파블로스의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q155394",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "스페인 왕비 소피아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 파블로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 왕비 소피아의 아버지 파블로스 (위키데이터)",
+   "wd": [
+    "Q156548",
+    "Q155394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 마리나의 아버지 그리스와 덴마크의 왕자 니콜라오스 (위키데이터)",
+   "wd": [
+    "Q170184",
+    "Q170160"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 마리 보나파르트"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 롤랑 보나파르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 보나파르트의 아버지 롤랑 보나파르트 (위키데이터)",
+   "wd": [
+    "Q115472",
+    "Q721000"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 마리 보나파르트"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 Marie-Félix Blanc"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 보나파르트의 어머니 Marie-Félix Blanc (위키데이터)",
+   "wd": [
+    "Q115472",
+    "Q2403665"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 엘레니"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 엘레니의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q162177",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 이레네"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 이레네의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q236770",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프리드리히 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프로이센의 소피아의 아버지 프리드리히 3세 (위키데이터)",
+   "wd": [
+    "Q155822",
+    "Q58600"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프린세스 로열 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프로이센의 소피아의 어머니 프린세스 로열 빅토리아 (위키데이터)",
+   "wd": [
+    "Q155822",
+    "Q116728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 카롤 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 지지 람브리노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카롤 2세와 지지 람브리노는 부부 (위키데이터)",
+   "wd": [
+    "Q212897",
+    "Q450668"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 카롤 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 엘레니"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "카롤 2세와 그리스와 덴마크의 공주 엘레니는 부부 (위키데이터)",
+   "wd": [
+    "Q212897",
+    "Q162177"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 카롤 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 마그다 루페스쿠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카롤 2세와 마그다 루페스쿠는 부부 (위키데이터)",
+   "wd": [
+    "Q212897",
+    "Q434493"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "덴마크의 안나마리아"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 안나마리아와 콘스탄티노스 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q564889",
+    "Q151773"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 1세와 프로이센의 소피아는 부부 (위키데이터)",
+   "wd": [
+    "Q152099",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 알렉산드로스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 아스파시아 마노스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드로스와 아스파시아 마노스는 부부 (위키데이터)",
+   "wd": [
+    "Q151742",
+    "Q240442"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 2세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 루마니아의 엘리사베트"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "요르요스 2세와 루마니아의 엘리사베트는 부부 (위키데이터)",
+   "wd": [
+    "Q152935",
+    "Q232735"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 1세와 러시아의 올가 콘스탄티노브나는 부부 (위키데이터)",
+   "wd": [
+    "Q17142",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 하노버의 프레데리키"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 파블로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하노버의 프레데리키와 파블로스는 부부 (위키데이터)",
+   "wd": [
+    "Q61351",
+    "Q155394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘레나 블라디미로브나 여대공과 그리스와 덴마크의 왕자 니콜라오스는 부부 (위키데이터)",
+   "wd": [
+    "Q232483",
+    "Q170160"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 카를로스 1세와 스페인 왕비 소피아는 부부 (위키데이터)",
+   "wd": [
+    "Q19943",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 미하이 1세"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 루마니아의 안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하이 1세와 루마니아의 안은 부부 (위키데이터)",
+   "wd": [
+    "Q930013",
+    "Q563765"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "마리샹탈 밀러"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "그리스 왕세자 파블로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리샹탈 밀러와 그리스 왕세자 파블로스는 부부 (위키데이터)",
+   "wd": [
+    "Q243049",
+    "Q381700"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 엘리자베스 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립과 엘리자베스 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q9682"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 안드레아스와 바텐베르크 공녀 앨리스는 부부 (위키데이터)",
+   "wd": [
+    "Q156531",
+    "Q116062"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 켄트 공작 조지"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트 공작 조지와 그리스와 덴마크의 공주 마리나는 부부 (위키데이터)",
+   "wd": [
+    "Q160770",
+    "Q170184"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 아이모네 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 그리스와 덴마크의 이레네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이모네 디 사보이아아오스타 공작과 그리스와 덴마크의 이레네는 부부 (위키데이터)",
+   "wd": [
+    "Q169902",
+    "Q236770"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_greekroyal",
+    "person": "故 요르요스"
+   },
+   "b": {
+    "entity": "hx_greekroyal",
+    "person": "故 마리 보나파르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스와 마리 보나파르트는 부부 (위키데이터)",
+   "wd": [
+    "Q170396",
+    "Q115472"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

@@ -152,6 +152,1206 @@
    "note": "정부가 텔리아 약 40%를 보유"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 칼 14세 요한"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Jean Henri Bernadotte"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 14세 요한의 아버지 Jean Henri Bernadotte (위키데이터)",
+   "wd": [
+    "Q52927",
+    "Q20935088"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 칼 14세 요한"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Jeanne de Saint-Jean"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 14세 요한의 어머니 Jeanne de Saint-Jean (위키데이터)",
+   "wd": [
+    "Q52927",
+    "Q20935263"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스카르 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 칼 14세 요한"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스카르 1세의 아버지 칼 14세 요한 (위키데이터)",
+   "wd": [
+    "Q52926",
+    "Q52927"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 칼 15세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스카르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 15세의 아버지 오스카르 1세 (위키데이터)",
+   "wd": [
+    "Q52925",
+    "Q52926"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 칼 15세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 로이히텐베르크의 요세피나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 15세의 어머니 로이히텐베르크의 요세피나 (위키데이터)",
+   "wd": [
+    "Q52925",
+    "Q229810"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 칼 15세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴과 노르웨이의 루이세의 아버지 칼 15세 (위키데이터)",
+   "wd": [
+    "Q232402",
+    "Q52925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "칼 16세 구스타프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 베스테르보텐 공작 구스타프 아돌프 왕자"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 16세 구스타프의 아버지 베스테르보텐 공작 구스타프 아돌프 왕자 (위키데이터)",
+   "wd": [
+    "Q45068",
+    "Q347374"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "칼 16세 구스타프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 작센코부르크고타 공녀 지빌라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 16세 구스타프의 어머니 작센코부르크고타 공녀 지빌라 (위키데이터)",
+   "wd": [
+    "Q45068",
+    "Q57626"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "칼 필립 아브 베름란드 공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "칼 16세 구스타프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 필립 아브 베름란드 공작의 아버지 칼 16세 구스타프 (위키데이터)",
+   "wd": [
+    "Q214704",
+    "Q45068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마들렌 아브 헬싱글란드아브예스트리클란드 여공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "칼 16세 구스타프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마들렌 아브 헬싱글란드아브예스트리클란드 여공작의 아버지 칼 16세 구스타프 (위키데이터)",
+   "wd": [
+    "Q212035",
+    "Q45068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 데지레 클라리"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 François Clary"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데지레 클라리의 아버지 François Clary (위키데이터)",
+   "wd": [
+    "Q211749",
+    "Q3084267"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 데지레 클라리"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Françoise Rose Somis"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데지레 클라리의 어머니 Françoise Rose Somis (위키데이터)",
+   "wd": [
+    "Q211749",
+    "Q3086590"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스카르 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 데지레 클라리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스카르 1세의 어머니 데지레 클라리 (위키데이터)",
+   "wd": [
+    "Q52926",
+    "Q211749"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 구스타프 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스카 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구스타프 5세의 아버지 오스카 2세 (위키데이터)",
+   "wd": [
+    "Q52890",
+    "Q52924"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 구스타프 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 나사우의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구스타프 5세의 어머니 나사우의 소피아 (위키데이터)",
+   "wd": [
+    "Q52890",
+    "Q130408"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 구스타프 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구스타프 6세 아돌프의 아버지 구스타프 5세 (위키데이터)",
+   "wd": [
+    "Q52878",
+    "Q52890"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 잉리드의 아버지 구스타프 6세 아돌프 (위키데이터)",
+   "wd": [
+    "Q163010",
+    "Q52878"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 잉리드의 어머니 코넛 공녀 마거릿 (위키데이터)",
+   "wd": [
+    "Q163010",
+    "Q158173"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 로이히텐베르크의 요세피나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 외젠 드 보아르네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로이히텐베르크의 요세피나의 아버지 외젠 드 보아르네 (위키데이터)",
+   "wd": [
+    "Q229810",
+    "Q155545"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 로이히텐베르크의 요세피나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바이에른 공주 아우구스테"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로이히텐베르크의 요세피나의 어머니 바이에른 공주 아우구스테 (위키데이터)",
+   "wd": [
+    "Q229810",
+    "Q232155"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스카 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 로이히텐베르크의 요세피나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스카 2세의 어머니 로이히텐베르크의 요세피나 (위키데이터)",
+   "wd": [
+    "Q52924",
+    "Q229810"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 루이즈 마운트배튼"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이즈 마운트배튼의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q115477",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 루이즈 마운트배튼"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이즈 마운트배튼의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q115477",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바덴의 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구스타프 6세 아돌프의 어머니 바덴의 빅토리아 (위키데이터)",
+   "wd": [
+    "Q52878",
+    "Q57648"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 베스테르보텐 공작 구스타프 아돌프 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베스테르보텐 공작 구스타프 아돌프 왕자의 아버지 구스타프 6세 아돌프 (위키데이터)",
+   "wd": [
+    "Q347374",
+    "Q52878"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 할란드 공작 베르틸 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "할란드 공작 베르틸 왕자의 아버지 구스타프 6세 아돌프 (위키데이터)",
+   "wd": [
+    "Q361261",
+    "Q52878"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스카 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스카르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스카 2세의 아버지 오스카르 1세 (위키데이터)",
+   "wd": [
+    "Q52924",
+    "Q52926"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 네르케 공작 유셴 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스카 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네르케 공작 유셴 왕자의 아버지 오스카 2세 (위키데이터)",
+   "wd": [
+    "Q327758",
+    "Q52924"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 코넛과 스트래선 공작 아서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넛 공녀 마거릿의 아버지 코넛과 스트래선 공작 아서 (위키데이터)",
+   "wd": [
+    "Q158173",
+    "Q160558"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "칼 필립 아브 베름란드 공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "실비아 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 필립 아브 베름란드 공작의 어머니 실비아 왕비 (위키데이터)",
+   "wd": [
+    "Q214704",
+    "Q152308"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 할란드 공작 베르틸 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "할란드 공작 베르틸 왕자의 어머니 코넛 공녀 마거릿 (위키데이터)",
+   "wd": [
+    "Q361261",
+    "Q158173"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 네르케 공작 유셴 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 나사우의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네르케 공작 유셴 왕자의 어머니 나사우의 소피아 (위키데이터)",
+   "wd": [
+    "Q327758",
+    "Q130408"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "베스테르예틀란드 공작 다니엘"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Olle Westling"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베스테르예틀란드 공작 다니엘의 아버지 Olle Westling (위키데이터)",
+   "wd": [
+    "Q209449",
+    "Q6238229"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "베스테르예틀란드 공작 다니엘"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Ewa Westling"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베스테르예틀란드 공작 다니엘의 어머니 Ewa Westling (위키데이터)",
+   "wd": [
+    "Q209449",
+    "Q4990394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 베스테르보텐 공작 구스타프 아돌프 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베스테르보텐 공작 구스타프 아돌프 왕자의 어머니 코넛 공녀 마거릿 (위키데이터)",
+   "wd": [
+    "Q347374",
+    "Q158173"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "실비아 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Walther Sommerlath"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "실비아 왕비의 아버지 Walther Sommerlath (위키데이터)",
+   "wd": [
+    "Q152308",
+    "Q1782521"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "실비아 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Alice Sommerlath"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "실비아 왕비의 어머니 Alice Sommerlath (위키데이터)",
+   "wd": [
+    "Q152308",
+    "Q4726097"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "빅토리아 왕세녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "실비아 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빅토리아 왕세녀의 어머니 실비아 왕비 (위키데이터)",
+   "wd": [
+    "Q156390",
+    "Q152308"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마들렌 아브 헬싱글란드아브예스트리클란드 여공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "실비아 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마들렌 아브 헬싱글란드아브예스트리클란드 여공작의 어머니 실비아 왕비 (위키데이터)",
+   "wd": [
+    "Q212035",
+    "Q152308"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프로이센의 루이즈 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넛 공녀 마거릿의 어머니 프로이센의 루이즈 마거릿 (위키데이터)",
+   "wd": [
+    "Q158173",
+    "Q235435"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 나사우의 소피아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Wilhelm I, Duke of Nassau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나사우의 소피아의 아버지 Wilhelm I, Duke of Nassau (위키데이터)",
+   "wd": [
+    "Q130408",
+    "Q705120"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 나사우의 소피아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Pauline of Württemberg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나사우의 소피아의 어머니 Princess Pauline of Württemberg (위키데이터)",
+   "wd": [
+    "Q130408",
+    "Q236501"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 작센코부르크고타 공녀 지빌라"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 카를 에두아르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센코부르크고타 공녀 지빌라의 아버지 카를 에두아르트 (위키데이터)",
+   "wd": [
+    "Q57626",
+    "Q160467"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 작센코부르크고타 공녀 지빌라"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 슐레스비히-홀슈타인-존더부르크-글뤽스부르크 공녀 빅토리아 아델하이트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센코부르크고타 공녀 지빌라의 어머니 슐레스비히-홀슈타인-존더부르크-글뤽스부르크 공녀 빅토리아 아델하이트 (위키데이터)",
+   "wd": [
+    "Q57626",
+    "Q60707"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "소피아 아브 베름란드 공작부인"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Erik Hellqvist"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소피아 아브 베름란드 공작부인의 아버지 Erik Hellqvist (위키데이터)",
+   "wd": [
+    "Q4988701",
+    "Q76287962"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "소피아 아브 베름란드 공작부인"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Marie Hellqvist"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소피아 아브 베름란드 공작부인의 어머니 Marie Hellqvist (위키데이터)",
+   "wd": [
+    "Q4988701",
+    "Q110529832"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 바덴의 빅토리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Frederick I, Grand Duke of Baden"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바덴의 빅토리아의 아버지 Frederick I, Grand Duke of Baden (위키데이터)",
+   "wd": [
+    "Q57648",
+    "Q57483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 바덴의 빅토리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Louise of Prussia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바덴의 빅토리아의 어머니 Princess Louise of Prussia (위키데이터)",
+   "wd": [
+    "Q57648",
+    "Q233203"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 칼 14세 요한"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 데지레 클라리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 14세 요한과 데지레 클라리는 부부 (위키데이터)",
+   "wd": [
+    "Q52927",
+    "Q211749"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 칼 15세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 네덜란드의 로비사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 15세와 네덜란드의 로비사는 부부 (위키데이터)",
+   "wd": [
+    "Q52925",
+    "Q130413"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 구스타프 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바덴의 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구스타프 5세와 바덴의 빅토리아는 부부 (위키데이터)",
+   "wd": [
+    "Q52890",
+    "Q57648"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 로이히텐베르크의 요세피나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스카르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로이히텐베르크의 요세피나와 오스카르 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q229810",
+    "Q52926"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 루이즈 마운트배튼"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이즈 마운트배튼과 구스타프 6세 아돌프는 부부 (위키데이터)",
+   "wd": [
+    "Q115477",
+    "Q52878"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구스타프 6세 아돌프와 코넛 공녀 마거릿은 부부 (위키데이터)",
+   "wd": [
+    "Q52878",
+    "Q158173"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스카 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 나사우의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스카 2세와 나사우의 소피아는 부부 (위키데이터)",
+   "wd": [
+    "Q52924",
+    "Q130408"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "칼 필립 아브 베름란드 공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "소피아 아브 베름란드 공작부인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "칼 필립 아브 베름란드 공작과 소피아 아브 베름란드 공작부인은 부부 (위키데이터)",
+   "wd": [
+    "Q214704",
+    "Q4988701"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 할란드 공작 베르틸 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 할란드 공작부인 릴리안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "할란드 공작 베르틸 왕자와 할란드 공작부인 릴리안은 부부 (위키데이터)",
+   "wd": [
+    "Q361261",
+    "Q234171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "베스테르예틀란드 공작 다니엘"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "빅토리아 왕세녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베스테르예틀란드 공작 다니엘과 빅토리아 왕세녀는 부부 (위키데이터)",
+   "wd": [
+    "Q209449",
+    "Q156390"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 베스테르보텐 공작 구스타프 아돌프 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 작센코부르크고타 공녀 지빌라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베스테르보텐 공작 구스타프 아돌프 왕자와 작센코부르크고타 공녀 지빌라는 부부 (위키데이터)",
+   "wd": [
+    "Q347374",
+    "Q57626"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "마들렌 아브 헬싱글란드아브예스트리클란드 여공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "크리스토퍼 오닐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마들렌 아브 헬싱글란드아브예스트리클란드 여공작과 크리스토퍼 오닐은 부부 (위키데이터)",
+   "wd": [
+    "Q212035",
+    "Q2753075"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

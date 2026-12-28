@@ -2100,6 +2100,2346 @@
    "hist": 1
   },
   {
+   "id": "hx092",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 콘스탄티노스 2세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 하노버의 프레데리키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 2세의 어머니 하노버의 프레데리키 (위키데이터)",
+   "wd": [
+    "Q151773",
+    "Q61351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx093",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 알렉산드로스"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드로스의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q151742",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx094",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 작센바이마르아이제나흐의 아우구스타"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Carl Friedrich I, Grand Duke of Saxe-Weimar-Eisenach"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센바이마르아이제나흐의 아우구스타의 아버지 Carl Friedrich I, Grand Duke of Saxe-Weimar-Eisenach (위키데이터)",
+   "wd": [
+    "Q57541",
+    "Q60631"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx095",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 작센바이마르아이제나흐의 아우구스타"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 마리아 파블로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센바이마르아이제나흐의 아우구스타의 어머니 마리아 파블로브나 (위키데이터)",
+   "wd": [
+    "Q57541",
+    "Q166198"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx096",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나의 아버지 프리드리히 빌헬름 3세 (위키데이터)",
+   "wd": [
+    "Q57207",
+    "Q37134"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx097",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈트렐리츠의 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나의 어머니 메클렌부르크슈트렐리츠의 루이제 (위키데이터)",
+   "wd": [
+    "Q57207",
+    "Q156723"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx098",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈베린 여공작 체칠리에"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 프란츠 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린 여공작 체칠리에의 아버지 프리드리히 프란츠 3세 (위키데이터)",
+   "wd": [
+    "Q235812",
+    "Q57974"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx099",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈베린 여공작 체칠리에"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 아나스타시야 미하일로브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린 여공작 체칠리에의 어머니 아나스타시야 미하일로브나 여대공 (위키데이터)",
+   "wd": [
+    "Q235812",
+    "Q232159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx100",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 에른스트 아우구스트 1세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 조지 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 1세의 아버지 조지 3세 (위키데이터)",
+   "wd": [
+    "Q162302",
+    "Q127318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx101",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공작 막시밀리안 요제프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른의 엘리자베트의 아버지 바이에른 공작 막시밀리안 요제프 (위키데이터)",
+   "wd": [
+    "Q150782",
+    "Q434826"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx102",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공주 루도비카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른의 엘리자베트의 어머니 바이에른 공주 루도비카 (위키데이터)",
+   "wd": [
+    "Q150782",
+    "Q57531"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx103",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 요르요스 2세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 2세의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q152935",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx104",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 3세의 아버지 프리드리히 빌헬름 2세 (위키데이터)",
+   "wd": [
+    "Q37134",
+    "Q152229"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx105",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Frederika Louisa of Hesse-Darmstadt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 3세의 어머니 Frederika Louisa of Hesse-Darmstadt (위키데이터)",
+   "wd": [
+    "Q37134",
+    "Q235663"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx106",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 4세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 4세의 아버지 프리드리히 빌헬름 3세 (위키데이터)",
+   "wd": [
+    "Q57180",
+    "Q37134"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx107",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 4세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈트렐리츠의 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 4세의 어머니 메클렌부르크슈트렐리츠의 루이제 (위키데이터)",
+   "wd": [
+    "Q57180",
+    "Q156723"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx108",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 에른스트 아우구스트 1세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 메클렌부르크슈트렐리츠의 샬럿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 1세의 어머니 메클렌부르크슈트렐리츠의 샬럿 (위키데이터)",
+   "wd": [
+    "Q162302",
+    "Q161159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx109",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 게오르크 5세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 에른스트 아우구스트 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게오르크 5세의 아버지 에른스트 아우구스트 1세 (위키데이터)",
+   "wd": [
+    "Q57428",
+    "Q162302"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx110",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 게오르크 5세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 메클렌부르크슈트렐리츠의 프레데리케"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게오르크 5세의 어머니 메클렌부르크슈트렐리츠의 프레데리케 (위키데이터)",
+   "wd": [
+    "Q57428",
+    "Q237990"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx111",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 에른스트 아우구스트 폰 하노버"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 에른스트 아우구스트 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 폰 하노버의 아버지 에른스트 아우구스트 2세 (위키데이터)",
+   "wd": [
+    "Q57672",
+    "Q437001"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx112",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 에른스트 아우구스트 폰 하노버"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 하노버 왕태자비 튀라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 폰 하노버의 어머니 하노버 왕태자비 튀라 (위키데이터)",
+   "wd": [
+    "Q57672",
+    "Q217504"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx113",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 하노버의 프레데리키"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 에른스트 아우구스트 폰 하노버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하노버의 프레데리키의 아버지 에른스트 아우구스트 폰 하노버 (위키데이터)",
+   "wd": [
+    "Q61351",
+    "Q57672"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx114",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 하노버의 프레데리키"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 프로이센의 빅토리아 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하노버의 프레데리키의 어머니 프로이센의 빅토리아 루이제 (위키데이터)",
+   "wd": [
+    "Q61351",
+    "Q57529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx115",
+   "type": "family",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "스페인 왕비 소피아"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 하노버의 프레데리키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 왕비 소피아의 어머니 하노버의 프레데리키 (위키데이터)",
+   "wd": [
+    "Q156548",
+    "Q61351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx116",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "프란츠 폰 바이에른"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 알브레히트 폰 바이에른"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 폰 바이에른의 아버지 알브레히트 폰 바이에른 (위키데이터)",
+   "wd": [
+    "Q251502",
+    "Q45195"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx117",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "프란츠 폰 바이에른"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Duchess Maria, Duchess of Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 폰 바이에른의 어머니 Duchess Maria, Duchess of Bavaria (위키데이터)",
+   "wd": [
+    "Q251502",
+    "Q5177067"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx118",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 에른스트 루트비히 폰 헤센 대공"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 루트비히 폰 헤센 대공의 아버지 루트비히 4세 (위키데이터)",
+   "wd": [
+    "Q57507",
+    "Q164498"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx119",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 에른스트 루트비히 폰 헤센 대공"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 루트비히 폰 헤센 대공의 어머니 영국의 알리체 (위키데이터)",
+   "wd": [
+    "Q57507",
+    "Q155566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx120",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 게오르크 도나투스 폰 헤센다름슈타트"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 에른스트 루트비히 폰 헤센 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게오르크 도나투스 폰 헤센다름슈타트의 아버지 에른스트 루트비히 폰 헤센 대공 (위키데이터)",
+   "wd": [
+    "Q60737",
+    "Q57507"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx121",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 조지 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 마운트배튼의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q335129",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx122",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 조지 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 마운트배튼의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q335129",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx123",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 엘리자베트의 아버지 루트비히 4세 (위키데이터)",
+   "wd": [
+    "Q58063",
+    "Q164498"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx124",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 엘리자베트의 어머니 영국의 알리체 (위키데이터)",
+   "wd": [
+    "Q58063",
+    "Q155566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx125",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 게오르크 도나투스 폰 헤센다름슈타트"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 엘레오노레 추 졸름호엔졸름리히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게오르크 도나투스 폰 헤센다름슈타트의 어머니 엘레오노레 추 졸름호엔졸름리히 (위키데이터)",
+   "wd": [
+    "Q60737",
+    "Q62549"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx126",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공작 막시밀리안 요제프"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Duke Pius August in Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공작 막시밀리안 요제프의 아버지 Duke Pius August in Bavaria (위키데이터)",
+   "wd": [
+    "Q434826",
+    "Q64921"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx127",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공작 막시밀리안 요제프"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Princess Amélie Louise of Arenberg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공작 막시밀리안 요제프의 어머니 Princess Amélie Louise of Arenberg (위키데이터)",
+   "wd": [
+    "Q434826",
+    "Q436657"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx128",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 율리아 하우케"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 John Maurice Hauke"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "율리아 하우케의 아버지 John Maurice Hauke (위키데이터)",
+   "wd": [
+    "Q237311",
+    "Q213888"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx129",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 율리아 하우케"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 Sophie Lafontaine"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "율리아 하우케의 어머니 Sophie Lafontaine (위키데이터)",
+   "wd": [
+    "Q237311",
+    "Q56795693"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx130",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 하인리히"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 율리아 하우케"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 하인리히의 어머니 율리아 하우케 (위키데이터)",
+   "wd": [
+    "Q444347",
+    "Q237311"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx131",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 율리아 하우케"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 루이스의 어머니 율리아 하우케 (위키데이터)",
+   "wd": [
+    "Q57468",
+    "Q237311"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx132",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루이즈 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이즈 마운트배튼의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q115477",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx133",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루이즈 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이즈 마운트배튼의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q115477",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx134",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루이스 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이스 마운트배튼의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q157068",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx135",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루이스 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이스 마운트배튼의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q157068",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx136",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 1세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 막시밀리안 1세 요제프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 1세의 아버지 막시밀리안 1세 요제프 (위키데이터)",
+   "wd": [
+    "Q44361",
+    "Q44319"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx137",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 1세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 헤센다름슈타트의 아우구스테 빌헬미네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 1세의 어머니 헤센다름슈타트의 아우구스테 빌헬미네 (위키데이터)",
+   "wd": [
+    "Q44361",
+    "Q234249"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx138",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 오톤"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오톤의 아버지 루트비히 1세 (위키데이터)",
+   "wd": [
+    "Q77067",
+    "Q44361"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx139",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 막시밀리안 2세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 2세의 아버지 루트비히 1세 (위키데이터)",
+   "wd": [
+    "Q44530",
+    "Q44361"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx140",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 오톤"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Therese of Saxe-Hildburghausen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오톤의 어머니 Therese of Saxe-Hildburghausen (위키데이터)",
+   "wd": [
+    "Q77067",
+    "Q233198"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx141",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 막시밀리안 2세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Therese of Saxe-Hildburghausen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 2세의 어머니 Therese of Saxe-Hildburghausen (위키데이터)",
+   "wd": [
+    "Q44530",
+    "Q233198"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx142",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른의 루트비히 2세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 막시밀리안 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른의 루트비히 2세의 아버지 막시밀리안 2세 (위키데이터)",
+   "wd": [
+    "Q44039",
+    "Q44530"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx143",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공주 루도비카"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 막시밀리안 1세 요제프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공주 루도비카의 아버지 막시밀리안 1세 요제프 (위키데이터)",
+   "wd": [
+    "Q57531",
+    "Q44319"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx144",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공주 루도비카"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바덴의 카롤리네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공주 루도비카의 어머니 바덴의 카롤리네 (위키데이터)",
+   "wd": [
+    "Q57531",
+    "Q170195"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx145",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 카를 폰 헤센다름슈타트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 4세의 아버지 카를 폰 헤센다름슈타트 (위키데이터)",
+   "wd": [
+    "Q164498",
+    "Q703423"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx146",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 Princess Elisabeth of Prussia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 4세의 어머니 Princess Elisabeth of Prussia (위키데이터)",
+   "wd": [
+    "Q164498",
+    "Q269351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx147",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 빅토리아의 아버지 루트비히 4세 (위키데이터)",
+   "wd": [
+    "Q57658",
+    "Q164498"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx148",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 헤센의 이레네"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센의 이레네의 아버지 루트비히 4세 (위키데이터)",
+   "wd": [
+    "Q233990",
+    "Q164498"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx149",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 3세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루이트폴트 폰 바이에른"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 3세의 아버지 루이트폴트 폰 바이에른 (위키데이터)",
+   "wd": [
+    "Q44393",
+    "Q44785"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx150",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 3세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Archduchess Auguste Ferdinande of Austria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 3세의 어머니 Archduchess Auguste Ferdinande of Austria (위키데이터)",
+   "wd": [
+    "Q44393",
+    "Q253796"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx151",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루프레히트 폰 바이에른 왕세자"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루프레히트 폰 바이에른 왕세자의 아버지 루트비히 3세 (위키데이터)",
+   "wd": [
+    "Q44893",
+    "Q44393"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx152",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈트렐리츠의 루이제"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Karl II, Grand Duke of Mecklenburg-Strelitz"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈트렐리츠의 루이제의 아버지 Karl II, Grand Duke of Mecklenburg-Strelitz (위키데이터)",
+   "wd": [
+    "Q156723",
+    "Q213601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx153",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈트렐리츠의 루이제"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Landgravine Friederike of Hesse-Darmstadt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈트렐리츠의 루이제의 어머니 Landgravine Friederike of Hesse-Darmstadt (위키데이터)",
+   "wd": [
+    "Q156723",
+    "Q257483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx154",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 3세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 3세의 아버지 루트비히 2세 (위키데이터)",
+   "wd": [
+    "Q57508",
+    "Q166701"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx155",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 3세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 Princess Wilhelmine of Baden"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 3세의 어머니 Princess Wilhelmine of Baden (위키데이터)",
+   "wd": [
+    "Q57508",
+    "Q57533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx156",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른의 루트비히 2세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Marie of Prussia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른의 루트비히 2세의 어머니 Marie of Prussia (위키데이터)",
+   "wd": [
+    "Q44039",
+    "Q234237"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx157",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립의 어머니 바텐베르크 공녀 앨리스 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q116062"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx158",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 파블로스"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파블로스의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q155394",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx159",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센의 알렉산더"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 루이스의 아버지 헤센의 알렉산더 (위키데이터)",
+   "wd": [
+    "Q57468",
+    "Q316524"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx160",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx161",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 하인리히"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센의 알렉산더"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 하인리히의 아버지 헤센의 알렉산더 (위키데이터)",
+   "wd": [
+    "Q444347",
+    "Q316524"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx162",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 하인리히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크의 빅토리아 에우헤니아의 아버지 바텐베르크 공자 하인리히 (위키데이터)",
+   "wd": [
+    "Q160001",
+    "Q444347"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx163",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 요아힘 폰 프로이센 왕자"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요아힘 폰 프로이센 왕자의 아버지 빌헬름 2세 (위키데이터)",
+   "wd": [
+    "Q60371",
+    "Q2677"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx164",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 요아힘 폰 프로이센 왕자"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요아힘 폰 프로이센 왕자의 어머니 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아 (위키데이터)",
+   "wd": [
+    "Q60371",
+    "Q161247"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx165",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 아이텔 프리드리히 폰 프로이센 왕자"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이텔 프리드리히 폰 프로이센 왕자의 아버지 빌헬름 2세 (위키데이터)",
+   "wd": [
+    "Q62056",
+    "Q2677"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx166",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 아이텔 프리드리히 폰 프로이센 왕자"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이텔 프리드리히 폰 프로이센 왕자의 어머니 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아 (위키데이터)",
+   "wd": [
+    "Q62056",
+    "Q161247"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx167",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 헤센의 알렉산더"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센의 알렉산더의 아버지 루트비히 2세 (위키데이터)",
+   "wd": [
+    "Q316524",
+    "Q166701"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx168",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 헤센의 알렉산더"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 Princess Wilhelmine of Baden"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센의 알렉산더의 어머니 Princess Wilhelmine of Baden (위키데이터)",
+   "wd": [
+    "Q316524",
+    "Q57533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx169",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx170",
+   "type": "family",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루프레히트 폰 바이에른 왕세자"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Queen Maria Theresa of Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루프레히트 폰 바이에른 왕세자의 어머니 Queen Maria Theresa of Bavaria (위키데이터)",
+   "wd": [
+    "Q44893",
+    "Q235183"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx171",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 빅토리아의 어머니 영국의 알리체 (위키데이터)",
+   "wd": [
+    "Q57658",
+    "Q155566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx172",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 그리스와 덴마크의 공주 엘레니"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 엘레니의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q162177",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx173",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 그리스와 덴마크의 이레네"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 이레네의 어머니 프로이센의 소피아 (위키데이터)",
+   "wd": [
+    "Q236770",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx174",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 헤센의 이레네"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센의 이레네의 어머니 영국의 알리체 (위키데이터)",
+   "wd": [
+    "Q233990",
+    "Q155566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx175",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국의 알리체의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q155566",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx176",
+   "type": "family",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국의 알리체의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q155566",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx177",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프로이센의 소피아의 아버지 프리드리히 3세 (위키데이터)",
+   "wd": [
+    "Q155822",
+    "Q58600"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx178",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프린세스 로열 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프로이센의 소피아의 어머니 프린세스 로열 빅토리아 (위키데이터)",
+   "wd": [
+    "Q155822",
+    "Q116728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx179",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프로이센의 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 1세와 프로이센의 소피아는 부부 (위키데이터)",
+   "wd": [
+    "Q152099",
+    "Q155822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx180",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 작센바이마르아이제나흐의 아우구스타"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센바이마르아이제나흐의 아우구스타와 빌헬름 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q57541",
+    "Q150652"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx181",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈베린 여공작 체칠리에"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 독일 황태자 빌헬름"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린 여공작 체칠리에와 독일 황태자 빌헬름은 부부 (위키데이터)",
+   "wd": [
+    "Q235812",
+    "Q57621"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx182",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 메클렌부르크슈트렐리츠의 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 3세와 메클렌부르크슈트렐리츠의 루이제는 부부 (위키데이터)",
+   "wd": [
+    "Q37134",
+    "Q156723"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx183",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Auguste von Harrach"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 3세와 Auguste von Harrach는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q37134",
+    "Q66525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx184",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 빌헬름 4세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 바이에른의 엘리자베트 루도비카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 빌헬름 4세와 바이에른의 엘리자베트 루도비카는 부부 (위키데이터)",
+   "wd": [
+    "Q57180",
+    "Q57209"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx185",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 에른스트 아우구스트 1세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 메클렌부르크슈트렐리츠의 프레데리케"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 1세와 메클렌부르크슈트렐리츠의 프레데리케는 부부 (위키데이터)",
+   "wd": [
+    "Q162302",
+    "Q237990"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx186",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 게오르크 5세"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 Marie of Saxe-Altenburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게오르크 5세와 Marie of Saxe-Altenburg는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q57428",
+    "Q61452"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx187",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 에른스트 아우구스트 폰 하노버"
+   },
+   "b": {
+    "entity": "hx_hanover",
+    "person": "故 프로이센의 빅토리아 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 폰 하노버와 프로이센의 빅토리아 루이제는 부부 (위키데이터)",
+   "wd": [
+    "Q57672",
+    "Q57529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx188",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hanover",
+    "person": "故 하노버의 프레데리키"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 파블로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하노버의 프레데리키와 파블로스는 부부 (위키데이터)",
+   "wd": [
+    "Q61351",
+    "Q155394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx189",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 에른스트 루트비히 폰 헤센 대공"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 작센코부르크고타의 빅토리아 멜리타"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "에른스트 루트비히 폰 헤센 대공과 작센코부르크고타의 빅토리아 멜리타는 부부 (위키데이터)",
+   "wd": [
+    "Q57507",
+    "Q164500"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx190",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 에른스트 루트비히 폰 헤센 대공"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 엘레오노레 추 졸름호엔졸름리히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 루트비히 폰 헤센 대공과 엘레오노레 추 졸름호엔졸름리히는 부부 (위키데이터)",
+   "wd": [
+    "Q57507",
+    "Q62549"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx191",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 게오르크 도나투스 폰 헤센다름슈타트"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 그리스와 덴마크의 공주 체칠리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게오르크 도나투스 폰 헤센다름슈타트와 그리스와 덴마크의 공주 체칠리아는 부부 (위키데이터)",
+   "wd": [
+    "Q60737",
+    "Q236196"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx192",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공작 막시밀리안 요제프"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른 공주 루도비카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공작 막시밀리안 요제프와 바이에른 공주 루도비카는 부부 (위키데이터)",
+   "wd": [
+    "Q434826",
+    "Q57531"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx193",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 율리아 하우케"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센의 알렉산더"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "율리아 하우케와 헤센의 알렉산더는 부부 (위키데이터)",
+   "wd": [
+    "Q237311",
+    "Q316524"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx194",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 1세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Therese of Saxe-Hildburghausen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 1세와 Therese of Saxe-Hildburghausen는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q44361",
+    "Q233198"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx195",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 오톤"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 올덴부르크의 아말리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오톤과 올덴부르크의 아말리아는 부부 (위키데이터)",
+   "wd": [
+    "Q77067",
+    "Q60295"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx196",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 막시밀리안 2세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Marie of Prussia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 2세와 Marie of Prussia는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q44530",
+    "Q234237"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx197",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 영국의 알리체"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 4세와 영국의 알리체는 부부 (위키데이터)",
+   "wd": [
+    "Q164498",
+    "Q155566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx198",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 4세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 Alexandrine von Hutten-Czapska"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 4세와 Alexandrine von Hutten-Czapska는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q164498",
+    "Q2643793"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx199",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루트비히 3세"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 Queen Maria Theresa of Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 3세와 Queen Maria Theresa of Bavaria는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q44393",
+    "Q235183"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx200",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 루트비히 3세"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 Princess Mathilde Caroline of Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루트비히 3세와 Princess Mathilde Caroline of Bavaria는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q57508",
+    "Q60796"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx201",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 안드레아스와 바텐베르크 공녀 앨리스는 부부 (위키데이터)",
+   "wd": [
+    "Q156531",
+    "Q116062"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx202",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 루이스와 헤센 공녀 빅토리아는 부부 (위키데이터)",
+   "wd": [
+    "Q57468",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx203",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hesse",
+    "person": "故 바텐베르크 공자 하인리히"
+   },
+   "b": {
+    "entity": "hx_hesse",
+    "person": "故 영국 공주 베아트리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 하인리히와 영국 공주 베아트리스는 부부 (위키데이터)",
+   "wd": [
+    "Q444347",
+    "Q158140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx204",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 요아힘 폰 프로이센 왕자"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Princess Marie Auguste of Anhalt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요아힘 폰 프로이센 왕자와 Princess Marie Auguste of Anhalt는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q60371",
+    "Q63014"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx205",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 아이텔 프리드리히 폰 프로이센 왕자"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 Duchess Sophia Charlotte of Oldenburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이텔 프리드리히 폰 프로이센 왕자와 Duchess Sophia Charlotte of Oldenburg는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q62056",
+    "Q62550"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx206",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루프레히트 폰 바이에른 왕세자"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 바이에른의 마리 가브리엘레 여공작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루프레히트 폰 바이에른 왕세자와 바이에른의 마리 가브리엘레 여공작은 부부 (위키데이터)",
+   "wd": [
+    "Q44893",
+    "Q61450"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx207",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_wittelsbach",
+    "person": "故 루프레히트 폰 바이에른 왕세자"
+   },
+   "b": {
+    "entity": "hx_wittelsbach",
+    "person": "故 룩셈부르크 공녀 안토니아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루프레히트 폰 바이에른 왕세자와 룩셈부르크 공녀 안토니아는 부부 (위키데이터)",
+   "wd": [
+    "Q44893",
+    "Q266142"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx208",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 헤센의 이레네"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 알베르트 빌헬름 하인리히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센의 이레네와 알베르트 빌헬름 하인리히는 부부 (위키데이터)",
+   "wd": [
+    "Q233990",
+    "Q57569"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

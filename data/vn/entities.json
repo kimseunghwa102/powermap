@@ -109,6 +109,23 @@
    "ptadd": true
   },
   {
+   "id": "amplegal",
+   "name": "AMP 리걸(AMP Legal)",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "하노이의 기업 법률 자문 회사(Công ty Luật TNHH AMP Legal). 금융·은행, 기업 분쟁, 투자, 부동산·건설, 증권, 에너지·광물 자문. 회사 사이트 기준"
+  },
+  {
+   "id": "lohoi",
+   "name": "반부패 운동(\"불타는 화로\")",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "응우옌푸쫑 전 총비서가 이끈 반부패 운동. 기업인·고위 관료 다수가 기소됨",
+   "pol": true
+  },
+  {
    "id": "hx_hcm",
    "name": "호찌민 가문",
    "kind": "family",
@@ -137,23 +154,6 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": true,
    "hist": 1
-  },
-  {
-   "id": "amplegal",
-   "name": "AMP 리걸(AMP Legal)",
-   "kind": "family",
-   "sector": "금융",
-   "count": null,
-   "note": "하노이의 기업 법률 자문 회사(Công ty Luật TNHH AMP Legal). 금융·은행, 기업 분쟁, 투자, 부동산·건설, 증권, 에너지·광물 자문. 회사 사이트 기준"
-  },
-  {
-   "id": "lohoi",
-   "name": "반부패 운동(\"불타는 화로\")",
-   "kind": "family",
-   "sector": "정관계",
-   "count": null,
-   "note": "응우옌푸쫑 전 총비서가 이끈 반부패 운동. 기업인·고위 관료 다수가 기소됨",
-   "pol": true
   }
  ]
 }

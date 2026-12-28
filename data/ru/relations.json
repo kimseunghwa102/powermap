@@ -1047,6 +1047,2026 @@
    "hist": 1
   },
   {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Samuel Skowroński"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "예카테리나 1세의 아버지 Samuel Skowroński (위키데이터)",
+   "wd": [
+    "Q15208",
+    "Q56260323"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Dorothea Skowrońska"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "예카테리나 1세의 어머니 Dorothea Skowrońska (위키데이터)",
+   "wd": [
+    "Q15208",
+    "Q56260324"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 옐리자베타 페트로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "옐리자베타 페트로브나의 어머니 예카테리나 1세 (위키데이터)",
+   "wd": [
+    "Q130752",
+    "Q15208"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 안나 이바노브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 이반 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안나 이바노브나의 아버지 이반 5세 (위키데이터)",
+   "wd": [
+    "Q160165",
+    "Q183698"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 안나 이바노브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Praskovia Saltykova"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안나 이바노브나의 어머니 Praskovia Saltykova (위키데이터)",
+   "wd": [
+    "Q160165",
+    "Q256222"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉세이 미하일로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 미하일 1세 표도로비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉세이 미하일로비치의 아버지 미하일 1세 표도로비치 (위키데이터)",
+   "wd": [
+    "Q7731",
+    "Q181915"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉세이 미하일로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 예브도키야 스트레시네바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉세이 미하일로비치의 어머니 예브도키야 스트레시네바 (위키데이터)",
+   "wd": [
+    "Q7731",
+    "Q255429"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 콘스탄티노스 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄티노스 1세의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q152099",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 안나 파블로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 안나 파블로브나의 아버지 파벨 1세 (위키데이터)",
+   "wd": [
+    "Q160800",
+    "Q15189"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 프리드리히 빌헬름 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나의 아버지 프리드리히 빌헬름 3세 (위키데이터)",
+   "wd": [
+    "Q57207",
+    "Q37134"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 메클렌부르크슈트렐리츠의 루이제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나의 어머니 메클렌부르크슈트렐리츠의 루이제 (위키데이터)",
+   "wd": [
+    "Q57207",
+    "Q156723"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 콘스탄틴 니콜라예비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 콘스탄틴 니콜라예비치의 어머니 알렉산드라 표도로브나 (위키데이터)",
+   "wd": [
+    "Q446724",
+    "Q57207"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드르 1세의 아버지 파벨 1세 (위키데이터)",
+   "wd": [
+    "Q15193",
+    "Q15189"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드르 1세의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q15193",
+    "Q57632"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 옐리자베타 페트로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 표트르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "옐리자베타 페트로브나의 아버지 표트르 1세 (위키데이터)",
+   "wd": [
+    "Q130752",
+    "Q8479"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 타티야나 니콜라예브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "타티야나 니콜라예브나 여대공의 아버지 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q158148",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 타티야나 니콜라예브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "타티야나 니콜라예브나 여대공의 어머니 알렉산드라 표도로브나 (위키데이터)",
+   "wd": [
+    "Q158148",
+    "Q152094"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 마리야 알렉산드로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 마리야 알렉산드로브나의 아버지 알렉산드르 2세 (위키데이터)",
+   "wd": [
+    "Q158154",
+    "Q83171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 마리야 알렉산드로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 마리야 알렉산드로브나의 어머니 마리 폰 헤센다름슈타트 대공녀 (위키데이터)",
+   "wd": [
+    "Q158154",
+    "Q155585"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 올가 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올가 알렉산드로브나 여대공의 아버지 알렉산드르 3세 (위키데이터)",
+   "wd": [
+    "Q163176",
+    "Q120180"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 올가 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올가 알렉산드로브나 여대공의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q163176",
+    "Q153601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리야 니콜라예브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리야 니콜라예브나 여대공의 아버지 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q155422",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리야 니콜라예브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리야 니콜라예브나 여대공의 어머니 알렉산드라 표도로브나 (위키데이터)",
+   "wd": [
+    "Q155422",
+    "Q152094"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 헤센 공녀 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 루트비히 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 엘리자베트의 아버지 루트비히 4세 (위키데이터)",
+   "wd": [
+    "Q58063",
+    "Q164498"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 헤센 공녀 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 영국의 알리체"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 엘리자베트의 어머니 영국의 알리체 (위키데이터)",
+   "wd": [
+    "Q58063",
+    "Q155566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 Grand Duke Dmitri Pavlovich of Russia"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 헤센 공녀 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Grand Duke Dmitri Pavlovich of Russia의 어머니 헤센 공녀 엘리자베트 (위키데이터)",
+   "wd": [
+    "Q372954",
+    "Q58063"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 블라디미르 알렉산드로비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘레나 블라디미로브나 여대공의 아버지 러시아 대공 블라디미르 알렉산드로비치 (위키데이터)",
+   "wd": [
+    "Q232483",
+    "Q312819"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 메클렌부르크슈베린의 마리 대공비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘레나 블라디미로브나 여대공의 어머니 메클렌부르크슈베린의 마리 대공비 (위키데이터)",
+   "wd": [
+    "Q232483",
+    "Q231463"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 마리나의 어머니 엘레나 블라디미로브나 여대공 (위키데이터)",
+   "wd": [
+    "Q170184",
+    "Q232483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 크세니야 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크세니야 알렉산드로브나 여대공의 아버지 알렉산드르 3세 (위키데이터)",
+   "wd": [
+    "Q165113",
+    "Q120180"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 크세니야 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크세니야 알렉산드로브나 여대공의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q165113",
+    "Q153601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 이리나 알렉산드로브나 유수포바"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 크세니야 알렉산드로브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이리나 알렉산드로브나 유수포바의 어머니 크세니야 알렉산드로브나 여대공 (위키데이터)",
+   "wd": [
+    "Q234230",
+    "Q165113"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 이반 6세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Duke Anthony Ulrich of Brunswick"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이반 6세의 아버지 Duke Anthony Ulrich of Brunswick (위키데이터)",
+   "wd": [
+    "Q151781",
+    "Q64243"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 이반 6세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Anna Leopoldovna"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이반 6세의 어머니 Anna Leopoldovna (위키데이터)",
+   "wd": [
+    "Q151781",
+    "Q159651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 미하일 알렉산드로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 미하일 알렉산드로비치의 아버지 알렉산드르 3세 (위키데이터)",
+   "wd": [
+    "Q154444",
+    "Q120180"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 미하일 알렉산드로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 미하일 알렉산드로비치의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q154444",
+    "Q153601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 Grand Duke Dmitri Pavlovich of Russia"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 알렉산드로비치 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Grand Duke Dmitri Pavlovich of Russia의 아버지 파벨 알렉산드로비치 대공 (위키데이터)",
+   "wd": [
+    "Q372954",
+    "Q372964"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 Grand Duke Dmitri Pavlovich of Russia"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 그리스와 덴마크의 공주 알렉산드라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Grand Duke Dmitri Pavlovich of Russia의 어머니 그리스와 덴마크의 공주 알렉산드라 (위키데이터)",
+   "wd": [
+    "Q372954",
+    "Q232728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 키릴 블라디미로비치 로마노프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 블라디미르 알렉산드로비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "키릴 블라디미로비치 로마노프의 아버지 러시아 대공 블라디미르 알렉산드로비치 (위키데이터)",
+   "wd": [
+    "Q160948",
+    "Q312819"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 키릴 블라디미로비치 로마노프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 메클렌부르크슈베린의 마리 대공비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "키릴 블라디미로비치 로마노프의 어머니 메클렌부르크슈베린의 마리 대공비 (위키데이터)",
+   "wd": [
+    "Q160948",
+    "Q231463"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 블라디미르 키릴로비치 로마노프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 키릴 블라디미로비치 로마노프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "블라디미르 키릴로비치 로마노프의 아버지 키릴 블라디미로비치 로마노프 (위키데이터)",
+   "wd": [
+    "Q382226",
+    "Q160948"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx083",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 콘스탄틴 파블로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄틴 파블로비치의 아버지 파벨 1세 (위키데이터)",
+   "wd": [
+    "Q161106",
+    "Q15189"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx084",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 콘스탄틴 파블로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄틴 파블로비치의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q161106",
+    "Q57632"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx085",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 콘스탄틴 니콜라예비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 콘스탄틴 니콜라예비치의 아버지 니콜라이 1세 (위키데이터)",
+   "wd": [
+    "Q446724",
+    "Q130734"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx086",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 콘스탄틴 니콜라예비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 올가 콘스탄티노브나의 아버지 러시아 대공 콘스탄틴 니콜라예비치 (위키데이터)",
+   "wd": [
+    "Q155178",
+    "Q446724"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx087",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 블라디미르 키릴로비치 로마노프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 작센코부르크고타의 빅토리아 멜리타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "블라디미르 키릴로비치 로마노프의 어머니 작센코부르크고타의 빅토리아 멜리타 (위키데이터)",
+   "wd": [
+    "Q382226",
+    "Q164500"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx088",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 세르게이 알렉산드로비치 대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세르게이 알렉산드로비치 대공의 아버지 알렉산드르 2세 (위키데이터)",
+   "wd": [
+    "Q248900",
+    "Q83171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx089",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 세르게이 알렉산드로비치 대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세르게이 알렉산드로비치 대공의 어머니 마리 폰 헤센다름슈타트 대공녀 (위키데이터)",
+   "wd": [
+    "Q248900",
+    "Q155585"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx090",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 블라디미르 알렉산드로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 블라디미르 알렉산드로비치의 아버지 알렉산드르 2세 (위키데이터)",
+   "wd": [
+    "Q312819",
+    "Q83171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx091",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 블라디미르 알렉산드로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 블라디미르 알렉산드로비치의 어머니 마리 폰 헤센다름슈타트 대공녀 (위키데이터)",
+   "wd": [
+    "Q312819",
+    "Q155585"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx092",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 알렉산드르 미하일로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Grand Duke Michael Nikolaevich of Russia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 알렉산드르 미하일로비치의 아버지 Grand Duke Michael Nikolaevich of Russia (위키데이터)",
+   "wd": [
+    "Q464626",
+    "Q161199"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx093",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 알렉산드르 미하일로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Princess Cecilie of Baden"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 알렉산드르 미하일로비치의 어머니 Princess Cecilie of Baden (위키데이터)",
+   "wd": [
+    "Q464626",
+    "Q234055"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx094",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 이리나 알렉산드로브나 유수포바"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 알렉산드르 미하일로비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이리나 알렉산드로브나 유수포바의 아버지 러시아 대공 알렉산드르 미하일로비치 (위키데이터)",
+   "wd": [
+    "Q234230",
+    "Q464626"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx095",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "니콜라이 1세의 아버지 파벨 1세 (위키데이터)",
+   "wd": [
+    "Q130734",
+    "Q15189"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx096",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "니콜라이 1세의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q130734",
+    "Q57632"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx097",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Princess Alexandra of Saxe-Altenburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 올가 콘스탄티노브나의 어머니 Princess Alexandra of Saxe-Altenburg (위키데이터)",
+   "wd": [
+    "Q155178",
+    "Q57950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx098",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 요르요스"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q170396",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx099",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 니콜라오스의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q170160",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx100",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 왕자 안드레아스의 어머니 러시아의 올가 콘스탄티노브나 (위키데이터)",
+   "wd": [
+    "Q156531",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx101",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 루트비히 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 폰 헤센다름슈타트 대공녀의 아버지 루트비히 2세 (위키데이터)",
+   "wd": [
+    "Q155585",
+    "Q166701"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx102",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 August von Senarclens de Grancy"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 폰 헤센다름슈타트 대공녀의 아버지 August von Senarclens de Grancy (위키데이터)",
+   "wd": [
+    "Q155585",
+    "Q68351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx103",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Princess Wilhelmine of Baden"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 폰 헤센다름슈타트 대공녀의 어머니 Princess Wilhelmine of Baden (위키데이터)",
+   "wd": [
+    "Q155585",
+    "Q57533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx104",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 미하일 1세 표도로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Patriarch Philaret of Moscow"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하일 1세 표도로비치의 아버지 Patriarch Philaret of Moscow (위키데이터)",
+   "wd": [
+    "Q181915",
+    "Q547759"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx105",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 미하일 1세 표도로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Xenia Shestova"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하일 1세 표도로비치의 어머니 Xenia Shestova (위키데이터)",
+   "wd": [
+    "Q181915",
+    "Q1606335"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx106",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 표트르 3세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 홀슈타인-고트로프 공작 카를 프리드리히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "표트르 3세의 아버지 홀슈타인-고트로프 공작 카를 프리드리히 (위키데이터)",
+   "wd": [
+    "Q151789",
+    "Q57852"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx107",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 표트르 3세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 안나 페트로브나 황태녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "표트르 3세의 어머니 안나 페트로브나 황태녀 (위키데이터)",
+   "wd": [
+    "Q151789",
+    "Q153319"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx108",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 표트르 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파벨 1세의 아버지 표트르 3세 (위키데이터)",
+   "wd": [
+    "Q15189",
+    "Q151789"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx109",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 펠릭스 유수포프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Feliks Sumarokov-Elston"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠릭스 유수포프의 아버지 Feliks Sumarokov-Elston (위키데이터)",
+   "wd": [
+    "Q312997",
+    "Q3068156"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx110",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 펠릭스 유수포프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Zinaida Yusupova"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠릭스 유수포프의 어머니 Zinaida Yusupova (위키데이터)",
+   "wd": [
+    "Q312997",
+    "Q899088"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx111",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파벨 1세의 어머니 예카테리나 2세 (위키데이터)",
+   "wd": [
+    "Q15189",
+    "Q36450"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx112",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 표트르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "예카테리나 1세와 표트르 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q15208",
+    "Q8479"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx113",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Johann Kruse"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "예카테리나 1세와 Johann Kruse는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q15208",
+    "Q19618568"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx114",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 안나 이바노브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Frederick William Kettler"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안나 이바노브나와 Frederick William Kettler는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q160165",
+    "Q63494"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx115",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉세이 미하일로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리야 밀로슬랍스카야"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉세이 미하일로비치와 마리야 밀로슬랍스카야는 부부 (위키데이터)",
+   "wd": [
+    "Q7731",
+    "Q259907"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx116",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉세이 미하일로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Natalya Naryshkina"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉세이 미하일로비치와 Natalya Naryshkina는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q7731",
+    "Q241797"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx117",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나와 니콜라이 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q57207",
+    "Q130734"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx118",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 엘리자베타 알렉세예브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드르 1세와 엘리자베타 알렉세예브나는 부부 (위키데이터)",
+   "wd": [
+    "Q15193",
+    "Q168664"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx119",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 옐리자베타 페트로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Alexey Razumovsky"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "옐리자베타 페트로브나와 Alexey Razumovsky는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q130752",
+    "Q918514"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx120",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 옐리자베타 페트로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Charles Augustus of Holstein-Gottorp"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "옐리자베타 페트로브나와 Charles Augustus of Holstein-Gottorp는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q130752",
+    "Q72941"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx121",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 요르요스 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 올가 콘스탄티노브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 1세와 러시아의 올가 콘스탄티노브나는 부부 (위키데이터)",
+   "wd": [
+    "Q17142",
+    "Q155178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx122",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아의 마리야 알렉산드로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알프레트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 마리야 알렉산드로브나와 알프레트는 부부 (위키데이터)",
+   "wd": [
+    "Q158154",
+    "Q158143"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx123",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 올가 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Duke Peter Alexandrovich of Oldenburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올가 알렉산드로브나 여대공과 Duke Peter Alexandrovich of Oldenburg는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q163176",
+    "Q682770"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx124",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 올가 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Nikolai Kulikovsky"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올가 알렉산드로브나 여대공과 Nikolai Kulikovsky는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q163176",
+    "Q829235"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx125",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 헤센 공녀 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 세르게이 알렉산드로비치 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센 공녀 엘리자베트와 세르게이 알렉산드로비치 대공은 부부 (위키데이터)",
+   "wd": [
+    "Q58063",
+    "Q248900"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx126",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘레나 블라디미로브나 여대공과 그리스와 덴마크의 왕자 니콜라오스는 부부 (위키데이터)",
+   "wd": [
+    "Q232483",
+    "Q170160"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx127",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 크세니야 알렉산드로브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 알렉산드르 미하일로비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크세니야 알렉산드로브나 여대공과 러시아 대공 알렉산드르 미하일로비치는 부부 (위키데이터)",
+   "wd": [
+    "Q165113",
+    "Q464626"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx128",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 미하일 알렉산드로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Natalia Brasova"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 미하일 알렉산드로비치와 Natalia Brasova는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q154444",
+    "Q273971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx129",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 Grand Duke Dmitri Pavlovich of Russia"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Audrey Emery"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Grand Duke Dmitri Pavlovich of Russia와(과) Audrey Emery는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q372954",
+    "Q450692"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx130",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 키릴 블라디미로비치 로마노프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 작센코부르크고타의 빅토리아 멜리타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "키릴 블라디미로비치 로마노프와 작센코부르크고타의 빅토리아 멜리타는 부부 (위키데이터)",
+   "wd": [
+    "Q160948",
+    "Q164500"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx131",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 콘스탄틴 파블로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Princess Juliane of Saxe-Coburg and Gotha"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄틴 파블로비치와 Princess Juliane of Saxe-Coburg and Gotha는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q161106",
+    "Q60601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx132",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 콘스탄틴 파블로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Joanna Grudzińska"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘스탄틴 파블로비치와 Joanna Grudzińska는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q161106",
+    "Q433967"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx133",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 콘스탄틴 니콜라예비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Princess Alexandra of Saxe-Altenburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 콘스탄틴 니콜라예비치와 Princess Alexandra of Saxe-Altenburg는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q446724",
+    "Q57950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx134",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 블라디미르 키릴로비치 로마노프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Princess Leonida Bagration of Mukhrani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "블라디미르 키릴로비치 로마노프와 Princess Leonida Bagration of Mukhrani는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q382226",
+    "Q788565"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx135",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 대공 블라디미르 알렉산드로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 메클렌부르크슈베린의 마리 대공비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 대공 블라디미르 알렉산드로비치와 메클렌부르크슈베린의 마리 대공비는 부부 (위키데이터)",
+   "wd": [
+    "Q312819",
+    "Q231463"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx136",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리 폰 헤센다름슈타트 대공녀"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 폰 헤센다름슈타트 대공녀와 알렉산드르 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q155585",
+    "Q83171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx137",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 미하일 1세 표도로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Maria Dolgorukova"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하일 1세 표도로비치와 Maria Dolgorukova는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q181915",
+    "Q273633"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx138",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 미하일 1세 표도로비치"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 예브도키야 스트레시네바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미하일 1세 표도로비치와 예브도키야 스트레시네바는 부부 (위키데이터)",
+   "wd": [
+    "Q181915",
+    "Q255429"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx139",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 표트르 3세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 예카테리나 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "표트르 3세와 예카테리나 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q151789",
+    "Q36450"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx140",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 펠릭스 유수포프"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 이리나 알렉산드로브나 유수포바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠릭스 유수포프와 이리나 알렉산드로브나 유수포바는 부부 (위키데이터)",
+   "wd": [
+    "Q312997",
+    "Q234230"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx141",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 Natalia Alexeievna of Russia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파벨 1세와 Natalia Alexeievna of Russia는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q15189",
+    "Q57671"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx142",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 파벨 1세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파벨 1세와 마리아 표도로브나는 부부 (위키데이터)",
+   "wd": [
+    "Q15189",
+    "Q57632"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

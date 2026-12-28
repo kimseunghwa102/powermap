@@ -1728,6 +1728,786 @@
    "hist": 1
   },
   {
+   "id": "hx066",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 샤를 10세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 도팽 루이 페르디낭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를 10세의 아버지 도팽 루이 페르디낭 (위키데이터)",
+   "wd": [
+    "Q7758",
+    "Q1127464"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 샤를 10세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 작센 공녀 마리아 요제파"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를 10세의 어머니 작센 공녀 마리아 요제파 (위키데이터)",
+   "wd": [
+    "Q7758",
+    "Q163043"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 4세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙투안 드 방돔 공작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 4세의 아버지 앙투안 드 방돔 공작 (위키데이터)",
+   "wd": [
+    "Q936976",
+    "Q310334"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 4세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 잔 달브레"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 4세의 어머니 잔 달브레 (위키데이터)",
+   "wd": [
+    "Q936976",
+    "Q229286"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 13세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 13세의 아버지 앙리 4세 (위키데이터)",
+   "wd": [
+    "Q737533",
+    "Q936976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 요제프 2세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 2세의 어머니 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q76555",
+    "Q131706"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 레오폴트 2세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴트 2세의 어머니 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q151321",
+    "Q131706"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 5세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 샤를페르디낭 다르투아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 5세의 아버지 샤를페르디낭 다르투아 (위키데이터)",
+   "wd": [
+    "Q88851",
+    "Q464657"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 5세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 카롤린 드 부르봉 시실리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 5세의 어머니 마리 카롤린 드 부르봉 시실리아 (위키데이터)",
+   "wd": [
+    "Q88851",
+    "Q234931"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 14세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 13세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 14세의 아버지 루이 13세 (위키데이터)",
+   "wd": [
+    "Q7742",
+    "Q737533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 14세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 오스트리아의 앤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 14세의 어머니 오스트리아의 앤 (위키데이터)",
+   "wd": [
+    "Q7742",
+    "Q151209"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 앙투아네트"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 프란츠 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 앙투아네트의 아버지 프란츠 1세 (위키데이터)",
+   "wd": [
+    "Q47365",
+    "Q151075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 앙투아네트"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 앙투아네트의 어머니 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q47365",
+    "Q131706"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 17세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 앙투아네트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 17세의 어머니 마리 앙투아네트 (위키데이터)",
+   "wd": [
+    "Q49765",
+    "Q47365"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리아 테레지아"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 카를 6세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아 테레지아의 아버지 카를 6세 (위키데이터)",
+   "wd": [
+    "Q131706",
+    "Q150665"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리아 테레지아"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 브라운슈바이크볼펜뷔텔의 엘리자베트 크리스티네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아 테레지아의 어머니 브라운슈바이크볼펜뷔텔의 엘리자베트 크리스티네 (위키데이터)",
+   "wd": [
+    "Q131706",
+    "Q57528"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 16세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 도팽 루이 페르디낭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 16세의 아버지 도팽 루이 페르디낭 (위키데이터)",
+   "wd": [
+    "Q7732",
+    "Q1127464"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx083",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 16세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 작센 공녀 마리아 요제파"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 16세의 어머니 작센 공녀 마리아 요제파 (위키데이터)",
+   "wd": [
+    "Q7732",
+    "Q163043"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx084",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 17세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 16세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 17세의 아버지 루이 16세 (위키데이터)",
+   "wd": [
+    "Q49765",
+    "Q7732"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx085",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 15세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 부르고뉴 공작 도팽 루이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 15세의 아버지 부르고뉴 공작 도팽 루이 (위키데이터)",
+   "wd": [
+    "Q7738",
+    "Q1127505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx086",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 15세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 아델라이드 드 사부아 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 15세의 어머니 마리 아델라이드 드 사부아 왕녀 (위키데이터)",
+   "wd": [
+    "Q7738",
+    "Q231409"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx087",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 18세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 도팽 루이 페르디낭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 18세의 아버지 도팽 루이 페르디낭 (위키데이터)",
+   "wd": [
+    "Q7750",
+    "Q1127464"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx088",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 18세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 작센 공녀 마리아 요제파"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 18세의 어머니 작센 공녀 마리아 요제파 (위키데이터)",
+   "wd": [
+    "Q7750",
+    "Q163043"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx089",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 13세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 드 메디시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 13세의 어머니 마리 드 메디시스 (위키데이터)",
+   "wd": [
+    "Q737533",
+    "Q182021"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx090",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "루이 알퐁소 드 부르봉"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 Prince Alfonso de Bourbon, Duke of Cádiz"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 알퐁소 드 부르봉의 아버지 Prince Alfonso de Bourbon, Duke of Cádiz (위키데이터)",
+   "wd": [
+    "Q1871533",
+    "Q603075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx091",
+   "type": "family",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "루이 알퐁소 드 부르봉"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "Carmen Martínez-Bordiú y Franco"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 알퐁소 드 부르봉의 어머니 Carmen Martínez-Bordiú y Franco (위키데이터)",
+   "wd": [
+    "Q1871533",
+    "Q2939617"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx092",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 샤를 10세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리테레즈 드 사부아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를 10세와 마리테레즈 드 사부아는 부부 (위키데이터)",
+   "wd": [
+    "Q7758",
+    "Q233798"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx093",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 4세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마르그리트 드 발루아"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "앙리 4세와 마르그리트 드 발루아는 부부 (위키데이터)",
+   "wd": [
+    "Q936976",
+    "Q220845"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx094",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 4세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 드 메디시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 4세와 마리 드 메디시스는 부부 (위키데이터)",
+   "wd": [
+    "Q936976",
+    "Q182021"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx095",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 앙리 5세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 Archduchess Maria Theresa, Countess of Chambord"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 5세와 Archduchess Maria Theresa, Countess of Chambord는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q88851",
+    "Q258483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx096",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 14세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 오스트리아의 마리 테레즈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 14세와 오스트리아의 마리 테레즈는 부부 (위키데이터)",
+   "wd": [
+    "Q7742",
+    "Q152549"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx097",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 14세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 맹트농 후작 부인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 14세와 맹트농 후작 부인은 부부 (위키데이터)",
+   "wd": [
+    "Q7742",
+    "Q230670"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx098",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 앙투아네트"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 16세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 앙투아네트와 루이 16세는 부부 (위키데이터)",
+   "wd": [
+    "Q47365",
+    "Q7732"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx099",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 앙투아네트"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 한스 악셀 폰 페르센"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 앙투아네트와 한스 악셀 폰 페르센은 부부 (위키데이터)",
+   "wd": [
+    "Q47365",
+    "Q455071"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx100",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리아 테레지아"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 프란츠 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아 테레지아와 프란츠 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q131706",
+    "Q151075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx101",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 15세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 마리 레슈친스카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 15세와 마리 레슈친스카는 부부 (위키데이터)",
+   "wd": [
+    "Q7738",
+    "Q231674"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx102",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 18세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 Princess Marie Joséphine, Countess of Provence"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 18세와 Princess Marie Joséphine, Countess of Provence는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q7750",
+    "Q231844"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx103",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "故 루이 13세"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "故 오스트리아의 앤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 13세와 오스트리아의 앤은 부부 (위키데이터)",
+   "wd": [
+    "Q737533",
+    "Q151209"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx104",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bourbonfr",
+    "person": "루이 알퐁소 드 부르봉"
+   },
+   "b": {
+    "entity": "hx_bourbonfr",
+    "person": "María Margarita Vargas Santaella"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 알퐁소 드 부르봉과 María Margarita Vargas Santaella는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1871533",
+    "Q3296460"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

@@ -122,6 +122,1346 @@
    "note": "정부가 프록시무스 약 54%, 벨피우스 100%를 보유"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 플랑드르 백작 필리프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세의 아버지 플랑드르 백작 필리프 (위키데이터)",
+   "wd": [
+    "Q55008046",
+    "Q468968"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Marie of Hohenzollern-Sigmaringen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세의 어머니 Princess Marie of Hohenzollern-Sigmaringen (위키데이터)",
+   "wd": [
+    "Q55008046",
+    "Q237968"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 알베르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 3세의 아버지 알베르 1세 (위키데이터)",
+   "wd": [
+    "Q12973",
+    "Q55008046"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 마리아 이오세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 알베르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 마리아 이오세의 아버지 알베르 1세 (위키데이터)",
+   "wd": [
+    "Q72919",
+    "Q55008046"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 보두앵 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보두앵 1세의 아버지 레오폴 3세 (위키데이터)",
+   "wd": [
+    "Q12976",
+    "Q12973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 보두앵 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보두앵 1세의 어머니 스웨덴의 아스트리드 (위키데이터)",
+   "wd": [
+    "Q12976",
+    "Q230238"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 2세의 아버지 레오폴 3세 (위키데이터)",
+   "wd": [
+    "Q3911",
+    "Q12973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 2세의 어머니 스웨덴의 아스트리드 (위키데이터)",
+   "wd": [
+    "Q3911",
+    "Q230238"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "필리프 국왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "필리프 국왕의 아버지 알베르 2세 (위키데이터)",
+   "wd": [
+    "Q155004",
+    "Q3911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 공주 아스트리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 아스트리드의 아버지 알베르 2세 (위키데이터)",
+   "wd": [
+    "Q170194",
+    "Q3911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕자 로랑"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕자 로랑의 아버지 알베르 2세 (위키데이터)",
+   "wd": [
+    "Q700152",
+    "Q3911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 공주 델핀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 델핀의 아버지 알베르 2세 (위키데이터)",
+   "wd": [
+    "Q432537",
+    "Q3911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 베스테르예틀란드 공작 칼 왕자"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 아스트리드의 아버지 베스테르예틀란드 공작 칼 왕자 (위키데이터)",
+   "wd": [
+    "Q230238",
+    "Q793616"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크 공주 잉에보리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 아스트리드의 어머니 덴마크 공주 잉에보리 (위키데이터)",
+   "wd": [
+    "Q230238",
+    "Q234033"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 조제핀샤를로트의 어머니 스웨덴의 아스트리드 (위키데이터)",
+   "wd": [
+    "Q160984",
+    "Q230238"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 카를로타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 카를로타의 아버지 레오폴 1세 (위키데이터)",
+   "wd": [
+    "Q154971",
+    "Q12971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 카를로타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 카를로타의 어머니 오를레앙의 루이즈마리 (위키데이터)",
+   "wd": [
+    "Q154971",
+    "Q72795"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 파비올라 데 모라 이 아라곤"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Gonzalo de Mora y Fernández, Marques de Casa Riera"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파비올라 데 모라 이 아라곤의 아버지 Gonzalo de Mora y Fernández, Marques de Casa Riera (위키데이터)",
+   "wd": [
+    "Q231171",
+    "Q75391554"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 파비올라 데 모라 이 아라곤"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Blanca de Aragón y Carrillo de Albornoz"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파비올라 데 모라 이 아라곤의 어머니 Blanca de Aragón y Carrillo de Albornoz (위키데이터)",
+   "wd": [
+    "Q231171",
+    "Q75391555"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 Elisabeth of Bavaria, Queen of the Belgians"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Karl Theodor, Duke in Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Elisabeth of Bavaria, Queen of the Belgians의 아버지 Karl Theodor, Duke in Bavaria (위키데이터)",
+   "wd": [
+    "Q235186",
+    "Q57972"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 Elisabeth of Bavaria, Queen of the Belgians"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Infanta Maria José, Duchess in Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Elisabeth of Bavaria, Queen of the Belgians의 어머니 Infanta Maria José, Duchess in Bavaria (위키데이터)",
+   "wd": [
+    "Q235186",
+    "Q242180"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Elisabeth of Bavaria, Queen of the Belgians"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 3세의 어머니 Elisabeth of Bavaria, Queen of the Belgians (위키데이터)",
+   "wd": [
+    "Q12973",
+    "Q235186"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 마리아 이오세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Elisabeth of Bavaria, Queen of the Belgians"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 마리아 이오세의 어머니 Elisabeth of Bavaria, Queen of the Belgians (위키데이터)",
+   "wd": [
+    "Q72919",
+    "Q235186"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "엘리자베트 왕세녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "마틸드 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베트 왕세녀의 어머니 마틸드 왕비 (위키데이터)",
+   "wd": [
+    "Q830697",
+    "Q94334"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프란츠 폰 작센코부르크잘펠트 공작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 1세의 아버지 프란츠 폰 작센코부르크잘펠트 공작 (위키데이터)",
+   "wd": [
+    "Q12971",
+    "Q455554"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Countess Augusta Reuss of Ebersdorf"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 1세의 어머니 Countess Augusta Reuss of Ebersdorf (위키데이터)",
+   "wd": [
+    "Q12971",
+    "Q61489"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 2세의 아버지 레오폴 1세 (위키데이터)",
+   "wd": [
+    "Q12967",
+    "Q12971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 플랑드르 백작 필리프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "플랑드르 백작 필리프의 아버지 레오폴 1세 (위키데이터)",
+   "wd": [
+    "Q468968",
+    "Q12971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 2세의 어머니 오를레앙의 루이즈마리 (위키데이터)",
+   "wd": [
+    "Q12967",
+    "Q72795"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에 공주 스테파니"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 스테파니의 아버지 레오폴 2세 (위키데이터)",
+   "wd": [
+    "Q170197",
+    "Q12967"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 조제핀샤를로트의 아버지 레오폴 3세 (위키데이터)",
+   "wd": [
+    "Q160984",
+    "Q12973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 Lilian, Princess of Réthy"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 앙리 발스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lilian, Princess of Réthy의 아버지 앙리 발스 (위키데이터)",
+   "wd": [
+    "Q81179",
+    "Q2199996"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 Lilian, Princess of Réthy"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Anne Marie de Visscher"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lilian, Princess of Réthy의 어머니 Anne Marie de Visscher (위키데이터)",
+   "wd": [
+    "Q81179",
+    "Q75391552"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "앙리"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리의 어머니 벨기에의 조제핀샤를로트 (위키데이터)",
+   "wd": [
+    "Q16004",
+    "Q160984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 비토리오 에마누엘레 디 사보이아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 벨기에의 마리아 이오세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비토리오 에마누엘레 디 사보이아의 어머니 벨기에의 마리아 이오세 (위키데이터)",
+   "wd": [
+    "Q367901",
+    "Q72919"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리 앙리에트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Archduke Joseph, Palatine of Hungary"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아의 마리 앙리에트의 아버지 Archduke Joseph, Palatine of Hungary (위키데이터)",
+   "wd": [
+    "Q234047",
+    "Q319764"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리 앙리에트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Duchess Maria Dorothea of Württemberg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아의 마리 앙리에트의 어머니 Duchess Maria Dorothea of Württemberg (위키데이터)",
+   "wd": [
+    "Q234047",
+    "Q61103"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에 공주 스테파니"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리 앙리에트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 스테파니의 어머니 오스트리아의 마리 앙리에트 (위키데이터)",
+   "wd": [
+    "Q170197",
+    "Q234047"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 루이 필리프 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오를레앙의 루이즈마리의 아버지 루이 필리프 1세 (위키데이터)",
+   "wd": [
+    "Q72795",
+    "Q7771"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Maria Amalia of Naples and Sicily"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오를레앙의 루이즈마리의 어머니 Maria Amalia of Naples and Sicily (위키데이터)",
+   "wd": [
+    "Q72795",
+    "Q231457"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 플랑드르 백작 필리프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "플랑드르 백작 필리프의 어머니 오를레앙의 루이즈마리 (위키데이터)",
+   "wd": [
+    "Q468968",
+    "Q72795"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "필리프 국왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "벨기에 왕비 파올라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "필리프 국왕의 어머니 벨기에 왕비 파올라 (위키데이터)",
+   "wd": [
+    "Q155004",
+    "Q31129"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕자 로랑"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "벨기에 왕비 파올라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕자 로랑의 어머니 벨기에 왕비 파올라 (위키데이터)",
+   "wd": [
+    "Q700152",
+    "Q31129"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕자 로렌츠"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Robert, Archduke of Austria-Este"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕자 로렌츠의 아버지 Robert, Archduke of Austria-Este (위키데이터)",
+   "wd": [
+    "Q379479",
+    "Q112108"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕자 로렌츠"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Archduchess Margherita, Archduchess of Austria-Este"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕자 로렌츠의 어머니 Archduchess Margherita, Archduchess of Austria-Este (위키데이터)",
+   "wd": [
+    "Q379479",
+    "Q765373"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 공주 아스트리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "벨기에 왕비 파올라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 아스트리드의 어머니 벨기에 왕비 파올라 (위키데이터)",
+   "wd": [
+    "Q170194",
+    "Q31129"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕비 파올라"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Fulco Ruffo di Calabria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕비 파올라의 아버지 Fulco Ruffo di Calabria (위키데이터)",
+   "wd": [
+    "Q31129",
+    "Q916842"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕비 파올라"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Luisa Gazelli di Rossana"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕비 파올라의 어머니 Luisa Gazelli di Rossana (위키데이터)",
+   "wd": [
+    "Q31129",
+    "Q2796565"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마틸드 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Count Patrick d'Udekem d'Acoz"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마틸드 왕비의 아버지 Count Patrick d'Udekem d'Acoz (위키데이터)",
+   "wd": [
+    "Q94334",
+    "Q1883296"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마틸드 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Anna Maria Komorowska"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마틸드 왕비의 어머니 Anna Maria Komorowska (위키데이터)",
+   "wd": [
+    "Q94334",
+    "Q782582"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 공주 델핀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "시빌 드 셀리 롱샴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 델핀의 어머니 시빌 드 셀리 롱샴 (위키데이터)",
+   "wd": [
+    "Q432537",
+    "Q274797"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Elisabeth of Bavaria, Queen of the Belgians"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세와 Elisabeth of Bavaria, Queen of the Belgians는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q55008046",
+    "Q235186"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 보두앵 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 파비올라 데 모라 이 아라곤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보두앵 1세와 파비올라 데 모라 이 아라곤은 부부 (위키데이터)",
+   "wd": [
+    "Q12976",
+    "Q231171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "알베르 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "벨기에 왕비 파올라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 2세와 벨기에 왕비 파올라는 부부 (위키데이터)",
+   "wd": [
+    "Q3911",
+    "Q31129"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 아스트리드와 레오폴 3세는 부부 (위키데이터)",
+   "wd": [
+    "Q230238",
+    "Q12973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 카를로타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 막시밀리아노 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 카를로타와 막시밀리아노 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q154971",
+    "Q84192"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 웨일스 공녀 샬럿 오거스타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 1세와 웨일스 공녀 샬럿 오거스타는 부부 (위키데이터)",
+   "wd": [
+    "Q12971",
+    "Q132440"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 1세와 오를레앙의 루이즈마리는 부부 (위키데이터)",
+   "wd": [
+    "Q12971",
+    "Q72795"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리 앙리에트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 2세와 오스트리아의 마리 앙리에트는 부부 (위키데이터)",
+   "wd": [
+    "Q12967",
+    "Q234047"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Caroline Lacroix"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 2세와 Caroline Lacroix는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q12967",
+    "Q462124"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 레오폴 3세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Lilian, Princess of Réthy"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴 3세와 Lilian, Princess of Réthy는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q12973",
+    "Q81179"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 장"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장과 벨기에의 조제핀샤를로트는 부부 (위키데이터)",
+   "wd": [
+    "Q15988",
+    "Q160984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 벨기에의 마리아 이오세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 움베르토 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 마리아 이오세와 움베르토 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q72919",
+    "Q187149"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕자 로랑"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "벨기에 왕자빈 클레어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕자 로랑과 벨기에 왕자빈 클레어는 부부 (위키데이터)",
+   "wd": [
+    "Q700152",
+    "Q272191"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 왕자 로렌츠"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "벨기에 공주 아스트리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 왕자 로렌츠와 벨기에 공주 아스트리드는 부부 (위키데이터)",
+   "wd": [
+    "Q379479",
+    "Q170194"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 플랑드르 백작 필리프"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Marie of Hohenzollern-Sigmaringen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "플랑드르 백작 필리프와 Princess Marie of Hohenzollern-Sigmaringen는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q468968",
+    "Q237968"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "벨기에 공주 델핀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "James O'Hare"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 델핀과 James O'Hare는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q432537",
+    "Q129261664"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

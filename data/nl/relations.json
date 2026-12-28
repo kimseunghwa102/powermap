@@ -122,6 +122,1146 @@
    "note": "NLFI가 2008년 국유화한 ABN 암로 지분을 정부 대신 관리"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "베아트릭스 전 여왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 리페비스터펠트의 베른하르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베아트릭스 전 여왕의 아버지 리페비스터펠트의 베른하르트 (위키데이터)",
+   "wd": [
+    "Q29574",
+    "Q57304"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "베아트릭스 전 여왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 율리아나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베아트릭스 전 여왕의 어머니 율리아나 (위키데이터)",
+   "wd": [
+    "Q29574",
+    "Q154946"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 요한 프리소 판 오라녜나사우"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "베아트릭스 전 여왕"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한 프리소 판 오라녜나사우의 어머니 베아트릭스 전 여왕 (위키데이터)",
+   "wd": [
+    "Q352981",
+    "Q29574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 왕자 콘스탄테인"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "베아트릭스 전 여왕"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 왕자 콘스탄테인의 어머니 베아트릭스 전 여왕 (위키데이터)",
+   "wd": [
+    "Q355254",
+    "Q29574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 러시아의 안나 파블로브나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 파벨 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 안나 파블로브나의 아버지 파벨 1세 (위키데이터)",
+   "wd": [
+    "Q160800",
+    "Q15189"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 러시아의 안나 파블로브나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 마리아 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 안나 파블로브나의 어머니 마리아 표도로브나 (위키데이터)",
+   "wd": [
+    "Q160800",
+    "Q57632"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 3세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 러시아의 안나 파블로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 3세의 어머니 러시아의 안나 파블로브나 (위키데이터)",
+   "wd": [
+    "Q125649",
+    "Q160800"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 공주 카타리나아말리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "빌럼알렉산더르 국왕"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 공주 카타리나아말리아의 아버지 빌럼알렉산더르 국왕 (위키데이터)",
+   "wd": [
+    "Q855749",
+    "Q154952"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 공주 카타리나아말리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "막시마 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 공주 카타리나아말리아의 어머니 막시마 왕비 (위키데이터)",
+   "wd": [
+    "Q855749",
+    "Q460960"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 파르마 공작 카를로스 우고"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Prince Xavier, Hereditary Duke of Parma"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파르마 공작 카를로스 우고의 아버지 Prince Xavier, Hereditary Duke of Parma (위키데이터)",
+   "wd": [
+    "Q537914",
+    "Q179728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 파르마 공작 카를로스 우고"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Madeleine de Bourbon"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파르마 공작 카를로스 우고의 어머니 Madeleine de Bourbon (위키데이터)",
+   "wd": [
+    "Q537914",
+    "Q2070381"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 헨드릭"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프리드리히 프란츠 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린의 헨드릭의 아버지 프리드리히 프란츠 2세 (위키데이터)",
+   "wd": [
+    "Q503991",
+    "Q57976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 헨드릭"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Marie of Schwarzburg-Rudolstadt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린의 헨드릭의 어머니 Princess Marie of Schwarzburg-Rudolstadt (위키데이터)",
+   "wd": [
+    "Q503991",
+    "Q154388"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 율리아나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 헨드릭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "율리아나의 아버지 메클렌부르크슈베린의 헨드릭 (위키데이터)",
+   "wd": [
+    "Q154946",
+    "Q503991"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 발데크피르몬트의 엠마"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 George Victor, Prince of Waldeck and Pyrmont"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발데크피르몬트의 엠마의 아버지 George Victor, Prince of Waldeck and Pyrmont (위키데이터)",
+   "wd": [
+    "Q57664",
+    "Q62080"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 발데크피르몬트의 엠마"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Helena of Nassau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발데크피르몬트의 엠마의 어머니 Princess Helena of Nassau (위키데이터)",
+   "wd": [
+    "Q57664",
+    "Q64553"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌헬미나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 발데크피르몬트의 엠마"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌헬미나의 어머니 발데크피르몬트의 엠마 (위키데이터)",
+   "wd": [
+    "Q150747",
+    "Q57664"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 율리아나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌헬미나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "율리아나의 어머니 빌헬미나 (위키데이터)",
+   "wd": [
+    "Q154946",
+    "Q150747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 공주 마르흐릿"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 율리아나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 공주 마르흐릿의 어머니 율리아나 (위키데이터)",
+   "wd": [
+    "Q268821",
+    "Q154946"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 공주 이레너"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 율리아나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 공주 이레너의 어머니 율리아나 (위키데이터)",
+   "wd": [
+    "Q263623",
+    "Q154946"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 호르헤 소레기에타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Don Juan Zorreguieta Bonorino"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호르헤 소레기에타의 아버지 Don Juan Zorreguieta Bonorino (위키데이터)",
+   "wd": [
+    "Q1703956",
+    "Q75573072"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 호르헤 소레기에타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Dona Cesira Stefanini Borella"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호르헤 소레기에타의 어머니 Dona Cesira Stefanini Borella (위키데이터)",
+   "wd": [
+    "Q1703956",
+    "Q75573074"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "막시마 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 호르헤 소레기에타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시마 왕비의 아버지 호르헤 소레기에타 (위키데이터)",
+   "wd": [
+    "Q460960",
+    "Q1703956"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마벨 베셀 스미트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Hendrik Cornelis Los"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마벨 베셀 스미트의 아버지 Hendrik Cornelis Los (위키데이터)",
+   "wd": [
+    "Q269679",
+    "Q75766444"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마벨 베셀 스미트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Florence Kooman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마벨 베셀 스미트의 어머니 Florence Kooman (위키데이터)",
+   "wd": [
+    "Q269679",
+    "Q75491584"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 클라우스 폰암스베르크"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 클라우스 펠릭스 폰 암스베르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클라우스 폰암스베르크의 아버지 클라우스 펠릭스 폰 암스베르크 (위키데이터)",
+   "wd": [
+    "Q159609",
+    "Q2439092"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 클라우스 폰암스베르크"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 괴스타 폰 뎀 부셰하덴하우젠 남작부인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클라우스 폰암스베르크의 어머니 괴스타 폰 뎀 부셰하덴하우젠 남작부인 (위키데이터)",
+   "wd": [
+    "Q159609",
+    "Q2099997"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "빌럼알렉산더르 국왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 클라우스 폰암스베르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼알렉산더르 국왕의 아버지 클라우스 폰암스베르크 (위키데이터)",
+   "wd": [
+    "Q154952",
+    "Q159609"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 요한 프리소 판 오라녜나사우"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 클라우스 폰암스베르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한 프리소 판 오라녜나사우의 아버지 클라우스 폰암스베르크 (위키데이터)",
+   "wd": [
+    "Q352981",
+    "Q159609"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 왕자 콘스탄테인"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 클라우스 폰암스베르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 왕자 콘스탄테인의 아버지 클라우스 폰암스베르크 (위키데이터)",
+   "wd": [
+    "Q355254",
+    "Q159609"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "피터르 반 볼렌호벤"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Pieter van Vollenhoven"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피터르 반 볼렌호벤의 아버지 Pieter van Vollenhoven (위키데이터)",
+   "wd": [
+    "Q301365",
+    "Q76280976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "피터르 반 볼렌호벤"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Jacoba Gijsbertha Stuyling de Lange"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피터르 반 볼렌호벤의 어머니 Jacoba Gijsbertha Stuyling de Lange (위키데이터)",
+   "wd": [
+    "Q301365",
+    "Q76280989"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 리페비스터펠트의 베른하르트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Prince Bernhard of Lippe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리페비스터펠트의 베른하르트의 아버지 Prince Bernhard of Lippe (위키데이터)",
+   "wd": [
+    "Q57304",
+    "Q649601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 리페비스터펠트의 베른하르트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Armgard of Sierstorpff-Cramm"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리페비스터펠트의 베른하르트의 어머니 Armgard of Sierstorpff-Cramm (위키데이터)",
+   "wd": [
+    "Q57304",
+    "Q2802589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 공주 이레너"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 리페비스터펠트의 베른하르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 공주 이레너의 아버지 리페비스터펠트의 베른하르트 (위키데이터)",
+   "wd": [
+    "Q263623",
+    "Q57304"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 공주 마르흐릿"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 리페비스터펠트의 베른하르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 공주 마르흐릿의 아버지 리페비스터펠트의 베른하르트 (위키데이터)",
+   "wd": [
+    "Q268821",
+    "Q57304"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "막시마 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "María del Carmen Cerruti Carricart"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시마 왕비의 어머니 María del Carmen Cerruti Carricart (위키데이터)",
+   "wd": [
+    "Q460960",
+    "Q19368362"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌럼 5세 판 오라녜나사우"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 1세의 아버지 빌럼 5세 판 오라녜나사우 (위키데이터)",
+   "wd": [
+    "Q2079957",
+    "Q312215"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Wilhelmina of Prussia, Princess of Orange"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 1세의 어머니 Wilhelmina of Prussia, Princess of Orange (위키데이터)",
+   "wd": [
+    "Q2079957",
+    "Q58003"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌럼 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 2세의 아버지 빌럼 1세 (위키데이터)",
+   "wd": [
+    "Q154287",
+    "Q2079957"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌헬미나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌럼 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌헬미나의 아버지 빌럼 3세 (위키데이터)",
+   "wd": [
+    "Q150747",
+    "Q125649"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 3세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌럼 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 3세의 아버지 빌럼 2세 (위키데이터)",
+   "wd": [
+    "Q125649",
+    "Q154287"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Wilhelmine of Prussia, Queen of the Netherlands"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 2세의 어머니 Wilhelmine of Prussia, Queen of the Netherlands (위키데이터)",
+   "wd": [
+    "Q154287",
+    "Q236978"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "베아트릭스 전 여왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 클라우스 폰암스베르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베아트릭스 전 여왕과 클라우스 폰암스베르크는 부부 (위키데이터)",
+   "wd": [
+    "Q29574",
+    "Q159609"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 러시아의 안나 파블로브나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌럼 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 안나 파블로브나와 빌럼 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q160800",
+    "Q154287"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 파르마 공작 카를로스 우고"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "네덜란드 공주 이레너"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "파르마 공작 카를로스 우고와 네덜란드 공주 이레너는 부부 (위키데이터)",
+   "wd": [
+    "Q537914",
+    "Q263623"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 헨드릭"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌헬미나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린의 헨드릭과 빌헬미나는 부부 (위키데이터)",
+   "wd": [
+    "Q503991",
+    "Q150747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 발데크피르몬트의 엠마"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 빌럼 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발데크피르몬트의 엠마와 빌럼 3세는 부부 (위키데이터)",
+   "wd": [
+    "Q57664",
+    "Q125649"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 율리아나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 리페비스터펠트의 베른하르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "율리아나와 리페비스터펠트의 베른하르트는 부부 (위키데이터)",
+   "wd": [
+    "Q154946",
+    "Q57304"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 호르헤 소레기에타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Marta López Gil"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "호르헤 소레기에타와 Marta López Gil는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1703956",
+    "Q75837191"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 호르헤 소레기에타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "María del Carmen Cerruti Carricart"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호르헤 소레기에타와 María del Carmen Cerruti Carricart는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1703956",
+    "Q19368362"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "마벨 베셀 스미트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 요한 프리소 판 오라녜나사우"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마벨 베셀 스미트와 요한 프리소 판 오라녜나사우는 부부 (위키데이터)",
+   "wd": [
+    "Q269679",
+    "Q352981"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "네덜란드 왕자 콘스탄테인"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "네덜란드 왕자빈 라우렌틴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네덜란드 왕자 콘스탄테인과 네덜란드 왕자빈 라우렌틴은 부부 (위키데이터)",
+   "wd": [
+    "Q355254",
+    "Q267367"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "피터르 반 볼렌호벤"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "네덜란드 공주 마르흐릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피터르 반 볼렌호벤과 네덜란드 공주 마르흐릿은 부부 (위키데이터)",
+   "wd": [
+    "Q301365",
+    "Q268821"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Wilhelmine of Prussia, Queen of the Netherlands"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 1세와 Wilhelmine of Prussia, Queen of the Netherlands는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q2079957",
+    "Q236978"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Henrietta d'Oultremont"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 1세와 Henrietta d'Oultremont는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q2079957",
+    "Q459481"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 빌럼 3세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Sophie of Württemberg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌럼 3세와 Sophie of Württemberg는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q125649",
+    "Q168674"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

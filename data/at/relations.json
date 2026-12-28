@@ -122,6 +122,1646 @@
    "note": "하젤슈타이너 가문·라이파이젠·UNIQA와 데리파스카의 라스페리아가 슈트라바크 주주(라스페리아 지분은 제재로 동결)"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 5세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 카스티야의 펠리페 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 5세의 아버지 카스티야의 펠리페 1세 (위키데이터)",
+   "wd": [
+    "Q32500",
+    "Q157098"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 5세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 후아나 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 5세의 어머니 후아나 1세 (위키데이터)",
+   "wd": [
+    "Q32500",
+    "Q171136"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 펠리페 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 2세의 아버지 카를 5세 (위키데이터)",
+   "wd": [
+    "Q34417",
+    "Q32500"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오토 프란츠 폰 외스터라이히 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 1세의 아버지 오토 프란츠 폰 외스터라이히 대공 (위키데이터)",
+   "wd": [
+    "Q51068",
+    "Q84470"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 요제파 폰 작센 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 1세의 어머니 마리아 요제파 폰 작센 왕녀 (위키데이터)",
+   "wd": [
+    "Q51068",
+    "Q58016"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 오토의 아버지 카를 1세 (위키데이터)",
+   "wd": [
+    "Q76343",
+    "Q51068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에의 카를로타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 카를로타의 아버지 레오폴 1세 (위키데이터)",
+   "wd": [
+    "Q154971",
+    "Q12971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에의 카를로타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오를레앙의 루이즈마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 카를로타의 어머니 오를레앙의 루이즈마리 (위키데이터)",
+   "wd": [
+    "Q154971",
+    "Q72795"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 기젤라 폰 외스터라이히 여대공"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기젤라 폰 외스터라이히 여대공의 아버지 프란츠 요제프 1세 (위키데이터)",
+   "wd": [
+    "Q231871",
+    "Q51056"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 기젤라 폰 외스터라이히 여대공"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기젤라 폰 외스터라이히 여대공의 어머니 바이에른의 엘리자베트 (위키데이터)",
+   "wd": [
+    "Q231871",
+    "Q150782"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 발레리 폰 외스터라이히 여대공"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 발레리 폰 외스터라이히 여대공의 아버지 프란츠 요제프 1세 (위키데이터)",
+   "wd": [
+    "Q234002",
+    "Q51056"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 발레리 폰 외스터라이히 여대공"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 발레리 폰 외스터라이히 여대공의 어머니 바이에른의 엘리자베트 (위키데이터)",
+   "wd": [
+    "Q234002",
+    "Q150782"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 카를"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 대공 프란츠 카를의 아버지 프란츠 2세 (위키데이터)",
+   "wd": [
+    "Q156659",
+    "Q130834"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 카를"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 나폴리와 시칠리아의 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 대공 프란츠 카를의 어머니 나폴리와 시칠리아의 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q156659",
+    "Q164504"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 카를"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 1세의 아버지 오스트리아 대공 프란츠 카를 (위키데이터)",
+   "wd": [
+    "Q51056",
+    "Q156659"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리아노 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 카를"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리아노 1세의 아버지 오스트리아 대공 프란츠 카를 (위키데이터)",
+   "wd": [
+    "Q84192",
+    "Q156659"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 페르디난트"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 카를 루트비히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 대공 프란츠 페르디난트의 아버지 오스트리아 대공 카를 루트비히 (위키데이터)",
+   "wd": [
+    "Q43063",
+    "Q78519"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 페르디난트"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 안눈치아타 디 보르보네두에시칠리에 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 대공 프란츠 페르디난트의 어머니 마리아 안눈치아타 디 보르보네두에시칠리에 왕녀 (위키데이터)",
+   "wd": [
+    "Q43063",
+    "Q211673"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴트 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 2세의 아버지 레오폴트 2세 (위키데이터)",
+   "wd": [
+    "Q130834",
+    "Q151321"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 스페인의 마리아 루도비카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 2세의 어머니 스페인의 마리아 루도비카 (위키데이터)",
+   "wd": [
+    "Q130834",
+    "Q229826"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 루이즈"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 루이즈의 아버지 프란츠 2세 (위키데이터)",
+   "wd": [
+    "Q157491",
+    "Q130834"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 페르디난트 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 1세의 아버지 프란츠 2세 (위키데이터)",
+   "wd": [
+    "Q183579",
+    "Q130834"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공주 조피"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 1세의 어머니 바이에른 공주 조피 (위키데이터)",
+   "wd": [
+    "Q51056",
+    "Q57653"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 루돌프"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 루돌프의 아버지 프란츠 요제프 1세 (위키데이터)",
+   "wd": [
+    "Q152923",
+    "Q51056"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공작 막시밀리안 요제프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른의 엘리자베트의 아버지 바이에른 공작 막시밀리안 요제프 (위키데이터)",
+   "wd": [
+    "Q150782",
+    "Q434826"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공주 루도비카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른의 엘리자베트의 어머니 바이에른 공주 루도비카 (위키데이터)",
+   "wd": [
+    "Q150782",
+    "Q57531"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 루돌프"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 루돌프의 어머니 바이에른의 엘리자베트 (위키데이터)",
+   "wd": [
+    "Q152923",
+    "Q150782"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 페르디난트 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 나폴리와 시칠리아의 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 1세의 어머니 나폴리와 시칠리아의 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q183579",
+    "Q164504"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에 공주 스테파니"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 스테파니의 아버지 레오폴 2세 (위키데이터)",
+   "wd": [
+    "Q170197",
+    "Q12967"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 요제프 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 2세의 아버지 프란츠 1세 (위키데이터)",
+   "wd": [
+    "Q76555",
+    "Q151075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 요제프 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 2세의 어머니 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q76555",
+    "Q131706"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴트 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴트 2세의 아버지 프란츠 1세 (위키데이터)",
+   "wd": [
+    "Q151321",
+    "Q151075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴트 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴트 2세의 어머니 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q151321",
+    "Q131706"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐의 아버지 오스트리아 황태자 오토 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q76343"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 레기나 폰 작센마이닝겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐의 어머니 레기나 폰 작센마이닝겐 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q77335"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리안 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 프리드리히 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 1세의 아버지 프리드리히 3세 (위키데이터)",
+   "wd": [
+    "Q150726",
+    "Q150966"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리안 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Eleanor of Portugal, Holy Roman Empress"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 1세의 어머니 Eleanor of Portugal, Holy Roman Empress (위키데이터)",
+   "wd": [
+    "Q150726",
+    "Q161149"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 루이즈"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 나폴리와 시칠리아의 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 루이즈의 어머니 나폴리와 시칠리아의 마리아 테레지아 (위키데이터)",
+   "wd": [
+    "Q157491",
+    "Q164504"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 부르봉파르마의 치타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 오토의 어머니 부르봉파르마의 치타 (위키데이터)",
+   "wd": [
+    "Q76343",
+    "Q50926"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 부귀공 마리"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 용담공 샤를"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부귀공 마리의 아버지 용담공 샤를 (위키데이터)",
+   "wd": [
+    "Q157073",
+    "Q151120"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 부귀공 마리"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Isabella of Bourbon"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부귀공 마리의 어머니 Isabella of Bourbon (위키데이터)",
+   "wd": [
+    "Q157073",
+    "Q466300"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리아노 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공주 조피"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리아노 1세의 어머니 바이에른 공주 조피 (위키데이터)",
+   "wd": [
+    "Q84192",
+    "Q57653"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에 공주 스테파니"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아의 마리 앙리에트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 스테파니의 어머니 오스트리아의 마리 앙리에트 (위키데이터)",
+   "wd": [
+    "Q170197",
+    "Q234047"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 펠리페 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 포르투갈의 이자벨라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 2세의 어머니 포르투갈의 이자벨라 (위키데이터)",
+   "wd": [
+    "Q34417",
+    "Q331575"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공주 조피"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리안 1세 요제프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공주 조피의 아버지 막시밀리안 1세 요제프 (위키데이터)",
+   "wd": [
+    "Q57653",
+    "Q44319"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공주 조피"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바덴의 카롤리네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바이에른 공주 조피의 어머니 바덴의 카롤리네 (위키데이터)",
+   "wd": [
+    "Q57653",
+    "Q170195"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 부르봉파르마의 치타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 파르마의 로베르토 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부르봉파르마의 치타의 아버지 파르마의 로베르토 1세 (위키데이터)",
+   "wd": [
+    "Q50926",
+    "Q314577"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 부르봉파르마의 치타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 안토니아 드 브라간사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부르봉파르마의 치타의 어머니 마리아 안토니아 드 브라간사 (위키데이터)",
+   "wd": [
+    "Q50926",
+    "Q237321"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 호엔베르크 여공작 조피"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Bohuslav, Count Chotek of Chotkow and Wognin"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호엔베르크 여공작 조피의 아버지 Bohuslav, Count Chotek of Chotkow and Wognin (위키데이터)",
+   "wd": [
+    "Q153099",
+    "Q348098"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 호엔베르크 여공작 조피"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Wilhelmina Gräfin Kinsky von Wchinitz und Tettau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호엔베르크 여공작 조피의 어머니 Wilhelmina Gräfin Kinsky von Wchinitz und Tettau (위키데이터)",
+   "wd": [
+    "Q153099",
+    "Q75392091"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 5세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 포르투갈의 이자벨라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 5세와 포르투갈의 이자벨라는 부부 (위키데이터)",
+   "wd": [
+    "Q32500",
+    "Q331575"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 부르봉파르마의 치타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 1세와 부르봉파르마의 치타는 부부 (위키데이터)",
+   "wd": [
+    "Q51068",
+    "Q50926"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에의 카를로타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리아노 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 카를로타와 막시밀리아노 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q154971",
+    "Q84192"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 기젤라 폰 외스터라이히 여대공"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴트 폰 바이에른 왕자"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기젤라 폰 외스터라이히 여대공과 레오폴트 폰 바이에른 왕자는 부부 (위키데이터)",
+   "wd": [
+    "Q231871",
+    "Q61015"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 발레리 폰 외스터라이히 여대공"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Archduke Franz Salvator of Austria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 발레리 폰 외스터라이히 여대공과 Archduke Franz Salvator of Austria는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q234002",
+    "Q78536"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 카를"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른 공주 조피"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 대공 프란츠 카를과 바이에른 공주 조피는 부부 (위키데이터)",
+   "wd": [
+    "Q156659",
+    "Q57653"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 대공 프란츠 페르디난트"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 호엔베르크 여공작 조피"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 대공 프란츠 페르디난트와 호엔베르크 여공작 조피는 부부 (위키데이터)",
+   "wd": [
+    "Q43063",
+    "Q153099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 뷔르템베르크 공녀 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 2세와 뷔르템베르크 공녀 엘리자베트는 부부 (위키데이터)",
+   "wd": [
+    "Q130834",
+    "Q233900"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 나폴리와 시칠리아의 마리아 테레지아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 2세와 나폴리와 시칠리아의 마리아 테레지아는 부부 (위키데이터)",
+   "wd": [
+    "Q130834",
+    "Q164504"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아에스테의 마리아 루도비카 베아트릭스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 2세와 오스트리아에스테의 마리아 루도비카 베아트릭스는 부부 (위키데이터)",
+   "wd": [
+    "Q130834",
+    "Q170205"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 카롤리네 아우구스테"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 2세와 바이에른의 카롤리네 아우구스테는 부부 (위키데이터)",
+   "wd": [
+    "Q130834",
+    "Q57662"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 1세와 바이에른의 엘리자베트는 부부 (위키데이터)",
+   "wd": [
+    "Q51056",
+    "Q150782"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 프란츠 요제프 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아의 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 1세와 오스트리아의 엘리자베트는 부부 (위키데이터)",
+   "wd": [
+    "Q51056",
+    "Q164512"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 페르디난트 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 안나 디 사보이아 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 1세와 마리아 안나 디 사보이아 왕녀는 부부 (위키데이터)",
+   "wd": [
+    "Q183579",
+    "Q170182"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 요제프 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 파르마 공녀 이사벨라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 2세와 파르마 공녀 이사벨라는 부부 (위키데이터)",
+   "wd": [
+    "Q76555",
+    "Q169448"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 요제프 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 마리아 요제파 폰 바이에른 공녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 2세와 마리아 요제파 폰 바이에른 공녀는 부부 (위키데이터)",
+   "wd": [
+    "Q76555",
+    "Q77336"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 레오폴트 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 스페인의 마리아 루도비카"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오폴트 2세와 스페인의 마리아 루도비카는 부부 (위키데이터)",
+   "wd": [
+    "Q151321",
+    "Q229826"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "프란체스카 티센보르네미차"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐과 프란체스카 티센보르네미차는 부부 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q1276954"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "Archduchess Christian, Archduchess of Austria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐과 Archduchess Christian, Archduchess of Austria는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q112731719"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리안 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 부귀공 마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 1세와 부귀공 마리는 부부 (위키데이터)",
+   "wd": [
+    "Q150726",
+    "Q157073"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리안 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 안 드 브르타뉴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 1세와 안 드 브르타뉴는 부부 (위키데이터)",
+   "wd": [
+    "Q150726",
+    "Q201143"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 막시밀리안 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 비앙카 마리아 스포르차"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "막시밀리안 1세와 비앙카 마리아 스포르차는 부부 (위키데이터)",
+   "wd": [
+    "Q150726",
+    "Q161136"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 루이즈"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 나폴레옹 보나파르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 루이즈와 나폴레옹 보나파르트는 부부 (위키데이터)",
+   "wd": [
+    "Q157491",
+    "Q517"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 루이즈"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Adam Albert von Neipperg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 루이즈와 Adam Albert von Neipperg는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q157491",
+    "Q348626"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 마리 루이즈"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Charles-René de Bombelles"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리 루이즈와 Charles-René de Bombelles는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q157491",
+    "Q2958307"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 레기나 폰 작센마이닝겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 오토와 레기나 폰 작센마이닝겐은 부부 (위키데이터)",
+   "wd": [
+    "Q76343",
+    "Q77335"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 펠리페 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 포르투갈의 마리아 마누엘라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 2세와 포르투갈의 마리아 마누엘라는 부부 (위키데이터)",
+   "wd": [
+    "Q34417",
+    "Q230894"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 펠리페 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 메리 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 2세와 메리 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q34417",
+    "Q82674"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 펠리페 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 이사벨 데 발로이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 2세와 이사벨 데 발로이스는 부부 (위키데이터)",
+   "wd": [
+    "Q34417",
+    "Q176041"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 펠리페 2세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아의 아나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 2세와 오스트리아의 아나는 부부 (위키데이터)",
+   "wd": [
+    "Q34417",
+    "Q156657"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 루돌프"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에 공주 스테파니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 루돌프와 벨기에 공주 스테파니는 부부 (위키데이터)",
+   "wd": [
+    "Q152923",
+    "Q170197"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 벨기에 공주 스테파니"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 Elemér Lónyay"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에 공주 스테파니와 Elemér Lónyay는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q170197",
+    "Q771657"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

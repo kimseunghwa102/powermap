@@ -102,6 +102,16 @@
    "pol": true
   },
   {
+   "id": "hx_habsburg",
+   "name": "합스부르크 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
    "id": "icij_leaks",
    "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
    "kind": "family",

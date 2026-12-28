@@ -1143,6 +1143,366 @@
    "hist": 1
   },
   {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 카를로 알베르토"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 Charles Emmanuel, Prince of Carignano"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를로 알베르토의 아버지 Charles Emmanuel, Prince of Carignano (위키데이터)",
+   "wd": [
+    "Q181261",
+    "Q2707152"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 카를로 알베르토"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 Princess Maria Christina of Saxony"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를로 알베르토의 어머니 Princess Maria Christina of Saxony (위키데이터)",
+   "wd": [
+    "Q181261",
+    "Q68560"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 아메데오 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 에마누엘레 필리베르토 디 사보이아아오스타 공작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아메데오 디 사보이아아오스타 공작의 아버지 에마누엘레 필리베르토 디 사보이아아오스타 공작 (위키데이터)",
+   "wd": [
+    "Q431121",
+    "Q445106"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 아메데오 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 엘렌 도를레앙"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아메데오 디 사보이아아오스타 공작의 어머니 엘렌 도를레앙 (위키데이터)",
+   "wd": [
+    "Q431121",
+    "Q260525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 몬테네그로의 엘레나"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 니콜라 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "몬테네그로의 엘레나의 아버지 니콜라 1세 (위키데이터)",
+   "wd": [
+    "Q181530",
+    "Q283255"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 몬테네그로의 엘레나"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 몬테네그로 공주 밀레나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "몬테네그로의 엘레나의 어머니 몬테네그로 공주 밀레나 (위키데이터)",
+   "wd": [
+    "Q181530",
+    "Q257108"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 마팔다 디 사보이아"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 몬테네그로의 엘레나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마팔다 디 사보이아의 어머니 몬테네그로의 엘레나 (위키데이터)",
+   "wd": [
+    "Q235832",
+    "Q181530"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 디 사보이아"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 벨기에의 마리아 이오세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비토리오 에마누엘레 디 사보이아의 어머니 벨기에의 마리아 이오세 (위키데이터)",
+   "wd": [
+    "Q367901",
+    "Q72919"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 아이모네 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 에마누엘레 필리베르토 디 사보이아아오스타 공작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이모네 디 사보이아아오스타 공작의 아버지 에마누엘레 필리베르토 디 사보이아아오스타 공작 (위키데이터)",
+   "wd": [
+    "Q169902",
+    "Q445106"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 아이모네 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 엘렌 도를레앙"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이모네 디 사보이아아오스타 공작의 어머니 엘렌 도를레앙 (위키데이터)",
+   "wd": [
+    "Q169902",
+    "Q260525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 마팔다 디 사보이아"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마팔다 디 사보이아의 아버지 비토리오 에마누엘레 3세 (위키데이터)",
+   "wd": [
+    "Q235832",
+    "Q150642"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 디 사보이아"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 움베르토 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비토리오 에마누엘레 디 사보이아의 아버지 움베르토 2세 (위키데이터)",
+   "wd": [
+    "Q367901",
+    "Q187149"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 카를로 알베르토"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 마리아 테레지아 폰 외스터라이히토스카나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를로 알베르토와 마리아 테레지아 폰 외스터라이히토스카나 여대공은 부부 (위키데이터)",
+   "wd": [
+    "Q181261",
+    "Q234568"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 아메데오 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 Princess Anne of Orléans"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아메데오 디 사보이아아오스타 공작과 Princess Anne of Orléans는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q431121",
+    "Q2278538"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 몬테네그로의 엘레나"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "몬테네그로의 엘레나와 비토리오 에마누엘레 3세는 부부 (위키데이터)",
+   "wd": [
+    "Q181530",
+    "Q150642"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 아이모네 디 사보이아아오스타 공작"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 그리스와 덴마크의 이레네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아이모네 디 사보이아아오스타 공작과 그리스와 덴마크의 이레네는 부부 (위키데이터)",
+   "wd": [
+    "Q169902",
+    "Q236770"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 마팔다 디 사보이아"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 필리프 란트그라프 폰 헤센"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마팔다 디 사보이아와 필리프 란트그라프 폰 헤센은 부부 (위키데이터)",
+   "wd": [
+    "Q235832",
+    "Q60741"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 디 사보이아"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "마리나 도리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비토리오 에마누엘레 디 사보이아와 마리나 도리아는 부부 (위키데이터)",
+   "wd": [
+    "Q367901",
+    "Q439868"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

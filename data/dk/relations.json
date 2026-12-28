@@ -152,6 +152,1066 @@
    "note": "정부가 외르스테드 약 50%를 보유"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 칼 15세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴과 노르웨이의 루이세의 아버지 칼 15세 (위키데이터)",
+   "wd": [
+    "Q232402",
+    "Q52925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 알렉산드라의 아버지 크리스티안 9세 (위키데이터)",
+   "wd": [
+    "Q152260",
+    "Q151305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 알렉산드라의 어머니 헤센카셀의 루이세 (위키데이터)",
+   "wd": [
+    "Q152260",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 크리스티안 10세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프레데리크 8세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티안 10세의 아버지 프레데리크 8세 (위키데이터)",
+   "wd": [
+    "Q156617",
+    "Q152756"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 크리스티안 10세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티안 10세의 어머니 스웨덴과 노르웨이의 루이세 (위키데이터)",
+   "wd": [
+    "Q156617",
+    "Q232402"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 프레데리크 9세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 크리스티안 10세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 9세의 아버지 크리스티안 10세 (위키데이터)",
+   "wd": [
+    "Q151312",
+    "Q156617"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Friedrich Wilhelm, Duke of Schleswig-Holstein-Sonderburg-Glücksburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티안 9세의 아버지 Friedrich Wilhelm, Duke of Schleswig-Holstein-Sonderburg-Glücksburg (위키데이터)",
+   "wd": [
+    "Q151305",
+    "Q240302"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Louise Caroline of Hesse-Kassel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티안 9세의 어머니 Princess Louise Caroline of Hesse-Kassel (위키데이터)",
+   "wd": [
+    "Q151305",
+    "Q1876689"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 프레데리크 8세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 8세의 아버지 크리스티안 9세 (위키데이터)",
+   "wd": [
+    "Q152756",
+    "Q151305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 요르요스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 1세의 아버지 크리스티안 9세 (위키데이터)",
+   "wd": [
+    "Q17142",
+    "Q151305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크 왕자 발데마르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 발데마르의 아버지 크리스티안 9세 (위키데이터)",
+   "wd": [
+    "Q310533",
+    "Q151305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크의 안나마리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프레데리크 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 안나마리아의 아버지 프레데리크 9세 (위키데이터)",
+   "wd": [
+    "Q564889",
+    "Q151312"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크의 안나마리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 안나마리아의 어머니 스웨덴의 잉리드 (위키데이터)",
+   "wd": [
+    "Q564889",
+    "Q163010"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "그리스 왕세자 파블로스"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "덴마크의 안나마리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스 왕세자 파블로스의 어머니 덴마크의 안나마리아 (위키데이터)",
+   "wd": [
+    "Q381700",
+    "Q564889"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 알렉산드리네"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프리드리히 프란츠 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린의 알렉산드리네의 아버지 프리드리히 프란츠 3세 (위키데이터)",
+   "wd": [
+    "Q57264",
+    "Q57974"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 알렉산드리네"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 아나스타시야 미하일로브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메클렌부르크슈베린의 알렉산드리네의 어머니 아나스타시야 미하일로브나 여대공 (위키데이터)",
+   "wd": [
+    "Q57264",
+    "Q232159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 프레데리크 9세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 알렉산드리네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 9세의 어머니 메클렌부르크슈베린의 알렉산드리네 (위키데이터)",
+   "wd": [
+    "Q151312",
+    "Q57264"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 왕자 크리스티안"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "프레데리크 10세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 크리스티안의 아버지 프레데리크 10세 (위키데이터)",
+   "wd": [
+    "Q160495",
+    "Q1004037"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 왕자 크리스티안"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "메리 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 크리스티안의 어머니 메리 왕비 (위키데이터)",
+   "wd": [
+    "Q160495",
+    "Q208615"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 프레데리크 8세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 8세의 어머니 헤센카셀의 루이세 (위키데이터)",
+   "wd": [
+    "Q152756",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 호콘 7세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프레데리크 8세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 7세의 아버지 프레데리크 8세 (위키데이터)",
+   "wd": [
+    "Q154927",
+    "Q152756"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마르그레테 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프레데리크 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마르그레테 2세의 아버지 프레데리크 9세 (위키데이터)",
+   "wd": [
+    "Q102139",
+    "Q151312"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 공주 베네딕트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프레데리크 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 공주 베네딕트의 아버지 프레데리크 9세 (위키데이터)",
+   "wd": [
+    "Q817052",
+    "Q151312"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 요르요스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요르요스 1세의 어머니 헤센카셀의 루이세 (위키데이터)",
+   "wd": [
+    "Q17142",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "프레데리크 10세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크 여왕 부군 헨리크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 10세의 아버지 덴마크 여왕 부군 헨리크 (위키데이터)",
+   "wd": [
+    "Q1004037",
+    "Q1389258"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 호콘 7세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 7세의 어머니 스웨덴과 노르웨이의 루이세 (위키데이터)",
+   "wd": [
+    "Q154927",
+    "Q232402"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크 여왕 부군 헨리크"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 André de Laborde de Monpezat"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 여왕 부군 헨리크의 아버지 André de Laborde de Monpezat (위키데이터)",
+   "wd": [
+    "Q1389258",
+    "Q5991781"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크 여왕 부군 헨리크"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Renée-Yvonne Doursennot"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 여왕 부군 헨리크의 어머니 Renée-Yvonne Doursennot (위키데이터)",
+   "wd": [
+    "Q1389258",
+    "Q20496305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 왕자 요아심"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크 여왕 부군 헨리크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 요아심의 아버지 덴마크 여왕 부군 헨리크 (위키데이터)",
+   "wd": [
+    "Q159101",
+    "Q1389258"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 구스타프 6세 아돌프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 잉리드의 아버지 구스타프 6세 아돌프 (위키데이터)",
+   "wd": [
+    "Q163010",
+    "Q52878"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴의 잉리드의 어머니 코넛 공녀 마거릿 (위키데이터)",
+   "wd": [
+    "Q163010",
+    "Q158173"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마르그레테 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마르그레테 2세의 어머니 스웨덴의 잉리드 (위키데이터)",
+   "wd": [
+    "Q102139",
+    "Q163010"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 공주 베네딕트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 공주 베네딕트의 어머니 스웨덴의 잉리드 (위키데이터)",
+   "wd": [
+    "Q817052",
+    "Q163010"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 왕자 요아심"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "마르그레테 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 요아심의 어머니 마르그레테 2세 (위키데이터)",
+   "wd": [
+    "Q159101",
+    "Q102139"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 네덜란드의 로비사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴과 노르웨이의 루이세의 어머니 네덜란드의 로비사 (위키데이터)",
+   "wd": [
+    "Q232402",
+    "Q130413"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Prince William of Hesse-Kassel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센카셀의 루이세의 아버지 Prince William of Hesse-Kassel (위키데이터)",
+   "wd": [
+    "Q166028",
+    "Q60709"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크의 루이세 샤를로테"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤센카셀의 루이세의 어머니 덴마크의 루이세 샤를로테 (위키데이터)",
+   "wd": [
+    "Q166028",
+    "Q232202"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크 왕자 발데마르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 발데마르의 어머니 헤센카셀의 루이세 (위키데이터)",
+   "wd": [
+    "Q310533",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 로젠보리 백작 악셀 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크 왕자 발데마르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로젠보리 백작 악셀 왕자의 아버지 덴마크 왕자 발데마르 (위키데이터)",
+   "wd": [
+    "Q2004187",
+    "Q310533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 로젠보리 백작 악셀 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 마리 도를레앙"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로젠보리 백작 악셀 왕자의 어머니 마리 도를레앙 (위키데이터)",
+   "wd": [
+    "Q2004187",
+    "Q2277202"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "메리 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 John Dalgleish Donaldson"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메리 왕비의 아버지 John Dalgleish Donaldson (위키데이터)",
+   "wd": [
+    "Q208615",
+    "Q11106090"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "메리 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Henrietta Clark Donaldson"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메리 왕비의 어머니 Henrietta Clark Donaldson (위키데이터)",
+   "wd": [
+    "Q208615",
+    "Q12316283"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 크리스티안 10세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 메클렌부르크슈베린의 알렉산드리네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티안 10세와 메클렌부르크슈베린의 알렉산드리네는 부부 (위키데이터)",
+   "wd": [
+    "Q156617",
+    "Q57264"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 크리스티안 9세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티안 9세와 헤센카셀의 루이세는 부부 (위키데이터)",
+   "wd": [
+    "Q151305",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크의 안나마리아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 콘스탄티노스 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 안나마리아와 콘스탄티노스 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q564889",
+    "Q151773"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 프레데리크 8세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 8세와 스웨덴과 노르웨이의 루이세는 부부 (위키데이터)",
+   "wd": [
+    "Q152756",
+    "Q232402"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 프레데리크 9세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 잉리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 9세와 스웨덴의 잉리드는 부부 (위키데이터)",
+   "wd": [
+    "Q151312",
+    "Q163010"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크 여왕 부군 헨리크"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "마르그레테 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 여왕 부군 헨리크와 마르그레테 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q1389258",
+    "Q102139"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 왕자 요아심"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "프레데릭스보르 여백작 알렉산드라"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 요아심과 프레데릭스보르 여백작 알렉산드라는 부부 (위키데이터)",
+   "wd": [
+    "Q159101",
+    "Q272905"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 왕자 요아심"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "마리 왕자빈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 요아심과 마리 왕자빈은 부부 (위키데이터)",
+   "wd": [
+    "Q159101",
+    "Q231895"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 덴마크 왕자 발데마르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 마리 도를레앙"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 왕자 발데마르와 마리 도를레앙은 부부 (위키데이터)",
+   "wd": [
+    "Q310533",
+    "Q2277202"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 로젠보리 백작 악셀 왕자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴의 마르가레타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로젠보리 백작 악셀 왕자와 스웨덴의 마르가레타는 부부 (위키데이터)",
+   "wd": [
+    "Q2004187",
+    "Q622833"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "덴마크 공주 베네딕트"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 리하르트 추 자인비트겐슈타인베를레부르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크 공주 베네딕트와 리하르트 추 자인비트겐슈타인베를레부르크는 부부 (위키데이터)",
+   "wd": [
+    "Q817052",
+    "Q62492"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

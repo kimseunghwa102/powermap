@@ -101,11 +101,6 @@
    "url": "https://en.wikipedia.org/wiki/Petkim"
   },
   {
-   "id": "wikidata_hx",
-   "name": "위키데이터(Wikidata), 인물 사이의 혼인·부모·자녀·형제 관계 (2026.12.28 조회)",
-   "url": "https://www.wikidata.org/"
-  },
-  {
    "id": "icij_leaks",
    "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
    "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
@@ -124,6 +119,11 @@
    "id": "icij_db",
    "name": "ICIJ 역외 유출 데이터베이스",
    "url": "https://offshoreleaks.icij.org/"
+  },
+  {
+   "id": "wikidata_hx",
+   "name": "위키데이터(Wikidata), 인물 사이의 혼인·부모·자녀·형제 관계 (2026.12.28 조회)",
+   "url": "https://www.wikidata.org/"
   }
  ]
 }

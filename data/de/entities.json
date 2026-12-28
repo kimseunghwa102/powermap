@@ -206,6 +206,36 @@
    "hist": 1
   },
   {
+   "id": "hx_hesse",
+   "name": "헤센 대공가 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_wittelsbach",
+   "name": "비텔스바흐 왕가(바이에른)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_hanover",
+   "name": "하노버 왕가",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
    "id": "icij_leaks",
    "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
    "kind": "family",

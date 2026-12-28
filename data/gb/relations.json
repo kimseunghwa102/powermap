@@ -3285,6 +3285,1566 @@
    "hist": 1
   },
   {
+   "id": "hx155",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 크리스티안 9세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 알렉산드라의 아버지 크리스티안 9세 (위키데이터)",
+   "wd": [
+    "Q152260",
+    "Q151305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx156",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 헤센카셀의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 알렉산드라의 어머니 헤센카셀의 루이세 (위키데이터)",
+   "wd": [
+    "Q152260",
+    "Q166028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx157",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 클래런스와 에이번데일의 공작 앨버트 빅터"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클래런스와 에이번데일의 공작 앨버트 빅터의 어머니 덴마크의 알렉산드라 (위키데이터)",
+   "wd": [
+    "Q159670",
+    "Q152260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx158",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 파이프 공작 부인 루이즈"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파이프 공작 부인 루이즈의 어머니 덴마크의 알렉산드라 (위키데이터)",
+   "wd": [
+    "Q233516",
+    "Q152260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx159",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스의 메우드의 어머니 덴마크의 알렉산드라 (위키데이터)",
+   "wd": [
+    "Q154423",
+    "Q152260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx160",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 4세의 아버지 조지 3세 (위키데이터)",
+   "wd": [
+    "Q130586",
+    "Q127318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx161",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 메클렌부르크슈트렐리츠의 샬럿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 4세의 어머니 메클렌부르크슈트렐리츠의 샬럿 (위키데이터)",
+   "wd": [
+    "Q130586",
+    "Q161159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx162",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 웨일스 공 프레더릭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 3세의 아버지 웨일스 공 프레더릭 (위키데이터)",
+   "wd": [
+    "Q127318",
+    "Q165349"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx163",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센고타의 아우구스타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 3세의 어머니 작센고타의 아우구스타 (위키데이터)",
+   "wd": [
+    "Q127318",
+    "Q76967"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx164",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 윌리엄 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 4세의 아버지 조지 3세 (위키데이터)",
+   "wd": [
+    "Q130822",
+    "Q127318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx165",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 켄트와 스트래선 공작 에드워드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트와 스트래선 공작 에드워드의 아버지 조지 3세 (위키데이터)",
+   "wd": [
+    "Q157009",
+    "Q127318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx166",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 에른스트 아우구스트 1세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 1세의 아버지 조지 3세 (위키데이터)",
+   "wd": [
+    "Q162302",
+    "Q127318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx167",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 조지 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 마운트배튼의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q335129",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx168",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 조지 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 마운트배튼의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q335129",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx169",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 마운트배튼오브버마 백작부인 에드위나 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 제1대 마운트 템플 남작 윌프리드 애슐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마운트배튼오브버마 백작부인 에드위나 마운트배튼의 아버지 제1대 마운트 템플 남작 윌프리드 애슐리 (위키데이터)",
+   "wd": [
+    "Q271995",
+    "Q13529783"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx170",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 마운트배튼오브버마 백작부인 에드위나 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 Amalia Cassel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마운트배튼오브버마 백작부인 에드위나 마운트배튼의 어머니 Amalia Cassel (위키데이터)",
+   "wd": [
+    "Q271995",
+    "Q47610936"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx171",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 레이디 파멜라 힉스"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 마운트배튼오브버마 백작부인 에드위나 마운트배튼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레이디 파멜라 힉스의 어머니 마운트배튼오브버마 백작부인 에드위나 마운트배튼 (위키데이터)",
+   "wd": [
+    "Q3268202",
+    "Q271995"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx172",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 제2대 마운트배튼오브버마 여백작 패트리샤 내치불"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 마운트배튼오브버마 백작부인 에드위나 마운트배튼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제2대 마운트배튼오브버마 여백작 패트리샤 내치불의 어머니 마운트배튼오브버마 백작부인 에드위나 마운트배튼 (위키데이터)",
+   "wd": [
+    "Q336691",
+    "Q271995"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx173",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 엘레나 블라디미로브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 마리나의 어머니 엘레나 블라디미로브나 여대공 (위키데이터)",
+   "wd": [
+    "Q170184",
+    "Q232483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx174",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 레이디 파멜라 힉스"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 루이스 마운트배튼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레이디 파멜라 힉스의 아버지 루이스 마운트배튼 (위키데이터)",
+   "wd": [
+    "Q3268202",
+    "Q157068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx175",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 루이스 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이스 마운트배튼의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q157068",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx176",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 루이스 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이스 마운트배튼의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q157068",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx177",
+   "type": "family",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 제2대 마운트배튼오브버마 여백작 패트리샤 내치불"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 루이스 마운트배튼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제2대 마운트배튼오브버마 여백작 패트리샤 내치불의 아버지 루이스 마운트배튼 (위키데이터)",
+   "wd": [
+    "Q336691",
+    "Q157068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx178",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 올라프 5세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올라프 5세의 어머니 웨일스의 메우드 (위키데이터)",
+   "wd": [
+    "Q154912",
+    "Q154423"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx179",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 프린세스 로열 메리 (6대)"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프린세스 로열 메리 (6대)의 아버지 조지 5세 (위키데이터)",
+   "wd": [
+    "Q233913",
+    "Q269412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx180",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 프린세스 로열 메리 (6대)"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 테크의 메리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프린세스 로열 메리 (6대)의 어머니 테크의 메리 (위키데이터)",
+   "wd": [
+    "Q233913",
+    "Q76927"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx181",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 파이프 공작 부인 루이즈"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파이프 공작 부인 루이즈의 아버지 에드워드 7세 (위키데이터)",
+   "wd": [
+    "Q233516",
+    "Q20875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx182",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스의 메우드의 아버지 에드워드 7세 (위키데이터)",
+   "wd": [
+    "Q154423",
+    "Q20875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx183",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 클래런스와 에이번데일의 공작 앨버트 빅터"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클래런스와 에이번데일의 공작 앨버트 빅터의 아버지 에드워드 7세 (위키데이터)",
+   "wd": [
+    "Q159670",
+    "Q20875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx184",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 알프레트"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알프레트의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q158143",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx185",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 알프레트"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알프레트의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q158143",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx186",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 켄트와 스트래선 공작 에드워드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 메클렌부르크슈트렐리츠의 샬럿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트와 스트래선 공작 에드워드의 어머니 메클렌부르크슈트렐리츠의 샬럿 (위키데이터)",
+   "wd": [
+    "Q157009",
+    "Q161159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx187",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 헨리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헨리의 아버지 조지 5세 (위키데이터)",
+   "wd": [
+    "Q117174",
+    "Q269412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx188",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 헨리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 테크의 메리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헨리의 어머니 테크의 메리 (위키데이터)",
+   "wd": [
+    "Q117174",
+    "Q76927"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx189",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 켄트 공작 조지"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트 공작 조지의 아버지 조지 5세 (위키데이터)",
+   "wd": [
+    "Q160770",
+    "Q269412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx190",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 켄트 공작 조지"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 테크의 메리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트 공작 조지의 어머니 테크의 메리 (위키데이터)",
+   "wd": [
+    "Q160770",
+    "Q76927"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx191",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 코넛과 스트래선 공작 아서"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넛과 스트래선 공작 아서의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q160558",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx192",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 코넛과 스트래선 공작 아서"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넛과 스트래선 공작 아서의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q160558",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx193",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 코넛 공녀 마거릿"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 코넛과 스트래선 공작 아서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넛 공녀 마거릿의 아버지 코넛과 스트래선 공작 아서 (위키데이터)",
+   "wd": [
+    "Q158173",
+    "Q160558"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx194",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 올버니 공작 레오폴드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올버니 공작 레오폴드의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q160541",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx195",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 올버니 공작 레오폴드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올버니 공작 레오폴드의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q160541",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx196",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 그리스와 덴마크의 왕자 니콜라오스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그리스와 덴마크의 공주 마리나의 아버지 그리스와 덴마크의 왕자 니콜라오스 (위키데이터)",
+   "wd": [
+    "Q170184",
+    "Q170160"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx197",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 아가일 공작 부인 루이즈"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아가일 공작 부인 루이즈의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q161167",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx198",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 아가일 공작 부인 루이즈"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아가일 공작 부인 루이즈의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q161167",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx199",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 헬레나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국 공주 헬레나의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q160539",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx200",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 헬레나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국 공주 헬레나의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q160539",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx201",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 베아트리스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크고타의 앨버트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국 공주 베아트리스의 아버지 작센코부르크고타의 앨버트 (위키데이터)",
+   "wd": [
+    "Q158140",
+    "Q152245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx202",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 베아트리스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국 공주 베아트리스의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q158140",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx203",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 베아트리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크의 빅토리아 에우헤니아의 어머니 영국 공주 베아트리스 (위키데이터)",
+   "wd": [
+    "Q160001",
+    "Q158140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx204",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크잘펠트 공녀 빅토리아"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 프란츠 폰 작센코부르크잘펠트 공작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센코부르크잘펠트 공녀 빅토리아의 아버지 프란츠 폰 작센코부르크잘펠트 공작 (위키데이터)",
+   "wd": [
+    "Q58067",
+    "Q455554"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx205",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크잘펠트 공녀 빅토리아"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 Countess Augusta Reuss of Ebersdorf"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센코부르크잘펠트 공녀 빅토리아의 어머니 Countess Augusta Reuss of Ebersdorf (위키데이터)",
+   "wd": [
+    "Q58067",
+    "Q61489"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx206",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 윌리엄 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 메클렌부르크슈트렐리츠의 샬럿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 4세의 어머니 메클렌부르크슈트렐리츠의 샬럿 (위키데이터)",
+   "wd": [
+    "Q130822",
+    "Q161159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx207",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덴마크의 알렉산드라와 에드워드 7세는 부부 (위키데이터)",
+   "wd": [
+    "Q152260",
+    "Q20875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx208",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 브라운슈바이크의 캐롤라인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 4세와 브라운슈바이크의 캐롤라인은 부부 (위키데이터)",
+   "wd": [
+    "Q130586",
+    "Q167433"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx209",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 Maria Fitzherbert"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 4세와 Maria Fitzherbert는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q130586",
+    "Q449574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx210",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 Frances Villiers, Countess of Jersey"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 4세와 Frances Villiers, Countess of Jersey는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q130586",
+    "Q431176"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx211",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 Elizabeth Lamb, Viscountess Melbourne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 4세와 Elizabeth Lamb, Viscountess Melbourne는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q130586",
+    "Q5363099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx212",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 메클렌부르크슈트렐리츠의 샬럿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 3세와 메클렌부르크슈트렐리츠의 샬럿은 부부 (위키데이터)",
+   "wd": [
+    "Q127318",
+    "Q161159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx213",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 3세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "Hannah Lightfoot"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 3세와 Hannah Lightfoot는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q127318",
+    "Q75383377"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx214",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 러시아의 마리야 알렉산드로브나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 알프레트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아의 마리야 알렉산드로브나와 알프레트는 부부 (위키데이터)",
+   "wd": [
+    "Q158154",
+    "Q158143"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx215",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 조지 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 나데이다 마운트배튼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 마운트배튼과 나데이다 마운트배튼은 부부 (위키데이터)",
+   "wd": [
+    "Q335129",
+    "Q259488"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx216",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 마운트배튼오브버마 백작부인 에드위나 마운트배튼"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 루이스 마운트배튼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마운트배튼오브버마 백작부인 에드위나 마운트배튼과 루이스 마운트배튼은 부부 (위키데이터)",
+   "wd": [
+    "Q271995",
+    "Q157068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx217",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 호콘 7세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 7세와 웨일스의 메우드는 부부 (위키데이터)",
+   "wd": [
+    "Q154927",
+    "Q154423"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx218",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 레이디 파멜라 힉스"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 데이비드 힉스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레이디 파멜라 힉스와 데이비드 힉스는 부부 (위키데이터)",
+   "wd": [
+    "Q3268202",
+    "Q5238032"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx219",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 프린세스 로열 메리 (6대)"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 제6대 헤어우드 백작 헨리 라셀레스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프린세스 로열 메리 (6대)와(과) 제6대 헤어우드 백작 헨리 라셀레스는 부부 (위키데이터)",
+   "wd": [
+    "Q233913",
+    "Q2653986"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx220",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 파이프 공작 부인 루이즈"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 제1대 파이프 공작 알렉산더 더프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파이프 공작 부인 루이즈와 제1대 파이프 공작 알렉산더 더프는 부부 (위키데이터)",
+   "wd": [
+    "Q233516",
+    "Q332552"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx221",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 켄트와 스트래선 공작 에드워드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크잘펠트 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트와 스트래선 공작 에드워드와 작센코부르크잘펠트 공녀 빅토리아는 부부 (위키데이터)",
+   "wd": [
+    "Q157009",
+    "Q58067"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx222",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 헨리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 글로스터 공작부인 앨리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헨리와 글로스터 공작부인 앨리스는 부부 (위키데이터)",
+   "wd": [
+    "Q117174",
+    "Q246915"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx223",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 켄트 공작 조지"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 그리스와 덴마크의 공주 마리나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "켄트 공작 조지와 그리스와 덴마크의 공주 마리나는 부부 (위키데이터)",
+   "wd": [
+    "Q160770",
+    "Q170184"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx224",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 코넛과 스트래선 공작 아서"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 프로이센의 루이즈 마거릿"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넛과 스트래선 공작 아서와 프로이센의 루이즈 마거릿은 부부 (위키데이터)",
+   "wd": [
+    "Q160558",
+    "Q235435"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx225",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 올버니 공작 레오폴드"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 헬레네 추 발데크운트피르몬트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올버니 공작 레오폴드와 헬레네 추 발데크운트피르몬트는 부부 (위키데이터)",
+   "wd": [
+    "Q160541",
+    "Q60747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx226",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 바텐베르크 공자 하인리히"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 베아트리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 하인리히와 영국 공주 베아트리스는 부부 (위키데이터)",
+   "wd": [
+    "Q444347",
+    "Q158140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx227",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 제2대 마운트배튼오브버마 여백작 패트리샤 내치불"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 존 크나치블"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제2대 마운트배튼오브버마 여백작 패트리샤 내치불과 존 크나치블은 부부 (위키데이터)",
+   "wd": [
+    "Q336691",
+    "Q332969"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx228",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 아가일 공작 부인 루이즈"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 제9대 아가일 공작 존 캠벨"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아가일 공작 부인 루이즈와 제9대 아가일 공작 존 캠벨은 부부 (위키데이터)",
+   "wd": [
+    "Q161167",
+    "Q334971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx229",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 공주 헬레나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 Prince Christian of Schleswig-Holstein"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국 공주 헬레나와 Prince Christian of Schleswig-Holstein는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q160539",
+    "Q677589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx230",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 작센코부르크잘펠트 공녀 빅토리아"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 Emich Carl, Prince of Leiningen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "작센코부르크잘펠트 공녀 빅토리아와 Emich Carl, Prince of Leiningen는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q58067",
+    "Q55064693"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx231",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 윌리엄 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 작센마이닝겐의 아델레이드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 4세와 작센마이닝겐의 아델레이드는 부부 (위키데이터)",
+   "wd": [
+    "Q130822",
+    "Q57645"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx232",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 윌리엄 4세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 도로시 조던"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 4세와 도로시 조던은 부부 (위키데이터)",
+   "wd": [
+    "Q130822",
+    "Q262755"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

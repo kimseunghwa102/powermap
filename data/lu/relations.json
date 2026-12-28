@@ -90,6 +90,706 @@
    "status": "current",
    "source": "w_ses",
    "note": "국가가 SES 의결권 약 3분의 1을 보유"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 스웨덴의 아스트리드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 조제핀샤를로트의 어머니 스웨덴의 아스트리드 (위키데이터)",
+   "wd": [
+    "Q160984",
+    "Q230238"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 아돌프"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Wilhelm I, Duke of Nassau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아돌프의 아버지 Wilhelm I, Duke of Nassau (위키데이터)",
+   "wd": [
+    "Q57302",
+    "Q705120"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 아돌프"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Princess Louise of Saxe-Hildburghausen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아돌프의 어머니 Princess Louise of Saxe-Hildburghausen (위키데이터)",
+   "wd": [
+    "Q57302",
+    "Q66535"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 기욤 4세"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 아돌프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기욤 4세의 아버지 아돌프 (위키데이터)",
+   "wd": [
+    "Q158235",
+    "Q57302"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 샤를로트"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 기욤 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를로트의 아버지 기욤 4세 (위키데이터)",
+   "wd": [
+    "Q155608",
+    "Q158235"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 샤를로트"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 마리아 아나 드 포르투갈 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를로트의 어머니 마리아 아나 드 포르투갈 왕녀 (위키데이터)",
+   "wd": [
+    "Q155608",
+    "Q234895"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 장"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장의 어머니 샤를로트 (위키데이터)",
+   "wd": [
+    "Q15988",
+    "Q155608"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "스테파니 대공비"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Count Philippe de Lannoy"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스테파니 대공비의 아버지 Count Philippe de Lannoy (위키데이터)",
+   "wd": [
+    "Q235154",
+    "Q2355962"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "스테파니 대공비"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Alix de Lannoy"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스테파니 대공비의 어머니 Alix de Lannoy (위키데이터)",
+   "wd": [
+    "Q235154",
+    "Q2231963"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 레오폴 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 조제핀샤를로트의 아버지 레오폴 3세 (위키데이터)",
+   "wd": [
+    "Q160984",
+    "Q12973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 장"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 부르봉파르마의 펠릭스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장의 아버지 부르봉파르마의 펠릭스 (위키데이터)",
+   "wd": [
+    "Q15988",
+    "Q445045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 장"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 대공의 아버지 장 (위키데이터)",
+   "wd": [
+    "Q16004",
+    "Q15988"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 대공의 어머니 벨기에의 조제핀샤를로트 (위키데이터)",
+   "wd": [
+    "Q16004",
+    "Q160984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공자 루이"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공자 루이의 아버지 앙리 대공 (위키데이터)",
+   "wd": [
+    "Q618634",
+    "Q16004"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공녀 알렉산드라"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공녀 알렉산드라의 아버지 앙리 대공 (위키데이터)",
+   "wd": [
+    "Q619598",
+    "Q16004"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공자 세바스티앙"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공자 세바스티앙의 아버지 앙리 대공 (위키데이터)",
+   "wd": [
+    "Q619855",
+    "Q16004"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "기욤 5세 대공"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기욤 5세 대공의 어머니 룩셈부르크 대공비 마리아 테레사 (위키데이터)",
+   "wd": [
+    "Q161319",
+    "Q230644"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 마리아델라이드"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 기욤 4세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아델라이드의 아버지 기욤 4세 (위키데이터)",
+   "wd": [
+    "Q159075",
+    "Q158235"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 마리아델라이드"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 마리아 아나 드 포르투갈 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아델라이드의 어머니 마리아 아나 드 포르투갈 왕녀 (위키데이터)",
+   "wd": [
+    "Q159075",
+    "Q234895"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "José Antonio Mestre y Alvarez-Tabio"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 대공비 마리아 테레사의 아버지 José Antonio Mestre y Alvarez-Tabio (위키데이터)",
+   "wd": [
+    "Q230644",
+    "Q56678359"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Maria Teresa Batista y Falla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 대공비 마리아 테레사의 어머니 Maria Teresa Batista y Falla (위키데이터)",
+   "wd": [
+    "Q230644",
+    "Q56678391"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공자 루이"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공자 루이의 어머니 룩셈부르크 대공비 마리아 테레사 (위키데이터)",
+   "wd": [
+    "Q618634",
+    "Q230644"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공녀 알렉산드라"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공녀 알렉산드라의 어머니 룩셈부르크 대공비 마리아 테레사 (위키데이터)",
+   "wd": [
+    "Q619598",
+    "Q230644"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공자 세바스티앙"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공자 세바스티앙의 어머니 룩셈부르크 대공비 마리아 테레사 (위키데이터)",
+   "wd": [
+    "Q619855",
+    "Q230644"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 부르봉파르마의 펠릭스"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 파르마의 로베르토 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부르봉파르마의 펠릭스의 아버지 파르마의 로베르토 1세 (위키데이터)",
+   "wd": [
+    "Q445045",
+    "Q314577"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 부르봉파르마의 펠릭스"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 마리아 안토니아 드 브라간사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부르봉파르마의 펠릭스의 어머니 마리아 안토니아 드 브라간사 (위키데이터)",
+   "wd": [
+    "Q445045",
+    "Q237321"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "故 기욤 4세"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Princess Adelheid-Marie of Anhalt-Dessau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기욤 4세의 어머니 Princess Adelheid-Marie of Anhalt-Dessau (위키데이터)",
+   "wd": [
+    "Q158235",
+    "Q266195"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "故 아돌프"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Grand Duchess Elizabeth Mikhailovna of Russia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아돌프와 Grand Duchess Elizabeth Mikhailovna of Russia는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q57302",
+    "Q260550"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "故 아돌프"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 Princess Adelheid-Marie of Anhalt-Dessau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아돌프와 Princess Adelheid-Marie of Anhalt-Dessau는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q57302",
+    "Q266195"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "故 샤를로트"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 부르봉파르마의 펠릭스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를로트와 부르봉파르마의 펠릭스는 부부 (위키데이터)",
+   "wd": [
+    "Q155608",
+    "Q445045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "故 장"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 벨기에의 조제핀샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장과 벨기에의 조제핀샤를로트는 부부 (위키데이터)",
+   "wd": [
+    "Q15988",
+    "Q160984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "룩셈부르크 대공비 마리아 테레사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙리 대공과 룩셈부르크 대공비 마리아 테레사는 부부 (위키데이터)",
+   "wd": [
+    "Q16004",
+    "Q230644"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공자 루이"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "테시 안토니 드 나사우"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공자 루이와 테시 안토니 드 나사우는 부부 (위키데이터)",
+   "wd": [
+    "Q618634",
+    "Q737408"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "룩셈부르크 공녀 알렉산드라"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "Nicolas Bagory"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룩셈부르크 공녀 알렉산드라와 Nicolas Bagory는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q619598",
+    "Q104213674"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "故 기욤 4세"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "故 마리아 아나 드 포르투갈 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기욤 4세와 마리아 아나 드 포르투갈 왕녀는 부부 (위키데이터)",
+   "wd": [
+    "Q158235",
+    "Q234895"
+   ],
+   "hist": 1
   }
  ]
 }

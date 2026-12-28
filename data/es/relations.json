@@ -227,6 +227,926 @@
    "note": "SEPI는 재무부 산하 국가 지주회사"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 12세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 카디스 공작 프란시스코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 12세의 아버지 카디스 공작 프란시스코 (위키데이터)",
+   "wd": [
+    "Q32347",
+    "Q356522"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 12세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 이사벨 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 12세의 어머니 이사벨 2세 (위키데이터)",
+   "wd": [
+    "Q32347",
+    "Q183085"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 13세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 알폰소 12세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 13세의 아버지 알폰소 12세 (위키데이터)",
+   "wd": [
+    "Q18363",
+    "Q32347"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 13세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리아 크리스티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 13세의 어머니 오스트리아의 마리아 크리스티나 (위키데이터)",
+   "wd": [
+    "Q18363",
+    "Q538125"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 하이메 데 세고비아 공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 알폰소 13세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하이메 데 세고비아 공작의 아버지 알폰소 13세 (위키데이터)",
+   "wd": [
+    "Q703780",
+    "Q18363"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 후안 데 보르본 이 바텐베르그"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 알폰소 13세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 데 보르본 이 바텐베르그의 아버지 알폰소 13세 (위키데이터)",
+   "wd": [
+    "Q313857",
+    "Q18363"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "펠리페 6세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "펠리페 6세의 어머니 스페인 왕비 소피아 (위키데이터)",
+   "wd": [
+    "Q191045",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "아스투리아스 여공 레오노르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "펠리페 6세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아스투리아스 여공 레오노르의 아버지 펠리페 6세 (위키데이터)",
+   "wd": [
+    "Q214369",
+    "Q191045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "스페인 인판타 소피아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "펠리페 6세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 인판타 소피아의 아버지 펠리페 6세 (위키데이터)",
+   "wd": [
+    "Q847010",
+    "Q191045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "스페인 왕비 소피아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 하노버의 프레데리키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 왕비 소피아의 어머니 하노버의 프레데리키 (위키데이터)",
+   "wd": [
+    "Q156548",
+    "Q61351"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 후안 데 보르본 이 바텐베르그"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 카를로스 1세의 아버지 후안 데 보르본 이 바텐베르그 (위키데이터)",
+   "wd": [
+    "Q19943",
+    "Q313857"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 양시칠리아 공주 마리아 메르세데스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 카를로스 1세의 어머니 양시칠리아 공주 마리아 메르세데스 (위키데이터)",
+   "wd": [
+    "Q19943",
+    "Q235128"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "루고 공작 부인 엘레나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루고 공작 부인 엘레나의 아버지 후안 카를로스 1세 (위키데이터)",
+   "wd": [
+    "Q54386",
+    "Q19943"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "팔마데마요르카 공작 부인 크리스티나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "팔마데마요르카 공작 부인 크리스티나의 아버지 후안 카를로스 1세 (위키데이터)",
+   "wd": [
+    "Q230580",
+    "Q19943"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "팔마데마요르카 공작 부인 크리스티나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "팔마데마요르카 공작 부인 크리스티나의 어머니 스페인 왕비 소피아 (위키데이터)",
+   "wd": [
+    "Q230580",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 이사벨 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 페르난도 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이사벨 2세의 아버지 페르난도 7세 (위키데이터)",
+   "wd": [
+    "Q183085",
+    "Q186256"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 이사벨 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 마리아 크리스티나 디 보르보네두에시칠리에 왕녀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이사벨 2세의 어머니 마리아 크리스티나 디 보르보네두에시칠리에 왕녀 (위키데이터)",
+   "wd": [
+    "Q183085",
+    "Q230566"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 후안 데 보르본 이 바텐베르그"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 데 보르본 이 바텐베르그의 어머니 바텐베르크의 빅토리아 에우헤니아 (위키데이터)",
+   "wd": [
+    "Q313857",
+    "Q160001"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 바다호스 여공작 인판타 필라르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 후안 데 보르본 이 바텐베르그"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바다호스 여공작 인판타 필라르의 아버지 후안 데 보르본 이 바텐베르그 (위키데이터)",
+   "wd": [
+    "Q240580",
+    "Q313857"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "이냐키 우르단가린"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 후안 마리아 우르단가린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이냐키 우르단가린의 아버지 후안 마리아 우르단가린 (위키데이터)",
+   "wd": [
+    "Q356560",
+    "Q11686549"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "이냐키 우르단가린"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Claire Françoise Liebaert Courtain"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이냐키 우르단가린의 어머니 Claire Françoise Liebaert Courtain (위키데이터)",
+   "wd": [
+    "Q356560",
+    "Q56795492"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 바다호스 여공작 인판타 필라르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 양시칠리아 공주 마리아 메르세데스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바다호스 여공작 인판타 필라르의 어머니 양시칠리아 공주 마리아 메르세데스 (위키데이터)",
+   "wd": [
+    "Q240580",
+    "Q235128"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 하이메 데 세고비아 공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하이메 데 세고비아 공작의 어머니 바텐베르크의 빅토리아 에우헤니아 (위키데이터)",
+   "wd": [
+    "Q703780",
+    "Q160001"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "아스투리아스 여공 레오노르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "레티시아 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아스투리아스 여공 레오노르의 어머니 레티시아 왕비 (위키데이터)",
+   "wd": [
+    "Q214369",
+    "Q201589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "스페인 인판타 소피아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "레티시아 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 인판타 소피아의 어머니 레티시아 왕비 (위키데이터)",
+   "wd": [
+    "Q847010",
+    "Q201589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "루고 공작 부인 엘레나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루고 공작 부인 엘레나의 어머니 스페인 왕비 소피아 (위키데이터)",
+   "wd": [
+    "Q54386",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리아 크리스티나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스트리아 대공 카를 페르디난트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아의 마리아 크리스티나의 아버지 오스트리아 대공 카를 페르디난트 (위키데이터)",
+   "wd": [
+    "Q538125",
+    "Q447448"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리아 크리스티나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Archduchess Elisabeth Franziska of Austria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아의 마리아 크리스티나의 어머니 Archduchess Elisabeth Franziska of Austria (위키데이터)",
+   "wd": [
+    "Q538125",
+    "Q237132"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "스페인 왕비 소피아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 파블로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스페인 왕비 소피아의 아버지 파블로스 (위키데이터)",
+   "wd": [
+    "Q156548",
+    "Q155394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바텐베르크 공자 하인리히"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크의 빅토리아 에우헤니아의 아버지 바텐베르크 공자 하인리히 (위키데이터)",
+   "wd": [
+    "Q160001",
+    "Q444347"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 영국 공주 베아트리스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크의 빅토리아 에우헤니아의 어머니 영국 공주 베아트리스 (위키데이터)",
+   "wd": [
+    "Q160001",
+    "Q158140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "레티시아 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Jesús José Ortiz Álvarez"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레티시아 왕비의 아버지 Jesús José Ortiz Álvarez (위키데이터)",
+   "wd": [
+    "Q201589",
+    "Q76290513"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "레티시아 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Paloma Rocasolano Rodríguez"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레티시아 왕비의 어머니 Paloma Rocasolano Rodríguez (위키데이터)",
+   "wd": [
+    "Q201589",
+    "Q76290509"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 양시칠리아 공주 마리아 메르세데스"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 부르봉 양시칠리아 왕자 카를로스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "양시칠리아 공주 마리아 메르세데스의 아버지 부르봉 양시칠리아 왕자 카를로스 (위키데이터)",
+   "wd": [
+    "Q235128",
+    "Q518879"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 양시칠리아 공주 마리아 메르세데스"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Princess Louise of Orléans"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "양시칠리아 공주 마리아 메르세데스의 어머니 Princess Louise of Orléans (위키데이터)",
+   "wd": [
+    "Q235128",
+    "Q962762"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 12세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오를레앙의 메르세데스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 12세와 오를레앙의 메르세데스는 부부 (위키데이터)",
+   "wd": [
+    "Q32347",
+    "Q218879"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 12세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 오스트리아의 마리아 크리스티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 12세와 오스트리아의 마리아 크리스티나는 부부 (위키데이터)",
+   "wd": [
+    "Q32347",
+    "Q538125"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 알폰소 13세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 바텐베르크의 빅토리아 에우헤니아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알폰소 13세와 바텐베르크의 빅토리아 에우헤니아는 부부 (위키데이터)",
+   "wd": [
+    "Q18363",
+    "Q160001"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "스페인 왕비 소피아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 카를로스 1세와 스페인 왕비 소피아는 부부 (위키데이터)",
+   "wd": [
+    "Q19943",
+    "Q156548"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "팔마데마요르카 공작 부인 크리스티나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "이냐키 우르단가린"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "팔마데마요르카 공작 부인 크리스티나와 이냐키 우르단가린은 부부 (위키데이터)",
+   "wd": [
+    "Q230580",
+    "Q356560"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 이사벨 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 카디스 공작 프란시스코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이사벨 2세와 카디스 공작 프란시스코는 부부 (위키데이터)",
+   "wd": [
+    "Q183085",
+    "Q356522"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 후안 데 보르본 이 바텐베르그"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 양시칠리아 공주 마리아 메르세데스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 데 보르본 이 바텐베르그와 양시칠리아 공주 마리아 메르세데스는 부부 (위키데이터)",
+   "wd": [
+    "Q313857",
+    "Q235128"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 바다호스 여공작 인판타 필라르"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Luis Gómez-Acebo y Duque de Estrada, Vizconde de la Torre"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바다호스 여공작 인판타 필라르와 Luis Gómez-Acebo y Duque de Estrada, Vizconde de la Torre는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q240580",
+    "Q5690822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 하이메 데 세고비아 공작"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Emmanuelle de Dampierre"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하이메 데 세고비아 공작과 Emmanuelle de Dampierre는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q703780",
+    "Q3052995"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "루고 공작 부인 엘레나"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "하이메 데 마리차라르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루고 공작 부인 엘레나와 하이메 데 마리차라르는 부부 (위키데이터)",
+   "wd": [
+    "Q54386",
+    "Q726890"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "레티시아 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "알론소 게레로 페레즈"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "레티시아 왕비와 알론소 게레로 페레즈는 부부 (위키데이터)",
+   "wd": [
+    "Q201589",
+    "Q59926846"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

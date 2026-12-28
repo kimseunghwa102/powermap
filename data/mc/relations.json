@@ -77,6 +77,966 @@
    "note": "러시아 비료 재벌 리볼로블레프가 모나코에 살며 AS 모나코를 인수. 미술품 거래상 부비에와의 분쟁이 모나코 사법 스캔들로 번짐"
   },
   {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 샤를 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세의 아버지 샤를 3세 (위키데이터)",
+   "wd": [
+    "Q159646",
+    "Q382433"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Antoinette de Mérode"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세의 어머니 Antoinette de Mérode (위키데이터)",
+   "wd": [
+    "Q159646",
+    "Q445061"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 모나코의 왕자 루이 2세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 알베르 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코의 왕자 루이 2세의 아버지 알베르 1세 (위키데이터)",
+   "wd": [
+    "Q316543",
+    "Q159646"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "알베르 2세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 그레이스 켈리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 2세의 어머니 그레이스 켈리 (위키데이터)",
+   "wd": [
+    "Q3910",
+    "Q3925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "자크 드 모나코 공세자"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "알베르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자크 드 모나코 공세자의 아버지 알베르 2세 (위키데이터)",
+   "wd": [
+    "Q18616043",
+    "Q3910"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 레니에 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 카롤린의 아버지 레니에 3세 (위키데이터)",
+   "wd": [
+    "Q233966",
+    "Q185025"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 그레이스 켈리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 카롤린의 어머니 그레이스 켈리 (위키데이터)",
+   "wd": [
+    "Q233966",
+    "Q3925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "안드레아 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안드레아 카시라기의 어머니 모나코 공녀 카롤린 (위키데이터)",
+   "wd": [
+    "Q366670",
+    "Q233966"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "샬롯 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샬롯 카시라기의 어머니 모나코 공녀 카롤린 (위키데이터)",
+   "wd": [
+    "Q853781",
+    "Q233966"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "피에르 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 카시라기의 어머니 모나코 공녀 카롤린 (위키데이터)",
+   "wd": [
+    "Q2204805",
+    "Q233966"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "샬롯 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 스테파노 카시라기"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샬롯 카시라기의 아버지 스테파노 카시라기 (위키데이터)",
+   "wd": [
+    "Q853781",
+    "Q956239"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "안드레아 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 스테파노 카시라기"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안드레아 카시라기의 아버지 스테파노 카시라기 (위키데이터)",
+   "wd": [
+    "Q366670",
+    "Q956239"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "샤를렌 왕비"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "Michael Kenneth Wittstock"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를렌 왕비의 아버지 Michael Kenneth Wittstock (위키데이터)",
+   "wd": [
+    "Q208466",
+    "Q110101126"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "샤를렌 왕비"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "Lynette Alice Humberstone"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를렌 왕비의 어머니 Lynette Alice Humberstone (위키데이터)",
+   "wd": [
+    "Q208466",
+    "Q110101213"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "자크 드 모나코 공세자"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "샤를렌 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자크 드 모나코 공세자의 어머니 샤를렌 왕비 (위키데이터)",
+   "wd": [
+    "Q18616043",
+    "Q208466"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 그레이스 켈리"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 잭 켈리 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그레이스 켈리의 아버지 잭 켈리 시니어 (위키데이터)",
+   "wd": [
+    "Q3925",
+    "Q1334513"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 그레이스 켈리"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Margaret Majer"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그레이스 켈리의 어머니 Margaret Majer (위키데이터)",
+   "wd": [
+    "Q3925",
+    "Q18715802"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 스테파니"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 그레이스 켈리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 스테파니의 어머니 그레이스 켈리 (위키데이터)",
+   "wd": [
+    "Q215012",
+    "Q3925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "에른스트 아우구스트 폰 하노버"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 에른스트 아우구스트 폰 하노버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 폰 하노버의 아버지 에른스트 아우구스트 폰 하노버 (위키데이터)",
+   "wd": [
+    "Q58070",
+    "Q61079"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "에른스트 아우구스트 폰 하노버"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Princess Ortrud of Schleswig-Holstein-Sonderburg-Glücksburg"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 폰 하노버의 어머니 Princess Ortrud of Schleswig-Holstein-Sonderburg-Glücksburg (위키데이터)",
+   "wd": [
+    "Q58070",
+    "Q2534736"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 모나코의 왕자 루이 2세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 메리 빅토리아 더글러스 해밀턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코의 왕자 루이 2세의 어머니 메리 빅토리아 더글러스 해밀턴 (위키데이터)",
+   "wd": [
+    "Q316543",
+    "Q234868"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 발렌티누아 여공작 샤를로트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 모나코의 왕자 루이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발렌티누아 여공작 샤를로트의 아버지 모나코의 왕자 루이 2세 (위키데이터)",
+   "wd": [
+    "Q254060",
+    "Q316543"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 피에르 드 폴리냑"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Maxence Melchior de Polignac"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 드 폴리냑의 아버지 Maxence Melchior de Polignac (위키데이터)",
+   "wd": [
+    "Q958562",
+    "Q19277855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 피에르 드 폴리냑"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Suzanne de La Torre y Mier"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 드 폴리냑의 어머니 Suzanne de La Torre y Mier (위키데이터)",
+   "wd": [
+    "Q958562",
+    "Q113704474"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 마시 남작부인 앙투아네트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 피에르 드 폴리냑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마시 남작부인 앙투아네트의 아버지 피에르 드 폴리냑 (위키데이터)",
+   "wd": [
+    "Q1111673",
+    "Q958562"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 레니에 3세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 피에르 드 폴리냑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레니에 3세의 아버지 피에르 드 폴리냑 (위키데이터)",
+   "wd": [
+    "Q185025",
+    "Q958562"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "피에르 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 스테파노 카시라기"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 카시라기의 아버지 스테파노 카시라기 (위키데이터)",
+   "wd": [
+    "Q2204805",
+    "Q956239"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 레니에 3세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 발렌티누아 여공작 샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레니에 3세의 어머니 발렌티누아 여공작 샤를로트 (위키데이터)",
+   "wd": [
+    "Q185025",
+    "Q254060"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 스테파니"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 레니에 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 스테파니의 아버지 레니에 3세 (위키데이터)",
+   "wd": [
+    "Q215012",
+    "Q185025"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 발렌티누아 여공작 샤를로트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Marie Juliette Louvet"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발렌티누아 여공작 샤를로트의 어머니 Marie Juliette Louvet (위키데이터)",
+   "wd": [
+    "Q254060",
+    "Q2094602"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 마시 남작부인 앙투아네트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 발렌티누아 여공작 샤를로트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마시 남작부인 앙투아네트의 어머니 발렌티누아 여공작 샤를로트 (위키데이터)",
+   "wd": [
+    "Q1111673",
+    "Q254060"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 스테파노 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Giancarlo Casiraghi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스테파노 카시라기의 아버지 Giancarlo Casiraghi (위키데이터)",
+   "wd": [
+    "Q956239",
+    "Q125688698"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 메리 빅토리아 더글러스 해밀턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세와 메리 빅토리아 더글러스 해밀턴은 부부 (위키데이터)",
+   "wd": [
+    "Q159646",
+    "Q234868"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 알베르 1세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Alice Heine"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알베르 1세와 Alice Heine는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q159646",
+    "Q508460"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 필리프 주노"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 카롤린과 필리프 주노는 부부 (위키데이터)",
+   "wd": [
+    "Q233966",
+    "Q2128787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 스테파노 카시라기"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 카롤린과 스테파노 카시라기는 부부 (위키데이터)",
+   "wd": [
+    "Q233966",
+    "Q956239"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 카롤린"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "에른스트 아우구스트 폰 하노버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 카롤린과 에른스트 아우구스트 폰 하노버는 부부 (위키데이터)",
+   "wd": [
+    "Q233966",
+    "Q58070"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "샬롯 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "디미트리 라삼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샬롯 카시라기와 디미트리 라삼은 부부 (위키데이터)",
+   "wd": [
+    "Q853781",
+    "Q3028141"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "안드레아 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "타티아나 산토 도밍고"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안드레아 카시라기와 타티아나 산토 도밍고는 부부 (위키데이터)",
+   "wd": [
+    "Q366670",
+    "Q2356220"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "에른스트 아우구스트 폰 하노버"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "Chantal Hochuli"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "에른스트 아우구스트 폰 하노버와 Chantal Hochuli는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q58070",
+    "Q3336838"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 모나코의 왕자 루이 2세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Ghislaine Dommanget"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모나코의 왕자 루이 2세와 Ghislaine Dommanget는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q316543",
+    "Q252519"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 피에르 드 폴리냑"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 발렌티누아 여공작 샤를로트"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "피에르 드 폴리냑과 발렌티누아 여공작 샤를로트는 부부 (위키데이터)",
+   "wd": [
+    "Q958562",
+    "Q254060"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "피에르 카시라기"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "베아트리체 보로메오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 카시라기와 베아트리체 보로메오는 부부 (위키데이터)",
+   "wd": [
+    "Q2204805",
+    "Q3637234"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 스테파니"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "다니엘 뒤크뤼에"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 스테파니와 다니엘 뒤크뤼에는 부부 (위키데이터)",
+   "wd": [
+    "Q215012",
+    "Q1160471"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "모나코 공녀 스테파니"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "아단스 로페츠 페레스"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "모나코 공녀 스테파니와 아단스 로페츠 페레스는 부부 (위키데이터)",
+   "wd": [
+    "Q215012",
+    "Q6561637"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 마시 남작부인 앙투아네트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 알렉상드르아테나세 노헤스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마시 남작부인 앙투아네트와 알렉상드르아테나세 노헤스는 부부 (위키데이터)",
+   "wd": [
+    "Q1111673",
+    "Q642602"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 마시 남작부인 앙투아네트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 Jean-Charles Rey"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마시 남작부인 앙투아네트와 Jean-Charles Rey는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1111673",
+    "Q2408991"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 마시 남작부인 앙투아네트"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 존 길핀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마시 남작부인 앙투아네트와 존 길핀은 부부 (위키데이터)",
+   "wd": [
+    "Q1111673",
+    "Q6235407"
+   ],
+   "hist": 1
+  },
+  {
    "id": "off_001",
    "type": "offshore",
    "a": {

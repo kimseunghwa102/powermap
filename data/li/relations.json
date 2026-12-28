@@ -90,6 +90,506 @@
    "status": "current",
    "source": "w_li",
    "note": "정부가 LLB 약 57%를 보유"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "알로이스 세자"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 공작 부인 마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알로이스 세자의 어머니 리히텐슈타인 공작 부인 마리 (위키데이터)",
+   "wd": [
+    "Q311308",
+    "Q238233"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "요제프 벤첼 폰 운트 추 리히텐슈타인"
+   },
+   "b": {
+    "entity": "house",
+    "person": "알로이스 세자"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 벤첼 폰 운트 추 리히텐슈타인의 아버지 알로이스 세자 (위키데이터)",
+   "wd": [
+    "Q2720501",
+    "Q311308"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 프란츠 요제프 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후자 알로이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 2세의 아버지 리히텐슈타인 후자 알로이스 (위키데이터)",
+   "wd": [
+    "Q165674",
+    "Q78567"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 프란츠 요제프 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Archduchess Elisabeth Amalie of Austria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 2세의 어머니 Archduchess Elisabeth Amalie of Austria (위키데이터)",
+   "wd": [
+    "Q165674",
+    "Q254613"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "한스아담 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 프란츠 요제프 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "한스아담 2세의 아버지 프란츠 요제프 2세 (위키데이터)",
+   "wd": [
+    "Q57454",
+    "Q165674"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 프란츠 1세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 알로이스 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 1세의 아버지 알로이스 2세 (위키데이터)",
+   "wd": [
+    "Q455890",
+    "Q506521"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 프란츠 1세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Countess Franziska Kinsky of Wchinitz and Tettau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 1세의 어머니 Countess Franziska Kinsky of Wchinitz and Tettau (위키데이터)",
+   "wd": [
+    "Q455890",
+    "Q433689"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후작부인 기나"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Count Ferdinand von Wilczek"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후작부인 기나의 아버지 Count Ferdinand von Wilczek (위키데이터)",
+   "wd": [
+    "Q255679",
+    "Q75394913"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후작부인 기나"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Countess Nora Kinsky of Wchinitz-Tettau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후작부인 기나의 어머니 Countess Nora Kinsky of Wchinitz-Tettau (위키데이터)",
+   "wd": [
+    "Q255679",
+    "Q1996571"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "한스아담 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후작부인 기나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "한스아담 2세의 어머니 리히텐슈타인 후작부인 기나 (위키데이터)",
+   "wd": [
+    "Q57454",
+    "Q255679"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "리히텐슈타인 후자 막시밀리안"
+   },
+   "b": {
+    "entity": "house",
+    "person": "한스아담 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후자 막시밀리안의 아버지 한스아담 2세 (위키데이터)",
+   "wd": [
+    "Q877624",
+    "Q57454"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후자 콘스탄틴"
+   },
+   "b": {
+    "entity": "house",
+    "person": "한스아담 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후자 콘스탄틴의 아버지 한스아담 2세 (위키데이터)",
+   "wd": [
+    "Q5428603",
+    "Q57454"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 요한 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 알로이스 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한 2세의 아버지 알로이스 2세 (위키데이터)",
+   "wd": [
+    "Q317016",
+    "Q506521"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 요한 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Countess Franziska Kinsky of Wchinitz and Tettau"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한 2세의 어머니 Countess Franziska Kinsky of Wchinitz and Tettau (위키데이터)",
+   "wd": [
+    "Q317016",
+    "Q433689"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후자 콘스탄틴"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 공작 부인 마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후자 콘스탄틴의 어머니 리히텐슈타인 공작 부인 마리 (위키데이터)",
+   "wd": [
+    "Q5428603",
+    "Q238233"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "리히텐슈타인 후자 막시밀리안"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 공작 부인 마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후자 막시밀리안의 어머니 리히텐슈타인 공작 부인 마리 (위키데이터)",
+   "wd": [
+    "Q877624",
+    "Q238233"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "요제프 벤첼 폰 운트 추 리히텐슈타인"
+   },
+   "b": {
+    "entity": "house",
+    "person": "리히텐슈타인 후세자빈 조피"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 벤첼 폰 운트 추 리히텐슈타인의 어머니 리히텐슈타인 후세자빈 조피 (위키데이터)",
+   "wd": [
+    "Q2720501",
+    "Q673472"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "리히텐슈타인 후세자빈 조피"
+   },
+   "b": {
+    "entity": "house",
+    "person": "막스에마누엘 헤어초크 폰 바이에른"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후세자빈 조피의 아버지 막스에마누엘 헤어초크 폰 바이에른 (위키데이터)",
+   "wd": [
+    "Q673472",
+    "Q1912490"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "리히텐슈타인 후세자빈 조피"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Princess Elisabeth, Duchess in Bavaria"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후세자빈 조피의 어머니 Princess Elisabeth, Duchess in Bavaria (위키데이터)",
+   "wd": [
+    "Q673472",
+    "Q5806348"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "marriage",
+   "a": {
+    "entity": "house",
+    "person": "알로이스 세자"
+   },
+   "b": {
+    "entity": "house",
+    "person": "리히텐슈타인 후세자빈 조피"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알로이스 세자와 리히텐슈타인 후세자빈 조피는 부부 (위키데이터)",
+   "wd": [
+    "Q311308",
+    "Q673472"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "marriage",
+   "a": {
+    "entity": "house",
+    "person": "故 프란츠 요제프 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후작부인 기나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 요제프 2세와 리히텐슈타인 후작부인 기나는 부부 (위키데이터)",
+   "wd": [
+    "Q165674",
+    "Q255679"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "marriage",
+   "a": {
+    "entity": "house",
+    "person": "故 프란츠 1세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 Princess Elisabeth, Princess Consort of Liechtenstein"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란츠 1세와 Princess Elisabeth, Princess Consort of Liechtenstein는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q455890",
+    "Q449185"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "marriage",
+   "a": {
+    "entity": "house",
+    "person": "한스아담 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 공작 부인 마리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "한스아담 2세와 리히텐슈타인 공작 부인 마리는 부부 (위키데이터)",
+   "wd": [
+    "Q57454",
+    "Q238233"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "marriage",
+   "a": {
+    "entity": "house",
+    "person": "故 리히텐슈타인 후자 콘스탄틴"
+   },
+   "b": {
+    "entity": "house",
+    "person": "Princess Maria, Princess Constantin of Liechtenstein"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후자 콘스탄틴과 Princess Maria, Princess Constantin of Liechtenstein는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q5428603",
+    "Q75486742"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "marriage",
+   "a": {
+    "entity": "house",
+    "person": "리히텐슈타인 후자 막시밀리안"
+   },
+   "b": {
+    "entity": "house",
+    "person": "리히텐슈타인 후자빈 안젤라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리히텐슈타인 후자 막시밀리안과 리히텐슈타인 후자빈 안젤라는 부부 (위키데이터)",
+   "wd": [
+    "Q877624",
+    "Q7244535"
+   ],
+   "hist": 1
   }
  ]
 }

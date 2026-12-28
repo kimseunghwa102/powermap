@@ -105,6 +105,586 @@
    "status": "current",
    "source": "w_soe",
    "note": "산업부가 에퀴노르 약 67%, 텔레노르 약 54%, DNB 약 34%를 보유"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크의 알렉산드라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스의 메우드의 어머니 덴마크의 알렉산드라 (위키데이터)",
+   "wd": [
+    "Q154423",
+    "Q152260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "메테마리트 왕세자비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Sven O. Høiby"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메테마리트 왕세자비의 아버지 Sven O. Høiby (위키데이터)",
+   "wd": [
+    "Q470362",
+    "Q3357162"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "메테마리트 왕세자비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "Marit Tjessem"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메테마리트 왕세자비의 어머니 Marit Tjessem (위키데이터)",
+   "wd": [
+    "Q470362",
+    "Q75519781"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "잉리드 알렉산드라 아브 노르게"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "메테마리트 왕세자비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "잉리드 알렉산드라 아브 노르게의 어머니 메테마리트 왕세자비 (위키데이터)",
+   "wd": [
+    "Q165249",
+    "Q470362"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 호콘 7세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 프레데리크 8세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 7세의 아버지 프레데리크 8세 (위키데이터)",
+   "wd": [
+    "Q154927",
+    "Q152756"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 호콘 7세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴과 노르웨이의 루이세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 7세의 어머니 스웨덴과 노르웨이의 루이세 (위키데이터)",
+   "wd": [
+    "Q154927",
+    "Q232402"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 올라프 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 호콘 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올라프 5세의 아버지 호콘 7세 (위키데이터)",
+   "wd": [
+    "Q154912",
+    "Q154927"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "하랄 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 올라프 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하랄 5세의 아버지 올라프 5세 (위키데이터)",
+   "wd": [
+    "Q57287",
+    "Q154912"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "하랄 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴 공주 메르타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하랄 5세의 어머니 스웨덴 공주 메르타 (위키데이터)",
+   "wd": [
+    "Q57287",
+    "Q231281"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "노르웨이 공주 마르타 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "하랄 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "노르웨이 공주 마르타 루이세의 아버지 하랄 5세 (위키데이터)",
+   "wd": [
+    "Q165096",
+    "Q57287"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "호콘 왕세자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "소냐 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 왕세자의 어머니 소냐 왕비 (위키데이터)",
+   "wd": [
+    "Q165241",
+    "Q131045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "잉리드 알렉산드라 아브 노르게"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "호콘 왕세자"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "잉리드 알렉산드라 아브 노르게의 아버지 호콘 왕세자 (위키데이터)",
+   "wd": [
+    "Q165249",
+    "Q165241"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 올라프 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올라프 5세의 어머니 웨일스의 메우드 (위키데이터)",
+   "wd": [
+    "Q154912",
+    "Q154423"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 라그힐드 아브 노르게 왕녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 올라프 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라그힐드 아브 노르게 왕녀의 아버지 올라프 5세 (위키데이터)",
+   "wd": [
+    "Q235236",
+    "Q154912"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 아스트리드 아브 노르게 왕녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 올라프 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아스트리드 아브 노르게 왕녀의 아버지 올라프 5세 (위키데이터)",
+   "wd": [
+    "Q270685",
+    "Q154912"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 에드워드 7세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스의 메우드의 아버지 에드워드 7세 (위키데이터)",
+   "wd": [
+    "Q154423",
+    "Q20875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴 공주 메르타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 베스테르예틀란드 공작 칼 왕자"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴 공주 메르타의 아버지 베스테르예틀란드 공작 칼 왕자 (위키데이터)",
+   "wd": [
+    "Q231281",
+    "Q793616"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 스웨덴 공주 메르타"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 덴마크 공주 잉에보리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스웨덴 공주 메르타의 어머니 덴마크 공주 잉에보리 (위키데이터)",
+   "wd": [
+    "Q231281",
+    "Q234033"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 라그힐드 아브 노르게 왕녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴 공주 메르타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라그힐드 아브 노르게 왕녀의 어머니 스웨덴 공주 메르타 (위키데이터)",
+   "wd": [
+    "Q235236",
+    "Q231281"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "故 아스트리드 아브 노르게 왕녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴 공주 메르타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아스트리드 아브 노르게 왕녀의 어머니 스웨덴 공주 메르타 (위키데이터)",
+   "wd": [
+    "Q270685",
+    "Q231281"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "소냐 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Karl August Haraldsen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소냐 왕비의 아버지 Karl August Haraldsen (위키데이터)",
+   "wd": [
+    "Q131045",
+    "Q6371583"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "소냐 왕비"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 Dagny Haraldsen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소냐 왕비의 어머니 Dagny Haraldsen (위키데이터)",
+   "wd": [
+    "Q131045",
+    "Q5208611"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "노르웨이 공주 마르타 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "소냐 왕비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "노르웨이 공주 마르타 루이세의 어머니 소냐 왕비 (위키데이터)",
+   "wd": [
+    "Q165096",
+    "Q131045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 호콘 7세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 웨일스의 메우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호콘 7세와 웨일스의 메우드는 부부 (위키데이터)",
+   "wd": [
+    "Q154927",
+    "Q154423"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 올라프 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 스웨덴 공주 메르타"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "올라프 5세와 스웨덴 공주 메르타는 부부 (위키데이터)",
+   "wd": [
+    "Q154912",
+    "Q231281"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "노르웨이 공주 마르타 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 아리 벤"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "노르웨이 공주 마르타 루이세와 아리 벤은 부부 (위키데이터)",
+   "wd": [
+    "Q165096",
+    "Q472623"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "노르웨이 공주 마르타 루이세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "듀렉 베렛"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "노르웨이 공주 마르타 루이세와 듀렉 베렛은 부부 (위키데이터)",
+   "wd": [
+    "Q165096",
+    "Q63787781"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 아스트리드 아브 노르게 왕녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 요한 페르너"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아스트리드 아브 노르게 왕녀와 요한 페르너는 부부 (위키데이터)",
+   "wd": [
+    "Q270685",
+    "Q3736809"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "故 라그힐드 아브 노르게 왕녀"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "故 엘링 로렌첸"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라그힐드 아브 노르게 왕녀와 엘링 로렌첸은 부부 (위키데이터)",
+   "wd": [
+    "Q235236",
+    "Q3303830"
+   ],
+   "hist": 1
   }
  ]
 }
