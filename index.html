@@ -460,6 +460,34 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){.wg-tick span{animation:none;padding-left:0}}
 
+.wg-card{position:absolute;z-index:5;width:250px;background:#020c08f2;border:1px solid #ffb547aa;border-radius:16px;padding:14px 14px 12px;box-shadow:0 0 28px #ffb54733,0 8px 30px #000;font-family:var(--f,system-ui);pointer-events:auto;animation:wgpop .22s ease-out}
+.wg-card[hidden]{display:none}
+@keyframes wgpop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.wg-card .k{font:600 10px ui-monospace,Menlo,monospace;letter-spacing:.18em;color:#ffb547}
+.wg-card h3{margin:2px 0 8px;font-size:20px;color:#fff3dd}
+.wg-card .n{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 10px}
+.wg-card .n span{background:#1a1205;border:1px solid #ffb54733;border-radius:10px;padding:6px 4px;text-align:center;font-size:10px;color:#e7c992;line-height:1.3}
+.wg-card .n i{display:block;font:600 14px ui-monospace,Menlo,monospace;font-style:normal;color:#ffd28a}
+.wg-enter{display:block;width:100%;min-height:48px;font:700 16px var(--f,system-ui);color:#140c00;background:#ffb547;border:0;border-radius:12px;cursor:pointer;box-shadow:0 0 18px #ffb54766}
+.wg-enter:active{transform:scale(.98)}
+.wg-cx{position:absolute;right:8px;top:8px;width:36px;height:36px;border-radius:50%;border:1px solid #ffb54755;background:transparent;color:#ffd28a;font-size:15px;cursor:pointer}
+.wg-more{display:block;width:100%;margin-top:6px;min-height:36px;background:none;border:0;color:#d7b97e;font:13px var(--f,system-ui);cursor:pointer;text-decoration:underline}
+.wg-sel{position:absolute;z-index:4;top:64px;left:calc(250px + (100% - 620px)/2);transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:#2a1b05ee;border:1px solid #ffb547;border-radius:999px;padding:6px 6px 6px 14px;color:#ffe2b0;font:13px var(--f,system-ui);box-shadow:0 0 18px #ffb54744;white-space:nowrap;max-width:calc(100% - 24px)}
+.wg-sel[hidden]{display:none}.wg-sel b{overflow:hidden;text-overflow:ellipsis}
+.wg-sel button{flex:none;min-height:36px;border-radius:999px;border:0;background:#ffb547;color:#140c00;font:700 13px var(--f,system-ui);padding:0 14px;cursor:pointer}
+.wg-coach{position:absolute;inset:0;z-index:9;display:flex;align-items:center;justify-content:center;background:#010604cc;backdrop-filter:blur(3px)}
+.wg-coach[hidden]{display:none}
+.wg-coach .box{width:min(360px,calc(100% - 32px));background:#03140d;border:1px solid #38f2a066;border-radius:18px;padding:20px;box-shadow:0 0 40px #38f2a022;font-family:var(--f,system-ui)}
+.wg-coach .k{font:600 10px ui-monospace,Menlo,monospace;letter-spacing:.2em;color:#38f2a0aa}
+.wg-coach h3{margin:4px 0 12px;font-size:20px;color:#eafff3}
+.wg-coach ol{margin:0 0 16px;padding-left:22px;color:#a9dcc4}.wg-coach li{margin:0 0 10px}.wg-coach li b{display:block;color:#eafff3;font-size:15px}.wg-coach li span{font-size:13px}
+.wg-coach button{width:100%;min-height:48px;border:0;border-radius:12px;background:#38f2a0;color:#03140d;font:700 16px var(--f,system-ui);cursor:pointer}
+.wg-help{width:34px;height:34px;padding:0!important;border-radius:50%!important;font-weight:700;cursor:pointer}
+.wg-x{font-size:13px!important;padding:6px 12px!important;border-radius:999px!important}
+@media (max-width:820px){
+ .wg-card{width:auto}
+ .wg-sel{top:auto;bottom:8px;left:50%}
+}
 #wg .gsearch{position:absolute;top:max(16px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(520px,42vw);pointer-events:auto;z-index:3}
 #wg .gsearch input{width:100%;box-sizing:border-box;background:#020c08e6;border:1px solid #38f2a055;color:#eafff3;font:500 14px var(--f);letter-spacing:.01em;padding:11px 14px 11px 38px;outline:0;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #wg .gsearch input:focus{border-color:var(--g);box-shadow:0 0 0 1px var(--g),0 0 22px #38f2a033}
@@ -506,9 +534,12 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
  <div class="wg-hud wg-tl"><small>GLOBAL POWER GRID · LIVE</small><b id="wgTitle">전 세계 통합</b><div class="wg-stats" id="wgStats"></div></div>
  <div class="wg-layers" id="wgLayers" role="group" aria-label="보기"><button data-l="orb" aria-pressed="true">포럼 궤도</button><button data-l="arc" aria-pressed="true">나라 사이 연결</button><button data-l="off" aria-pressed="false">역외 기록</button></div>
  <div class="wg-forums" id="wgForums"><h3><span>ORBIT</span><span id="wgFn"></span></h3><div id="wgFl"></div></div>
+ <div class="wg-card" id="wgCard" hidden></div>
+ <div class="wg-sel" id="wgSel" hidden></div>
+ <div class="wg-coach" id="wgCoach" hidden><div class="box"><div class="k">QUICK GUIDE</div><h3>세계 권력 지도 사용법</h3><ol><li><b>나라 누르기</b><span>숫자와 진입 버튼이 바로 떠요</span></li><li><b>포럼 위성 누르기</b><span>회원이 있는 나라로 빛이 이어져요</span></li><li><b>검색하거나 확대하기</b><span>회사·인물을 찾거나, 크게 확대하면 그 나라 지도로 들어가요</span></li></ol><button id="wgCoachGo">시작하기</button></div></div>
  <aside class="wg-panel" id="wgPanel" aria-live="polite"></aside>
  <div class="wg-hint" id="wgHint">끌어서 돌리고, 확대하면 나라 지도로 내려가요</div>
- <div class="wg-bot"><a class="wg-btn" href="#map">네트워크 지도</a><a class="wg-btn ghost" href="#classic">기존 화면</a><div class="wg-tick"><span id="wgTick"></span></div></div>
+ <div class="wg-bot"><a class="wg-btn" href="#map">네트워크 지도</a><a class="wg-btn ghost" href="#classic">기존 화면</a><button class="wg-btn ghost wg-help" id="wgHelp" aria-label="사용법">?</button><div class="wg-tick"><span id="wgTick"></span></div></div>
 </div></section>
 <!--/WG:HTML-->
 <section class="view" id="v-home">
@@ -987,7 +1018,7 @@ function hero(){
 window.WG=(function(){
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$w=id=>document.getElementById(id);
 let D=null,cv,ctx,W=0,H=0,R=0,cx=0,cy=0,dpr=1,proj,path,land=null,rot=[-30,-25,0],z=1,zt=1,run=false,drag=null,moved=0,pinch=null,
- selF=null,selC=null,hov=null,anim=null,t0=performance.now(),stars=[],CC={},FS=[],L2={orb:true,arc:true,off:false},diving=false,maxCap=1;
+ selF=null,selC=null,hov=null,ptype='mouse',anim=null,t0=performance.now(),stars=[],CC={},FS=[],L2={orb:true,arc:true,off:false},diving=false,maxCap=1;
 const grat=d3.geoGraticule10();
 const K=s=>tr(s),NMx=x=>LANG==='ko'?x:(PMI.ln('world',x)||x);
 const cname=cc=>{const c=COUNTRIES.find(x=>x.id===cc);return c?c.name:cc};
@@ -1011,7 +1042,7 @@ function build(){cv=$w('wgc');ctx=cv.getContext('2d');
  const tk=[];FS.slice(0,8).forEach(f=>tk.push(`● ${NMx(f.name)} · ${f.n} ${K('연결')} · ${f.cc} ${K('나라')}`));D.pairs.slice(0,6).forEach(p=>tk.push(`◆ ${cname(p[0])} ↔ ${cname(p[1])} · ${K('같은 인물')} ${p[2]}`));D.overlap.slice(0,5).forEach(o=>{const a=FS.find(f=>f.id===o[0]),b=FS.find(f=>f.id===o[1]);a&&b&&tk.push(`▲ ${NMx(a.name)} ∩ ${NMx(b.name)} · ${o[2]}`)});
  $w('wgTick').textContent=tk.join('     ');
  size();addEventListener('resize',()=>{if(run)size()});
- cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,r:rot.slice(),id:e.pointerId};moved=0;cv.classList.add('drag');anim=null});
+ cv.addEventListener('pointerdown',e=>{ptype=e.pointerType||'mouse';cv.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,r:rot.slice(),id:e.pointerId};moved=0;cv.classList.add('drag');anim=null});
  cv.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect(),px=[e.clientX-b.left,e.clientY-b.top];
   if(drag&&drag.id===e.pointerId&&!pinch){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));const k=.28/z;rot=[drag.r[0]+dx*k,Math.max(-70,Math.min(70,drag.r[1]-dy*k)),0]}
   else{const h=hit(px);hov=h;cv.style.cursor=h?'pointer':'grab'}});
@@ -1024,7 +1055,7 @@ function build(){cv=$w('wgc');ctx=cv.getContext('2d');
  const gs=document.querySelector('#gate .gsearch');if(gs){const w=$w('wg');w.insertBefore(gs,w.firstChild)}
  window.PM_go=x=>{if(!x)return;const hl=$w('ghits');hl&&(hl.innerHTML='');if(x.cc==='world'){pickF(x.id);return}if(!CC[x.cc])return;try{sessionStorage.setItem('pm-open',x.id)}catch(e){}pickC(x.cc);setTimeout(()=>dive(x.cc),RM?0:700)};
  let bk=null;try{bk=sessionStorage.getItem('pm-back');sessionStorage.removeItem('pm-back')}catch(e){}
- if(bk&&CC[bk]){const c=CC[bk];rot=[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0];z=zt=3.2;selC=bk;const d=$w('wgDive');d.classList.add('on');setTimeout(()=>{zt=1;d.classList.remove('on')},RM?0:120)}
+ if(bk&&CC[bk]){const c=CC[bk];rot=[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0];z=zt=3.2;selC=bk;setTimeout(()=>{panel();card()},60);const d=$w('wgDive');d.classList.add('on');setTimeout(()=>{zt=1;d.classList.remove('on')},RM?0:120)}
  panel()}
 function size(){if(!cv)return;dpr=Math.min(2,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
  const mob=W<=820;R=mob?Math.min(W*.33,H*.28):Math.min((W-640)*.36,H*.34);R=Math.max(R,110);cx=mob?W/2:250+(W-250-370)/2;cy=mob?H*.6:H*.5;
@@ -1072,22 +1103,29 @@ function draw(now){const t=(now-t0)/1000;z+=(zt-z)*.15;const r=R*z;proj.scale(r)
 }
 function sat(p,t,a){const on=p.f.id===selF,isH=hov&&hov.f===p.f;ctx.globalAlpha=a;const s=on?7:(isH?6:4.5);ctx.save();ctx.translate(p.x,p.y);ctx.rotate(t*.6+p.f.i);ctx.fillStyle=on?'#ffb547':'#3ec7ff';ctx.shadowColor=ctx.fillStyle;ctx.shadowBlur=on?16:8;ctx.fillRect(-s/2,-s/2,s,s);ctx.fillRect(-s*1.6,-1,s*.9,2);ctx.fillRect(s*.7,-1,s*.9,2);ctx.restore();ctx.shadowBlur=0;
  if(p.front||on){ctx.font=(on?'600 ':'')+'10px ui-monospace,Menlo,monospace';ctx.fillStyle=on?'#ffd28a':'#9fe3ff';const nm=NMx(p.f.name).replace(/\(.*?\)/g,'').trim();ctx.fillText(nm.length>18?nm.slice(0,17)+'…':nm,p.x+9,p.y+3)}ctx.globalAlpha=1}
-function hit(px){if(L2.orb)for(const p of FP){if(Math.hypot(p.x-px[0],p.y-px[1])<12)return{f:p.f}}let best=null,bd=1e9;Object.values(CC).forEach(c=>{if(!c.px)return;const d=Math.hypot(c.px[0]-px[0],c.px[1]-px[1]);if(d<cr(c)*Math.sqrt(z)+8&&d<bd){bd=d;best=c}});return best?{c:best}:null}
+function hit(px){if(L2.orb)for(const p of FP){if(Math.hypot(p.x-px[0],p.y-px[1])<(ptype==='touch'?22:14))return{f:p.f}}let best=null,bd=1e9;Object.values(CC).forEach(c=>{if(!c.px)return;const d=Math.hypot(c.px[0]-px[0],c.px[1]-px[1]);if(d<Math.max(cr(c)*Math.sqrt(z)+8,ptype==='touch'?22:13)&&d<bd){bd=d;best=c}});return best?{c:best}:null}
 function rotTo(c){anim={t:performance.now(),d:RM?1:900,i:d3.interpolate(rot.slice(),[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0])}}
-function pickF(id){selF=id;if(id)selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===id));if(id){L2.orb=true;document.querySelector('#wgLayers [data-l=orb]').setAttribute('aria-pressed','true');const b=document.querySelector(`#wgFl [data-f="${id}"]`);b&&b.scrollIntoView({block:'nearest',inline:'nearest'})}panel()}
-function pickC(id){selC=id;if(id){selF=null;document.querySelectorAll('#wgFl .wg-f').forEach(b=>b.setAttribute('aria-pressed','false'));rotTo(CC[id])}panel()}
+function card(){const el=$w('wgCard');if(!selC||!CC[selC]){el.hidden=true;return}const c=CC[selC],nf=FS.reduce((a,f)=>a+f.m.filter(m=>m[0]===selC).length,0);
+ el.innerHTML=`<button class="wg-cx" data-cx aria-label="${esc(K('닫기'))}">✕</button><div class="k">TARGET · ${esc(c.iso)}</div><h3>${esc(c.name)}</h3><div class="n"><span><i>${fmtUSD(c.cap)}</i>${K('상장사 가치')}</span><span><i>${c.co.toLocaleString()}</i>${K('기업')}</span><span><i>${nf}</i>${K('포럼 연결')}</span></div><button class="wg-enter" data-dive="${esc(c.id)}">${K('진입하기')} ▸</button><button class="wg-more" data-more>${K('연결 자세히 보기')}</button>`;el.hidden=false;placeCard()}
+function placeCard(){const el=$w('wgCard');if(el.hidden||!selC)return;const c=CC[selC],w=el.offsetWidth,h=el.offsetHeight;
+ if(W<=820){el.style.left='10px';el.style.right='10px';el.style.top=Math.max(8,H-h-10)+'px';return}
+ let x,y;if(c.px){x=c.px[0]+26;y=c.px[1]-h/2;if(x+w>W-380)x=c.px[0]-26-w}else{x=cx-w/2;y=cy-h/2}
+ x=Math.max(252,Math.min(W-380-w,x));y=Math.max(60,Math.min(H-60-h,y));el.style.left=x+'px';el.style.top=y+'px';el.style.right='auto'}
+function banner(){const el=$w('wgSel');const f=selF&&FS.find(x=>x.id===selF);if(!f){el.hidden=true;return}el.innerHTML=`<b>● ${esc(NMx(f.name))} · ${f.n} · ${f.cc}${K('개 나라')}</b><button data-unf>✕ ${K('선택 해제')}</button>`;el.hidden=false}
+function pickF(id){selF=id;if(id)selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===id));if(id){L2.orb=true;document.querySelector('#wgLayers [data-l=orb]').setAttribute('aria-pressed','true');const b=document.querySelector(`#wgFl [data-f="${id}"]`);b&&b.scrollIntoView({block:'nearest',inline:'nearest'})}panel();card();banner()}
+function pickC(id){selC=id;if(id){selF=null;document.querySelectorAll('#wgFl .wg-f').forEach(b=>b.setAttribute('aria-pressed','false'));rotTo(CC[id])}panel();card();banner()}
 function checkDive(){if(diving||zt<3)return;const c=selC?CC[selC]:Object.values(CC).filter(c=>c.px).sort((a,b)=>Math.hypot(a.px[0]-cx,a.px[1]-cy)-Math.hypot(b.px[0]-cx,b.px[1]-cy))[0];if(c&&c.px&&Math.hypot(c.px[0]-cx,c.px[1]-cy)<R*.45)dive(c.id)}
 function dive(id){const c=CC[id];if(!c||diving)return;diving=true;rotTo(c);zt=6;const d=$w('wgDive');d.style.setProperty('--x',cx/W*100+'%');d.style.setProperty('--y',cy/H*100+'%');d.classList.add('on');
  setTimeout(()=>{try{localStorage.setItem('pm-cc',id);sessionStorage.setItem('pm-warp',(c.iso||'')+'|'+c.name)}catch(e){}location.hash='#home';location.reload()},RM?50:900)}
 function row(cc,name,sub,attr,past){return `<button class="wg-row${past?' past':''}" ${attr}><span class="cc">${esc((CC[cc]||{}).iso||cc)}</span><b>${esc(name)}${past?`<span class="wg-tag">${K('기록')}</span>`:''}</b><small>${esc(sub||'')}</small></button>`}
 function panel(){const P=$w('wgPanel');if(!P||!D)return;let h='';
  if(selF){const f=FS.find(x=>x.id===selF);const by={};f.m.forEach(m=>(by[m[0]]=by[m[0]]||[]).push(m));const ord=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
-  h=`<button class="wg-x" data-x>✕</button><div class="k">FORUM · ORBIT ${f.orb+1}</div><h2>${esc(NMx(f.name))}</h2><p>${esc(LANG==='ko'?f.desc:(f.en||f.desc))}</p>
+  h=`<button class="wg-x" data-x>← ${K('전체 보기')}</button><div class="k">FORUM · ORBIT ${f.orb+1}</div><h2>${esc(NMx(f.name))}</h2><p>${esc(LANG==='ko'?f.desc:(f.en||f.desc))}</p>
   <div class="wg-kv"><div><b>${f.n}</b><span>${K('지도와 이어진 사람·집안')}</span></div><div><b>${f.cc}</b><span>${K('나라')}</span></div></div>`;
   h+=`<h4>${K('이 포럼의 회원')}</h4>`+(f.m.length?ord.map(cc=>by[cc].map(m=>{const g=byId[m[2]];return row(cc,NMx(m[1]),g?g.name.replace(/ · [^·]+$/,''):'',`data-e="${esc(m[2])}" data-p="${esc(m[2]+':'+m[1])}"`,m[3])}).join('')).join(''):`<p>${K('공개 명단에서 65개 나라 지도의 인물과 겹치는 사람을 찾지 못했어요.')}</p>`);
   const ov=D.overlap.filter(o=>o[0]===f.id||o[1]===f.id).slice(0,6);if(ov.length)h+=`<h4>${K('같은 집안이 함께 있는 포럼')}</h4>`+ov.map(o=>{const x=FS.find(q=>q.id===(o[0]===f.id?o[1]:o[0]));return `<button class="wg-row" data-f="${esc(x.id)}"><b>${esc(NMx(x.name))}</b><small>${o[2]}</small></button>`}).join('')}
  else if(selC){const c=CC[selC];const fm=[];FS.forEach(f=>f.m.forEach(m=>{if(m[0]===selC)fm.push([f,m])}));const pr=D.pairs.filter(p=>p[0]===selC||p[1]===selC);
-  h=`<button class="wg-x" data-x>✕</button><div class="k">TARGET · ${esc(c.iso)}</div><h2>${esc(c.name)}</h2>
+  h=`<button class="wg-x" data-x>← ${K('전체 보기')}</button><div class="k">TARGET · ${esc(c.iso)}</div><h2>${esc(c.name)}</h2>
   <div class="wg-kv"><div><b>${fmtUSD(c.cap)}</b><span>${K('상장사 가치')}</span></div><div><b>${c.co.toLocaleString()}</b><span>${K('지도 속 기업')}</span></div><div><b>${fm.length}</b><span>${K('포럼 연결')}</span></div><div><b>${c.off}</b><span>${K('역외 유출 문서')}</span></div></div>
   <button class="wg-go" data-dive="${esc(c.id)}">${K('이 나라 지도로 내려가기')} ▸</button>`;
   if(c.top&&c.top.length)h+=`<h4>${K('시가총액 상위')}</h4>`+c.top.map(x=>`<div class="wg-row" style="cursor:default"><b>${esc(LANG==='ko'?x[0]:(PMI.ln(c.id,x[0])||x[0]))}</b><small>${fmtUSD(x[1])}</small></div>`).join('');
@@ -1100,11 +1138,15 @@ function panel(){const P=$w('wgPanel');if(!P||!D)return;let h='';
   h+=`<h4>${K('상장사 가치가 큰 나라')}</h4>`+tc.map(c=>row(c.id,c.name,fmtUSD(c.cap),`data-c="${esc(c.id)}"`)).join('');
   h+=`<h4>${K('세계 시가총액 상위')}</h4>`+top.map(c=>row(c.cc,c.name,fmtUSD(c.mcapE),`data-c="${esc(c.cc)}"`)).join('')}
  P.innerHTML=h;P.scrollTop=0}
-function click(e){const b=e.target.closest('button,[data-c]');if(!b)return;if(b.hasAttribute('data-x')){selF=null;selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(x=>x.setAttribute('aria-pressed','false'));panel();return}
+function click(e){const b=e.target.closest('button,[data-c]');if(!b)return;if(b.hasAttribute('data-cx')){pickC(null);return}if(b.hasAttribute('data-unf')){pickF(null);return}if(b.hasAttribute('data-more')){const P=$w('wgPanel');P.scrollIntoView({behavior:'smooth',block:'start'});P.scrollTop=0;return}if(b.hasAttribute('data-x')){selF=null;selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(x=>x.setAttribute('aria-pressed','false'));panel();card();banner();return}
  if(b.dataset.dive){dive(b.dataset.dive);return}if(b.dataset.f){pickF(b.dataset.f);return}if(b.dataset.c){pickC(b.dataset.c);return}if(b.dataset.e){openMap(b.dataset.e)}}
 function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}else if(!drag&&!selC&&!RM)rot=[rot[0]+.06,rot[1],0];
- if(!cv.width)size();draw(now);requestAnimationFrame(loop)}
-function show(){if(!D){init();return}if(!$w('wgPanel').onclick)$w('wgPanel').onclick=click;if(run)return;run=true;size();requestAnimationFrame(loop)}
+ if(!cv.width)size();draw(now);placeCard();requestAnimationFrame(loop)}
+function coach(on){const el=$w('wgCoach');el.hidden=!on;if(on)setTimeout(()=>$w('wgCoachGo').focus(),50)}
+function show(){if(!D){init();return}if(!$w('wgPanel').onclick){$w('wgPanel').onclick=click;$w('wgCard').onclick=click;$w('wgSel').onclick=click;
+ const cg=$w('wgCoach');cg.querySelectorAll('h3,li b,li span,button,.k').forEach(x=>{if(x.children.length===0)x.textContent=K(x.textContent)});
+ $w('wgCoachGo').onclick=()=>{try{localStorage.setItem('pm-coach','1')}catch(e){}coach(false)};$w('wgHelp').onclick=()=>coach(true);
+ let seen=null;try{seen=localStorage.getItem('pm-coach')}catch(e){}let bk=null;try{bk=sessionStorage.getItem('pm-back')}catch(e){}if(!seen)coach(true)}if(run)return;run=true;size();requestAnimationFrame(loop)}
 function hide(){run=false}
 return{init,show,hide,pickC,pickF,dive}})();
 /*/WG:JS*/
