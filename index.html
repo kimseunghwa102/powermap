@@ -1078,7 +1078,7 @@ function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.
  if(!cv.width)size();draw(now);requestAnimationFrame(loop)}
 function show(){if(!D){init();return}if(!$w('wgPanel').onclick)$w('wgPanel').onclick=click;if(run)return;run=true;size();requestAnimationFrame(loop)}
 function hide(){run=false}
-return{init,show,hide,pickC,pickF,dive}})();
+return{init,show,hide,pickC,pickF,dive,_s:()=>({rot,selC,anim:!!anim,run,z})}})();
 /*/WG:JS*/
 }
 </script>
