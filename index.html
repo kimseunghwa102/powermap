@@ -32,12 +32,13 @@ var MONEY=/(\d[\d,]*(?:\.\d+)?)\s?(조|억)(?:\s?(대만달러|홍콩달러|싱�
 function money(v,code){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:code||'KRW',notation:'compact',maximumFractionDigits:1}).format(v)}catch(e){return String(v)}}
 function pad(n){return String(n).padStart(2,'0')}
 function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
-function tr(s){if(L==='ko'||s==null)return s;s=String(s);if(!/[가-힣]/.test(s))return s;var k=s.trim();if(I.t[k]!=null)return s.replace(k,I.t[k]);
+function tr(s){if(L==='ko'||s==null)return s;s=String(s);if(!/[가-힣]/.test(s))return s;var k=s.trim();if(I.t[k]!=null)return s.replace(k,I.t[k]);var a0=lnAny(k);if(a0)return s.replace(k,a0);var wm=/^위키백과, (.+)$/.exec(k);if(wm){var a1=lnAny(wm[1].trim());if(a1)return s.replace(k,(I.t['위키백과']||'Wikipedia')+', '+a1)}
  var o=s.replace(MONEY,function(m,n,u,c){return money(parseFloat(n.replace(/,/g,''))*(u==='조'?1e12:1e8),CUR[c]||'KRW')});
  o=o.replace(/(\d{4})년 (\d{1,2})월 (\d{1,2})일/g,function(m,y,a,d){return y+'-'+pad(a)+'-'+pad(d)}).replace(/(\d{4})년 (\d{1,2})월/g,function(m,y,a){return y+'-'+pad(a)});
  o=o.replace(/(\d[\d,.]*)\s?(곳|개|건|명|다리|위)(?![가-힣])/g,function(m,n,u){return (I.u[u]||'{n}').replace('{n}',n)});
  if(RX)o=o.replace(RX,function(m,p,k){return p+I.t[k]});
  return o}
+function lnAny(x){for(var c in NM){var r=NM[c]&&NM[c][x];if(r)return r}return null}
 function tp(k,v){var s=(I.p||{})[k]||'';for(var x in v)s=s.split('{'+x+'}').join(v[x]);return s}
 var LSX=[[/\s*\(투자회사\)$/,' (investment co.)'],[/\s*\(모회사\)$/,' (parent)'],[/\s*\(내부자 합계\)$/,' (insiders total)'],[/\s*\(내부자 지분 합계\)$/,' (insider stakes total)'],[/\s*\(프로모터 지분 합계\)$/,' (promoter stakes total)'],[/\s*\(투자 법인\)$/,' (investment entity)']];
 function ln0(cc,n){var m=NM[cc]||{};if(m[n])return m[n];var b=String(n).replace(/^故\s*/,'');if(m[b])return (b!==n?'† ':'')+m[b];
