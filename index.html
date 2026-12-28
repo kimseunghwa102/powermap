@@ -439,7 +439,7 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
 .wg-row:hover{background:#38f2a00d}.wg-row .cc{flex:none;font:600 10px ui-monospace,Menlo,monospace;color:#03140d;background:#38f2a0;border-radius:4px;padding:1px 5px}.wg-row b{flex:1;font-weight:500}.wg-row small{color:#72b897;font-size:11px;text-align:right}
 .wg-row.past b{color:#a0c9b5}.wg-tag{font:600 9px ui-monospace,Menlo,monospace;color:#ffb547;border:1px solid #ffb54766;border-radius:4px;padding:0 4px;margin-left:4px}
 .wg-go{display:block;width:100%;margin:14px 0 4px;font:600 14px var(--f,system-ui);color:#03140d;background:#ffb547;border:0;border-radius:12px;padding:11px;cursor:pointer;box-shadow:0 0 18px #ffb54755}
-.wg-x{float:right;background:none;border:1px solid #38f2a033;color:#8fd9b5;border-radius:8px;font-size:12px;padding:3px 8px;cursor:pointer}
+.wg-x{float:right;width:auto!important;display:inline-block!important;min-height:0!important;background:none;border:1px solid #38f2a033;color:#8fd9b5;border-radius:8px;font-size:12px;padding:3px 8px;cursor:pointer}
 .wg-hint{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);font-size:11px;color:#38f2a099;pointer-events:none;white-space:nowrap}
 .wg-bot{position:absolute;left:0;right:0;bottom:0;height:50px;display:flex;align-items:center;gap:8px;padding:0 14px;border-top:1px solid #38f2a026;background:#010604e6;z-index:3}
 .wg-btn{flex:none;font:600 12px var(--f,system-ui);color:#03140d;background:#38f2a0;border-radius:999px;padding:8px 14px;text-decoration:none}.wg-btn.ghost{background:transparent;color:#8fd9b5;border:1px solid #38f2a040}
@@ -971,7 +971,7 @@ function fmtUSD(v){/* v = 억 달러 */const u=v*1e8;try{return new Intl.NumberF
 function init(){if(D)return;fetch('data/world/globe.json').then(r=>r.json()).then(g=>{D=g;
  COUNTRIES.forEach(c=>{if(c.id!=='world'&&c.lat!=null&&g.countries[c.id])CC[c.id]={...g.countries[c.id],id:c.id,lat:c.lat,lon:c.lon,iso:c.iso3,name:c.name}});
  maxCap=Math.max(...Object.values(CC).map(c=>c.cap||0),1);
- FS=g.forums.filter(f=>f.n>0||true).map((f,i)=>({...f,i,orb:i%3,ph:(i/ (g.forums.length))*Math.PI*2*3}));
+ const nO=[0,1,2].map(o=>g.forums.filter((f,i)=>i%3===o).length);FS=g.forums.map((f,i)=>({...f,i,orb:i%3,ph:(Math.floor(i/3)/nO[i%3])*Math.PI*2+(i%3)*.7}));
  build();if(document.getElementById('v-globe').classList.contains('on'))show()});
  if(!window.topojson){const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js';s.onload=getLand;document.head.appendChild(s)}else getLand()}
 function getLand(){fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(r=>r.json()).then(t=>{land=topojson.feature(t,t.objects.land)}).catch(()=>{})}
@@ -1078,7 +1078,7 @@ function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.
  if(!cv.width)size();draw(now);requestAnimationFrame(loop)}
 function show(){if(!D){init();return}if(!$w('wgPanel').onclick)$w('wgPanel').onclick=click;if(run)return;run=true;size();requestAnimationFrame(loop)}
 function hide(){run=false}
-return{init,show,hide}})();
+return{init,show,hide,pickC,pickF,dive}})();
 /*/WG:JS*/
 }
 </script>
