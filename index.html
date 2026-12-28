@@ -959,9 +959,7 @@ function hero(){
   n.append('title').text(d=>`${LANG!=='ko'?tp('inlaw',{name:d.g.name,n:d.g.deg}):d.g.name+' · 사돈 '+d.g.deg+'곳'}`);
 }
 
-}
-</script>
-<script id="wgjs">/* 전 세계 통합: 지구본 위 권력 지도 (포럼 궤도·나라 사이 연결·역외 기록) */
+/*WG:JS*//* 전 세계 통합: 지구본 위 권력 지도 (포럼 궤도·나라 사이 연결·역외 기록) */
 window.WG=(function(){
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$w=id=>document.getElementById(id);
 let D=null,cv,ctx,W=0,H=0,R=0,cx=0,cy=0,dpr=1,proj,path,land=null,rot=[-30,-25,0],z=1,zt=1,run=false,drag=null,moved=0,pinch=null,
@@ -1081,6 +1079,8 @@ function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.
 function show(){if(!D){init();return}if(!$w('wgPanel').onclick)$w('wgPanel').onclick=click;if(run)return;run=true;size();requestAnimationFrame(loop)}
 function hide(){run=false}
 return{init,show,hide}})();
+/*/WG:JS*/
+}
 </script>
 <script>/* 관제 화면: 지구본에서 나라를 조준해 들어가요 */
 (function(){
