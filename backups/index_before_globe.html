@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#020806">
+<title>PowerMap · 파워맵</title>
+<meta name="description" content="PowerMap: interactive maps of who controls the economy in 65 countries — business groups, ruling families, top listed companies, shareholdings, marriages and political ties, from public sources. 7 languages.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PowerMap">
+<meta property="og:title" content="PowerMap · Who controls each country's economy">
+<meta property="og:description" content="Business groups, ruling families, shareholdings, marriages and political ties in 65 countries, from public sources. Korean, English, Vietnamese, Spanish, Chinese, Japanese, Indonesian.">
+<meta property="og:url" content="https://kimseunghwa102.github.io/powermap/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2333ff99' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%2333ff99'/%3E%3Cpath d='M32 2v12M32 50v12M2 32h12M50 32h12' stroke='%2333ff99' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="claude:search" content="한국·일본 등 나라별로 경제를 움직이는 대기업집단(일본은 게이레쓰)과 지배 가문, 시가총액 상위 기업, 가문 사이의 혼인·혈연과 정관계 사돈 관계를 보여 주는 인터랙티브 지도 사이트. 국가를 고르고, 데이터 이야기가 담긴 홈과 기업·그룹·인물을 누르며 탐색하는 관계 지도, 두 그룹 사이 경로 찾기, 출처 소개를 볼 수 있다. 주요주주 지분을 화살표로 잇는 지분 지도도 있다. 밝고 깔끔한 애플풍 화면(다크 모드 지원)에 업종별 색 원, 금색 혼인선, 청록 혈연선이 이어지는 재벌 혼맥도·지배구조·경제 권력 지도.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" id="fnt"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw','vn','hk','cn','sg','in','us','my','id','gb','fr','de','it','ca','au','br','mx','ar','ru','sa','tr','za','il','nz','es','nl','ch','se','th','ph','cl','ae','lu','pa','fj','no','dk','fi','ie','be','at','pl','pt','gr','cz','hu','ro','pe','co','kh','cr','ky','vg','bm','je','gg','im','bs','mu','cy','mt','mc','li','world'].indexOf(cc)<0)cc='kr';try{if(sessionStorage.getItem('pm-warp')&&location.hash!=='#gate')document.documentElement.classList.add('warping')}catch(e){}var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}try{var l=document.getElementById('fnt'),on=function(){l.media='all'};if(l.sheet)on();else l.addEventListener('load',on)}catch(e){}})();</script>
+<script>/* 언어: 화면 글자·이름·숫자를 고른 언어로 바꿔요 */(function(){
+var LS=['ko','en','vi','es','zh','ja','id'],L=null;
+try{var q=new URLSearchParams(location.search).get('lang');if(q&&LS.indexOf(q)>=0){localStorage.setItem('pm-lang',q)}L=localStorage.getItem('pm-lang')}catch(e){}
+var SRC=LS.indexOf(L)>=0?'pick':'auto';if(LS.indexOf(L)<0){L='en';var nl=(navigator.languages||[navigator.language||'']);for(var i=0;i<nl.length;i++){var c=String(nl[i]).toLowerCase().slice(0,2);if(c==='ms')c='id';if(LS.indexOf(c)>=0){L=c;break}}}
+var LOC={ko:'ko-KR',en:'en-US',vi:'vi-VN',es:'es-ES',zh:'zh-CN',ja:'ja-JP',id:'id-ID'}[L];
+document.documentElement.lang=L==='zh'?'zh-Hans':L;
+var I={t:{},u:{},c:{},p:{}},NM={},KEYS=null,RX=null;
+var CUR={'원':'KRW','달러':'USD','$':'USD','엔':'JPY','위안':'CNY','동':'VND','대만달러':'TWD','홍콩달러':'HKD','싱가포르달러':'SGD','루피':'INR','링깃':'MYR','루피아':'IDR'};
+var MONEY=/(\d[\d,]*(?:\.\d+)?)\s?(조|억)(?:\s?(대만달러|홍콩달러|싱가포르달러|루피아|달러|원|엔|위안|루피|링깃|\$|동(?![가-힣])))?/g;
+function money(v,code){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:code||'KRW',notation:'compact',maximumFractionDigits:1}).format(v)}catch(e){return String(v)}}
+function pad(n){return String(n).padStart(2,'0')}
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+function tr(s){if(L==='ko'||s==null)return s;s=String(s);if(!/[가-힣]/.test(s))return s;var k=s.trim();if(I.t[k]!=null)return s.replace(k,I.t[k]);var a0=lnAny(k);if(a0)return s.replace(k,a0);var wm=/^위키백과, (.+)$/.exec(k);if(wm){var a1=lnAny(wm[1].trim());if(a1)return s.replace(k,(I.t['위키백과']||'Wikipedia')+', '+a1)}
+ var o=s.replace(MONEY,function(m,n,u,c){return money(parseFloat(n.replace(/,/g,''))*(u==='조'?1e12:1e8),CUR[c]||'KRW')});
+ o=o.replace(/(\d{4})년 (\d{1,2})월 (\d{1,2})일/g,function(m,y,a,d){return y+'-'+pad(a)+'-'+pad(d)}).replace(/(\d{4})년 (\d{1,2})월/g,function(m,y,a){return y+'-'+pad(a)});
+ o=o.replace(/(\d[\d,.]*)\s?(곳|개|건|명|다리|위)(?![가-힣])/g,function(m,n,u){return (I.u[u]||'{n}').replace('{n}',n)});
+ if(RX)o=o.replace(RX,function(m,p,k){return p+I.t[k]});
+ return o}
+function lnAny(x){for(var c in NM){var r=NM[c]&&NM[c][x];if(r)return r}return null}
+function tp(k,v){var s=(I.p||{})[k]||'';for(var x in v)s=s.split('{'+x+'}').join(v[x]);return s}
+var LSX=[[/\s*\(투자회사\)$/,' (investment co.)'],[/\s*\(모회사\)$/,' (parent)'],[/\s*\(내부자 합계\)$/,' (insiders total)'],[/\s*\(내부자 지분 합계\)$/,' (insider stakes total)'],[/\s*\(프로모터 지분 합계\)$/,' (promoter stakes total)'],[/\s*\(투자 법인\)$/,' (investment entity)']];
+function ln0(cc,n){var m=NM[cc]||{};if(m[n])return m[n];var b=String(n).replace(/^故\s*/,'');if(m[b])return (b!==n?'† ':'')+m[b];
+ for(var i=0;i<LSX.length;i++){var x=LSX[i][0].exec(n);if(x){var r=ln0(cc,n.slice(0,x.index).trim());return r&&!/[가-힣]/.test(r)?r+LSX[i][1]:null}}
+ var ps=String(n).match(/\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g)||[];for(var j=ps.length-1;j>=0;j--){var p=ps[j].slice(1,-1);if(!/[가-힣]/.test(p)&&/[A-Za-z\u3040-\u30ff\u4e00-\u9fff]/.test(p))return p}
+ var bs=String(n).split('(')[0].trim();if(bs&&!/[가-힣]/.test(bs)&&/[A-Za-z\u3040-\u30ff\u4e00-\u9fff\u00c0-\u1ef9]/.test(bs))return bs;return null}
+function ln(cc,n){if(L==='ko'||!n)return n;var r=ln0(cc,n);return r||n}
+var AT=['placeholder','aria-label','title'];
+var FL={acceptNode:function(n){return (n.nodeType===1&&(n.tagName==='SCRIPT'||n.tagName==='STYLE'||n.tagName==='TEXTAREA'||(n.tagName==='INPUT'&&n.type!=='search')))?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}};
+function one(n){if(n.nodeType===3){if(/[가-힣]/.test(n.data)){var t=tr(n.data);if(t!==n.data)n.data=t}}else if(n.nodeType===1){for(var i=0;i<AT.length;i++){var a=n.getAttribute(AT[i]);if(a&&/[가-힣]/.test(a))n.setAttribute(AT[i],tr(a))}}}
+function walk(root){if(L==='ko')return;if(root.nodeType===1&&FL.acceptNode(root)===NodeFilter.FILTER_REJECT)return;one(root);var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,FL),n;while((n=w.nextNode()))one(n)}
+var ready=L==='ko'?Promise.resolve():Promise.all([fetch('data/i18n/'+L+'.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('data/i18n/names.json',{cache:'no-cache'}).then(function(r){return r.json()})]).then(function(x){I=x[0];NM=x[1];
+ KEYS=Object.keys(I.t).filter(function(k){return k.length>=2}).sort(function(a,b){return b.length-a.length});RX=new RegExp('(^|[^가-힣])('+KEYS.map(esc).join('|')+')(?=(?:[은는이가을를의에도와과로만]|에서|으로|에게|까지|부터)?(?![가-힣]))','g');
+ var go=function(){walk(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3){if(/[가-힣]/.test(a.data))a.data=tr(a.data)}else if(a.nodeType===1)walk(a)}}}).observe(document.body,{childList:true,subtree:true});
+  document.title='PowerMap'};
+ if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}).catch(function(e){console.warn('i18n',e)});
+window.PMI={SRC:SRC,L:L,tr:tr,tp:tp,ln:ln,money:money,ready:ready,c:function(id){return (I.c||{})[id]},LS:LS,NAMES:{ko:'한국어',en:'English',vi:'Tiếng Việt',es:'Español',zh:'中文',ja:'日本語',id:'Bahasa Indonesia'}};
+})();</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f5f7,#000);--bg2:light-dark(#fbfbfd,#0d0d0f);--card:light-dark(#fff,#1c1c1e);--chip:light-dark(#f0f0f3,#2c2c2e);
+--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#98989d);--rule:light-dark(#0000001a,#ffffff1f);
+--acc:light-dark(#0071e3,#2997ff);--gold:light-dark(#c98a00,#f5b84b);--red:light-dark(#d93025,#ff6961);--teal:light-dark(#0a8f94,#40c8c4);
+--glass:light-dark(#fbfbfdcc,#1c1c1ecc);--stage:light-dark(#fbfbfd,#0a0a0c);--sh:light-dark(0 2px 12px #0000000f,0 2px 12px #00000066);--shl:light-dark(0 12px 40px #0000001f,0 12px 40px #000000aa);
+--f:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo","Pretendard","Noto Sans KR",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--f);letter-spacing:-.01em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input,select{font-family:var(--f);letter-spacing:inherit}
+a{color:var(--acc)}
+h1,h2,h3{letter-spacing:-.025em}
+.lead{color:var(--mute);font-size:14px;max-width:420px;margin:0}
+.stats{display:flex;gap:28px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--mute)}
+.stats b{display:block;font-size:24px;line-height:1.1;color:var(--ink);font-weight:700;letter-spacing:-.03em}
+.modes{display:inline-flex;gap:2px;background:var(--chip);border-radius:10px;padding:2px}
+.modes button{border:0;background:none;color:var(--ink);font:500 14px var(--f);padding:6px 14px;border-radius:8px;cursor:pointer;min-height:36px;transition:background .2s,box-shadow .2s,color .2s;white-space:nowrap}
+.modes button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 4px #00000026,0 0 0 .5px #0000000a;font-weight:600}
+.modes button:not([aria-pressed=true]):hover{color:var(--acc)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;flex:1;min-height:0}
+.view{display:none}.view.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#v-map.on{display:flex;flex-direction:column;height:calc(100dvh - 52px)}
+aside{overflow-y:auto;background:var(--bg2);display:flex;flex-direction:column;border-left:1px solid var(--rule)}
+.top{padding:16px 16px 0;position:sticky;top:0;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);z-index:2}
+.sbox{position:relative}
+.sbox kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:500 12px var(--f);color:var(--mute);background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:1px 7px;pointer-events:none}
+.tabs{display:flex;gap:2px;margin-top:12px;background:var(--chip);border-radius:10px;padding:2px}
+.tabs button{flex:1;border:0;background:none;color:var(--ink);font:500 14px var(--f);padding:7px 4px;cursor:pointer;border-radius:8px;min-height:36px;transition:background .2s,box-shadow .2s}
+.tabs button[aria-selected=true]{background:var(--card);box-shadow:0 1px 4px #00000026;font-weight:600}
+.tabs+*{margin-top:0}
+.pane{padding:16px;display:none}.pane.on{display:block;animation:fade .25s ease}
+#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,var(--card) 0%,var(--stage) 70%)}
+svg#g{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+svg#g:active{cursor:grabbing}
+svg#g.moving .clbl,svg#g.moving .lbl,svg#g.moving .cin{visibility:hidden}
+input[type=search],select{width:100%;font:16px var(--f);padding:10px 14px;border:0;border-radius:10px;background:var(--chip);color:var(--ink);transition:box-shadow .2s;-webkit-appearance:none;appearance:none}
+input[type=search]{padding-left:36px;padding-right:44px;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238e8e93' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") no-repeat 12px 50%}
+select{padding-right:32px;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%238e8e93' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center}
+input:focus,select:focus{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 35%,transparent)}
+button:focus-visible,label:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#hits{list-style:none;margin:8px 0 0;padding:6px;max-height:300px;overflow-y:auto;background:var(--card);border-radius:12px;box-shadow:var(--shl)}
+#hits:empty{display:none}
+#hits button{border:0!important;background:none!important;margin:0!important;border-radius:8px!important}
+#hits button:hover,#hits button.kb{background:var(--chip)!important}
+#hits button,.lnk{width:100%;text-align:left;background:var(--card);border:0;border-radius:12px;padding:10px 12px;font:15px var(--f);color:var(--ink);cursor:pointer;min-height:44px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px;transition:transform .15s,box-shadow .2s;box-shadow:var(--sh)}
+.lnk:hover{box-shadow:var(--shl);transform:translateY(-1px)}
+.lnk:active,.mem:active,.bar:active{transform:scale(.98)}
+small,.u{color:var(--mute)}
+.badge{font-size:11px;font-weight:600;border-radius:6px;padding:2px 7px;background:var(--chip);color:var(--mute);white-space:nowrap}
+.badge.d{background:color-mix(in srgb,var(--red) 15%,transparent);color:var(--red)}.badge.ok{background:color-mix(in srgb,var(--teal) 15%,transparent);color:var(--teal)}.badge.g{background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--gold)}
+.emb{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;color:#fff;font-weight:700;padding:3px 9px;font-size:13px;white-space:nowrap;border:1.5px solid transparent}
+.emb.big{font-size:22px;padding:8px 18px;border-radius:14px}
+.emb.fam{background:var(--card)!important;color:var(--ink);border:2px solid}
+h2{font:700 28px/1.12 var(--f);margin:0}
+h3{font:600 13px var(--f);color:var(--mute);margin:22px 0 8px;letter-spacing:0}
+.hint{color:var(--mute);font-size:15px;margin:0}
+.kv{display:grid;grid-template-columns:96px 1fr;gap:0;font-size:15px;margin:14px 0 0;background:var(--card);border-radius:12px;box-shadow:var(--sh);overflow:hidden}
+.kv dt,.kv dd{padding:10px 12px;border-bottom:1px solid var(--rule);margin:0}
+.kv dt{color:var(--mute)}
+.kv dt:nth-last-of-type(1),.kv dd:last-of-type{border-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{font-size:12px;background:var(--chip);border-radius:20px;padding:2px 10px}
+.who{display:flex;gap:16px;align-items:center}
+.av{width:84px;height:84px;border-radius:50%;border:3px solid;background:var(--chip);display:grid;place-items:center;font:700 22px var(--f);color:var(--mute);overflow:hidden;flex:none}
+.av img{width:100%;height:100%;object-fit:cover}
+.av.s{width:44px;height:44px;font-size:14px;border-width:2px}
+.pb{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.pbtn{border:0;background:var(--chip);color:var(--acc);border-radius:980px;padding:6px 14px;font:500 13px var(--f);cursor:pointer;min-height:32px;display:inline-flex;align-items:center;transition:background .2s}
+.pbtn:hover{background:color-mix(in srgb,var(--acc) 14%,var(--chip))}
+.id{font:500 12px var(--f);color:var(--mute);letter-spacing:0}
+.mem{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:0;border-radius:12px;padding:10px;color:var(--ink);font:15px var(--f);cursor:pointer;margin-bottom:6px;box-shadow:var(--sh);transition:transform .15s,box-shadow .2s}
+.mem:hover{box-shadow:var(--shl);transform:translateY(-1px)}
+.mem b{display:block}
+.w{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.src{font-size:12px;color:var(--mute);margin-top:14px;line-height:1.5}
+.src a{color:var(--acc)}
+.bar{display:grid;grid-template-columns:96px 1fr 66px;gap:10px;align-items:center;width:100%;background:none;border:0;color:var(--ink);font:15px var(--f);cursor:pointer;padding:6px 0;text-align:left;transition:transform .15s}
+.bar i{height:10px;border-radius:5px;display:block;transition:filter .2s}
+.bar:hover i{filter:brightness(1.12)}
+.bar:hover span{color:var(--acc)}
+.bar b{font-variant-numeric:tabular-nums}
+.path{display:grid;gap:0;margin-top:12px}
+.step{display:flex;gap:10px;align-items:flex-start}
+.step .dot{width:12px;height:12px;border-radius:50%;background:var(--acc);margin-top:6px;flex:none}
+.step .ln{border-left:2px solid var(--acc);margin-left:5px;padding:4px 0 10px 15px;font-size:13px;color:var(--mute)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn{border:0;background:var(--acc);color:#fff;border-radius:980px;padding:10px 20px;font:600 15px var(--f);cursor:pointer;min-height:44px;width:100%;margin-top:10px;transition:filter .2s,transform .15s}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:scale(.98)}
+footer{font-size:12px;color:var(--mute);border-top:1px solid var(--rule);padding:14px 16px;margin-top:auto}
+footer a{color:var(--acc)}
+.ctl{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-radius:14px;box-shadow:var(--shl);overflow:hidden}
+.ctl button{width:44px;height:44px;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--ink);font:400 20px var(--f);cursor:pointer;transition:background .15s}
+.ctl button:last-child{border-bottom:0}.ctl button:hover{background:var(--chip)}
+.legend{position:absolute;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px 14px;max-width:min(640px,calc(100% - 90px));font-size:12px;color:var(--mute);background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-radius:14px;padding:10px 12px;box-shadow:var(--sh)}
+.legend span{display:flex;align-items:center;gap:5px;cursor:pointer;transition:opacity .2s}
+.legend span.off{opacity:.3}
+.legend .sw{width:12px;height:12px;border-radius:4px;display:inline-block}
+.legend .ln{width:18px;height:3px;border-radius:2px;display:inline-block}
+.tip{position:absolute;pointer-events:none;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-radius:12px;padding:8px 12px;font-size:13px;max-width:290px;display:none;z-index:3;box-shadow:var(--shl);color:var(--ink)}
+.node{cursor:pointer;transition:opacity .25s}
+.node .nm{font-family:var(--f);font-weight:700;fill:#fff;pointer-events:none}
+.node.fam .nm{fill:var(--ink)}
+.node .cnt{font:700 10px var(--f);fill:#1d1d1f;pointer-events:none}
+.co .clbl{font:600 11px var(--f);fill:var(--ink);paint-order:stroke;stroke:var(--stage);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.co .cin{font-family:var(--f);font-weight:700;fill:#fff;pointer-events:none}
+.aff{stroke-opacity:.35;stroke-width:1.2}.head{stroke:var(--gold);stroke-opacity:.7;stroke-width:1.6}.own{stroke:var(--gold);stroke-opacity:.5;stroke-width:1.2;stroke-dasharray:3 3}.stk{stroke-opacity:.55}.stk.unc{stroke-dasharray:4 3}
+.hold .hn{pointer-events:none;fill:var(--ink);font:600 12px var(--f)}
+line,path{transition:opacity .25s}
+.rk h3:first-child{margin-top:0}
+.per .lbl{font:500 11px var(--f);fill:var(--ink);paint-order:stroke;stroke:var(--stage);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.per .ini{font:600 9px var(--f);fill:var(--mute);pointer-events:none}
+.memL{stroke-opacity:.4;stroke-width:1}
+.mar{fill:none;stroke:var(--gold);stroke-opacity:.85;stroke-linecap:round}
+.mar.div{stroke:var(--red);stroke-dasharray:6 5}
+.mar.unc{stroke-dasharray:2 5}
+.fade{opacity:.08}
+.hot.mar{stroke-opacity:1}
+.mar.kin{stroke:var(--teal)}.mar.pty{stroke:#e5484d;stroke-opacity:.7}.mar.ptn{stroke:var(--mute);stroke-dasharray:2 5}.mar.off{stroke:#b46cff;stroke-opacity:.8;stroke-dasharray:7 3}.frm{stroke:#3ec7ff;stroke-opacity:.75;stroke-dasharray:2 4}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px 20px;height:52px;padding:0 max(16px,3vw);background:var(--glass);border-bottom:1px solid var(--rule);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+.brand{font:700 19px var(--f);letter-spacing:-.03em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px;flex:none}
+.brand i{width:20px;height:20px;border-radius:6px;background:conic-gradient(from 210deg,var(--acc),#af52de,#ff375f,#ff9f0a,var(--acc))}
+.cc select{font:500 14px var(--f);padding:6px 30px 6px 12px;min-height:34px;width:auto;border-radius:980px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.asof{display:inline-block;font-size:13px;color:var(--mute);background:var(--chip);border-radius:980px;padding:4px 12px;margin-top:18px}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{color:var(--ink);opacity:.8;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:980px;white-space:nowrap;transition:opacity .2s,background .2s}
+.links a[aria-current=page]{opacity:1;background:var(--chip);font-weight:600}
+.links a:hover{opacity:1}
+.band{padding:clamp(36px,6vw,96px) max(16px,5vw)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center;max-width:1280px;margin:0 auto;min-height:calc(86vh - 52px)}
+.big{font:700 clamp(36px,5.4vw,64px)/1.05 var(--f);margin:0 0 18px;letter-spacing:-.04em}
+.hlead{font-size:clamp(18px,1.7vw,22px);color:var(--mute);margin:0 0 26px;max-width:34em;line-height:1.45}
+.hlead b{color:var(--ink)}
+.hero .stats b{font-size:32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+a.btn,button.btn2{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;background:var(--acc);color:#fff;border-radius:980px;padding:12px 24px;font:600 17px var(--f);min-height:48px;cursor:pointer;width:auto;margin:0;transition:filter .2s,transform .15s}
+a.btn:hover,button.btn2:hover{filter:brightness(1.08)}a.btn:active{transform:scale(.97)}
+a.btn.ghost,button.btn2.ghost{background:none;color:var(--acc)}
+a.btn.ghost::after{content:" ›";margin-left:4px}
+.hpic{position:relative;background:var(--card);border-radius:28px;padding:18px;box-shadow:var(--shl)}
+#hero{width:100%;height:auto;display:block;cursor:pointer}
+#hero text{font-family:var(--f);font-weight:700;pointer-events:none}
+#hero text.in{fill:#fff}
+#hero text.out{fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.cap{font-size:13px;color:var(--mute);margin:8px 6px 0}
+.stories{background:var(--bg)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:24px;max-width:1240px;margin:0 auto}
+.story{background:var(--card);border-radius:24px;padding:28px;box-shadow:var(--sh);transition:box-shadow .3s,transform .3s}
+.story:hover{box-shadow:var(--shl);transform:translateY(-2px)}
+.story h2{font:700 clamp(22px,2.3vw,28px)/1.18 var(--f);margin:0 0 8px;letter-spacing:-.03em}
+.story p{color:var(--mute);margin:0 0 18px;font-size:16px}
+.story .bar{grid-template-columns:110px 1fr 74px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
+.chain .arw{color:var(--mute);font-size:12px}
+.ctaband{text-align:center;background:var(--card)}
+.ctaband h2{font:700 clamp(28px,3.4vw,44px)/1.1 var(--f);margin:0 0 12px;letter-spacing:-.035em}
+.ctaband p{color:var(--mute);margin:0 auto 24px;max-width:36em}
+.sitefoot{border-top:1px solid var(--rule);padding:24px max(16px,5vw);color:var(--mute);font-size:12px;background:var(--bg)}
+.sitefoot a{color:var(--acc)}
+.about{max-width:760px;margin:0 auto}
+.about h2{font:700 28px var(--f);margin:40px 0 12px}
+.about p,.about li{color:var(--mute);margin-bottom:6px}
+.about a{color:var(--acc)}
+.mapbar{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:8px max(16px,2vw);border-bottom:1px solid var(--rule);background:var(--bg2)}
+.mapbar .hint{font-size:13px}
+.mapbar .modes{overflow-x:auto;max-width:100%;scrollbar-width:none}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.links a{padding:6px 9px}}
+@media(max-width:820px){#v-map.on{height:auto}main{grid-template-columns:1fr;flex:none}aside{border-left:0;border-radius:22px 22px 0 0;margin-top:-22px;position:relative;z-index:3;box-shadow:0 -8px 30px #0000001f}aside::before{content:"";display:block;width:36px;height:5px;border-radius:3px;background:var(--rule);margin:8px auto 0}#stage{height:64vh}.top{position:static;background:none;backdrop-filter:none;-webkit-backdrop-filter:none}.sbox kbd{display:none}}
+@media(max-width:560px){.brand span{display:none}.story{padding:20px;border-radius:20px}.stats{gap:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}}
+/* ===== 관제실 테마(전체) ===== */
+:root,:root[data-theme]{color-scheme:dark;--bg:#020806;--bg2:#030d09;--card:#06160f;--chip:#0b241a;--ink:#d8ffe9;--mute:#72b897;--rule:#38f2a02b;--acc:#38f2a0;--gold:#ffb547;--red:#ff6b6b;--teal:#4fe3e0;--glass:#020c08eb;--stage:#020806;--sh:0 0 0 1px #38f2a024;--shl:0 0 0 1px #38f2a045,0 0 26px #38f2a018;--mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"D2Coding",monospace}
+html{background:#020806}body{background:#020806;scrollbar-color:#38f2a055 transparent}
+::selection{background:#38f2a055;color:#eafff3}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;background:repeating-linear-gradient(0deg,#000 0 1px,transparent 1px 3px);opacity:.16;mix-blend-mode:multiply}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:39;background:radial-gradient(ellipse at 50% 40%,transparent 60%,#000c 130%)}
+.modes,.modes button,.tabs,.tabs button,.kv,.mem,.lnk,#hits,#hits button,.badge,.chip,.pbtn,.btn,a.btn,button.btn2,.asof,.links a,.hpic,.story,.ctl,.legend,.tip,input[type=search],select,.emb,.emb.big,.cc select,.sbox kbd,.nav .globe,.bar i{border-radius:2px!important}
+h3,.stats div,.stats span,.asof,.id,.badge,.links a,.modes button,.tabs button,.legend,.kv dt,.cap,.src,footer,.sbox kbd,.nav .globe,.cc select,.chip,.pbtn,.hint{font-family:var(--mono)!important;letter-spacing:.03em}
+h3{text-transform:uppercase;color:var(--acc)!important;font-size:11.5px!important;letter-spacing:.16em!important}
+h3::before{content:"▸ ";color:var(--gold)}
+.big,h2{text-shadow:0 0 22px #38f2a02e;color:#eafff3}
+h1.big::before{content:"TARGET DOSSIER // " attr(data-k);display:block;font:600 12px/1 var(--mono);letter-spacing:.2em;color:var(--gold);margin-bottom:16px;text-shadow:none}
+.hlead b,.stats b,.w{color:var(--acc)!important;text-shadow:0 0 14px #38f2a040}
+.stats b{font-family:var(--mono)}
+.nav{background:var(--glass)!important;border-bottom:1px solid #38f2a040!important;box-shadow:0 1px 0 #38f2a010,0 6px 24px #000}
+.brand{font-family:var(--mono)!important;letter-spacing:.08em!important;color:#eafff3!important}
+.brand i{border-radius:1px!important;background:none!important;border:1.5px solid var(--acc);box-shadow:0 0 10px #38f2a088,inset 0 0 6px #38f2a066;position:relative}
+.brand i::after{content:"";position:absolute;inset:5px;background:var(--acc);animation:hudp 1.6s ease-in-out infinite}
+@keyframes hudp{50%{opacity:.25}}
+.links a[aria-current=page]{background:#38f2a01f!important;color:var(--acc)!important;box-shadow:inset 0 -2px 0 var(--acc)}
+.modes,.tabs{background:#041109!important;box-shadow:inset 0 0 0 1px #38f2a033}
+.modes button[aria-pressed=true],.tabs button[aria-selected=true]{background:#38f2a024!important;color:var(--acc)!important;box-shadow:inset 0 0 0 1px #38f2a066!important}
+.btn,a.btn,button.btn2{background:var(--acc)!important;color:#021a10!important;font-family:var(--mono)!important;letter-spacing:.12em;text-transform:uppercase;font-size:13px!important;clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);box-shadow:0 0 22px #38f2a055}
+a.btn.ghost,button.btn2.ghost{background:none!important;color:var(--acc)!important;box-shadow:inset 0 0 0 1px #38f2a066;clip-path:none}
+.hpic,.story,.kv,#hits,.tip{background:linear-gradient(var(--acc),var(--acc)) 0 0/14px 1.5px,linear-gradient(var(--acc),var(--acc)) 0 0/1.5px 14px,linear-gradient(var(--acc),var(--acc)) 100% 0/14px 1.5px,linear-gradient(var(--acc),var(--acc)) 100% 0/1.5px 14px,linear-gradient(var(--acc),var(--acc)) 0 100%/14px 1.5px,linear-gradient(var(--acc),var(--acc)) 0 100%/1.5px 14px,linear-gradient(var(--acc),var(--acc)) 100% 100%/14px 1.5px,linear-gradient(var(--acc),var(--acc)) 100% 100%/1.5px 14px,var(--card)!important;background-repeat:no-repeat!important;box-shadow:0 0 0 1px #38f2a026,0 0 30px #00000080!important}
+.mem,.lnk{background:var(--card)!important;box-shadow:inset 0 0 0 1px #38f2a01f}
+.mem:hover,.lnk:hover{box-shadow:inset 0 0 0 1px #38f2a066,0 0 18px #38f2a01f!important}
+input[type=search],select{background-color:#041109!important;box-shadow:inset 0 0 0 1px #38f2a040;color:var(--ink)!important}
+input:focus,select:focus{box-shadow:inset 0 0 0 1px var(--acc),0 0 14px #38f2a040!important}
+#stage{background:linear-gradient(#38f2a00a 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#38f2a00a 1px,transparent 1px) 0 0/44px 44px,radial-gradient(ellipse at 50% 40%,#06180f 0%,#020806 72%)!important}
+#stage::after{content:"LIVE FEED · NETWORK GRAPH";position:absolute;top:12px;left:14px;font:600 10.5px var(--mono);letter-spacing:.22em;color:#38f2a099;pointer-events:none}
+aside{background:#030d09!important;border-left:1px solid #38f2a033!important}
+.top{background:#030d09eb!important}
+.legend,.ctl{background:#020c08e6!important;box-shadow:0 0 0 1px #38f2a033}
+.ctl button{color:var(--acc)!important}
+.bar i{box-shadow:0 0 10px currentColor}
+.av{box-shadow:0 0 0 1px #38f2a055,0 0 16px #38f2a022}
+.badge{background:#38f2a018!important;color:var(--acc)!important}
+.co .clbl,.per .lbl{stroke:#020806!important}
+.view{transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .9s ease,opacity .6s ease}
+body.warpin .view.on{transform:scale(1.18);filter:blur(10px) brightness(.35)}
+html.warping .nav,html.warping .view{opacity:0}
+#warpin{position:fixed;inset:0;z-index:70;display:grid;place-items:center;pointer-events:none;background:radial-gradient(circle at 50% 50%,#04150dcc,#020806 70%);opacity:0;transition:opacity .55s ease}
+#warpin.on,#warpin.hold{opacity:1}
+#warpin.out{opacity:0;transition:opacity .9s ease}
+#warpin .rg i{position:absolute;left:50%;top:50%;width:60vmax;height:60vmax;margin:-30vmax 0 0 -30vmax;border:1px solid #38f2a044;border-radius:50%;opacity:0;animation:wring 2.2s linear infinite}
+#warpin .rg i:nth-child(2){animation-delay:-.44s}#warpin .rg i:nth-child(3){animation-delay:-.88s}#warpin .rg i:nth-child(4){animation-delay:-1.32s}#warpin .rg i:nth-child(5){animation-delay:-1.76s}
+#warpin.rev .rg i{animation-direction:reverse}
+@keyframes wring{0%{transform:scale(.02);opacity:0}20%{opacity:1}100%{transform:scale(1.7);opacity:0}}
+#warpin .ret{position:absolute;left:50%;top:50%;width:300px;height:170px;margin:-85px 0 0 -150px;background:linear-gradient(var(--acc),var(--acc)) 0 0/16px 1px,linear-gradient(var(--acc),var(--acc)) 0 0/1px 16px,linear-gradient(var(--acc),var(--acc)) 100% 0/16px 1px,linear-gradient(var(--acc),var(--acc)) 100% 0/1px 16px,linear-gradient(var(--acc),var(--acc)) 0 100%/16px 1px,linear-gradient(var(--acc),var(--acc)) 0 100%/1px 16px,linear-gradient(var(--acc),var(--acc)) 100% 100%/16px 1px,linear-gradient(var(--acc),var(--acc)) 100% 100%/1px 16px;background-repeat:no-repeat;opacity:0;transform:scale(1.6);transition:opacity .5s ease .25s,transform .7s cubic-bezier(.2,.8,.2,1) .25s}
+#warpin.on .ret,#warpin.hold .ret{opacity:.9;transform:none}
+#warpin .wt{position:relative;text-align:center;font:600 12px/1.8 var(--mono);letter-spacing:.24em;color:var(--acc);opacity:0;filter:blur(6px);transform:translate(var(--x,0),var(--y,0)) scale(.12);transition:transform 1s cubic-bezier(.16,.84,.24,1),opacity .6s ease,filter .8s ease}
+#warpin.on .wt,#warpin.hold .wt{opacity:1;filter:none;transform:none}
+#warpin.rev .wt{transform:scale(1.25)}
+#warpin .wt em{font-style:normal}
+#warpin .wt b{display:block;font:700 clamp(30px,6.4vw,58px)/1.1 var(--f);letter-spacing:.02em;color:#eafff3;text-shadow:0 0 28px #38f2a066;margin:6px 0}
+#warpin .wt span{color:var(--gold)}
+#warpin .pb{width:220px;height:2px;margin:10px auto 0;background:#38f2a022;overflow:hidden}
+#warpin .pb i{display:block;height:100%;width:0;background:var(--acc);box-shadow:0 0 8px var(--acc);transition:width .9s cubic-bezier(.3,0,.2,1)}
+#warpin.on .pb i{width:62%}#warpin.hold .pb i{width:62%}#warpin.done .pb i{width:100%;transition-duration:.3s}
+#warpin.rev .pb i{width:100%}#warpin.rev.on .pb i{width:0}
+#warpin.out .wt{transform:scale(1.9);opacity:0;filter:blur(8px);transition:transform .9s cubic-bezier(.5,0,.8,.4),opacity .7s ease,filter .7s ease}
+#warpin.rev.out .wt{transform:translate(var(--x,0),var(--y,0)) scale(.1)}
+#warpin.out .ret{transform:scale(2.4);opacity:0;transition:transform .9s ease,opacity .6s ease}
+@media(prefers-reduced-motion:reduce){body::before,body::after{display:none}#warpin .rg i{animation:none}#warpin .wt,#warpin .ret{transition:none}.view{transition:none}}
+/* ===== 관제 화면(나라 고르기) ===== */
+#gate{position:fixed;inset:0;z-index:50;background:#020806;color:#9ff5c8;font:12px/1.45 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"D2Coding",monospace;letter-spacing:.04em;display:none;overflow:hidden;--g:#38f2a0;--g2:#9ff5c8;--dim:#2e7d5b;--amb:#ffb547;--red:#ff5d5d}
+body.gate #gate{display:block}body.gate{overflow:hidden}
+#gate canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+#gate .scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#000 0 1px,transparent 1px 3px);opacity:.28;mix-blend-mode:multiply}
+#gate .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,#000 120%)}
+#gate .sweep{position:absolute;left:0;right:0;height:120px;top:-120px;pointer-events:none;background:linear-gradient(180deg,transparent,#38f2a00d 70%,#38f2a026);animation:gsweep 7s linear infinite}
+@keyframes gsweep{to{top:100%}}
+#gate .hud{position:absolute;pointer-events:none;text-transform:uppercase;white-space:nowrap}
+#gate .tl{top:max(14px,env(safe-area-inset-top));left:16px}#gate .tr{top:max(14px,env(safe-area-inset-top));right:16px;text-align:right}
+#gate .bl{bottom:max(14px,env(safe-area-inset-bottom));left:16px}
+#gate .ttl{font:700 22px/1.1 var(--f);letter-spacing:.02em;color:#eafff3;text-transform:none}
+#gate .ttl small{display:block;font:500 11px ui-monospace,Menlo,monospace;letter-spacing:.18em;color:var(--g);margin-top:6px}
+#gate .blink{animation:gbl 1.1s steps(2) infinite}@keyframes gbl{50%{opacity:.15}}
+#gate .dim{color:var(--dim)}#gate .amb{color:var(--amb)}
+#gate .bar{display:inline-block;width:46px;height:5px;background:#0d2a1f;margin-left:6px;vertical-align:middle;overflow:hidden}#gate .bar i{display:block;height:100%;background:var(--g);animation:gbar 2.4s ease-in-out infinite alternate}
+@keyframes gbar{from{width:20%}to{width:95%}}
+#gate .list{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:300px;max-height:72vh;overflow:auto;pointer-events:auto;border:1px solid #38f2a033;background:#020c08cc;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);scrollbar-width:thin}
+#gate .list h3{margin:0;padding:10px 12px;font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.2em;color:var(--g);border-bottom:1px solid #38f2a033;display:flex;justify-content:space-between}
+#gate .tg{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #38f2a01a;color:var(--g2);font:inherit;padding:9px 12px;cursor:pointer;align-items:center}
+#gate .tg b{font:700 15px var(--f);color:#eafff3;letter-spacing:0}
+#gate .tg .c{color:var(--dim);font-size:11px}#gate .tg .n{grid-column:2/4;color:var(--dim);font-size:10.5px}
+#gate .tg:hover,#gate .tg:focus-visible{background:#38f2a014;outline:0}
+#gate .tg[aria-selected=true]{background:#38f2a024;box-shadow:inset 3px 0 0 var(--g)}#gate .tg[aria-selected=true] .c{color:var(--amb)}
+#gate .lock{position:absolute;left:50%;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:14px;pointer-events:auto;opacity:0;transition:opacity .25s}
+#gate .lock.on{opacity:1}
+#gate .lock .rd{text-align:right}#gate .lock .rd b{display:block;font:700 18px var(--f);color:#eafff3;letter-spacing:0}
+#gate .go{font:700 14px ui-monospace,Menlo,monospace;letter-spacing:.22em;color:#021;background:var(--g);border:0;padding:13px 20px;cursor:pointer;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);box-shadow:0 0 24px #38f2a066}
+#gate .go:hover{background:#7dffc4}
+#gate .skip{position:absolute;bottom:max(14px,env(safe-area-inset-bottom));right:16px;pointer-events:auto;background:none;border:1px solid #38f2a055;color:var(--g);font:inherit;padding:6px 10px;cursor:pointer;text-transform:uppercase}
+#gate .flash{position:absolute;inset:0;background:#c9ffe4;opacity:0;pointer-events:none}
+#gate.warp .flash{animation:gflash 1.1s ease-out forwards}@keyframes gflash{0%{opacity:0}45%{opacity:.18}100%{opacity:0}}
+#gate.warp .list,#gate.warp .lock,#gate.warp .hud,#gate.warp .boot,#gate.warp .skip{opacity:0;transition:opacity .45s ease}#gate .list,#gate .hud,#gate .boot,#gate .skip{transition:opacity .6s ease}
+#gate .boot{position:absolute;left:16px;top:96px;color:var(--dim);font-size:11px;pointer-events:none}
+#gate .gsearch{position:absolute;top:max(16px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(520px,42vw);pointer-events:auto;z-index:3}
+#gate .gsearch input{width:100%;box-sizing:border-box;background:#020c08e6;border:1px solid #38f2a055;color:#eafff3;font:500 14px var(--f);letter-spacing:.01em;padding:11px 14px 11px 38px;outline:0;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#gate .gsearch input:focus{border-color:var(--g);box-shadow:0 0 0 1px var(--g),0 0 22px #38f2a033}
+#gate .gsearch input::placeholder{color:#5f9e80}
+#gate .gsi{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--g);font-size:16px;pointer-events:none}
+#gate #ghits{list-style:none;margin:6px 0 0;padding:0;max-height:min(56vh,460px);overflow:auto;background:#020c08f0;border:1px solid #38f2a044;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#gate #ghits:empty{display:none}
+#gate #ghits button{display:grid;grid-template-columns:auto auto 1fr;gap:2px 10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #38f2a014;color:var(--g2);font:inherit;padding:9px 12px;cursor:pointer}
+#gate #ghits button:hover,#gate #ghits button.kb{background:#38f2a01f;box-shadow:inset 3px 0 0 var(--g)}
+#gate #ghits .cc{color:var(--amb);font-size:11px;letter-spacing:.12em}
+#gate #ghits .ty{font-size:10px;letter-spacing:.14em;color:#021;background:var(--g);padding:1px 5px}
+#gate #ghits .ty.p{background:var(--amb)}#gate #ghits .ty.g{background:#7fd3ff}#gate #ghits .ty.h{background:#c08cff}
+#gate #ghits b{font:700 14.5px var(--f);color:#eafff3;letter-spacing:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gate #ghits small{grid-column:2/4;color:var(--dim);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gate #ghits .hint{padding:10px 12px;color:var(--dim)}
+#gate.warp .gsearch{opacity:0;transition:opacity .45s ease}
+@media(max-width:820px){
+ #gate .gsearch{top:calc(max(14px,env(safe-area-inset-top)) + 40px);left:10px;right:10px;width:auto;transform:none}
+ #gate .list{left:10px;right:10px;width:auto;top:auto;bottom:max(10px,env(safe-area-inset-bottom));transform:none;max-height:none;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory}
+ #gate .list h3{display:none}
+ #gate .tg{flex:0 0 132px;scroll-snap-align:start;border-bottom:0;border-right:1px solid #38f2a01a;grid-template-columns:1fr auto}
+ #gate .tg .n{grid-column:1/3}#gate .tg .k{display:none}
+ #gate .lock{bottom:calc(max(10px,env(safe-area-inset-bottom)) + 96px);width:calc(100% - 20px);justify-content:space-between}
+ #gate .tr,#gate .bl,#gate .boot{display:none}#gate .skip{top:max(14px,env(safe-area-inset-top));bottom:auto}
+ #gate .ttl{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){#gate .sweep,#gate .blink,#gate .bar i{animation:none}}
+.nav .globe{border:1px solid var(--rule);background:var(--chip);color:var(--ink);font:500 13px var(--f);border-radius:980px;padding:6px 12px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;flex:none}
+.nav .globe:hover{color:var(--acc)}
+.glang{pointer-events:auto;margin-top:4px}.glang select{pointer-events:auto;background:transparent;color:inherit;border:1px solid currentColor;font:inherit;font-size:11px;padding:1px 4px;border-radius:3px}.glang option{color:#000}
+/* 언어 고르기 */
+.lsw{position:relative;display:inline-flex;font-family:var(--mono,ui-monospace,monospace)}
+.lsw-b{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 11px;background:rgba(56,242,160,.06);color:var(--acc,#38f2a0);border:1px solid rgba(56,242,160,.35);border-radius:2px;font:600 12px/1 var(--mono,ui-monospace,monospace);letter-spacing:.12em;cursor:pointer;position:relative;transition:background .15s,border-color .15s}
+.lsw-b:hover,.lsw.open .lsw-b{background:rgba(56,242,160,.14);border-color:var(--acc,#38f2a0)}
+.lsw-b:focus-visible{outline:2px solid var(--gold,#ffb547);outline-offset:2px}
+.lsw-b svg{width:15px;height:15px;flex:none}
+.lsw-b .cv{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s;opacity:.7}
+.lsw.open .lsw-b .cv{transform:rotate(-135deg) translate(-1px,-1px)}
+.lsw-p{position:absolute;top:calc(100% + 8px);right:0;z-index:300;min-width:250px;padding:6px;background:#030f0a;border:1px solid rgba(56,242,160,.4);box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4),inset 0 0 40px rgba(56,242,160,.05);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .16s,transform .16s}
+.lsw.up .lsw-p{top:auto;bottom:calc(100% + 8px);transform-origin:bottom right}
+.lsw.open .lsw-p{opacity:1;transform:none;pointer-events:auto}
+.lsw-p::before,.lsw-p::after{content:"";position:absolute;width:10px;height:10px;border:solid var(--gold,#ffb547)}
+.lsw-p::before{top:-1px;left:-1px;border-width:2px 0 0 2px}.lsw-p::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+.lsw-h{display:flex;justify-content:space-between;padding:7px 10px 8px;font-size:10px;letter-spacing:.18em;color:var(--mute,#72b897);border-bottom:1px solid rgba(56,242,160,.15);margin-bottom:4px}
+.lsw-o{display:grid;grid-template-columns:30px 1fr 16px;align-items:center;gap:10px;width:100%;padding:9px 10px;background:none;border:0;border-left:2px solid transparent;color:var(--ink,#d8ffe9);text-align:left;cursor:pointer;font:inherit}
+.lsw-o .k{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--gold,#ffb547)}
+.lsw-o .n{font:500 14px/1.25 var(--f,system-ui,sans-serif);letter-spacing:0}
+.lsw-o .n small{display:block;font:400 10.5px/1.3 var(--mono,ui-monospace,monospace);letter-spacing:.08em;color:var(--mute,#72b897);text-transform:uppercase}
+.lsw-o .ck{width:12px;height:7px;border-left:2px solid var(--acc,#38f2a0);border-bottom:2px solid var(--acc,#38f2a0);transform:rotate(-45deg) translateY(-2px);opacity:0}
+.lsw-o[aria-checked=true]{background:rgba(56,242,160,.09);border-left-color:var(--acc,#38f2a0)}
+.lsw-o[aria-checked=true] .ck{opacity:1}
+.lsw-o:hover,.lsw-o:focus-visible{background:rgba(56,242,160,.13);outline:0}
+.lsw-o:focus-visible{border-left-color:var(--gold,#ffb547)}
+.lsw-sheet{display:none}
+#lswx{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:rgba(2,8,6,.0);pointer-events:none;transition:background .28s}
+#lswx.on{background:rgba(2,8,6,.92);pointer-events:auto}
+#lswx div{font:600 13px var(--mono,ui-monospace,monospace);letter-spacing:.3em;color:var(--acc,#38f2a0);opacity:0;transform:scale(1.06);transition:opacity .28s,transform .28s;text-align:center}
+#lswx.on div{opacity:1;transform:none}
+#lswx b{display:block;margin-top:10px;font:600 26px var(--f,system-ui,sans-serif);letter-spacing:.02em;color:var(--ink,#d8ffe9)}
+#lswt{position:fixed;left:50%;bottom:22px;z-index:400;transform:translate(-50%,20px);opacity:0;display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px;background:rgba(2,12,8,.96);border:1px solid rgba(56,242,160,.4);color:var(--ink,#d8ffe9);font:500 13px var(--f,system-ui,sans-serif);box-shadow:0 14px 40px rgba(0,0,0,.5);transition:opacity .3s,transform .3s;max-width:calc(100vw - 24px)}
+#lswt.on{opacity:1;transform:translate(-50%,0)}
+#lswt button{font:600 12px var(--mono,ui-monospace,monospace);letter-spacing:.08em;padding:7px 11px;border-radius:2px;cursor:pointer;border:1px solid rgba(56,242,160,.4);background:none;color:var(--acc,#38f2a0);white-space:nowrap}
+#lswt button.p{background:var(--acc,#38f2a0);color:#02110a;border-color:var(--acc,#38f2a0)}
+#gate .lsw{pointer-events:auto}
+#gate .lsw-b{height:30px;font-size:11px}
+@media(max-width:820px){
+ .lsw-b .tx{display:none}
+ .lsw-p{position:fixed;top:auto!important;bottom:0!important;left:0;right:0;min-width:0;padding:8px 10px calc(14px + env(safe-area-inset-bottom));transform:translateY(100%);transform-origin:bottom;border-width:1px 0 0;transition:transform .26s cubic-bezier(.2,.8,.2,1),opacity .2s}
+ .lsw.open .lsw-p{transform:none}
+ .lsw-p::before,.lsw-p::after{display:none}
+ .lsw-sheet{display:block;width:38px;height:4px;margin:2px auto 8px;border-radius:2px;background:rgba(56,242,160,.35)}
+ .lsw-o{padding:13px 12px;min-height:52px}
+ .lsw-o .n{font-size:16px}
+ .lsw-bd{position:fixed;inset:0;z-index:299;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .2s}
+ .lsw.open .lsw-bd{opacity:1;pointer-events:auto}
+}
+@media(prefers-reduced-motion:reduce){.lsw-p,#lswx,#lswx div,#lswt{transition:none}}
+</style>
+<style>#cc{max-width:min(42vw,220px);text-overflow:ellipsis;overflow:hidden;white-space:nowrap}@media(max-width:600px){#cc{max-width:32vw}}</style>
+</head>
+<body>
+<script>/* 새로고침 직후 첫 화면부터 진입 화면을 그대로 이어요 */(function(){try{var l=sessionStorage.getItem('pm-warp'),h=location.hash;if(!l||h===''||h==='#gate')return;var p=l.split('|'),w=document.createElement('div');w.id='warpin';w.className='hold';w.innerHTML='<div class="rg"><i></i><i></i><i></i><i></i><i></i></div><div class="ret"></div><div class="wt"><em></em><b></b><span></span><div class="pb"><i></i></div></div>';w.querySelector('em').textContent='\u25b8 FEED ESTABLISHED \u00b7 TGT '+(p[0]||'');w.querySelector('b').textContent=p[1]||'';w.querySelector('span').textContent='DECRYPTING OWNERSHIP NETWORK\u2026';document.body.appendChild(w);document.body.classList.add('warpin')}catch(e){}})()</script>
+<div id="gate" role="dialog" aria-label="나라 고르기">
+ <canvas id="gcv" aria-hidden="true"></canvas>
+ <div class="sweep"></div><div class="scan"></div><div class="vig"></div><div class="flash"></div>
+ <div class="hud tl"><div class="ttl">파워맵<small>GLOBAL POWER NETWORK · ORBITAL VIEW</small></div></div>
+ <div class="hud tr"><div>UPLINK <span class="blink">●</span> <span id="gclk">--:--:--</span> UTC</div><div class="dim">ORBIT ALT 35,786 KM · GEO</div><div>SIGNAL<span class="bar"><i></i></span></div><div class="dim" id="gcur">CURSOR ---.-- / ---.--</div><div class="glang">LANG <select id="glang" aria-label="언어"></select></div></div>
+ <div class="boot" id="gboot"></div>
+ <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="모든 나라 기업·그룹·인물 검색" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
+ <div class="hud bl"><div class="dim">대상을 끌어서 돌리고, 나라를 누르면 조준해요</div><div class="dim">DRAG · ROTATE ＋ TAP · LOCK ＋ ENTER</div></div>
+ <div class="list" id="glist" role="listbox" aria-label="나라 목록"><h3><span>TARGETS</span><span id="gcnt"></span></h3></div>
+ <div class="lock" id="glock" aria-live="polite"><div class="rd"><span class="amb">● LOCK ACQUIRED</span><b id="glname"></b><span class="dim" id="glsub"></span></div><button class="go" id="ggo">진입 ▸</button></div>
+ <button class="skip" id="gskip">닫기 ✕</button>
+</div>
+<nav class="nav"><a href="#gate" class="brand" title="나라 고르기 화면"><i></i><span>파워맵</span></a><a href="#gate" class="globe" aria-label="지구본에서 나라 고르기">◎ <span>나라</span></a><label class="cc"><span class="sr">국가</span><select id="cc" aria-label="국가 선택"></select></label><label class="cc lg"><span class="sr">언어</span><select id="lang" aria-label="언어"></select></label><div class="links"><a href="#home" data-v="home">홈</a><a href="#map" data-v="map">지도</a><a href="#about" data-v="about">소개</a></div></nav>
+<section class="view" id="v-home">
+  <div class="band"><div class="hero">
+    <div>
+      <h1 class="big" id="hTitle">한국 경제는 몇 개의 집안이 쥐고 있을까</h1>
+      <p class="hlead" id="hLead">시가총액 상위 200개 기업과 그 뒤의 그룹, 오너, 재벌가 혼맥을 한 지도에 모았다.</p>
+      <div class="stats"><div><b id="sG">–</b><span id="sGl">대기업집단</span></div><div><b id="sA">–</b><span id="sAl">소속회사</span></div><div><b id="sC">–</b><span id="sCl">지도 속 상장사</span></div><div><b id="sP">–</b>인물</div><div><b id="sM">–</b>혼인</div></div>
+      <div class="asof" id="asof">데이터 기준: 공정위 대기업집단 2026.5.1 · 시가총액 2026.12.18 종가 · 혼맥 2005·2020년 보도</div>
+      <div class="cta"><a class="btn" href="#map">관계 지도 열기</a><a class="btn ghost" href="#about">데이터 출처</a></div>
+    </div>
+    <div class="hpic"><svg id="hero" role="img" aria-label="재벌가 혼맥 별자리"></svg><div class="cap">혼인으로 이어진 집안들. 원이 클수록 사돈이 많고, 누르면 지도에서 열려요.</div></div>
+  </div></div>
+  <div class="band stories"><div class="sgrid">
+    <article class="story"><h2 id="s1t">그룹 쏠림</h2><p id="s1p"></p><div id="s1"></div></article>
+    <article class="story"><h2 id="s2t">한 덩어리</h2><p id="s2p"></p><div id="s2"></div></article>
+    <article class="story"><h2 id="s3t">사돈 부자</h2><p id="s3p"></p><div id="s3"></div></article>
+    <article class="story"><h2 id="s4t">주식 부자</h2><p id="s4p"></p><div id="s4"></div></article>
+    <article class="story"><h2 id="s5t">시가총액 쏠림</h2><p id="s5p"></p><div id="s5"></div></article>
+    <article class="story"><h2 id="s6t">정관계와 사돈</h2><p id="s6p"></p><div id="s6"></div></article>
+    <article class="story"><h2 id="s7t">지분을 가장 많이 쥔 주주</h2><p id="s7p"></p><div id="s7"></div></article>
+  </div></div>
+  <div class="band ctaband"><h2>두 그룹은 어떻게 이어져 있을까</h2><p>관계 지도에서 두 그룹을 고르면 누구와 누구의 혼인·혈연으로 몇 다리 건너 이어지는지 보여 줘요.</p><a class="btn" href="#map" id="ctaPath">관계 경로 찾기</a></div>
+  <footer class="sitefoot">출처: 공정위 2026 공시대상기업집단 지정(2026.5.1), CEO스코어 「총수가 있는 55개 대기업집단 혼맥도」(2020.12), 시가총액 2026.12.18 종가, 포브스 2026 한국 부자 50. 자세한 출처와 주의할 점은 <a href="#about">소개</a>에 있어요.</footer>
+</section>
+<section class="view" id="v-map">
+  <div class="mapbar"><div class="modes" role="group" aria-label="보기 방식" style="margin-left:0"><button id="mC" aria-pressed="true">기업 지도</button><button id="mS" aria-pressed="false">지분 지도</button><button id="mG" aria-pressed="false">혼맥 지도</button><button id="mP" aria-pressed="false">혼맥 인물</button></div><span class="hint">원을 누르면 파일이 열리고, 끌어서 옮기거나 확대할 수 있어요.</span></div>
+<main>
+<div id="stage">
+  <svg id="g" aria-label="혼맥 관계 지도"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="var(--mute)"/></marker><clipPath id="cp"><circle r="13"/></clipPath><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>
+  <div class="tip" id="tip"></div>
+  <div class="legend" id="legend"></div>
+  <div class="ctl"><button id="zin" aria-label="확대">+</button><button id="zout" aria-label="축소">−</button><button id="fitB" aria-label="전체 보기">⤢</button></div>
+</div>
+<aside>
+  <div class="top">
+    <div class="sbox"><input id="q" type="search" placeholder="기업·그룹·인물 검색" autocomplete="off" aria-label="검색"><kbd>/</kbd></div>
+    <ul id="hits" style="list-style:none;padding:0"></ul>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tF" aria-selected="true" data-p="pF">정보</button>
+      <button role="tab" id="tR" aria-selected="false" data-p="pR">관계 경로</button>
+      <button role="tab" id="tK" aria-selected="false" data-p="pK">순위</button>
+    </div>
+  </div>
+  <input type="file" id="photoIn" accept="image/*" hidden>
+  <div class="pane on" id="pF"><p class="hint">지도에서 기업, 그룹 배지, 인물을 누르면 파일이 열려요.</p></div>
+  <div class="pane" id="pR">
+    <p class="hint">두 그룹이 혼인으로 몇 다리 건너 이어지는지 찾아요.</p>
+    <div class="row2" style="margin-top:10px"><select id="pa" aria-label="출발 그룹"></select><select id="pb" aria-label="도착 그룹"></select></div>
+    <button class="btn" id="go">경로 찾기</button>
+    <div id="pathOut"></div>
+  </div>
+  <div class="pane" id="pK"><div id="rank"></div></div>
+  <footer>출처: CEO스코어 「총수가 있는 55개 대기업집단 혼맥도」(2020.12) · <a href="https://www.ceoscoredaily.com/page/view/2020121515411308146">기사</a>. 시가총액은 2026.12.18 종가, 오너 재산은 포브스 2026 기준이에요. 인물 정보는 공개 보도·공시 기준이며 각 파일에 출처를 적었어요. 그룹 배지는 실제 로고가 아닌 이름 표시예요.</footer>
+</aside>
+</main>
+</section>
+<section class="view" id="v-soon"><div class="band"><div class="about">
+  <h1 class="big" id="soonT">준비 중이에요</h1>
+  <p class="hlead" id="soonP">이 나라의 파워맵은 아직 만드는 중이에요. 지금은 한국 데이터를 볼 수 있어요.</p>
+  <div class="cta"><button class="btn2" id="soonBack">한국 파워맵 보기</button></div>
+  <h2>나라마다 같은 틀로 만들어요</h2>
+  <ul><li>그 나라 경제를 움직이는 대기업집단과 지배 가문</li><li>시가총액 상위 상장사와 소속 그룹</li><li>가문 사이의 혼인·혈연, 정관계와의 사돈 관계</li><li>공개 보도·공시로 확인한 정보만, 출처와 기준일을 붙여서</li></ul>
+</div></div></section>
+<section class="view" id="v-about"><div class="band"><div class="about">
+  <h1 class="big">이 지도는 이렇게 만들었어요</h1>
+  <p class="hlead">공개된 자료만으로 한국 경제를 움직이는 대기업집단과 그 뒤의 집안이 어떻게 이어져 있는지 보여 주는 지도예요.</p>
+  <h2>무엇이 들어 있나</h2>
+  <ul><li>공정거래위원회가 2026년 5월 1일 지정한 공시대상기업집단 102곳과 동일인(총수), 소속회사 수, 확인된 자산총액</li><li>코스피·코스닥 시가총액 상위 각 100개 기업 중 대기업집단 계열사와 시가총액 3조 원 이상 기업 (2026년 12월 18일 종가). 그룹에 속하지 않은 시총 3조 원 미만 회사는 지도에서 뺐어요.</li><li>기업이 속한 그룹 (공정거래위원회 기업집단 기준으로 정리)</li><li>대기업 총수 일가의 혼인 관계 (CEO스코어 혼맥도 2020년 12월 55건에 서울신문 「2005 재계 인맥·혼맥 대탐구」의 윗세대 혼인을 더함)</li><li>범삼성·범현대·범LG처럼 형제·분가로 갈라진 그룹 사이의 혈연 관계와 LG·GS 동업 관계</li><li>전직 대통령·총리·장관·국회의원 등 정관계 집안과 맺은 혼인 (서울신문 「재계 인맥·혼맥 대탐구」, 일요시사·파이낸셜투데이의 전직 대통령 혼맥 보도 기준)</li><li>지분은 DART 사업보고서의 최대주주 현황과 5% 대량보유 신고를 정리한 <a href="https://etfshopping.com/stock/005930/company">etfshopping</a> 페이지 기준이에요. 해외 운용사와 1% 미만 주주는 뺐고, 경영권 분쟁 중인 고려아연은 신고 수치가 겹칠 수 있어요.</li><li>종교계는 보도로 확인된 공개 조직 관계(종교 단체가 소유·운영하는 기업과 언론사)만 넣었어요. 종교계 지도자 집안과 재계의 혼인은 보도로 확인된 사례를 찾지 못했고, 개인의 신앙은 다루지 않아요.</li><li>포브스 2026 한국 부자 명단에 오른 오너 33명과 주요 인물의 직책·보유 상장사·재산</li></ul>
+  <h2>출처</h2>
+  <ul><li><a href="https://www.evolog.in/korean-business-group-ranking">2026 공시대상기업집단 102곳 목록 (EVOLOG 정리, 공정위 발표 기준)</a></li><li><a href="https://m.ceoscoredaily.com/page/view/2026042915295132854">CEO스코어, 대기업집단 첫 100개 돌파 (2026.4.29)</a></li><li><a href="https://www.ilyosisa.co.kr/news/article.html?no=9443">일요시사, 전직 대통령 혼맥 대해부 (2010)</a> · <a href="http://www.ftoday.co.kr/news/articleView.html?idxno=9365">파이낸셜투데이, 대통령 사돈 기업 (2012)</a></li><li><a href="https://www.seoul.co.kr/news/2005/01/10/20050110004001">서울신문, 2005 재계 인맥·혼맥 대탐구 (삼성·현대·LG·롯데 편)</a></li><li><a href="https://www.ceoscoredaily.com/page/view/2020121515411308146">CEO스코어, 대기업 가문 간 혼인 분석 (2020.12)</a></li><li><a href="https://etfshopping.com/market-cap">시가총액 순위 (2026.12.18 종가)</a></li><li><a href="https://en.wikipedia.org/wiki/List_of_South_Korean_billionaires_by_net_worth">포브스 2026 한국 부자 50 (2026.3.27 기준)</a></li><li><a href="https://view.asiae.co.kr/article/2026071407500155988">한국CXO연구소 주식평가액 조사 (2026.6월 말)</a></li></ul>
+  <h2>알아 둘 점</h2>
+  <ul><li>혼인 관계는 2005년과 2020년 보도 기준이라 이후의 결혼·이혼은 빠졌을 수 있어요. 정관계 집안은 공직자 본인이 아니라 그 자녀가 재계와 혼인한 경우로, 공직 이름은 보도에 나온 대로 적었어요.</li><li>혼맥 자료는 2020년 기준이라 그 뒤의 결혼·이혼은 빠져 있을 수 있어요. 원본 이미지에서 이름을 확실히 읽지 못한 12건은 "판독 불확실"로 표시했어요.</li><li>직책 중 일부는 예전 보도 기준이에요. 인물 파일마다 최근 확인 여부를 적었어요.</li><li>보유 주식은 공시된 주요 상장사만 적고 지분율은 생략했어요.</li><li>그룹 배지는 실제 로고가 아니라 이름 표시예요. 지도에서 배지 크기는 재계 순위(자산 순위)를 나타내고, 흐린 배지는 자산 12조 원 미만 공시대상 집단이에요.</li><li>자산총액은 보도로 확인된 그룹만 적었어요. 나머지는 공정위 기업집단포털에서 확인할 수 있어요.</li></ul>
+  <h2>담지 않는 정보</h2>
+  <p>공인이라도 집 주소, 거주지, 가족의 사생활처럼 공적 활동과 상관없는 정보는 넣지 않아요. 경영 활동과 공시·보도로 공개된 사실만 다뤄요.</p>
+  <h2>업데이트</h2>
+  <ul><li>2026년 12월 26일: 대기업집단 밖 코스피·코스닥 대형사 72곳에 최대주주·5% 주주 82건 추가(DART 공시를 정리한 네이버 증권 기업정보, 2026.12 조회). 지분은 445건이 됐어요. 운용사·국민연금·자사주는 뺐어요.</li><li>2026년 12월 20일: 지분 지도 추가. 상장사 125곳의 주요주주 지분 363건(2025년 말 사업보고서, 5% 대량보유 신고), 비상장 지주사 45곳, 공익재단 19곳, 국민연금 등 공공기관 5곳. 통일교·여의도순복음교회의 설립자·재단·계열사 지분 관계 추가</li><li>2026년 12월 20일: 한국판 첫 정리. 대기업집단 102곳, 상장사 127곳, 혼인·혈연·조직 관계 132건, 정관계 집안 32곳, 종교 단체 2곳</li></ul>
+  <h2>앞으로</h2>
+  <p>같은 틀로 일본·미국·중국 등 다른 나라를 더하고, 한국은 기업별 최대주주와 지분율, 학연·경력 관계, 2005년 이후 혼인을 차례로 채울 계획이에요.</p>
+</div></div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const LANG=PMI.L,tr=PMI.tr,tp=PMI.tp,PN=x=>x.pn||x.person,isoD=v=>{const m=String(v||'').match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);return m?m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0'):v};
+const svg=d3.select('#g'),root=svg.append('g'),gL=root.append('g'),gM=root.append('g'),gN=root.append('g');
+let S={},IND={},CS={},asOf='',ents=[],rels=[],byId={},comp={},people={},PR={},PS={},PH={},MY={},adj={},NB={},FS={};
+let mode='C',sim,zoom,sel=null,path=null,N,L,M,nodes=[],links=[];
+const offSec=new Set();
+try{MY=JSON.parse(localStorage.getItem('hm-photos')||'{}')}catch(e){}
+const photo=id=>MY[id]||(PH[id]&&PH[id].file);
+const j=u=>{const P=window.__pre,p=P&&P[u];if(p)delete P[u];return(p||fetch(u)).then(r=>r.json())};
+const jo=v=>()=>v;
+
+let SITE={},MK={KOSPI:'코스피',KOSDAQ:'코스닥',PRIME:'프라임',GROWTH:'그로스',TWSE:'대만증권거래소',HOSE:'호찌민증권거래소',HNX:'하노이증권거래소',UPCOM:'베트남 장외시장(UPCoM)',HKEX:'홍콩거래소',SGX:'싱가포르거래소',NSE:'인도국립증권거래소',NYSE:'뉴욕증권거래소',NASDAQ:'나스닥',MYX:'부르사 말레이시아',IDX:'인도네시아증권거래소',SSE:'상하이증권거래소',SZSE:'선전증권거래소',LSE:'런던증권거래소',EPA:'유로넥스트 파리',XETRA:'독일증권거래소(제트라)',MIL:'밀라노증권거래소',AMS:'유로넥스트 암스테르담',WSE:'바르샤바증권거래소',VIE:'빈증권거래소',SIX:'스위스증권거래소',TSX:'토론토증권거래소',TSXV:'TSX 벤처',NEO:'캐나다 증권거래소',ASX:'호주증권거래소',B3:'브라질증권거래소(B3)',BMV:'멕시코증권거래소',BYMA:'부에노스아이레스증권거래소',MOEX:'모스크바거래소',TADAWUL:'사우디증권거래소(타다울)',BIST:'보르사 이스탄불',JSE:'요하네스버그증권거래소',TASE:'텔아비브증권거래소',NZX:'뉴질랜드증권거래소',BME:'스페인증권거래소(BME)',ELI:'유로넥스트 리스본',STO:'나스닥 스톡홀름',SET:'태국증권거래소',PSE:'필리핀증권거래소',BCS:'산티아고증권거래소',ADX:'아부다비증권거래소',DFM:'두바이금융시장',OSL:'오슬로증권거래소',EBR:'유로넥스트 브뤼셀',LUXSE:'룩셈부르크증권거래소',ATHEX:'아테네증권거래소',BVPA:'파나마증권거래소',SPSE:'남태평양증권거래소',CPH:'나스닥 코펜하겐',HEL:'나스닥 헬싱키',ISE:'유로넥스트 더블린',PX:'프라하증권거래소',BET:'부다페스트증권거래소',BVB:'부쿠레슈티증권거래소',BVL:'리마증권거래소',BVC:'콜롬비아증권거래소',CSX:'캄보디아증권거래소',BNV:'코스타리카증권거래소',CSX_KY:'케이맨증권거래소',BVISE:'BVI 증권거래소',BSX:'버뮤다증권거래소',JE:'저지 등록',TISE:'인터내셔널 증권거래소(TISE)',IOM:'맨섬 등록',BISX:'바하마증권거래소',SEM:'모리셔스증권거래소',CSE_CY:'키프로스증권거래소',MSE_MT:'몰타증권거래소',USL:'미국 상장',EXT:'해외 본사 상장사',UNLISTED:'비상장'},RK=c=>(MK[c.market]||c.market)+(c.rank?' '+c.rank+'위':''),G26={totals:{},sources:[]},ALLC=[],STK={holders:{},stakes:[]},HN={},STAKES=[],OUT={};
+const I2S={'반도체':'전자','2차전지':'에너지·화학','바이오·제약':'바이오','자동차':'자동차·기계','조선·방산·항공':'자동차·기계','금융':'금융','전력·전선':'철강·소재','지주·종합':'기타','인터넷·IT·게임':'플랫폼·IT','통신':'플랫폼·IT','에너지·화학·소재':'에너지·화학','운송·물류':'운송·항공','건설·기계':'건설','소비재·식품':'식품·소비재','엔터·미디어':'미디어','로봇':'전자','가전·전자':'전자','기타':'기타'};
+function loadData(){Promise.all([j(BASE+'entities.json'),j(BASE+'relations.json'),j(BASE+'profiles.json').catch(jo({profiles:{},sources:{}})),j(BASE+'photos.json').catch(jo({photos:{}})),j(BASE+'companies.json').catch(jo({companies:[],industries:{},owners:{list:[]}})),j(BASE+'stakes.json').catch(jo({holders:{},stakes:[]})),j(BASE+'site.json').catch(jo({})),j(BASE+'sources.json').catch(jo({sources:[]})),j(BASE+'groups2026.json').catch(jo({groups:[],totals:{},sources:[],extraSectors:{}}))]).then(([E,R,P,F,C,ST,SI,RSR,GG])=>{STK=ST;SITE=SI||{};if(LANG!=='ko'){SITE.rankTitle=tp(SITE.cur?'rankTitle':'krRank');SITE.groupSrcNote=tp('groupSrcNote')}
+  S={...E.sectors,...(GG.extraSectors||{})};ents=E.entities;rels=R.relations;PR=P.profiles||{};PS={};(RSR.sources||[]).forEach(x=>PS[x.id]=x);Object.assign(PS,P.sources||{});PH=F.photos||{};IND=C.industries||{};CS=C.source||{};asOf=C.asOf||'';FS=(C.owners&&C.owners.source)||{};G26=GG;
+  ents.forEach((e,i)=>{byId[e.id]={...e,t:'group',fam:e.kind==='family',code:'G-'+String(i+1).padStart(3,'0'),cos:[],mcapE:0};adj[e.id]={}});
+  let gi=ents.length;
+  (GG.groups||[]).forEach(g=>{let b=byId[g.id];if(!b){b=byId[g.id]={id:g.id,t:'group',kind:'group',fam:false,sector:g.sector,code:'G-'+String(++gi).padStart(3,'0'),cos:[],mcapE:0};adj[g.id]={}}
+    if(b.name&&b.name!==g.name)b.aka=b.name;Object.assign(b,{name:g.name,rank:g.rank,owner:g.owner,ownerCorp:g.ownerCorp,affiliates:g.affiliates,assets:g.assets,cap:g.cap,g26:true,fam:false,kind:'group'});if(!b.sector||b.sector==='기타')b.sector=g.sector});
+  ALLC=(C.companies||[]).map(c=>(c.market??=C.defMarket||'KOSPI',c.name??=c.ja,c.group??=null,c.industry??='기타',c.asof??=C.defAsof,c.mcap??=(c.mcapE>=1e4?(c.mcapE/1e4).toFixed(1).replace(/\.0$/,'')+'조'+(SITE.cur||' 원'):Math.round(c.mcapE).toLocaleString()+'억'+(SITE.cur||' 원')),c));
+  ALLC.filter(c=>!c.minor).forEach(c=>{const g=c.group&&byId[c.group];comp[c.id]={...c,t:'company',owners:[],sec:g?g.sector:(I2S[c.industry]||'기타')};if(g){g.cos.push(c.id);g.mcapE+=c.mcapE}});
+  let k=0;const addP=(org,name)=>{const id=org+':'+name;if(!people[id])people[id]={id,t:'person',name,org,rels:[],cos:[],code:'P-'+String(++k).padStart(3,'0')};return people[id]};
+  rels.forEach(r=>{['a','b'].forEach(s=>{const x=r[s],p=addP(x.entity,x.person);p.rels.push(r);x.pid=p.id});
+    (adj[r.a.entity][r.b.entity]=adj[r.a.entity][r.b.entity]||[]).push(r);(adj[r.b.entity][r.a.entity]=adj[r.b.entity][r.a.entity]||[]).push(r)});
+  Object.values(byId).forEach(g=>{if(g.g26&&!g.ownerCorp){const p=addP(g.id,g.owner);p.head=g.id;g.headId=p.id}});
+  ((C.owners&&C.owners.list)||[]).forEach(o=>{if(!byId[o.org]&&!comp[o.org])return;const p=addP(o.org,o.name);p.forbes=o.forbes;p.onote=o.note;p.cos=o.companies.filter(x=>comp[x]);p.cos.forEach(x=>comp[x].owners.push(p.id))});
+  S['공공·연기금']=S['공공·연기금']||'#7fb3c8';S['공익재단']=S['공익재단']||'#c08cff';
+  let hk=0;(STK.stakes||[]).forEach(s0=>{let f=s0.from;const c=comp[s0.to];if(!c)return;
+    if(f.startsWith('P|')){const q=f.split('|'),org=q[1],nm=q[2];if(!byId[org]&&!comp[org])return;f=addP(org,nm).id}
+    else if(!comp[f]){const h=(STK.holders||{})[f];if(!h)return;if(!HN[f])HN[f]={id:f,t:'holder',kind:h.kind,name:h.name,org:h.group&&byId[h.group]?h.group:null,code:'H-'+String(++hk).padStart(3,'0')}}
+    const e={...s0,from:f};STAKES.push(e);(c.sh=c.sh||[]).push(e);(OUT[f]=OUT[f]||[]).push(e)});
+  Object.values(comp).forEach(c=>{c.ctrl=(STK.totals||{})[c.id];(c.sh||[]).sort((a,b)=>b.pct-a.pct)});
+  Object.values(byId).forEach(g=>g.deg=Object.keys(adj[g.id]).length);
+  const T=GG.totals||{};
+  $('sG').textContent=T.groups||'–';$('sA').textContent=(T.affiliates||(G26.groups||[]).reduce((a,g)=>a+(g.affiliates||0),0)).toLocaleString();if(SITE.statLabels){const L=SITE.statLabels;L.G&&($('sGl').textContent=L.G);L.A&&($('sAl').textContent=L.A);L.C&&($('sCl').textContent=L.C)}$('sC').textContent=Object.keys(comp).length;$('sP').textContent=Object.keys(people).length;$('sM').textContent=rels.filter(r=>rT(r)==='marriage').length;
+  if(SITE.asof)$('asof').textContent=SITE.asof;if(SITE.heroCap)document.querySelector('.hpic .cap').textContent=SITE.heroCap;
+  if(SITE.footer)document.querySelector('.sitefoot').innerHTML=SITE.footer;if(SITE.asideFooter)document.querySelector('aside footer').innerHTML=SITE.asideFooter;
+  if(SITE.about)document.querySelector('#v-about .about').innerHTML=SITE.about;if(SITE.cta)document.querySelector('.ctaband p').textContent=SITE.cta;
+  $('mS').hidden=!STAKES.length;
+  if(LANG!=='ko')locData();
+  rank();selects();initHome();route();
+});}
+function locData(){const cc=LOADED||'kr',N=n=>PMI.ln(cc,n),H=/[가-힣]/;
+  const cn=n=>n.ja&&!H.test(n.ja)?n.ja:N(n.name);ALLC.forEach(c=>{c.ko=c.name;c.name=cn(c);if(c.groupName)c.groupName=N(c.groupName);c.note=null});Object.values(comp).forEach(c=>{c.ko=c.name;c.name=cn(c);if(c.groupName)c.groupName=N(c.groupName);c.note=null});
+  Object.values(byId).forEach(g=>{g.ko=g.name;let n=N(g.name);if(n===g.name&&H.test(n)&&cc!=='kr'&&g.cos.length){const top=g.cos.map(id=>comp[id]).filter(Boolean).sort((a,b)=>b.mcapE-a.mcapE)[0];if(top)n=top.name+' '+tr('그룹')}g.name=n;if(g.owner)g.owner=N(g.owner);g.note=null});
+  Object.values(people).forEach(p=>{p.name=N(p.name)});Object.values(HN).forEach(h=>{h.name=N(h.name)});rels.forEach(r=>{r.a.pn=N(r.a.person);r.b.pn=N(r.b.person);r.note=null});
+  Object.values(PR).forEach(f=>{if(f.role&&H.test(f.role))f.role='';if(Array.isArray(f.hold))f.hold=f.hold.map(N)});
+  const CN=(PMI.c(cc)||[cc])[0];$('asof').textContent=SITE.cur?tp('asof',{d:isoD(SITE.mcapAsof||asOf)}):tp('krAsof');document.querySelector('.hpic .cap').textContent=tp('heroCap');
+  document.querySelector('.sitefoot').innerHTML=tp('footer');document.querySelector('aside footer').innerHTML=tp('asideFooter');document.querySelector('.ctaband p').textContent=tp('cta');
+  const ab=document.querySelector('#v-about .about'),sr=(ab.innerHTML.match(/<h2>출처<\/h2>\s*<ul>[\s\S]*?<\/ul>/)||[''])[0];ab.innerHTML=tp('about',{c:CN})+(sr?'<h2>'+tp('srcH')+'</h2>'+sr.replace(/<h2>출처<\/h2>/,''):'');
+}
+let BASE='data/kr/',COUNTRIES=[],CUR=null,LOADED=null;
+function showSoon(c){$('soonT').textContent=LANG!=='ko'?tp('soonT',{c:c.name}):`${c.name} 파워맵은 준비 중이에요`;const r=COUNTRIES.find(x=>x.status==='ready');$('soonBack').textContent=LANG!=='ko'?tp('soonBack',{c:r?r.name:''}):`${r?r.name:'한국'} 파워맵 보기`;if(location.hash!=='#soon')history.pushState(null,'','#soon');route()}
+function ccInit(){
+  fetch('data/countries.json',{cache:'no-cache'}).then(r=>r.json()).then(M=>{
+    COUNTRIES=M.countries||[];if(LANG!=='ko')COUNTRIES.forEach(c=>{const x=PMI.c(c.id);if(x){c.name=x[0];c.capital=x[1]}});let cc=null;try{cc=localStorage.getItem('pm-cc')}catch(e){}
+    const ready=COUNTRIES.find(c=>c.status==='ready');CUR=COUNTRIES.find(c=>c.id===cc)||ready;
+    $('cc').innerHTML=COUNTRIES.map(c=>`<option value="${esc(c.id)}">${esc(c.name)}${c.status==='ready'?'':' · 준비 중'}</option>`).join('');$('cc').value=CUR.id;
+    const use=CUR.status==='ready'?CUR:ready;BASE=use.data;LOADED=use.id;if(LANG!=='ko'){$('hTitle').textContent=tp('title',{c:use.name});document.title='PowerMap · '+use.name}else if(use.title)$('hTitle').textContent=use.title;
+    loadData();if(CUR.status!=='ready')setTimeout(()=>showSoon(CUR),0);
+  }).catch(()=>loadData());
+}
+$('cc').onchange=e=>{const c=COUNTRIES.find(x=>x.id===e.target.value);if(!c)return;try{localStorage.setItem('pm-cc',c.id)}catch(err){}
+  if(c.status!=='ready'){showSoon(c);return}if(c.id!==LOADED){location.hash='#home';location.reload();return}history.pushState(null,'','#home');route()};
+$('soonBack').onclick=()=>{const r=COUNTRIES.find(x=>x.status==='ready');if(!r)return;$('cc').value=r.id;try{localStorage.setItem('pm-cc',r.id)}catch(e){}history.pushState(null,'','#home');route()};
+PMI.ready.then(ccInit);
+
+const orgOf=id=>byId[id]||comp[id]||HN[id];
+function col(d){if(!d)return'#8a8f98';if(d.t==='company')return S[d.sec]||'#8a8f98';if(d.t==='holder')return d.kind==='public'?S['공공·연기금']:(d.kind==='foundation'?S['공익재단']:(d.org?col(byId[d.org]):'#8a8f98'));if(d.t==='person')return col(orgOf(d.org));return S[d.sector]||'#8a8f98'}
+const secOf=d=>d.t==='company'?d.sec:(d.t==='person'?secOf(orgOf(d.org)):(d.t==='holder'?(d.kind==='public'?'공공·연기금':(d.kind==='foundation'?'공익재단':(d.org?byId[d.org].sector:'기타'))):d.sector));
+const jo2=n=>(n>=1e4?(n/1e4).toFixed(n>=1e5?0:1).replace(/\.0$/,'')+'조':Math.round(n).toLocaleString()+'억')+(SITE.cur||'');
+const cv=document.createElement('canvas').getContext('2d');
+function emb(d){const fs=mode==='C'?12+13*(1-Math.log(d.rank||110)/Math.log(110)):13+Math.min(10,d.deg*1.1);cv.font=`900 ${fs}px "Noto Sans KR", sans-serif`;return{fs,w:cv.measureText(d.name).width+fs*1.3,h:fs*2.1}}
+const cr=c=>c.market==='UNLISTED'?14:5+Math.sqrt(c.mcapE*(SITE.sizeScale||1)/1e4)*1.05;
+
+function legend(){
+  const ks=Object.entries(S).filter(([s])=>nodes.some(n=>secOf(n)===s));
+  $('legend').innerHTML=ks.map(([s,c])=>`<span data-s="${esc(s)}" class="${offSec.has(s)?'off':''}"><i class="sw" style="background:${c};border-radius:3px"></i>${esc(s)}</span>`).join('')+
+  (mode==='S'?'<span style="cursor:default"><i class="sw" style="background:var(--card);border:1.5px solid var(--mute);border-radius:3px"></i>비상장 지주·계열사</span><span style="cursor:default"><i class="sw" style="background:var(--card);border:1.5px dashed #c08cff;border-radius:6px"></i>공익재단</span><span style="cursor:default"><i class="ln" style="background:var(--mute)"></i>지분 (굵을수록 큼, 화살표는 주주→회사)</span>':mode==='C'?(SITE.cur?'':'<span style="cursor:default"><i class="sw" style="background:#8a8f9866;border:1px solid #8a8f98"></i>공시대상(12조 미만)</span><span style="cursor:default"><i class="sw" style="background:none;border:1.5px dashed var(--ink);border-radius:50%"></i>코스닥</span>')+'<span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,var(--gold) 0 3px,transparent 3px 6px)"></i>오너</span>'+(SITE.mapN?`<span style="cursor:default;color:var(--mute)">${LANG!=='ko'?tp('mapN',{n:SITE.mapN,m:Object.keys(comp).length}):'지도엔 시총 상위 '+SITE.mapN+'곳과 계열사만, 전체 '+Object.keys(comp).length+'곳은 검색으로'}</span>`:''):'')+
+  '<span style="cursor:default"><i class="ln" style="background:var(--gold)"></i>혼인</span><span style="cursor:default"><i class="ln" style="background:var(--teal)"></i>혈연·분가</span><span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,var(--mute) 0 2px,transparent 2px 6px)"></i>동업·조직</span>'+(rels.some(r=>rT(r)==='party')?'<span style="cursor:default"><i class="ln" style="background:#e5484d"></i>당·국가 직책</span>':'')+(rels.some(r=>rT(r)==='offshore')?'<span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,#b46cff 0 7px,transparent 7px 10px)"></i>역외 유출 문서</span>':'')+(rels.some(r=>rT(r)==='forum')?'<span style="cursor:default"><i class="ln" style="background:repeating-linear-gradient(90deg,#3ec7ff 0 3px,transparent 3px 7px)"></i>포럼·모임</span>':'');
+  $('legend').onclick=e=>{const b=e.target.closest('span[data-s]');if(!b)return;const s=b.dataset.s;offSec.has(s)?offSec.delete(s):offSec.add(s);b.classList.toggle('off',offSec.has(s));paint()};
+}
+const rT=r=>r.type||'marriage',TL={marriage:'혼인',family:'혈연',partner:'동업',org:'조직',party:'당·국가 직책',offshore:'역외 유출 문서',forum:'포럼·모임'};
+const kindOf=rs=>rs.some(r=>rT(r)==='marriage')?'':(rs.some(r=>rT(r)==='family')?' kin':(rs.some(r=>rT(r)==='party')?' pty':(rs.some(r=>rT(r)==='offshore')?' off':(rs.some(r=>rT(r)==='forum')?' frm':' ptn'))));
+const relTxt=(r,me,ot)=>rT(r)==='marriage'?`${esc(PN(me))} ─ ${esc(PN(ot))}${r.status==='divorced'?' <span class="badge d">이혼</span>':''}${r.uncertain?' <span class="badge">판독 불확실</span>':''}`:`<span class="badge ok">${TL[rT(r)]}</span> ${esc(r.note||(PN(me)+' ─ '+PN(ot)))}`;
+function marLinks(set){const out=[];Object.keys(adj).forEach(a=>Object.keys(adj[a]).forEach(b=>{if(a<b&&set.has(a)&&set.has(b)){const rs=adj[a][b];out.push({k:'mar',rs,kind:kindOf(rs),div:rs.every(r=>r.status==='divorced'),unc:rs.every(r=>r.uncertain),source:a,target:b,ga:a,gb:b})}}));return out}
+
+function build(){
+  sim&&sim.stop();[gL,gM,gN].forEach(g=>g.selectAll('*').remove());
+  const w=$('stage').clientWidth,h=$('stage').clientHeight;
+  const keys=mode==='C'?Object.keys(IND):Object.keys(S);
+  const ang=s=>Math.max(0,keys.indexOf(s))/keys.length*Math.PI*2-Math.PI/2;
+  const place=(n,s,f)=>{if(n.x==null){const a=ang(s);n.x=w/2+Math.cos(a)*w*f+(Math.random()-.5)*80;n.y=h/2+Math.sin(a)*h*f+(Math.random()-.5)*80}};
+  let groups;
+  if(mode==='C'){
+    const sk=Object.keys(S),angS=x=>Math.max(0,sk.indexOf(x))/sk.length*Math.PI*2-Math.PI/2;
+    groups=Object.values(byId).filter(g=>g.g26);
+    const cs=Object.values(comp).filter(c=>!SITE.mapN||(c.rank&&c.rank<=((SITE.mapNM||{})[c.market]??SITE.mapN))||c.group||c.market==='UNLISTED'||c.owners.length||c.id===sel),hs=groups.filter(g=>g.headId).map(g=>people[g.headId]),ow=Object.values(people).filter(p=>p.cos.length&&!p.head);
+    groups.forEach(g=>{Object.assign(g,emb(g));if(g.x==null){const a=angS(g.sector),f=.12+.2*Math.min(1,g.rank/102);g.x=w/2+Math.cos(a)*w*f+(Math.random()-.5)*60;g.y=h/2+Math.sin(a)*h*f+(Math.random()-.5)*60}});
+    cs.forEach(c=>{c.r=cr(c);if(c.group){c.x??=byId[c.group].x+(Math.random()-.5)*60;c.y??=byId[c.group].y+(Math.random()-.5)*60}else if(c.x==null){const a=angS(c.sec);c.x=w/2+Math.cos(a)*w*.42;c.y=h/2+Math.sin(a)*h*.42}});
+    [...hs,...ow].forEach(p=>{const o=p.head?byId[p.head]:comp[p.cos[0]];p.x??=o.x+24;p.y??=o.y-24});
+    nodes=[...groups,...cs,...hs,...ow.filter(p=>!hs.includes(p))];
+    const gs=new Set(groups.map(g=>g.id));
+    links=[...cs.filter(c=>c.group).map(c=>({k:'aff',source:c.id,target:c.group})),...hs.map(p=>({k:'head',source:p.id,target:p.head})),...nodes.filter(n=>n.t==='person').flatMap(p=>p.cos.filter(c=>!(p.head&&comp[c].group===p.head)).map(c=>({k:'own',source:p.id,target:c}))),...marLinks(gs)];
+  }else if(mode==='S'){
+    groups=[];const ids=new Set();STAKES.forEach(x=>{ids.add(x.from);ids.add(x.to)});
+    nodes=[...ids].map(id=>comp[id]||HN[id]||people[id]).filter(Boolean);
+    cv.font='800 12px "Noto Sans KR", sans-serif';nodes.forEach(n=>{if(n.t==='company')n.r=cr(n);if(n.t==='holder'){n.w=cv.measureText(n.name).width+18;n.h=24}place(n,secOf(n),.32)});
+    links=STAKES.map(x=>({k:'stk',source:x.from,target:x.to,pct:x.pct,s:x}));
+  }else{
+    groups=Object.values(byId).filter(g=>g.deg);
+    groups.forEach(g=>{Object.assign(g,emb(g));place(g,g.sector,.3)});
+    if(mode==='P'){
+      const ps=Object.values(people).filter(p=>p.rels.length);ps.forEach(p=>{const g=byId[p.org];p.x??=g.x+(Math.random()-.5)*50;p.y??=g.y+(Math.random()-.5)*50});
+      nodes=[...groups,...ps];
+      links=[...ps.map(p=>({k:'mem',source:p.id,target:p.org})),...rels.map(r=>({k:'mar',rs:[r],kind:kindOf([r]),div:r.status==='divorced',unc:!!r.uncertain,source:r.a.pid,target:r.b.pid,ga:r.a.entity,gb:r.b.entity}))];
+    }else{nodes=groups;links=marLinks(new Set(groups.map(g=>g.id)))}
+  }
+  NB={};links.forEach(l=>{(NB[l.source]=NB[l.source]||[]).push(l.target);(NB[l.target]=NB[l.target]||[]).push(l.source)});
+  L=gL.selectAll('line').data(links.filter(l=>l.k!=='mar')).join('line').attr('class',l=>l.k==='stk'?'stk'+(l.s.unc?' unc':''):(l.k==='own'?'own':(l.k==='aff'?'aff':(l.k==='head'?'head':'memL')))).attr('stroke',l=>l.k==='own'||l.k==='head'?null:(l.k==='stk'?col(orgOf(idOf(l.source))||people[idOf(l.source)]):col(orgOf(l.target)))).attr('stroke-width',l=>l.k==='stk'?.8+Math.sqrt(l.pct)*.7:null).attr('marker-end',l=>l.k==='stk'?'url(#arr)':null)
+    .on('mousemove',(e,l)=>{if(l.k!=='stk')return;const a=nm(idOf(l.source)),b=comp[idOf(l.target)];tip(e,`<b>${esc(a)}</b> → <b>${esc(b.name)}</b><br>지분 <span class="w">${l.pct}%</span> <small>${esc(l.s.asof)}${l.s.filing?' · '+l.s.filing:''}</small>${l.s.unc?'<br><span class="badge">분쟁 중, 신고 수치가 겹칠 수 있음</span>':''}`)}).on('mouseleave',()=>tip());
+  M=gM.selectAll('path').data(links.filter(l=>l.k==='mar')).join('path').attr('class',l=>'mar'+l.kind+(l.div?' div':'')+(l.unc?' unc':'')).attr('stroke-width',l=>mode!=='P'?2+l.rs.length*1.6:2.2)
+    .on('mousemove',(e,l)=>tip(e,l.rs.map(r=>`${esc(byId[r.a.entity].name)} ─ ${esc(byId[r.b.entity].name)}<br>`+(rT(r)==='marriage'?`<b>${esc(PN(r.a))}</b> ─ <b>${esc(PN(r.b))}</b>${r.status==='divorced'?' <span class="badge d">이혼</span>':''}`:relTxt(r,r.a,r.b))).join('<hr style="border:0;border-top:1px solid #22373d">'))).on('mouseleave',()=>tip());
+  N=gN.selectAll('g').data(nodes,d=>d.id).join('g').attr('class',d=>'node '+({person:'per',company:'co',holder:'hold',group:d.fam?'grp fam':'grp'}[d.t]))
+    .on('click',(e,d)=>{e.stopPropagation();pick(d.id)})
+    .on('mouseenter',(e,d)=>{if(d.t==='company')tip(e,`<b>${esc(d.name)}</b> · ${esc(RK(d))}<br>시가총액 <b>${esc(d.mcap)}</b> · ${esc(d.industry)}`);if(!sel&&!path)paint(d.id)})
+    .on('mouseleave',(e,d)=>{tip();if(!sel&&!path)paint()})
+    .call(d3.drag().on('start',(e,d)=>{window.__uz=1;if(!e.active)sim.alphaTarget(.15).restart();d.fx=d.x;d.fy=d.y}).on('drag',(e,d)=>{d.fx=e.x;d.fy=e.y}).on('end',(e,d)=>{if(!e.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
+  N.each(function(d){
+    const g=d3.select(this);
+    if(d.t==='person'){
+      const c=/^(故|†)/.test(d.name)?'#6d7f84':col(d);
+      g.append('circle').attr('r',13).attr('fill','var(--chip)');
+      g.append('text').attr('class','ini').attr('text-anchor','middle').attr('dy','.36em').text(ini(d.name));
+      g.append('image').attr('class','ph').attr('x',-13).attr('y',-13).attr('width',26).attr('height',26).attr('preserveAspectRatio','xMidYMid slice').attr('clip-path','url(#cp)');
+      g.append('circle').attr('r',13).attr('fill','none').attr('stroke',c).attr('stroke-width',2.5);
+      if(PR[d.id]||d.forbes)g.append('circle').attr('cx',10).attr('cy',-10).attr('r',4).attr('fill','var(--gold)').attr('stroke','var(--bg)').attr('stroke-width',1.5);
+      g.append('text').attr('class','lbl').attr('x',18).attr('dy','.35em').text(d.name);
+    }else if(d.t==='holder'){
+      g.append('rect').attr('class','halo').attr('x',-d.w/2-5).attr('y',-d.h/2-5).attr('width',d.w+10).attr('height',d.h+10).attr('rx',8).attr('fill',col(d)).attr('opacity',.18);
+      g.append('rect').attr('x',-d.w/2).attr('y',-d.h/2).attr('width',d.w).attr('height',d.h).attr('rx',d.kind==='holdco'?5:12).attr('fill','var(--card)').attr('stroke',col(d)).attr('stroke-width',1.8).attr('stroke-dasharray',d.kind==='foundation'?'3 2':null);
+      g.append('text').attr('class','hn').attr('text-anchor','middle').attr('dy','.36em').text(d.name);
+    }else if(d.t==='company'){
+      const k=d.market==='KOSDAQ';
+      g.append('circle').attr('r',d.r).attr('fill',col(d)).attr('fill-opacity',.92).attr('stroke',k?'var(--ink)':'#ffffff88').attr('stroke-width',k?1.6:1).attr('stroke-dasharray',k?'3 2':null);
+      if(d.r>=17)g.append('text').attr('class','cin').attr('text-anchor','middle').attr('dy','.36em').attr('font-size',Math.min(14,d.r/2.6)).text(d.mcap);
+      g.append('text').attr('class','clbl').attr('text-anchor','middle').attr('dy',d.r+12).text(d.name);
+    }else{
+      const sub=mode==='C'?d.affiliates:d.deg,lite=mode==='C'&&d.cap===false;
+      g.append('rect').attr('class','halo').attr('x',-d.w/2-6).attr('y',-d.h/2-6).attr('width',d.w+12).attr('height',d.h+12).attr('rx',d.h/2.6+4).attr('fill',col(d)).attr('opacity',.18);
+      g.append('rect').attr('x',-d.w/2).attr('y',-d.h/2).attr('width',d.w).attr('height',d.h).attr('rx',d.h/2.6).attr('fill',d.fam?'var(--card)':col(d)).attr('fill-opacity',lite?.45:1).attr('stroke',d.fam||lite?col(d):'#ffffff66').attr('stroke-width',d.fam||lite?2:1.2).attr('stroke-dasharray',d.pol?'5 3':(d.rel?'2 3':null));
+      g.append('text').attr('class','nm').attr('text-anchor','middle').attr('dy','.36em').attr('font-size',d.fs).text(d.name);
+      g.append('circle').attr('cx',d.w/2-2).attr('cy',-d.h/2+2).attr('r',sub>=100?11:9).attr('fill','var(--gold)').attr('stroke','var(--bg)').attr('stroke-width',2);
+      g.append('text').attr('class','cnt').attr('text-anchor','middle').attr('x',d.w/2-2).attr('y',-d.h/2+2).attr('dy','.36em').text(sub);
+    }
+  });
+  setPhotos();legend();
+  svg.on('click',()=>{if(path)clearPath();pick(null)});
+  const C=mode==='C',sk2=Object.keys(S),angS2=x=>Math.max(0,sk2.indexOf(x))/sk2.length*Math.PI*2-Math.PI/2;
+  svg.classed('moving',nodes.length>150);
+  sim=d3.forceSimulation(nodes).alphaDecay(C?.04:.03).velocityDecay(.45)
+    .force('link',d3.forceLink(links).id(d=>d.id).distance(l=>({stk:70+(l.target.r||10)+(l.source.w||26)/2,mem:l.target.w/2+34,aff:l.target.w/2+l.source.r+26,own:(l.target.r||20)+34,head:l.target.w/2+30}[l.k]??(mode==='P'?170:(C?240:110+(l.source.w+l.target.w)/4)))).strength(l=>({stk:.25,mem:1,aff:.6,own:.4,head:.9}[l.k]??(mode==='P'?.1:(C?.04:.45)))))
+    .force('charge',d3.forceManyBody().theta(1.2).strength(d=>d.t==='holder'?-160:d.t==='person'?-70:d.t==='company'?-30-d.r*5:(C?-260-(110-(d.rank||110))*6:-650)))
+    .force('collide',d3.forceCollide(d=>d.t==='holder'?d.w/2+8:d.t==='person'?28:d.t==='company'?d.r+(d.r>=11?14:5):d.w/2+16))
+    .force('sx',d3.forceX(d=>{if(C){const a=angS2(secOf(d)),f=d.t==='group'?.1+.22*Math.min(1,d.rank/102):.42;return w/2+Math.cos(a)*w*f}const a=ang(mode==='S'?secOf(d):d.sector);return w/2+Math.cos(a)*w*(mode==='S'?.34:.22)}).strength(d=>mode==='S'?.035:(d.t==='person'||(d.t==='company'&&d.group)?0:(d.t==='company'?.06:(C?.06:.04)))))
+    .force('sy',d3.forceY(d=>{if(C){const a=angS2(secOf(d)),f=d.t==='group'?.1+.22*Math.min(1,d.rank/102):.42;return h/2+Math.sin(a)*h*f}const a=ang(mode==='S'?secOf(d):d.sector);return h/2+Math.sin(a)*h*(mode==='S'?.34:.22)}).strength(d=>mode==='S'?.035:(d.t==='person'||(d.t==='company'&&d.group)?0:(d.t==='company'?.06:(C?.06:.04)))))
+    .on('tick',tick);
+  window.__uz=0;if(!zoom){zoom=d3.zoom().scaleExtent([.15,6]).on('zoom',e=>{if(e.sourceEvent)window.__uz=1;root.attr('transform',e.transform);labels(e.transform.k)});svg.call(zoom).on('dblclick.zoom',null)}
+  labels(d3.zoomTransform(svg.node()).k);
+  setTimeout(()=>{if(!window.__uz)fit()},C?2600:1700);sim.on('end',()=>{if(!window.__uz)fit()});paint();
+}
+function labels(k){gN.selectAll('.lbl').attr('display',k<.5?'none':null);gN.selectAll('.co .clbl').attr('display',d=>d.r>=11||k>1.4?null:'none')}
+function ini(n){n=n.replace('故','').replace(/\(\?\)|○/g,'');return n.length>2?n.slice(1,3):n}
+function setPhotos(){N&&N.select('.ph').attr('href',d=>photo(d.id)||null).attr('display',d=>photo(d.id)?null:'none')}
+function curve(l){const s=l.source,t=l.target,dx=t.x-s.x,dy=t.y-s.y,len=Math.hypot(dx,dy)||1,o=len*.1;return `M${s.x},${s.y}Q${(s.x+t.x)/2-dy/len*o},${(s.y+t.y)/2+dx/len*o} ${t.x},${t.y}`}
+function tick(){if(sim&&sim.alpha()<.12&&svg.classed('moving'))svg.classed('moving',false);const ex=(d,c)=>{if(d.k!=='stk')return c?d.target.y:d.target.x;const dx=d.target.x-d.source.x,dy=d.target.y-d.source.y,l=Math.hypot(dx,dy)||1,r=(d.target.r||8)+2;return c?d.target.y-dy/l*r:d.target.x-dx/l*r};L.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>ex(d,0)).attr('y2',d=>ex(d,1));M.attr('d',curve);N.attr('transform',d=>`translate(${d.x},${d.y})`)}
+function fit(){const b=gN.node().getBBox(),w=$('stage').clientWidth,h=$('stage').clientHeight;if(!b.width)return;const k=Math.min(1.5,.92*Math.min(w/b.width,h/b.height));svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity.translate(w/2-k*(b.x+b.width/2),h/2-k*(b.y+b.height/2)).scale(k))}
+function tip(e,html){const t=$('tip');if(!html){t.style.display='none';return}const r=$('stage').getBoundingClientRect();t.innerHTML=html;t.style.display='block';t.style.left=Math.min(e.clientX-r.left+14,r.width-290)+'px';t.style.top=(e.clientY-r.top+14)+'px'}
+const idOf=x=>x.id??x;
+const nm=id=>(comp[id]||HN[id]||people[id]||byId[id]||{name:id}).name;
+function hood(id){
+  if(!id)return null;const H=new Set([id]);(NB[id]||[]).forEach(x=>H.add(x));
+  if(mode==='P'&&byId[id])Object.values(people).forEach(p=>{if(p.org===id)p.rels.forEach(r=>{H.add(p.id);H.add(r.a.pid);H.add(r.b.pid)})});
+  if(mode==='P'&&people[id])people[id].rels.forEach(r=>{H.add(r.a.entity);H.add(r.b.entity)});
+  if(mode==='C'&&byId[id])[...H].forEach(x=>{if(comp[x])(NB[x]||[]).forEach(y=>H.add(y))});
+  if(mode==='C'&&!byId[id])[...H].forEach(x=>{if(comp[x]){const c=comp[x];if(c.group)H.add(c.group);c.owners.forEach(o=>H.add(o))}});
+  return H;
+}
+function paint(hov){
+  let H,hotL;
+  if(path){H=new Set(path);const pairs=new Set();for(let i=1;i<path.length;i++)pairs.add([path[i-1],path[i]].sort().join('|'));
+    if(mode==='P')rels.forEach(r=>{if(pairs.has([r.a.entity,r.b.entity].sort().join('|'))){H.add(r.a.pid);H.add(r.b.pid)}});
+    hotL=l=>l.k==='mar'?pairs.has([l.ga,l.gb].sort().join('|')):H.has(idOf(l.source))&&H.has(idOf(l.target));}
+  else{H=hood(sel||hov);hotL=l=>H&&H.has(idOf(l.source))&&H.has(idOf(l.target))}
+  const off=d=>offSec.has(secOf(d));
+  N.classed('fade',d=>off(d)||(H&&!H.has(d.id)));
+  N.select('.halo').attr('filter',d=>(H&&(d.id===sel||(path&&H.has(d.id))))?'url(#glow)':null).attr('opacity',d=>(H&&(d.id===sel||(path&&H.has(d.id))))?.5:.18);
+  const vis=l=>!off(l.source)&&!off(l.target);
+  L.attr('display',l=>vis(l)?null:'none').classed('fade',l=>H&&!hotL(l));
+  M.attr('display',l=>vis(l)?null:'none').classed('hot',l=>H&&hotL(l)).classed('fade',l=>H&&!hotL(l));
+}
+function tab(p){document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===p));document.querySelectorAll('.pane').forEach(x=>x.classList.toggle('on',x.id===p))}
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b)tab(b.dataset.p)};
+function inMode(id){return nodes.some(n=>n.id===id)}
+function need(id){if(inMode(id))return mode;if(HN[id])return'S';if(people[id]&&OUT[id]&&!people[id].rels.length&&!people[id].cos.length&&!people[id].head)return'S';if(comp[id])return'C';if(people[id])return people[id].rels.length?'P':'C';if(byId[id])return byId[id].g26?'C':'G';return mode}
+function pick(id){if(id&&path)clearPath();if(id){const a=document.querySelector('aside');a&&a.scrollTo({top:0,behavior:'smooth'})}if(id){const m=need(id);if(m!==mode)setMode(m)}sel=id;paint();file();if(id)tab('pF')}
+function embHTML(g,big){return `<span class="emb ${big?'big':''} ${g.fam?'fam':''}" style="background:${col(g)};border-color:${col(g)}">${esc(g.name)}</span>`}
+function coHTML(c){return `<span class="badge" style="background:${col(c)}33;color:#fff">${esc(c.name)}</span>`}
+function avatar(p,small){const u=photo(p.id),c=/^(故|†)/.test(p.name)?'#6d7f84':col(p);return `<div class="av ${small?'s':''}" style="border-color:${c}">${u?`<img alt="" src="${esc(u)}">`:esc(ini(p.name))}</div>`}
+function srcA(s){return s&&s.name?(s.url?`<a href="${esc(s.url)}">${esc(s.name)}</a>`:esc(s.name)):''}
+function srcLine(keys,extra=[]){const a=[...new Set(keys.filter(Boolean))].map(k=>srcA(PS[k])).concat(extra.map(srcA)).filter(Boolean);return a.length?'<div class="src">출처: '+a.join(' · ')+'</div>':''}
+const STKS=()=>STK.source?srcA(STK.source):'';
+function shList(arr,side){return arr.map(x=>{const id=side==='in'?x.from:x.to,n=comp[id]||HN[id]||people[id];if(!n)return'';const sw=`<i class="sw" style="background:${col(n)}"></i>`;return `<button class="lnk" data-id="${esc(id)}">${sw}<b>${esc(n.name)}</b>${x.unc?'<span class="badge">분쟁 중</span>':''}<small>${esc(x.asof)}${x.filing?' · 5% 신고':''}</small><span class="w" style="margin-left:auto">${x.pct}%</span></button>`}).join('')}
+function stkHTML(id,co){let h='';if(co&&co.sh&&co.sh.length)h+=`<h3>주요주주${co.ctrl?` <small style="font-weight:400">최대주주 측 합계 ${co.ctrl}%</small>`:''}</h3>`+shList(co.sh,'in');
+  const o=(OUT[id]||[]).slice().sort((a,b)=>b.pct-a.pct);if(o.length)h+=`<h3>보유 지분 ${o.length}곳</h3>`+shList(o,'out');
+  if(h)h+=`<div class="src">지분 출처: ${STKS()}${LANG!=='ko'?' '+tp('stkSrc'):' · 사업보고서 2025년 말 최대주주 현황, 5% 신고는 신고일 기준'}</div>`;return h}
+function file(){
+  const c=$('pF');
+  if(!sel){c.innerHTML='<p class="hint">지도에서 기업, 그룹 배지, 인물을 누르면 파일이 열려요.</p>';return}
+  const g=byId[sel],p=people[sel],co=comp[sel];
+  if(co){
+    const gg=co.group&&byId[co.group];
+    c.innerHTML=`<div class="id">${esc(RK(co))}${co.code?' · 종목코드 '+esc(co.code):''}${co.ja&&co.ja!==co.name?' · '+esc(co.ja):''}</div><h2 style="margin-top:6px">${esc(co.name)}</h2>
+    <div style="margin-top:8px"><span class="badge" style="background:${col(co)};color:#fff">${esc(co.industry)}</span>${co.nameAuto?' <span class="badge" title="현지어 발음을 자동으로 옮긴 이름이에요">이름 자동 표기</span>':''}</div>
+    <dl class="kv"><dt>시가총액</dt><dd><span class="w">${esc(co.mcap)}</span> <small>${esc(co.asof||asOf)}${co.market==='UNLISTED'?'':' 종가'}</small></dd><dt>시장</dt><dd>${esc(RK(co))}</dd>${co.note?`<dt>메모</dt><dd>${esc(co.note)}</dd>`:''}
+    <dt>소속 그룹</dt><dd>${gg?'':esc(co.groupName||'독립 기업')}</dd></dl>`+
+    (gg?`<button class="lnk" data-id="${esc(gg.id)}">${embHTML(gg)}<small>계열사 ${gg.cos.length}곳 · 상장사 합계 ${jo2(gg.mcapE)}</small></button>`:'')+
+    (co.owners.length?'<h3>오너</h3>'+co.owners.map(o=>{const q=people[o];return `<button class="mem" data-id="${esc(o)}">${avatar(q,1)}<span><b>${esc(q.name)}</b><small>${esc(PR[o]?.role||'')}</small><br><span class="w">${esc(q.forbes||'')}</span> <small>순자산(포브스)</small></span></button>`}).join(''):'')+
+    stkHTML(co.id,co)+srcLine([],[CS].concat(co.owners.length?[FS]:[]))+'<div class="src">'+esc(SITE.groupSrcNote||'소속 그룹은 공정위 기업집단 기준을 바탕으로 정리했어요.')+'</div>';
+  }else if(g){
+    const mem=Object.values(people).filter(x=>x.org===sel).sort((a,b)=>(!!(PR[b.id]||b.forbes))-(!!(PR[a.id]||a.forbes)));
+    const cs=g.cos.map(x=>comp[x]).sort((a,b)=>b.mcapE-a.mcapE);
+    c.innerHTML=`<div class="id">${g.code} · ${g.party?'당·국가 기관':g.pol?'정관계 집안':(g.rel?'종교계':(g.fam?'가문':'기업집단'))} · ${esc(g.sector)}</div><div style="margin:8px 0">${embHTML(g,1)}</div>${g.note?`<p class="gnote" style="color:var(--mute);font-size:13px;line-height:1.5;margin:6px 0 10px">${esc(g.note)}</p>`:''}
+    ${g.g26?`<div style="margin-bottom:6px"><span class="badge g">${esc(SITE.rankBadge||'재계')} ${g.rank}위</span> ${g.cap==null?'':(g.cap?'<span class="badge">상호출자제한</span>':'<span class="badge">공시대상</span>')}</div>`:''}<dl class="kv">${g.g26?`<dt>${esc(SITE.headLabel||'동일인')}</dt><dd>${g.headId?`<button class="pbtn" data-id="${esc(g.headId)}">${esc(g.owner)}</button>`:esc(g.owner)+(SITE.headLabel?'':' <small>(법인)</small>')}</dd>${g.affiliates!=null?`<dt>${esc(SITE.affLabel||'소속회사')}</dt><dd>${g.affiliates}곳</dd>`+(SITE.cur?'':`<dt>자산총액</dt><dd>${g.assets?`<span class="w">${g.assets}조 원</span>`:'<small>공개 자료에서 확인 못함 (5조 원 이상)</small>'}</dd>`):''}`:''}${g.aka?`<dt>혼맥 자료 표기</dt><dd>${esc(g.aka)}</dd>`:''}${cs.length?`<dt>상장 계열사</dt><dd>${cs.length}곳 (시총 상위 ${SITE.topN||200} 안)</dd><dt>시총 합계</dt><dd><span class="w">${jo2(g.mcapE)}</span></dd>`:''}<dt>사돈 그룹</dt><dd>${g.deg}곳</dd>${g.count?`<dt>원본 표기</dt><dd>${g.count}</dd>`:''}</dl>`+
+    (cs.length?'<h3>상장 계열사</h3>'+cs.map(x=>`<button class="lnk" data-id="${esc(x.id)}"><i class="sw" style="background:${col(x)}"></i><b>${esc(x.name)}</b><small>${esc(RK(x))}</small><span class="w" style="margin-left:auto">${esc(x.mcap)}</span></button>`).join(''):'')+
+    (g.deg?'<h3>혼인·혈연 관계</h3>'+Object.entries(adj[sel]).map(([o,rs])=>`<button class="lnk" data-id="${esc(o)}">${embHTML(byId[o])}<span>${rs.map(r=>{const me=r.a.entity===sel?r.a:r.b,ot=r.a.entity===sel?r.b:r.a;return relTxt(r,me,ot)}).join('<br>')}</span></button>`).join(''):'')+
+    (mem.length?`<h3>인물 파일 ${mem.length}</h3>`+mem.map(m=>{const f=PR[m.id],wv=f?.wealth?.[0]?.value||m.forbes;return `<button class="mem" data-id="${esc(m.id)}">${avatar(m,1)}<span><b>${esc(m.name)}</b><small>${esc(f?.role||'직책 정보 없음')}</small>${wv?`<br><span class="w">${esc(wv)}</span>`:''}</span></button>`}).join(''):'')+(g.deg?srcLine(Object.values(adj[sel]).flat().map(r=>r.source)).replace('출처:','혼맥 출처:'):'')+(g.g26?srcLine([],G26.sources||[])+`<div class="src">${LANG!=='ko'?tp('g26note'):'공정위 2026년 5월 1일 지정 기준. 자산총액은 보도로 확인된 그룹만 적었어요.'}</div>`:'');
+  }else if(HN[sel]){const hn=HN[sel],og=hn.org&&byId[hn.org];
+    c.innerHTML=`<div class="id">${hn.code} · ${({holdco:'비상장 지주·계열사',foundation:'공익재단·학교법인',public:'공공기관·연기금'})[hn.kind]}</div><h2 style="margin-top:6px">${esc(hn.name)}</h2>`+(og?`<button class="lnk" data-id="${esc(og.id)}">${embHTML(og)}<small>소속 그룹</small></button>`:'')+stkHTML(sel,null)+(hn.kind==='foundation'?'<div class="src">'+(LANG!=='ko'?tp('fdnNote'):'공익재단이 가진 계열사 지분은 총수 일가의 지배력에 더해지는 몫으로 공정위가 따로 집계해요.')+'</div>':'');
+  }else if(p){
+    const f=PR[p.id]||{},o=orgOf(p.org),fw=(f.wealth||[]).some(x=>x.src==='forbes2026');
+    const hold=(f.holdings&&f.holdings.length)?f.holdings:p.cos.map(x=>comp[x].name);
+    c.innerHTML=`<div class="id">${p.code} · 인물 파일${/^(故|†)/.test(p.name)?' · 작고':''}</div>
+    <div class="who" style="margin-top:10px">${avatar(p)}<div><h2>${esc(p.name)}</h2><div style="margin-top:6px">${o.t==='company'?coHTML(o):embHTML(o)}</div>
+      <div class="pb"><label class="pbtn" for="photoIn" tabindex="0">사진 넣기</label>${MY[p.id]?'<button class="pbtn" id="photoDel">사진 빼기</button>':''}</div>${!MY[p.id]&&PH[p.id]&&PH[p.id].credit?`<div style="font-size:11px;color:var(--mute);margin-top:4px">사진: ${PH[p.id].url?`<a href="${esc(PH[p.id].url)}" target="_blank" rel="noopener">${esc(PH[p.id].credit)}</a>`:esc(PH[p.id].credit)}</div>`:''}</div></div>
+    <dl class="kv"><dt>소속</dt><dd>${esc(o.name)}</dd>${p.head?`<dt>${esc(SITE.headLabel||'동일인')}</dt><dd>${esc(byId[p.head].name)} (${esc(SITE.rankBadge||'재계')} ${byId[p.head].rank}위)${SITE.headLabel?'':' 총수'}</dd>`:''}<dt>직책</dt><dd>${esc(f.role||'정보 없음')}</dd>
+    <dt>보유 주식</dt><dd>${hold.length?`<div class="chips">${hold.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`:'정보 없음'}</dd>
+    ${(f.wealth||[]).map(x=>`<dt>${esc(x.label)}</dt><dd><span class="w">${esc(x.value)}</span></dd>`).join('')}
+    ${p.forbes&&!fw?`<dt>순자산(포브스)</dt><dd><span class="w">${esc(p.forbes)}</span>${p.onote?` <small>${esc(p.onote)}</small>`:''}</dd>`:''}
+    <dt>확인</dt><dd>${PR[p.id]?(f.checked?'<span class="badge ok">최근 보도로 확인</span>':'<span class="badge g">이전 보도 기준, 확인 필요</span>'):(p.forbes?'<span class="badge ok">포브스 2026</span>':(p.head?'<span class="badge ok">공정위 2026 동일인</span>':'<span class="badge">파일 없음</span>'))}</dd></dl>`+
+    (p.cos.length?'<h3>재산 원천 기업</h3>'+p.cos.map(x=>{const q=comp[x];return `<button class="lnk" data-id="${esc(x)}"><i class="sw" style="background:${col(q)}"></i><b>${esc(q.name)}</b><span class="w" style="margin-left:auto">${esc(q.mcap)}</span></button>`}).join(''):'')+
+    stkHTML(p.id,null)+(p.rels.length?'<h3>혼인·혈연·직책 링크</h3>'+p.rels.map(r=>{const ot=r.a.pid===p.id?r.b:r.a,t=rT(r);return `<button class="lnk" data-id="${esc(ot.pid)}"><span class="badge ${r.status==='divorced'?'d':(t==='marriage'?'g':'ok')}">${r.status==='divorced'?'이혼':TL[t]}</span><b>${esc(PN(ot))}</b>${embHTML(byId[ot.entity])}${r.uncertain?'<span class="badge">판독 불확실</span>':''}${r.note?`<small style="flex-basis:100%">${esc(r.note)}</small>`:''}</button>`}).join(''):'')+
+    srcLine([f.src,...(f.wealth||[]).map(x=>x.src),PR[p.id]&&!f.src&&!f.wealth?'press':null],p.forbes&&!fw?[FS]:[])+'<div class="src">'+(LANG!=='ko'?tp('holdNote'):'보유 주식은 공시된 주요 상장사만 적었고 지분율은 생략했어요. 주소·사생활 정보는 담지 않아요.')+'</div>';
+    $('photoDel')&&($('photoDel').onclick=()=>{delete MY[sel];saveMy();setPhotos();file()});
+  }
+  c.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const id=b.dataset.id;pick(id);focus(id)});
+}
+function focus(id){window.__uz=1;setTimeout(()=>{const n=nodes.find(x=>x.id===id);if(!n||n.x==null)return;const w=$('stage').clientWidth,h=$('stage').clientHeight,t=d3.zoomTransform(svg.node()),k=Math.max(t.k,1.1);svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity.translate(w/2-k*n.x,h/2-k*n.y).scale(k))},sim&&sim.alpha()>.3?1200:0)}
+function rank(){
+  const bars=(arr,val,lab,max)=>arr.map(x=>`<button class="bar" data-id="${esc(x.id)}"><span>${esc(x.name)}</span><i style="width:${Math.max(2,val(x)/max*100)}%;background:${col(x)}"></i><b style="font-size:12px;white-space:nowrap">${lab(x)}</b></button>`).join('');
+  const gs=Object.values(byId).filter(g=>g.cos.length).sort((a,b)=>b.mcapE-a.mcapE).slice(0,12);
+  const cs=Object.values(comp).sort((a,b)=>b.mcapE-a.mcapE).slice(0,15);
+  const md=Object.values(byId).sort((a,b)=>b.deg-a.deg).slice(0,12);
+  $('rank').className='rk';$('rank').style.cssText='';
+  const top=Object.values(byId).filter(g=>g.g26).sort((a,b)=>a.rank-b.rank).slice(0,30);
+  $('rank').innerHTML=`<h3>${esc(SITE.rankTitle||'재계 순위 (공정위 2026, 자산 기준)')}</h3>${top.map(g=>`<button class="lnk" data-id="${esc(g.id)}"><b style="width:26px;color:var(--gold)">${g.rank}</b>${embHTML(g)}<small>${esc(g.owner)}${g.assets?' · '+g.assets+'조':''}${g.affiliates!=null?' · '+esc(SITE.affLabel||'계열사')+' '+g.affiliates:''}</small></button>`).join('')}<h3>그룹별 상장사 시가총액 (시총 상위 기업 합계)</h3>${bars(gs,x=>x.mcapE,x=>jo2(x.mcapE),gs[0].mcapE)}
+  <h3>시가총액 상위 기업</h3>${bars(cs,x=>x.mcapE,x=>esc(x.mcap),cs[0].mcapE)}
+  <h3>사돈을 맺은 그룹·가문 수</h3>${bars(md,x=>x.deg,x=>x.deg+'곳',md[0].deg)}<div class="src">시가총액 ${esc(asOf)} 종가 · 그룹 막대 길이는 비율이에요.</div>`;
+  $('rank').querySelectorAll('.bar').forEach(b=>b.querySelector('b').style.width='auto');
+  $('rank').onclick=e=>{const b=e.target.closest('.bar,.lnk');if(b){pick(b.dataset.id);focus(b.dataset.id)}};
+}
+function selects(){
+  const o=Object.values(byId).filter(g=>g.deg).sort((a,b)=>a.name.localeCompare(b.name,'ko')).map(g=>`<option value="${esc(g.id)}">${esc(g.name)}</option>`).join('');
+  $('pa').innerHTML=o;$('pb').innerHTML=o;$('pa').value='samsung';$('pb').value='hyundai';
+}
+function bfs(a,b){const prev={[a]:null},q=[a];while(q.length){const x=q.shift();if(x===b)break;for(const y of Object.keys(adj[x]))if(!(y in prev)){prev[y]=x;q.push(y)}}if(!(b in prev))return null;const p=[];for(let x=b;x!=null;x=prev[x])p.unshift(x);return p}
+function clearPath(){path=null;$('pathOut').innerHTML=''}
+$('go').onclick=()=>{
+  const a=$('pa').value,b=$('pb').value,p=bfs(a,b),out=$('pathOut');sel=null;file();
+  if(mode==='C')setMode('G');
+  if(!p||a===b){path=null;paint();out.innerHTML=`<p class="hint" style="margin-top:12px">${a===b?'서로 다른 두 그룹을 골라 주세요.':'이 자료 안에서는 두 그룹이 혼인으로 이어지지 않아요.'}</p>`;return}
+  path=p;paint();
+  out.innerHTML=`<p style="margin:14px 0 4px"><span class="w">${p.length-1}다리</span> 건너 이어져요</p>`+chainHTML(p);
+};
+let QA=null;function qAlt(){if(QA)return;QA={};fetch('data/search.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{for(const r of d.rows||[])if(r[4])QA[r[0]+'|'+r[1]]=r[4].toLowerCase();const el=$('q');if(el.value.trim())el.dispatchEvent(new Event('input'))}).catch(()=>{QA=null})}
+$('q').addEventListener('focus',qAlt);
+$('q').oninput=e=>{
+  const q=e.target.value.trim(),out=$('hits');if(!q){out.innerHTML='';return}
+  qAlt();const ql=q.toLowerCase(),cid=(CUR&&CUR.id)||'',M=(x,...f)=>f.filter(Boolean).join(' ').toLowerCase().includes(ql)||(QA&&(QA[cid+'|'+x.id]||'').includes(ql));
+  const hs=[...Object.values(comp).filter(x=>M(x,x.name,x.ja,x.en)||x.code===q.toUpperCase()).map(x=>({id:x.id,h:`<span class="badge">${MK[x.market]||esc(x.market)}</span><b>${esc(x.name)}</b><small>${esc(x.mcap)}</small>`})),
+    ...Object.values(byId).filter(x=>M(x,x.name,x.aka)&&(x.deg||x.g26)).map(x=>({id:x.id,h:embHTML(x)+(x.g26?`<small>${esc(SITE.rankBadge||'재계')} ${x.rank}위 · ${esc(x.owner)}</small>`:'')})),
+    ...Object.values(HN).filter(x=>M(x,x.name)).map(x=>({id:x.id,h:`<span class="badge">${({holdco:'비상장',foundation:'재단',public:'공공'})[x.kind]}</span><b>${esc(x.name)}</b><small>지분 ${(OUT[x.id]||[]).length}곳</small>`})),
+    ...Object.values(people).filter(x=>M(x,x.name)).map(x=>({id:x.id,h:`<span class="badge">인물</span><b>${esc(x.name)}</b><small>${esc(orgOf(x.org).name)}${PR[x.id]?.role?' · '+esc(PR[x.id].role):''}</small>`}))].slice(0,24);
+  out.innerHTML=hs.map(h=>`<li><button data-id="${esc(h.id)}">${h.h}</button></li>`).join('')||'<li class="hint" style="padding:8px">찾는 이름이 없어요</li>';
+};
+$('hits').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;$('hits').innerHTML='';$('q').value='';pick(id);focus(id)};
+document.addEventListener('keydown',e=>{const t=e.target,typing=/INPUT|TEXTAREA|SELECT/.test(t.tagName);
+  if(e.key==='/'&&!typing&&location.hash==='#map'){e.preventDefault();$('q').focus();return}
+  if(e.key==='Escape'){if(t.id==='q'){$('q').value='';$('hits').innerHTML='';$('q').blur();return}if(path)clearPath();if(sel)pick(null)}});
+$('q').addEventListener('keydown',e=>{const bs=[...$('hits').querySelectorAll('button')];if(!bs.length)return;let i=bs.findIndex(b=>b.classList.contains('kb'));
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();bs.forEach(b=>b.classList.remove('kb'));i=e.key==='ArrowDown'?(i+1)%bs.length:(i<=0?bs.length-1:i-1);bs[i].classList.add('kb');bs[i].scrollIntoView({block:'nearest'})}
+  else if(e.key==='Enter'){e.preventDefault();(bs[i]||bs[0]).click();$('q').blur()}});
+function setMode(m){const changed=m!==mode||!N;mode=m;['C','S','G','P'].forEach(x=>$('m'+x).setAttribute('aria-pressed',x===m));if(changed)build();file()}
+$('mC').onclick=()=>{if(sel&&!(comp[sel]||byId[sel]?.g26||(people[sel]&&(people[sel].cos.length||people[sel].head))))sel=null;clearPath();setMode('C')};
+$('mG').onclick=()=>{if(sel&&people[sel])sel=people[sel].rels.length?people[sel].org:null;if(sel&&(comp[sel]||!byId[sel]?.deg))sel=null;setMode('G')};
+$('mS').onclick=()=>{if(sel&&!(comp[sel]||HN[sel]||OUT[sel]))sel=null;clearPath();setMode('S')};
+$('mP').onclick=()=>{if(sel&&(comp[sel]||(people[sel]&&!people[sel].rels.length)))sel=null;setMode('P')};
+$('zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.3);$('zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.3);$('fitB').onclick=fit;
+function saveMy(){try{localStorage.setItem('hm-photos',JSON.stringify(MY))}catch(e){}}
+$('photoIn').onchange=e=>{const f=e.target.files[0],id=sel;e.target.value='';if(!f||!people[id])return;
+  const img=new Image(),url=URL.createObjectURL(f);img.onload=()=>{const z=180,c=document.createElement('canvas');c.width=c.height=z;const k=Math.max(z/img.width,z/img.height),w=img.width*k,h=img.height*k;
+    c.getContext('2d').drawImage(img,(z-w)/2,(z-h)/3,w,h);MY[id]=c.toDataURL('image/jpeg',.82);URL.revokeObjectURL(url);saveMy();setPhotos();file()};img.src=url};
+addEventListener('claude:export',e=>e.detail.setRows('#pF',Object.values(comp).map(c=>({'기업':c.name,'시장':c.market,'순위':c.rank,'시가총액':c.mcap,'업종':c.industry,'소속 그룹':c.group?byId[c.group].name:(c.groupName||'독립'),'오너':c.owners.map(o=>people[o].name).join(', ')}))));
+function chainHTML(p){return '<div class="path">'+p.map((g,i)=>{
+  let s=`<div class="step"><i class="dot"></i>${embHTML(byId[g])}</div>`;
+  if(i<p.length-1){const rs=adj[g][p[i+1]],r=rs.find(x=>rT(x)==='marriage')||rs[0],me=r.a.entity===g?r.a:r.b,ot=r.a.entity===g?r.b:r.a;s+=`<div class="ln">${rT(r)==='marriage'?`혼인: ${esc(PN(me))} ─ ${esc(PN(ot))}${r.status==='divorced'?' (이혼)':''}`:`${TL[rT(r)]}: ${esc(r.note||PN(me)+' ─ '+PN(ot))}`}</div>`}
+  return s}).join('')+'</div>'}
+function route(){
+  const v=(location.hash||'#home').slice(1),ok=['home','map','about','soon'].includes(v)?v:'home';
+  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+ok));
+  document.querySelectorAll('.links a').forEach(a=>a.setAttribute('aria-current',a.dataset.v===ok?'page':'false'));
+  if(ok==='map'){if(!N)setMode(mode);else setTimeout(fit,60)}
+  if(ok!=='map')window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+window.__has=id=>{try{return!!(comp[id]||people[id]||byId[id]||(typeof HN!=='undefined'&&HN[id]))}catch(e){return false}};
+function openMap(id,m){if(m&&!N)mode=m;if(location.hash!=='#map')history.pushState(null,'','#map');route();if(m&&m!==mode)setMode(m);if(id)setTimeout(()=>{pick(id);focus(id)},80)}
+function nbars(el,arr,val,lab,max,color){$(el).innerHTML=arr.map(x=>`<button class="bar" data-id="${esc(x.id)}"><span>${esc(x.name)}</span><i style="width:${Math.max(2,val(x)/max*100)}%;background:${color?color(x):col(x)}"></i><b style="font-size:13px;white-space:nowrap">${lab(x)}</b></button>`).join('');
+  $(el).onclick=e=>{const b=e.target.closest('.bar');if(b)openMap(b.dataset.id)}}
+let BIG=[];
+function initHome(){
+  const ac=ALLC,atot=ac.reduce((a,c)=>a+c.mcapE,0),ainG=ac.filter(c=>c.group).reduce((a,c)=>a+c.mcapE,0),T=G26.totals||{};
+  const g26=Object.values(byId).filter(g=>g.g26).sort((a,b)=>a.rank-b.rank),heads=g26.filter(g=>!g.ownerCorp).length;
+  const hideA=id=>{const a=$(id).closest('article');if(a)a.hidden=true};
+  if(LANG!=='ko')$('hLead').innerHTML=SITE.lead?tp('lead',{total:esc(jo2(atot)),n:ac.filter(c=>c.market!=='UNLISTED').length,share:Math.round(ainG/atot*100)+'%',groups:g26.length}):tp('krLead',{g:T.groups,a:(T.affiliates||0).toLocaleString(),h:heads,total:esc(jo2(atot)),share:Math.round(ainG/atot*100)+'%'});else if(SITE.lead)$('hLead').innerHTML=SITE.lead.replace('{groups}',`<b>${g26.length}곳</b>`).replace('{total}',esc(jo2(atot))).replace('{share}',`<b>${Math.round(ainG/atot*100)}%</b>`).replace('{n}',ac.filter(c=>c.market!=='UNLISTED').length);else $('hLead').innerHTML=`공정위가 2026년 지정한 대기업집단은 <b>${T.groups}곳</b>, 소속회사는 <b>${(T.affiliates||0).toLocaleString()}개</b>예요. 그중 <b>${heads}곳</b>은 총수 한 사람이 정점에 있어요. 시가총액 상위 200개 기업 가치 ${jo2(atot)} 가운데 <b>${Math.round(ainG/atot*100)}%</b>가 이 그룹들 몫이에요.`;
+  const ka=g26.filter(g=>g.assets).sort((a,b)=>b.assets-a.assets).slice(0,10);
+  if(ka.length<2)hideA('s1');else{$('s1t').textContent=`${ka[0].name} 자산 ${Math.round(ka[0].assets)}조, ${ka[1].name}의 ${(ka[0].assets/ka[1].assets).toFixed(1)}배`;
+  $('s1p').textContent=`공정위 2026년 지정 기준 자산 10대 그룹이에요. ${ka.length}곳 자산을 합치면 ${Math.round(ka.reduce((a,g)=>a+g.assets,0)).toLocaleString()}조 원이에요.`;
+  if(LANG!=='ko'){$('s1t').textContent=tp('s1t',{a:ka[0].name,x:Math.round(ka[0].assets),r:(ka[0].assets/ka[1].assets).toFixed(1),b:ka[1].name});$('s1p').textContent=tp('s1p',{x:Math.round(ka.reduce((a,g)=>a+g.assets,0)).toLocaleString()})}nbars('s1',ka,x=>x.assets,x=>Math.round(x.assets)+'조',ka[0].assets);}
+  const gs=Object.values(byId).filter(g=>g.cos.length).sort((a,b)=>b.mcapE-a.mcapE),pc=x=>Math.round(x/atot*100);
+  $('s5t').textContent=`${gs[0].name}·${gs[1].name} 두 그룹이 시가총액의 ${pc(gs[0].mcapE+gs[1].mcapE)}%`;
+  $('s5p').textContent=`시가총액 상위 ${SITE.topN||200}개 기업 가치 중 각 그룹 상장 계열사가 차지하는 몫이에요 (${SITE.mcapAsof||asOf+' 종가'}).`;
+  if(LANG!=='ko'){$('s5t').textContent=tp('s5t',{a:gs[0].name,b:gs[1].name,p:pc(gs[0].mcapE+gs[1].mcapE)});$('s5p').textContent=tp('s5p',{n:SITE.topN||200,d:isoD(SITE.mcapAsof||asOf)})}nbars('s5',gs.slice(0,10),x=>x.mcapE,x=>pc(x.mcapE)+'%',gs[0].mcapE);
+  // 혼맥 연결 성분
+  const mg=Object.values(byId).filter(g=>g.deg).map(g=>g.id),seen=new Set();let comps=[];
+  mg.forEach(a=>{if(seen.has(a))return;const c=[],q=[a];seen.add(a);while(q.length){const x=q.shift();c.push(x);Object.keys(adj[x]).forEach(y=>{if(!seen.has(y)){seen.add(y);q.push(y)}})}comps.push(c)});
+  comps.sort((a,b)=>b.length-a.length);BIG=comps[0];
+  let sum=0,n=0,diam=0;BIG.forEach(a=>{const d={[a]:0},q=[a];while(q.length){const x=q.shift();Object.keys(adj[x]).forEach(y=>{if(!(y in d)){d[y]=d[x]+1;q.push(y)}})}Object.values(d).forEach(v=>{if(v){sum+=v;n++;diam=Math.max(diam,v)}})});
+  const EX=SITE.example||['samsung','hyundai'],ex=byId[EX[0]]&&byId[EX[1]]?bfs(EX[0],EX[1]):null;
+  $('s2t').textContent=`${BIG.length}개 집안이 혼인·혈연으로 한 덩어리`;
+  $('s2p').textContent=`혼맥 자료에 나온 ${mg.length}개 그룹·가문 중 ${BIG.length}곳이 혼인이나 형제·분가로 모두 이어져요. 평균 ${(sum/n).toFixed(1)}다리, 가장 멀어도 ${diam}다리면 닿아요.`;
+  $('s2').innerHTML=ex?`<p style="margin:0 0 6px;color:var(--mute);font-size:14px">예: ${esc(byId[EX[0]].name)}에서 ${esc(byId[EX[1]].name)}까지 ${ex.length-1}다리</p><div class="chain">`+ex.map((g,i)=>embHTML(byId[g])+(i<ex.length-1?'<span class="arw">─</span>':'')).join('')+'</div>':'';
+  if(LANG!=='ko'){$('s2t').textContent=tp('s2t',{n:BIG.length});$('s2p').textContent=tp('s2p',{m:mg.length,n:BIG.length,avg:(sum/n).toFixed(1),d:diam});const q2=ex&&$('s2').querySelector('p');if(q2)q2.textContent=tp('ex',{a:byId[EX[0]].name,b:byId[EX[1]].name,n:ex.length-1})}$('s2').onclick=()=>{if(ex){openMap(null,'G');path=ex;paint()}};
+  const md=Object.values(byId).filter(g=>g.deg).sort((a,b)=>b.deg-a.deg).slice(0,8);
+  $('s3t').textContent=`${md[0].name}는 ${md[0].deg}개 집안과 혼인·혈연으로 연결`;
+  $('s3p').textContent=SITE.s3p||'다른 그룹·가문과 혼인이나 형제·분가로 이어진 수예요. 언론사 가문도 재계와 촘촘히 엮여 있어요.';
+  if(LANG!=='ko'){$('s3t').textContent=tp('s3t',{a:md[0].name,n:md[0].deg});$('s3p').textContent=tp('s3p')}nbars('s3',md,x=>x.deg,x=>x.deg+'곳',md[0].deg);
+  const ow=Object.values(people).filter(p=>p.forbes).map(p=>({id:p.id,name:p.name,v:parseFloat(p.forbes),org:p.org,t:'person'})).sort((a,b)=>b.v-a.v).slice(0,10);
+  if(!ow.length)hideA('s4');else{$('s4t').textContent=`${ow[0].name} 한 사람이 ${Math.round(ow[0].v)}억 달러`;
+  $('s4p').textContent=SITE.s4p||'포브스 2026 한국 부자 명단의 순자산이에요. 누르면 재산이 나오는 기업과 이어진 지도가 열려요.';
+  if(LANG!=='ko'){$('s4t').textContent=tp('s4t',{a:ow[0].name,x:PMI.money(ow[0].v*1e8,'USD')});$('s4p').textContent=tp('s4p')}nbars('s4',ow,x=>x.v,x=>x.v+'억$',ow[0].v,x=>col(people[x.id]));}
+  const pol=Object.values(byId).filter(g=>!g.pol&&!g.rel&&g.deg).map(g=>({...g,pc:Object.keys(adj[g.id]).filter(x=>byId[x].pol).length})).filter(g=>g.pc).sort((a,b)=>b.pc-a.pc);
+  const npol=Object.values(byId).filter(g=>g.pol&&g.deg).length;
+  if(pol.length){$('s6t').textContent=SITE.s6t?SITE.s6t.replace('{n}',pol.length):`${pol.length}개 그룹·가문이 전직 대통령·총리·장관 집안과 사돈`;
+  $('s6p').textContent=SITE.s6p?SITE.s6p.replace('{npol}',npol):`박정희·전두환·노태우·이명박 전 대통령, 김종필·이한동 전 총리 등 정관계 ${npol}개 집안이 재계와 혼인으로 이어져 있어요. 막대는 그룹·가문마다 사돈을 맺은 정관계 집안 수예요.`;
+  if(LANG!=='ko'){$('s6t').textContent=tp('s6t',{n:pol.length});$('s6p').textContent=tp('s6p',{npol})}nbars('s6',pol.slice(0,10),x=>x.pc,x=>x.pc+'곳',pol[0].pc);}
+  const tops=Object.keys(OUT).map(id=>({id,name:nm(id),n:OUT[id].length,t:(comp[id]||HN[id]||people[id]||{}).t})).sort((a,b)=>b.n-a.n).slice(0,10);
+  if(tops.length){const nps=(OUT.pub_nps||[]).length;$('s7t').textContent=SITE.s7t?SITE.s7t.replace('{name}',tops[0].name).replace('{n}',tops[0].n):`국민연금이 상장사 ${nps}곳의 5% 이상 주주`;
+  $('s7p').textContent=SITE.s7p||'사업보고서와 5% 대량보유 신고로 본 주요주주예요. 삼성은 이재용 → 삼성물산 → 삼성생명 → 삼성전자로, 현대차는 현대모비스 → 현대차 → 기아 → 현대모비스로 지분이 이어져요. 막대는 지분을 가진 상장사 수이고, 누르면 지분 지도가 열려요.';
+  if(LANG!=='ko'){$('s7t').textContent=SITE.s7t?tp('s7t',{name:tops[0].name,n:tops[0].n}):tp('krS7t',{n:(OUT.pub_nps||[]).length});$('s7p').textContent=tp('s7p')}nbars('s7',tops,x=>x.n,x=>x.n+'곳',tops[0].n,x=>col(comp[x.id]||HN[x.id]||people[x.id]));
+  $('s7').onclick=e=>{const b=e.target.closest('[data-id]');if(!b)return;e.stopPropagation();openMap(b.dataset.id,'S')};}else hideA('s7');
+  $('ctaPath').onclick=e=>{e.preventDefault();openMap();tab('pR')};
+  hero();
+}
+function hero(){
+  const HS=BIG.length<15?Object.values(byId).filter(g=>g.deg).map(g=>g.id):BIG;
+  const gs=Object.values(byId).filter(g=>HS.includes(g.id)).map(g=>({id:g.id,g,r:7+g.deg*2.6})),ls=marLinks(new Set(HS)).map(l=>({...l}));
+  const sm=d3.forceSimulation(gs).force('link',d3.forceLink(ls).id(d=>d.id).distance(62)).force('charge',d3.forceManyBody().strength(-260)).force('collide',d3.forceCollide(d=>d.r+16)).force('x',d3.forceX(0).strength(.05)).force('y',d3.forceY(0).strength(.07)).stop();
+  for(let i=0;i<400;i++)sm.tick();
+  const xs=gs.map(d=>d.x),ys=gs.map(d=>d.y),pad=40,x0=Math.min(...xs)-pad,y0=Math.min(...ys)-pad,W=Math.max(...xs)-x0+pad,H=Math.max(...ys)-y0+pad;
+  const h=d3.select('#hero').attr('viewBox',`${x0} ${y0} ${W} ${H}`);h.selectAll('*').remove();
+  h.append('g').selectAll('path').data(ls).join('path').attr('fill','none').attr('stroke',l=>l.div?'var(--red)':(l.kind===' pty'?'#e5484d':l.kind===' off'?'#b46cff':l.kind===' frm'?'#3ec7ff':l.kind===' kin'?'var(--teal)':(l.kind===' ptn'?'var(--mute)':'var(--gold)'))).attr('stroke-opacity',.75).attr('stroke-width',l=>1.4+l.rs.length).attr('stroke-dasharray',l=>l.div?'5 4':null).attr('d',curve);
+  const n=h.append('g').selectAll('g').data(gs).join('g').attr('transform',d=>`translate(${d.x},${d.y})`).style('cursor','pointer').on('click',(e,d)=>openMap(d.id,'G'));
+  n.append('circle').attr('r',d=>d.r+6).attr('fill',d=>col(d.g)).attr('opacity',.18);
+  n.append('circle').attr('r',d=>d.r).attr('fill',d=>d.g.fam?'var(--card)':col(d.g)).attr('stroke',d=>d.g.fam?col(d.g):'#ffffff88').attr('stroke-width',d=>d.g.fam?2.5:1);
+  n.append('text').attr('class',d=>d.g.deg>=3&&!d.g.fam?'in':'out').attr('text-anchor','middle').attr('dy',d=>d.g.deg>=3?'.36em':d.r+13).attr('font-size',d=>d.g.deg>=3?Math.min(16,8+d.g.deg):10).text(d=>d.g.name);
+  n.append('title').text(d=>`${LANG!=='ko'?tp('inlaw',{name:d.g.name,n:d.g.deg}):d.g.name+' · 사돈 '+d.g.deg+'곳'}`);
+}
+
+}
+</script>
+<script>/* 관제 화면: 지구본에서 나라를 조준해 들어가요 */
+(function(){
+const G=document.getElementById('gate');if(!G||!window.d3)return;
+const cv=document.getElementById('gcv'),ctx=cv.getContext('2d'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $g=id=>document.getElementById(id),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let W=0,H=0,R=0,cx=0,cy=0,dpr=1,proj,path,land=null,rot=[-112,-18,0],sel=null,lockA=0,drag=null,moved=0,run=false,anim=null,warp=0,t0=performance.now(),cur=null,LIST=[],stars=[],pulse=0;
+const grat=d3.geoGraticule10();
+const BOOT=(()=>{try{const k=Object.keys(window.__pre||{}).map(u=>(u.match(/^data\/([a-z]{2})\//)||[])[1]).find(Boolean);if(k)return k}catch(e){}try{return localStorage.getItem('pm-cc')||'kr'}catch(e){return 'kr'}})();
+function fmt(v,p,n){return Math.abs(v).toFixed(2)+(v>=0?p:n)}
+function size(){dpr=Math.min(2,devicePixelRatio||1);W=G.clientWidth;H=G.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ const mob=W<=820;R=mob?Math.min(W*.44,H*.27):Math.min(W*.27,H*.38);cx=mob?W/2:W*.43;cy=mob?H*.42:H*.52;
+ proj=d3.geoOrthographic().scale(R).translate([cx,cy]).clipAngle(90).precision(.6);path=d3.geoPath(proj,ctx);
+ stars=Array.from({length:Math.round(W*H/9000)},()=>[Math.random()*W,Math.random()*H,Math.random()*.9+.2])}
+function vis(c){return d3.geoDistance([c.lon,c.lat],[-rot[0],-rot[1]])<1.52}
+function draw(now){
+ pulse=(now-t0)/1000;const r=R*(1+warp*warp*5);proj.scale(r).rotate(rot);
+ ctx.clearRect(0,0,W,H);
+ ctx.fillStyle='#38f2a0';stars.forEach(s=>{ctx.globalAlpha=s[2]*(.5+.5*Math.sin(pulse*1.3+s[0]));ctx.fillRect(s[0],s[1],1,1)});ctx.globalAlpha=1;
+ // 궤도 고리
+ ctx.save();ctx.strokeStyle='#38f2a01f';ctx.lineWidth=1;[1.22,1.42].forEach((k,i)=>{ctx.beginPath();ctx.ellipse(cx,cy,r*k,r*k*.34,-.32,0,7);ctx.setLineDash(i?[2,6]:[]);ctx.stroke()});ctx.setLineDash([]);
+ const a=pulse*.35,sx=cx+Math.cos(a)*r*1.22*Math.cos(-.32)-Math.sin(a)*r*1.22*.34*Math.sin(-.32),sy=cy+Math.cos(a)*r*1.22*Math.sin(-.32)+Math.sin(a)*r*1.22*.34*Math.cos(-.32);
+ ctx.fillStyle='#9ff5c8';ctx.fillRect(sx-2,sy-2,4,4);ctx.font='9px ui-monospace,Menlo,monospace';ctx.fillText('SAT-07',sx+6,sy-4);ctx.restore();
+ // 지구
+ const gr=ctx.createRadialGradient(cx-r*.3,cy-r*.35,r*.1,cx,cy,r*1.05);gr.addColorStop(0,'#0b3b2a');gr.addColorStop(1,'#010806');
+ ctx.beginPath();path({type:'Sphere'});ctx.fillStyle=gr;ctx.fill();ctx.shadowColor='#38f2a0';ctx.shadowBlur=24;ctx.strokeStyle='#38f2a066';ctx.lineWidth=1.2;ctx.stroke();ctx.shadowBlur=0;
+ ctx.beginPath();path(grat);ctx.strokeStyle='#38f2a01c';ctx.lineWidth=.7;ctx.stroke();
+ if(land){ctx.beginPath();path(land);ctx.fillStyle='#0f4a32';ctx.fill();ctx.strokeStyle='#38f2a088';ctx.lineWidth=.6;ctx.stroke()}
+ // 연결선
+ if(sel){const s=LIST.find(c=>c.id===sel);if(s){ctx.lineWidth=1;LIST.forEach(c=>{if(c===s)return;ctx.beginPath();path({type:'LineString',coordinates:[[s.lon,s.lat],[c.lon,c.lat]]});ctx.strokeStyle='#ffb54740';ctx.stroke()})}}
+ // 표적
+ ctx.font='600 10px ui-monospace,Menlo,monospace';
+ LIST.forEach(c=>{if(!vis(c))return;const p=proj([c.lon,c.lat]);if(!p)return;c.px=p;const on=c.id===sel;
+  const k=(pulse*1.2+c.i*.37)%1;ctx.beginPath();ctx.arc(p[0],p[1],3+k*14,0,7);ctx.strokeStyle=`rgba(${on?'255,181,71':'56,242,160'},${(1-k)*.8})`;ctx.lineWidth=1;ctx.stroke();
+  ctx.beginPath();ctx.arc(p[0],p[1],on?3.5:2.6,0,7);ctx.fillStyle=on?'#ffb547':'#9ff5c8';ctx.fill();
+  ctx.fillStyle=on?'#ffd28a':'#9ff5c8';ctx.fillText(c.iso3,p[0]+8,p[1]-6)});
+ LIST.forEach(c=>{if(!vis(c))c.px=null});
+ // 조준선
+ const s=sel&&LIST.find(c=>c.id===sel);
+ if(s&&s.px){lockA=Math.min(1,lockA+.035);const[x,y]=s.px,e=1-Math.pow(1-lockA,3),g=22+46*(1-e);
+  ctx.strokeStyle='#ffb547';ctx.lineWidth=1.4;[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([u,v])=>{ctx.beginPath();ctx.moveTo(x+u*g,y+v*(g-9));ctx.lineTo(x+u*g,y+v*g);ctx.lineTo(x+u*(g-9),y+v*g);ctx.stroke()});
+  ctx.save();ctx.translate(x,y);ctx.rotate(pulse*.8);ctx.setLineDash([3,5]);ctx.beginPath();ctx.arc(0,0,g+10,0,7);ctx.strokeStyle='#ffb54788';ctx.stroke();ctx.restore();ctx.setLineDash([]);
+  ctx.strokeStyle='#ffb54733';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(x-g-14,y);ctx.moveTo(x+g+14,y);ctx.lineTo(W,y);ctx.moveTo(x,0);ctx.lineTo(x,y-g-14);ctx.moveTo(x,y+g+14);ctx.lineTo(x,H);ctx.stroke();
+  ctx.fillStyle='#ffd28a';ctx.font='10px ui-monospace,Menlo,monospace';ctx.fillText(`TGT ${s.iso3} ${fmt(s.lat,'N','S')} ${fmt(s.lon,'E','W')}`,x+g+8,y+g+4);
+  if(lockA>=1)ctx.fillText('LOCKED · ENTER',x+g+8,y+g+16);
+  $g('glock').classList.toggle('on',lockA>.6)}
+ else $g('glock').classList.remove('on');
+ // 마우스 조준점
+ if(cur&&!drag){const ll=proj.invert(cur);ctx.strokeStyle='#38f2a066';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(cur[0]-10,cur[1]);ctx.lineTo(cur[0]-3,cur[1]);ctx.moveTo(cur[0]+3,cur[1]);ctx.lineTo(cur[0]+10,cur[1]);ctx.moveTo(cur[0],cur[1]-10);ctx.lineTo(cur[0],cur[1]-3);ctx.moveTo(cur[0],cur[1]+3);ctx.lineTo(cur[0],cur[1]+10);ctx.stroke();
+  const on=ll&&d3.geoDistance(ll,[-rot[0],-rot[1]])<1.57;$g('gcur').textContent=on?`CURSOR ${fmt(ll[1],'N','S')} / ${fmt(ll[0],'E','W')}`:'CURSOR ---.-- / ---.--'}
+}
+function loop(now){if(!run)return;
+ if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}
+ else if(!drag&&!sel&&!RM)rot=[rot[0]+.05,rot[1],0];
+ draw(now);const d=new Date();$g('gclk').textContent=d.toISOString().slice(11,19);requestAnimationFrame(loop)}
+function aim(id){const c=LIST.find(x=>x.id===id);if(!c)return;if(sel===id&&lockA>=.9){enter(id);return}
+ sel=id;lockA=0;const to=[-c.lon,-Math.max(-50,Math.min(50,c.lat)),0];anim={t:performance.now(),d:RM?1:1100,i:d3.interpolate(rot.slice(),to)};
+ document.querySelectorAll('#glist .tg').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===id));
+ $g('glname').textContent=c.name;$g('glsub').textContent=(PMI.L!=='ko'?PMI.tp('gsub',{iso:c.iso3,cap:c.capital,co:c.n.co.toLocaleString(),stk:c.n.stk.toLocaleString()}):`${c.iso3} · ${c.capital} · 기업 ${c.n.co.toLocaleString()} · 지분 ${c.n.stk.toLocaleString()}`);
+ const b=document.querySelector(`#glist .tg[data-id="${id}"]`);b&&b.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'})}
+function enter(id){if(warp)return;const c=LIST.find(x=>x.id===id)||{};const lab=(c.iso3||'')+'|'+(c.name||'');const t=performance.now(),D=RM?1:1150;G.classList.add('warp');
+ setTimeout(()=>warpShow(lab,'in',c.px),RM?0:180);
+ const st=()=>{const k=Math.min(1,(performance.now()-t)/D);warp=k*k*(3-2*k);if(k<1)requestAnimationFrame(st);else go(id,lab)};st()}
+function go(id,lab){try{localStorage.setItem('pm-cc',id);sessionStorage.setItem('pm-warp',lab)}catch(e){}
+ if(id!==BOOT){location.hash='#home';location.reload();return}
+ try{sessionStorage.removeItem('pm-warp')}catch(e){}history.pushState(null,'','#home');close();if(typeof route==='function')route();warpOut(350);openPending()}
+/* 진입·빠져나오기 화면: 새로고침 앞뒤로 같은 화면이 이어져요 */
+function warpEl(){let w=document.getElementById('warpin');if(!w){w=document.createElement('div');w.id='warpin';w.innerHTML='<div class="rg"><i></i><i></i><i></i><i></i><i></i></div><div class="ret"></div><div class="wt"><em></em><b></b><span></span><div class="pb"><i></i></div></div>';document.body.appendChild(w)}return w}
+function scramble(el,txt,ms){if(RM){el.textContent=txt;return}const S='█▓▒░#%&@$*+=<>/',t=performance.now();
+ const f=()=>{const k=Math.min(1,(performance.now()-t)/ms),n=Math.floor(txt.length*k);el.textContent=txt.slice(0,n)+Array.from(txt.slice(n)).map(ch=>ch===' '?' ':S[Math.random()*S.length|0]).join('');if(k<1)requestAnimationFrame(f)};f()}
+function warpShow(lab,mode,px){const[iso,nm]=String(lab).split('|');const w=warpEl();w.className='';const wt=w.querySelector('.wt');
+ const x=px?px[0]-innerWidth/2:0,y=px?px[1]-innerHeight/2:0;w.style.setProperty('--x',x+'px');w.style.setProperty('--y',y+'px');
+ w.querySelector('em').textContent=mode==='rev'?'◂ UPLINK RELEASED · TGT '+iso:'▸ FEED ESTABLISHED · TGT '+iso;
+ w.querySelector('span').textContent=mode==='rev'?'RETURNING TO ORBIT…':'DECRYPTING OWNERSHIP NETWORK…';
+ scramble(w.querySelector('b'),nm||'',mode==='rev'?250:700);
+ void w.offsetWidth;w.classList.add(mode);requestAnimationFrame(()=>requestAnimationFrame(()=>w.classList.add('on')));
+ document.documentElement.classList.remove('warping');document.body.classList.add('warpin')}
+function warpOut(d){const w=document.getElementById('warpin');document.documentElement.classList.remove('warping');if(!w){document.body.classList.remove('warpin');return}
+ setTimeout(()=>{w.querySelector('span').textContent='LINK OK · NETWORK DECRYPTED';w.classList.add('done');
+  setTimeout(()=>{w.classList.add('out');document.body.classList.remove('warpin')},RM?0:260);setTimeout(()=>w.remove(),RM?50:1200)},RM?0:d)}
+/* 통합 검색: 모든 나라 기업·그룹·인물 */
+const sxn=x=>{if(PMI.L==='ko'||!/[가-힣]/.test(x.n))return x.n;const l=PMI.ln(x.cc,x.n);if(l!==x.n)return l;if(x.t==='c'&&x.a){const a=x.a.split(' ');return a.length>1?a.slice(0,-1).join(' '):a[0]}return x.n};let SX=null,SXp=null;const TY={c:'기업',g:'그룹',p:'인물',h:'주주'};
+function sxLoad(){if(SXp)return SXp;SXp=fetch('data/search.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{SX=(d.rows||[]).map(r=>({cc:r[0],id:r[1],t:r[2],n:r[3],a:r[4]||'',s:r[5]||'',k:(r[3]+' '+(r[4]||'')).toLowerCase()}));return SX}).catch(()=>{SXp=null;return[]});return SXp}
+function sxFind(q){q=q.trim().toLowerCase();if(!q||!SX)return[];const ex=[],st=[],inc=[];
+ for(const x of SX){const n=x.n.toLowerCase();if(n===q||x.a.toLowerCase().split(' ').includes(q))ex.push(x);else if(n.startsWith(q))st.push(x);else if(x.k.includes(q))inc.push(x);if(ex.length+st.length>40)break}
+ const o={g:0,p:1,c:2,h:3},srt=a=>a.sort((u,v)=>o[u.t]-o[v.t]);return[...srt(ex),...srt(st),...inc].slice(0,40)}
+function sxShow(){const q=$g('gq').value,ul=$g('ghits');if(!q.trim()){ul.innerHTML='';return}
+ if(!SX){ul.innerHTML='<li class="hint">검색 목록을 불러오는 중…</li>';sxLoad().then(sxShow);return}
+ const hs=sxFind(q),nm=cc=>{const c=LIST.find(x=>x.id===cc);return c?c.iso3:cc.toUpperCase()};
+ ul.innerHTML=hs.map((x,i)=>`<li><button role="option" data-i="${i}"><span class="cc">${E(nm(x.cc))}</span><span class="ty ${x.t}">${TY[x.t]}</span><b>${E(sxn(x))}</b><small>${E(PMI.ln(x.cc,x.s))}${x.a?' · '+E(x.a.slice(0,60)):''}</small></button></li>`).join('')||'<li class="hint">찾는 이름이 없어요</li>';ul._hs=hs}
+function sxGo(x){if(!x)return;try{sessionStorage.setItem('pm-open',x.id)}catch(e){}$g('ghits').innerHTML='';$g('gq').blur();
+ if(sel===x.cc&&lockA>=.9){enter(x.cc);return}aim(x.cc);setTimeout(()=>enter(x.cc),RM?0:950)}
+function openPending(){let id=null;try{id=sessionStorage.getItem('pm-open');sessionStorage.removeItem('pm-open')}catch(e){}if(!id)return;const t=performance.now();
+ const tr=()=>{const ok=typeof window.__has==='function'&&window.__has(id);
+  if(ok&&typeof openMap==='function'){openMap(id);return}if(performance.now()-t<15000)setTimeout(tr,200)};setTimeout(tr,RM?0:700)}
+$g('gq').addEventListener('focus',()=>sxLoad());$g('gq').addEventListener('input',sxShow);
+$g('ghits').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sxGo($g('ghits')._hs[+b.dataset.i])});
+$g('gq').addEventListener('keydown',e=>{const bs=[...$g('ghits').querySelectorAll('button')];if(e.key==='Escape'){$g('gq').value='';$g('ghits').innerHTML='';$g('gq').blur();return}
+ if(!bs.length)return;let i=bs.findIndex(b=>b.classList.contains('kb'));
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();bs.forEach(b=>b.classList.remove('kb'));i=e.key==='ArrowDown'?Math.min(bs.length-1,i+1):Math.max(0,i-1);bs[i].classList.add('kb');bs[i].scrollIntoView({block:'nearest'})}
+ else if(e.key==='Enter'){e.preventDefault();sxGo($g('ghits')._hs[+(bs[i]||bs[0]).dataset.i])}});
+/* 나라 화면 → 관제 화면: 들어온 순서를 거꾸로 */
+function exitTo(){if(run)return;const c=LIST.find(x=>x.id===BOOT);if(RM||!c){open();return}
+ document.body.classList.add('warpin');
+ setTimeout(()=>{sel=c.id;lockA=1;anim=null;rot=[-c.lon,-Math.max(-50,Math.min(50,c.lat)),0];
+  $g('glname').textContent=c.name;$g('glsub').textContent=(PMI.L!=='ko'?PMI.tp('gsub',{iso:c.iso3,cap:c.capital,co:c.n.co.toLocaleString(),stk:c.n.stk.toLocaleString()}):`${c.iso3} · ${c.capital} · 기업 ${c.n.co.toLocaleString()} · 지분 ${c.n.stk.toLocaleString()}`);
+  document.querySelectorAll('#glist .tg').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===c.id));
+  open(1);document.body.classList.remove('warpin');G.animate&&G.animate([{opacity:0},{opacity:1}],{duration:450,easing:'ease-out'});
+  const t=performance.now(),D=1200;const st=()=>{const k=Math.min(1,(performance.now()-t)/D),e=1-k;warp=e*e*(3-2*e);if(k<1)requestAnimationFrame(st);else{warp=0;G.classList.remove('warp')}};st()},380)}
+function open(back){if(run)return;document.body.classList.add('gate');if(back){G.classList.add('warp');warp=1}else{G.classList.remove('warp');warp=0}size();run=true;requestAnimationFrame(loop);
+ const cc=BOOT;
+ if(cc&&LIST.length&&!sel)setTimeout(()=>aim(cc),500)}
+function close(){run=false;document.body.classList.remove('gate')}
+window.openGate=open;window.closeGate=close;
+function list(){$g('gcnt').textContent=LIST.length+' INDEXED';
+ $g('glist').insertAdjacentHTML('beforeend',LIST.map(c=>`<button class="tg" role="option" aria-selected="false" data-id="${E(c.id)}"><span class="c">TGT-${String(c.i+1).padStart(2,'0')} ${E(c.iso3)}</span><b>${E(c.name)}</b><span class="c k">${fmt(c.lat,'N','S')}</span><span class="n">${PMI.L!=='ko'?PMI.tp('gn',{co:c.n.co.toLocaleString(),stk:c.n.stk.toLocaleString(),rel:c.n.rel}):'기업 '+c.n.co.toLocaleString()+' · 지분 '+c.n.stk.toLocaleString()+' · 관계 '+c.n.rel}</span></button>`).join(''));
+ $g('glist').onclick=e=>{const b=e.target.closest('.tg');if(b)aim(b.dataset.id)};
+ $g('glist').ondblclick=e=>{const b=e.target.closest('.tg');if(b)enter(b.dataset.id)}}
+function boot(){const L=['> ORBITAL LINK ESTABLISHED','> DECRYPTING OWNERSHIP GRAPH ...',`> ${LIST.length} TARGET NATIONS INDEXED`,'> DATASET 2026.12 · PUBLIC FILINGS ONLY','> AWAITING TARGET SELECTION_'];let i=0;
+ const t=setInterval(()=>{if(i>=L.length){clearInterval(t);return}$g('gboot').insertAdjacentHTML('beforeend',`<div>${E(L[i++])}</div>`)},RM?0:260)}
+cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,r:rot.slice()};moved=0;cv.setPointerCapture(e.pointerId);anim=null});
+cv.addEventListener('pointermove',e=>{cur=[e.clientX,e.clientY];if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));const k=70/R;rot=[drag.r[0]+dx*k,Math.max(-70,Math.min(70,drag.r[1]-dy*k)),0]});
+cv.addEventListener('pointerup',e=>{const was=drag;drag=null;if(!was||moved>6)return;let best=null,bd=30;LIST.forEach(c=>{if(!c.px)return;const d=Math.hypot(c.px[0]-e.clientX,c.px[1]-e.clientY);if(d<bd){bd=d;best=c}});if(best)aim(best.id)});
+cv.addEventListener('pointerleave',()=>{cur=null});
+cv.addEventListener('dblclick',e=>{if(sel)enter(sel)});
+$g('ggo').onclick=()=>sel&&enter(sel);$g('gskip').onclick=()=>{if(BOOT&&LIST.some(c=>c.id===BOOT)){enter(BOOT);return}history.pushState(null,'','#home');close();typeof route==='function'&&route()};
+addEventListener('keydown',e=>{if(!run)return;if(e.target&&e.target.id==='gq')return;if(e.key==='/'&&!e.target.closest('input')){e.preventDefault();$g('gq').focus();return}if(e.key==='Escape')$g('gskip').click();if(e.key==='Enter'&&sel&&!e.target.closest('.tg'))enter(sel);
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const i=LIST.findIndex(c=>c.id===sel),n=LIST[(i+(e.key==='ArrowRight'?1:LIST.length-1))%LIST.length];n&&aim(n.id)}});
+addEventListener('resize',()=>run&&size());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)run=false;else if(document.body.classList.contains('gate')){run=true;requestAnimationFrame(loop)}});
+// 나라 목록과 지형
+PMI.ready.then(()=>fetch('data/countries.json',{cache:'no-cache'})).then(r=>r.json()).then(M=>{if(PMI.L!=='ko')(M.countries||[]).forEach(c=>{const x=PMI.c(c.id);if(x){c.name=x[0];c.capital=x[1]}});
+ LIST=(M.countries||[]).filter(c=>c.status==='ready'&&c.lat!=null).map((c,i)=>({...c,i}));list();boot();
+ const me=LIST.find(c=>c.id===BOOT),ht=document.getElementById('hTitle');if(me&&ht)ht.dataset.k=`${me.iso3} · ${me.en} · ${fmt(me.lat,'N','S')} ${fmt(me.lon,'E','W')}`;
+ if(run&&!sel)setTimeout(()=>aim(BOOT),600)});
+const ld=document.createElement('script');ld.src='https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js';ld.async=true;
+ld.onload=()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(r=>r.json()).then(t=>{land=topojson.feature(t,t.objects.land)}).catch(()=>{});document.head.appendChild(ld);
+const h=(location.hash||'').slice(1);let wl=null;try{wl=sessionStorage.getItem('pm-warp');sessionStorage.removeItem('pm-warp')}catch(e){}
+if(h===''||h==='gate'){document.documentElement.classList.remove('warping');const w=document.getElementById('warpin');w&&w.remove();document.body.classList.remove('warpin');open()}else if(wl){if(!document.getElementById('warpin'))warpShow(wl,'hold');warpOut(RM?0:520);openPending()}else document.documentElement.classList.remove('warping');
+addEventListener('hashchange',()=>{const v=(location.hash||'').slice(1);if(v==='gate')exitTo();else if(run&&v)close()});
+})();
+</script>
+<script>/* 언어 고르기 */(function(){
+var P=window.PMI;if(!P)return;var L=P.L,LS=P.LS,NM=P.NAMES;
+var EN={ko:'Korean',en:'English',vi:'Vietnamese',es:'Spanish',zh:'Chinese',ja:'Japanese',id:'Indonesian'};
+var HD={ko:'언어',en:'Language',vi:'Ngôn ngữ',es:'Idioma',zh:'语言',ja:'言語',id:'Bahasa'};
+var GL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9M12 3c-2.6 2.6-3.9 5.6-3.9 9s1.3 6.4 3.9 9"/></svg>';
+function code(l){return l==='zh'?'中':l.toUpperCase()}
+function go(l){if(l===L)return;try{localStorage.setItem('pm-lang',l);sessionStorage.removeItem('pm-warp')}catch(e){}
+ var x=document.getElementById('lswx');if(!x){x=document.createElement('div');x.id='lswx';document.body.appendChild(x)}
+ x.innerHTML='<div>LANGUAGE · '+l.toUpperCase()+'<b>'+NM[l]+'</b></div>';requestAnimationFrame(function(){x.classList.add('on')});
+ var u=new URL(location.href);u.searchParams.set('lang',l);setTimeout(function(){location.replace(u.pathname+u.search+u.hash)},260)}
+function build(host,up){if(!host)return;var w=document.createElement('div');w.className='lsw'+(up?' up':'');
+ var id='lswp'+Math.random().toString(36).slice(2,7);
+ w.innerHTML='<button type="button" class="lsw-b" aria-haspopup="menu" aria-expanded="false" aria-controls="'+id+'" aria-label="'+HD[L]+': '+NM[L]+'">'+GL+'<span class="cd">'+code(L)+'</span><span class="tx" style="font-weight:400;letter-spacing:0;font-family:var(--f,system-ui)">'+NM[L]+'</span><i class="cv"></i></button><div class="lsw-bd"></div><div class="lsw-p" id="'+id+'" role="menu"><i class="lsw-sheet"></i><div class="lsw-h"><span>'+HD[L].toUpperCase()+'</span><span>'+LS.length+' LANG</span></div>'+
+ LS.map(function(l){return '<button type="button" class="lsw-o" role="menuitemradio" aria-checked="'+(l===L)+'" data-l="'+l+'" lang="'+l+'"><span class="k">'+l.toUpperCase()+'</span><span class="n">'+NM[l]+(EN[l]!==NM[l]?'<small>'+EN[l]+'</small>':'')+'</span><i class="ck"></i></button>'}).join('')+'</div>';
+ host.innerHTML='';host.appendChild(w);
+ var b=w.querySelector('.lsw-b'),os=[].slice.call(w.querySelectorAll('.lsw-o'));
+ function open(f){w.classList.add('open');b.setAttribute('aria-expanded','true');var c=os.filter(function(o){return o.dataset.l===L})[0]||os[0];if(f)setTimeout(function(){c.focus()},20)}
+ function close(f){w.classList.remove('open');b.setAttribute('aria-expanded','false');if(f)b.focus()}
+ b.onclick=function(e){e.stopPropagation();w.classList.contains('open')?close():open(e.detail===0)};
+ b.onkeydown=function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open(true)}};
+ w.querySelector('.lsw-bd').onclick=function(){close()};
+ os.forEach(function(o,i){o.onclick=function(e){e.stopPropagation();close();go(o.dataset.l)};
+  o.onkeydown=function(e){var k=e.key,n=null;if(k==='ArrowDown')n=os[(i+1)%os.length];else if(k==='ArrowUp')n=os[(i-1+os.length)%os.length];else if(k==='Home')n=os[0];else if(k==='End')n=os[os.length-1];else if(k==='Escape'||k==='Tab'){if(k==='Escape')e.preventDefault();close(k==='Escape');return}
+   if(n){e.preventDefault();n.focus()}}});
+ document.addEventListener('click',function(e){if(!w.contains(e.target))close()});
+ w.addEventListener('keydown',function(e){if(e.key==='Escape'&&w.classList.contains('open')){close(true)}e.stopPropagation()});
+}
+var nl=document.getElementById('lang'),gl=document.getElementById('glang');
+if(nl){var s=document.createElement('span');nl.parentNode.replaceWith(s);build(s)}
+if(gl){var s2=document.createElement('span');gl.parentNode.replaceWith(s2);s2.className='glang2';build(s2)}
+/* 브라우저 언어로 자동으로 연 경우: 한 번만 알려 주기 */
+try{if(P.SRC==='auto'&&!localStorage.getItem('pm-lang-ok')){var T={ko:'한국어로 보고 있어요',en:'Showing PowerMap in English',vi:'Đang hiển thị bằng Tiếng Việt',es:'Mostrando PowerMap en español',zh:'正在以中文显示',ja:'日本語で表示しています',id:'Menampilkan dalam Bahasa Indonesia'};
+ var alt=L==='ko'?'en':'ko',t=document.createElement('div');t.id='lswt';t.setAttribute('role','status');
+ t.innerHTML='<span>'+T[L]+'</span><button type="button" class="s">'+NM[alt]+'</button><button type="button" class="p">OK</button>';document.body.appendChild(t);
+ setTimeout(function(){t.classList.add('on')},900);
+ function done(){try{localStorage.setItem('pm-lang-ok','1')}catch(e){}t.classList.remove('on');setTimeout(function(){t.remove()},400)}
+ t.querySelector('.p').onclick=function(){try{localStorage.setItem('pm-lang',L)}catch(e){}done()};
+ t.querySelector('.s').onclick=function(){done();go(alt)};setTimeout(done,12000)}}catch(e){}
+})();</script>
+</body>
+</html>
