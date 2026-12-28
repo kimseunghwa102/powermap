@@ -1,0 +1,60 @@
+Spotify Technology|SPOT|127.75
+Investor AB|INVE.A.ST|123.99
+Atlas Copco|ATCO.A.ST|87.31
+Volvo|VOLV.B.ST|68.55
+Swedbank|SWED.A.ST|42.75
+ASSA ABLOY|ASSA.B.ST|42.52
+Sandvik|SAND.ST|41.95
+Saab|SAAB.B.ST|39.01
+Skandinaviska Enskilda Banken|SEB.A.ST|38.49
+EQT|EQT.ST|35.69
+Ericsson|ERIC.B.ST|34.80
+Svenska Handelsbanken|SHB.A.ST|30.23
+Hexagon|HEXA.B.ST|27.92
+H & M Hennes & Mauritz|HM.B.ST|26.63
+Epiroc|EPI.A.ST|26.27
+Industrivärden|INDU.A.ST|22.51
+Alfa Laval|ALFA.ST|21.64
+Telia Company|TELIA.ST|20.16
+Essity|ESSITY.B.ST|18.90
+Swedish Orphan Biovitrum|SOBI.ST|17.22
+Evolution|EVO.ST|15.67
+L E Lundbergföretagen|LUND.B.ST|13.87
+Lifco|LIFCO.B.ST|13.54
+Investment AB Latour|LATO.B.ST|13.45
+Skanska|SKA.B.ST|13.06
+Boliden|BOL.ST|12.25
+SKF|SKF.B.ST|11.93
+Tele2|TEL2.B.ST|11.35
+Trelleborg|TREL.B.ST|10.32
+Indutrade|INDT.ST|9.38
+SSAB|SSAB.A.ST|9.24
+Securitas|SECU.B.ST|9.16
+Addtech|ADDT.B.ST|9.06
+Autoliv|ALV|8.63
+Beijer Ref|BEIJ.B.ST|8.60
+Nordnet|SAVE.ST|8.51
+NIBE Industrier|NIBE.B.ST|8.07
+Getinge|GETI.B.ST|7.72
+Sectra|SECT.B.ST|7.70
+Svenska Cellulosa SCA|SCA.B.ST|7.10
+Sagax|SAGA.A.ST|6.92
+Fastighets Balder|BALD.B.ST|6.40
+Avanza Bank|AZA.ST|5.84
+Axfood|AXFO.ST|5.83
+Mycronic|MYCR.ST|5.78
+Castellum|CAST.ST|5.76
+Sweco|SWEC.B.ST|5.13
+NOBA Bank|NOBA.ST|4.83
+Camurus|CAMX.ST|4.78
+Lagercrantz|LAGR.B.ST|4.68
+AAK|AAK.ST|4.68
+Holmen|HOLM.B.ST|3.99
+Medicover|MCOV.B.ST|3.90
+Loomis|LOOMIS.ST|3.81
+Asmodee|ASMDEE.B.ST|3.58
+Pandox|PNDX.B.ST|3.54
+BioArctic|BIOA.B.ST|3.21
+Clas Ohlson|CLAS.B.ST|3.15
+Bravida|BRAV.ST|3.13
+HEXPOL|HPOL.B.ST|3.08

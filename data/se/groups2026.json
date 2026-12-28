@@ -1,0 +1,110 @@
+{
+"_doc": "스웨덴 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 9
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "wallenberg",
+"rank": 1,
+"name": "발렌베리 가문",
+"owner": "야코브·마르쿠스 발렌베리",
+"ownerCorp": false,
+"affiliates": 8,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "ek",
+"rank": 2,
+"name": "에크 가문(스포티파이)",
+"owner": "다니엘 에크",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "handelsbanken",
+"rank": 3,
+"name": "한델스방켄 계열(인두스트리베르덴)",
+"owner": "인두스트리베르덴",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "douglas",
+"rank": 4,
+"name": "더글러스 가문(라투르)",
+"owner": "구스타프 더글러스",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "persson",
+"rank": 5,
+"name": "페르손 가문(H&M)",
+"owner": "스테판 페르손",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "state",
+"rank": 6,
+"name": "국가(텔리아)",
+"owner": "스웨덴 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "lundberg",
+"rank": 7,
+"name": "룬드베리 가문",
+"owner": "프레드리크 룬드베리",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "stenbeck",
+"rank": 8,
+"name": "스텐베크 가문(키네빅)",
+"owner": "크리스티나 스텐베크",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "kamprad",
+"rank": 9,
+"name": "캄프라드 가문(이케아)",
+"owner": "캄프라드 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

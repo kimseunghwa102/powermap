@@ -1,0 +1,64 @@
+{
+ "sources": [
+  {
+   "id": "w_roche",
+   "name": "위키백과, 로슈",
+   "url": "https://en.wikipedia.org/wiki/Roche"
+  },
+  {
+   "id": "w_blocher",
+   "name": "위키백과, 크리스토프 블로허",
+   "url": "https://en.wikipedia.org/wiki/Christoph_Blocher"
+  },
+  {
+   "id": "w_mmb",
+   "name": "위키백과, 마그달레나 마르툴로-블로허",
+   "url": "https://en.wikipedia.org/wiki/Magdalena_Martullo-Blocher"
+  },
+  {
+   "id": "w_kuehne",
+   "name": "위키백과, 클라우스미하엘 퀴네",
+   "url": "https://en.wikipedia.org/wiki/Klaus-Michael_Kühne"
+  },
+  {
+   "id": "w_hayek",
+   "name": "위키백과, 니콜라스 하이에크",
+   "url": "https://en.wikipedia.org/wiki/Nicolas_Hayek"
+  },
+  {
+   "id": "w_swisscom",
+   "name": "위키백과, 스위스콤",
+   "url": "https://en.wikipedia.org/wiki/Swisscom"
+  },
+  {
+   "id": "w_richemont",
+   "name": "위키백과, 리치몬트",
+   "url": "https://en.wikipedia.org/wiki/Richemont"
+  },
+  {
+   "id": "w_glencore",
+   "name": "위키백과, 글렌코어",
+   "url": "https://en.wikipedia.org/wiki/Glencore"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+Teva Pharmaceutical Industries|TEVA|47.64
+Elbit Systems|ESLT.TA|39.12
+Bank Leumi le-Israel B.M|LUMI.TA|33.38
+Bank Hapoalim B.M|POLI.TA|29.63
+Check Point Software Technologies|CHKP|18.95
+Mizrahi Tefahot Bank|MZTF.TA|16.89
+Tower Semiconductor|TSEM|15.09
+Phoenix Financial|PHOE.TA|13.03
+Azrieli|AZRG.TA|12.17
+Israel Discount Bank|DSCT.TA|11.48
+Harel Insurance Investments & Financia|HARL.TA|11.27
+Enlight Renewable Energy|ENLT.TA|10.95
+OPC Energy|OPCE.TA|10.92
+Menora Mivtachim|MMHD.TA|9.71
+Nova|NVMI|9.20
+Clal Finance and Insurance|CLIS.TA|6.88
+Migdal Insurance and Financial|MGDL.TA|6.66
+First International Bank of Israel|FIBI.TA|6.48
+Global-E Online|GLBE|6.34
+Bezeq The Israel Telecommunication|BEZQ.TA|6.26
+BIG Shopping Centers|BIG.TA|6.17
+NewMed Energy - Partnership|NWMD.TA|6.08
+ICL|ICL|5.91
+Melisron|MLSR.TA|5.86
+Mega Or|MGOR.TA|5.81
+NextVision Stabilized Systems|NXSN.TA|5.65
+NICE|NICE.TA|5.18
+Doral Renewable Energy Resources|DORL.TA|4.51
+Delek|DLEKG.TA|4.47
+Navitas Petroleum, Partnership|NVPT.TA|4.46
+Shapir Engineering and Industry|SPEN.TA|4.33
+Energix - Renewable Energies|ENRG.TA|4.14
+Mobileye Global|MBLY|4.06
+Strauss|STRS.TA|4.03
+ZIM Integrated Shipping Services|ZIM|4.02
+Camtek|CAMT|3.80
+El Al Israel Airlines|ELAL.TA|3.76
+The Tel-Aviv Stock Exchange|TASE.TA|3.70
+Matrix IT|MTRX.TA|3.48
+Fattal (1998)|FTAL.TA|3.40
+Plus500|PLUS.L|3.21
+Shikun & Binui|SKBN.TA|3.13
+Mivne Real Estate (K.D)|MVNE.TA|3.04
+Cellebrite DI|CLBT|2.98
+F.I.B.I|FIBIH.TA|2.90
+monday.com|MNDY|2.86
+Amot Investments|AMOT.TA|2.83
+Meitav Investment House|MTAV.TA|2.75
+Paz Retail And Energy|PAZ.TA|2.68
+Electra|ELTR.TA|2.67
+Meshek Energy - Renewable Energies|MSKE.TA|2.59
+Wix.com|WIX|2.48
+Gav-Yam Lands|GVYM.TA|2.46
+AFI Properties|AFPR.TA|2.39
+Isrotel|ISRO.TA|2.34
+Bet Shemesh Engines (1997)|BSEN.TA|2.34
+Y.H. Dimri Construction & Development|DIMRI.TA|2.32
+Shufersal|SAE.TA|2.27
+Veridis Environment|VRDS.TA|2.21
+Partner Communications Company|PTNR.TA|2.11

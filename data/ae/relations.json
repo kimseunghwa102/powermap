@@ -1,0 +1,187 @@
+{
+ "_doc": "아랍에미리트 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "zayed",
+    "person": "무함마드 빈 자이드"
+   },
+   "b": {
+    "entity": "zayed",
+    "person": "만수르 빈 자이드"
+   },
+   "status": "current",
+   "source": "w_mansour",
+   "note": "형제. 만수르는 부통령, 맨체스터 시티 소유주"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "zayed",
+    "person": "무함마드 빈 자이드"
+   },
+   "b": {
+    "entity": "zayed",
+    "person": "타흐눈 빈 자이드"
+   },
+   "status": "current",
+   "source": "w_tahnoun",
+   "note": "형제. 타흐눈은 국가안보보좌관, IHC·ADIA 회장"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "zayed",
+    "person": "故 칼리파 빈 자이드"
+   },
+   "b": {
+    "entity": "zayed",
+    "person": "무함마드 빈 자이드"
+   },
+   "status": "current",
+   "source": "w_khalifa",
+   "note": "형제(이복). 칼리파는 대통령(2004~2022)"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "zayed",
+    "person": "무함마드 빈 자이드"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mbz",
+   "note": "대통령(2022~), 아부다비 통치자"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "rashid",
+    "person": "무함마드 빈 라시드"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mbr",
+   "note": "부통령 겸 총리(2006~), 두바이 통치자"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "zayed",
+    "person": "타흐눈 빈 자이드"
+   },
+   "b": {
+    "entity": "nahyan",
+    "person": "IHC·로열 그룹"
+   },
+   "status": "current",
+   "source": "w_ihc",
+   "note": "IHC 회장, 로열 그룹 소유"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "zayed",
+    "person": "만수르 빈 자이드"
+   },
+   "b": {
+    "entity": "nahyan",
+    "person": "무바달라"
+   },
+   "status": "current",
+   "source": "w_mansour",
+   "note": "무바달라 회장, 중앙은행 총재 역임"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "rashid",
+    "person": "무함마드 빈 라시드"
+   },
+   "b": {
+    "entity": "maktoum",
+    "person": "ICD"
+   },
+   "status": "current",
+   "source": "w_icd",
+   "note": "두바이 정부 투자회사 ICD 소유"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "zayed",
+    "person": "무함마드 빈 자이드"
+   },
+   "b": {
+    "entity": "nahyan",
+    "person": "ADNOC·ADQ"
+   },
+   "status": "current",
+   "source": "w_mbz",
+   "note": "최고석유평의회 의장"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "maktoum",
+    "person": "무함마드 알아바르"
+   },
+   "b": {
+    "entity": "maktoum",
+    "person": "에마르"
+   },
+   "status": "current",
+   "source": "w_alabbar",
+   "note": "에마르 창업자"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "zayed",
+    "person": "故 칼리파 빈 자이드"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Khalifa bin Zayed Al Nahyan"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "rashid",
+    "person": "무함마드 빈 라시드"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정부 수반. 역외회사 보유 자체는 불법이 아님",
+   "en": "Mohammed bin Rashid Al Maktoum"
+  }
+ ]
+}

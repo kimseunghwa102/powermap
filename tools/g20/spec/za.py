@@ -1,10 +1,10 @@
 W='https://en.wikipedia.org/wiki/'
 META=dict(cc='za',pre='za',name='남아공',iso3='ZAF',en='SOUTH AFRICA',en_short='남아공',lat=-25.75,lon=28.19,capital='프리토리아',market='JSE',defmk='JSE',
- asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://companiesmarketcap.com/south-africa/largest-companies-in-south-africa-by-market-cap/',
- title='남아공 경제는 어떤 가문과 국가가 쥐고 있을까',total_n=45,total_cap=383,
- doc='남아공 기업: CompaniesMarketCap 기준 남아공 본사 상장사 시가총액 상위 39곳(11억 달러 이상, rank=시가총액 순위)과 비상장 주요 회사. mcapE=억 달러, 2026.12.26 시세.',
+ asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://stockanalysis.com/list/largest-companies-in-south-africa/',srcname='StockAnalysis',
+ title='남아공 경제는 어떤 가문과 국가가 쥐고 있을까',total_n=203,total_cap=482,
+ doc='남아공 기업: StockAnalysis 기준 남아공 본사 상장사 시가총액 상위 97곳(약 3.5억 달러 이상)과 2025년 본사를 옮긴 앵글로골드 아샨티, 비상장 주요 회사. mcapE=억 달러, 2026.12.26 시세.',
  gdoc='남아공 기업집단. 정부 지정 명단이 없어 지배 가문(루퍼트·오펜하이머·모체페 등), 국가(국영기업·공공투자공사), 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.')
-F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H,R='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약','부동산'
+F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H,R='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약','건설·기계'
 KO={'ANG.JO':('앵글로골드 아샨티',E),'GFI.JO':('골드필즈',E),'NPN.JO':('내스퍼스',I),'CPI.JO':('캐피텍 은행',F),'FSR.JO':('퍼스트랜드',F),'SBK.JO':('스탠더드은행',F),'MTN.JO':('MTN 그룹',TEL),
 'VOD.JO':('보다콤',TEL),'DSY.JO':('디스커버리',F),'SHP.JO':('쇼프라이트',C),'SLM.JO':('산람',F),'IMP.JO':('임팔라 플래티넘',E),'BID.JO':('비드코프',C),'HAR.JO':('하모니 골드',E),'OUT.JO':('아웃슈어런스',F),
 'NED.JO':('네드뱅크',F),'SOL.JO':('사솔',E),'REM.JO':('렘그로',X),'SSW.JO':('시바니에-스틸워터',E),'BVT.JO':('비드베스트',X),'APN.JO':('아스펜 제약',H),'PPH.JO':('펩코르',C),'OMU.JO':('올드뮤추얼',F),
@@ -51,3 +51,32 @@ s6t='{n}개 재계 집안이 대통령·정당과 이어져요',s6p='라마포�
 s7p='보다폰이 보다콤 약 65%, 중국공상은행이 스탠더드은행 약 20%, 정부가 텔콤 약 40%(PIC 별도 약 15%)를 가져요. 산람은 산탐 약 62%, 모체페 투자회사는 ARM 약 40%예요. 비율은 공시 시점 기준 대략값이에요.')
 FEAT='<li><b>분산 소유와 연기금:</b> 금광·은행 대형사는 PIC 같은 연기금과 운용사가 나눠 가져, 한국식 재벌 지배는 드물어요.</li><li><b>흑인 경제력 강화(BEE):</b> 모체페의 우분투-보토처럼 흑인 기업가 지분이 법 제도로 들어가 있어요.</li><li><b>국영기업:</b> 에스콤(전력)·트랜스넷(철도·항만)은 비상장 국가 100%예요.</li><li><b>해외로 나간 대기업:</b> 앵글로아메리칸·리치몬트·프로서스는 런던·스위스·암스테르담에 본사를 두어 이 목록엔 일부만 있어요.</li>'
 POL='공개 자료로 확인한 직책과 가족 관계만 빨간 선으로 넣었어요. 라마포사 대통령(아프리카민족회의 대표)과 처남 패트리스 모체페예요.'
+
+MINCAP=0
+KO.update({'VAL.JO':('발테라 플래티넘',E),'ABG.JO':('압사 그룹',F),'INL.JO':('인베스텍',F),'NPH.JO':('노섬 플래티넘',E),'KIO.JO':('쿰바 철광석',E),'PAF.L':('팬아프리칸 리소시스',E),
+'BOX.JO':('박서 리테일',C),'KST.JO':('PSG 금융서비스',F),'VKE.JO':('부킬레 부동산',R),'PMR.JO':('프리미어 그룹',C),'ADH.JO':('ADvTECH(교육)',C),'WHL.JO':('울워스 홀딩스',C),
+'RES.JO':('레질리언트 리츠',R),'DTC.JO':('데이터텍',I),'HYP.JO':('하이프롭',R),'NTC.JO':('넷케어',H),'GND.JO':('그린드로드',T_),'OMN.JO':('옴니아',E),'TGA.JO':('퉁겔라 리소시스',E),
+'MTH.JO':('모투스',A),'TRU.JO':('트루워스',C),'FTA.JO':('페어베스트',R),'EQU.JO':('에퀴테스 부동산',R),'TFG.JO':('포스치니 그룹',C),'SSU.JO':('서던선 호텔',C),'CML.JO':('코로네이션 자산운용',F),
+'SDO.JO':('스타디오(교육)',C),'ATT.JO':('어택 부동산',R),'PPC.JO':('PPC 시멘트',B),'JSE.JO':('요하네스버그 증권거래소',F),'SPP.JO':('SPAR 그룹',C),'HCI.JO':('호스켄 컨솔리데이티드(HCI)',X),
+'WBC.JO':('위바이카스',A),'AEL.JO':('알트론',I),'SUI.JO':('선 인터내셔널',C),'AFH.JO':('알렉산더 포브스',F),'AFE.JO':('AECI',E),'CVW.JO':('캐슬뷰 부동산',R),'SAC.JO':('SA 코퍼레이트 부동산',R),
+'ITE.JO':('이탈타일',B),'CCD.JO':('셀C',TEL),'BLU.JO':('블루레이블',TEL),'HET.JO':('헤리엇 리츠',R),'EXP.JO':('엑셈플라 리츠',R),'SSS.JO':('스토어에이지 리츠',R),'OCE.JO':('오셔나 그룹',C),
+'WBO.JO':('WBHO 건설',B),'DIB.JO':('디풀라 부동산',R),'RLO.JO':('뢰너트',I),'ARL.JO':('아스트랄 식품',C),'BTN.JO':('버스톤 그룹',R),'EMI.JO':('에미라 부동산',R),'RBX.JO':('라우벡스',B),
+'SEA.JO':('스피어 리츠',R),'TSG.JO':('초고선',C),'KAP.JO':('KAP',X),'SBP.JO':('사브베스트',X),'RCL.JO':('RCL 푸즈',C)})
+def _addg(gid,ts):
+    for i,g in enumerate(GROUPS):
+        if g[0]==gid: GROUPS[i]=g[:5]+(g[5]+ts,)
+_addg('rupert',['RCL.JO'])
+_addg('ackerman',['BOX.JO'])
+_addg('sanlam',[])
+GROUPS+=[('anglo','앵글로아메리칸(영국)','앵글로아메리칸','에너지·화학·소재',True,['KIO.JO']),('hci','HCI(코펠린·의류노조 투자회사)','조니 코펠린','지주·종합',False,['HCI.JO','TSG.JO','SSU.JO'])]
+HOLD.update({'h_anglo':('앵글로아메리칸(영국)','holdco','anglo'),'h_hci':('HCI','holdco','hci')})
+STK+=[('REM.JO','RCL.JO',80),('h_anglo','KIO.JO',70),('h_anglo','VAL.JO',20),('PIK.JO','BOX.JO',65),('HCI.JO','TSG.JO',49),('HCI.JO','SSU.JO',41)]
+ENT+=[('jonas','음체비시 요나스','정관계','전 재무부 차관(2014~2016), MTN 회장(2022~)'),('manuel','트레버 마누엘','정관계','전 재무장관(1996~2009), 올드뮤추얼 회장(2016~)'),
+('copelyn','조니 코펠린','정관계','전 아프리카민족회의 국회의원(1994~1997), HCI 최고경영자')]
+SRC.update({'w_jonas':('위키백과, 음체비시 요나스',W+'Mcebisi_Jonas'),'w_manuel':('위키백과, 트레버 마누엘',W+'Trevor_Manuel'),'w_copelyn':('위키백과, 조니 코펠린',W+'Johnny_Copelyn'),
+'w_anglo':('위키백과, 쿰바 철광석',W+'Kumba_Iron_Ore'),'w_cafm':('위키백과, 아프리카축구연맹',W+'Confederation_of_African_Football')})
+REL+=[('pt04','party','jonas','음체비시 요나스','govt','','w_jonas','재무부 차관(2014~2016). MTN 그룹 회장(2022~)','past'),
+('pt05','party','manuel','트레버 마누엘','govt','','w_manuel','재무장관(1996~2009). 올드뮤추얼 회장(2016~)','past'),
+('pt06','party','copelyn','조니 코펠린','anc','','w_copelyn','아프리카민족회의 국회의원(1994~1997)','past'),
+('o02','org','copelyn','조니 코펠린','hci','','w_copelyn','HCI 최고경영자. HCI는 의류노조(SACTWU) 투자회사에서 출발',None)]
+PROF.update({'hci:조니 코펠린':('HCI 최고경영자, 전 국회의원',['HCI'],'w_copelyn'),'jonas:음체비시 요나스':('MTN 그룹 회장',[],'w_jonas'),'manuel:트레버 마누엘':('올드뮤추얼 회장',[],'w_manuel')})

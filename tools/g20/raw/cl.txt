@@ -1,0 +1,40 @@
+Banco de Chile|CHILE.SN|18.82
+Falabella|FALABELLA.SN|15.70
+LATAM Airlines|LTM.SN|14.84
+Banco Santander-Chile|BSANTANDER.SN|14.63
+Sociedad Química y Minera de Chile|SQM.B.SN|14.05
+Banco de Crédito e Inversiones|BCI.SN|12.94
+Empresas Copec|COPEC.SN|8.00
+Enel Américas|ENELAM.SN|7.90
+Quiñenco|QUINENCO.SN|7.73
+Plaza S.A.|MALLPLAZA.SN|7.14
+Enel Chile|ENELCHILE.SN|5.75
+Enel Generación Chile|ENELGXCH.SN|5.24
+Banco Itaú Chile|ITAUCL.SN|5.14
+Scotiabank Chile|SCOTIABKCL.SN|4.85
+Cencosud|CENCOSUD.SN|4.25
+Embotelladora Andina|ANDINA.B.SN|4.07
+Bicecorp|BICE.SN|3.77
+Cencosud Shopping|CENCOMALLS.SN|3.72
+Parque Arauco|PARAUCO.SN|3.47
+AntarChile|ANTARCHILE.SN|3.36
+Enaex|ENAEX.SN|3.17
+Colbún|COLBUN.SN|2.60
+Inversiones La Construcción|ILC.SN|2.54
+Compañía Sud Americana de Vapores|VAPORES.SN|2.43
+Empresas CMPC|CMPC.SN|2.24
+Sociedad Punta del Cobre|PUCOBRE.SN|2.23
+Engie Energía Chile|ECL.SN|2.06
+Pampa Investments|PAMPA.SN|1.98
+Aguas Andinas|AGUAS.A.SN|1.85
+Empresa Nacional de Telecomunicaciones|ENTEL.SN|1.78
+Compañía Cervecerías Unidas|CCU.SN|1.74
+Molibdenos y Metales|MOLYMET.SN|1.65
+Empresa Eléctrica Pehuenche|PEHUENCHE.SN|1.63
+AFP Provida|PROVIDA.SN|1.59
+Sigdo Koppers|SK.SN|1.58
+Naturgy Chile Gas Natural|NTGCLGAS.SN|1.54
+Minera Valparaíso|MINERA.SN|1.38
+Sociedad Matriz SAAM|SMSAAM.SN|1.30
+AFP Habitat|HABITAT.SN|1.29
+Banvida|BANVIDA.SN|1.25

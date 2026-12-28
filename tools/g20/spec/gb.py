@@ -86,3 +86,22 @@ s7p='소프트뱅크는 ARM의 약 90%, 웨스턴 가문의 위팅턴 인베스�
 FEAT='<li><b>분산 소유:</b> 영국 대기업 대부분은 연기금·운용사가 지분을 나눠 가져 지배 가문이 없어요. 그래서 기업집단은 가문·지주회사가 지배하는 몇 곳뿐이에요.</li><li><b>외국 대주주:</b> 소프트뱅크(ARM), 치날코(리오틴토), 바르티(BT·에어텔 아프리카), e&(보다폰), 테마섹(스탠다드차타드)처럼 외국 기업·국부펀드가 대주주인 곳이 많아요.</li><li><b>비상장 가문 기업:</b> 이네오스(랫클리프), JCB(뱀퍼드), 다이슨처럼 큰 가문 기업은 상장하지 않았어요.</li>'
 POL='공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 리시 수낙 전 총리(보수당)와 부인 악샤타 무르티, 앤서니 뱀퍼드(JCB, 보수당 상원의원), 데이비드 세인즈버리(노동당 정부 과학 담당 정무차관)예요.'
 INDO={'CRDA.L':'에너지·화학·소재','STJ.L':'금융','CCC.L':'인터넷·IT·게임','BBY.L':'건설·기계','SCT.L':'인터넷·IT·게임','HWDN.L':'건설·기계','BPT.L':'금융','ROR.L':'건설·기계','RSW.L':'가전·전자','RS1.L':'서비스·인력','MRX':'금융','IGG.L':'금융','CWK.L':'소비재·식품','MTO.L':'서비스·인력','TATE.L':'소비재·식품','UTG.L':'건설·기계','HILS.L':'건설·기계','PNN.L':'전력·전선','AJB.L':'금융'}
+
+# ---- 12-26 보강: 공개 보도·공시 기준 대주주 ----
+GROUPS+=[('qatar','카타르투자청(카타르 국부펀드)','카타르투자청','금융',True,['BCS','SBRY.L']),
+('darwazah','다르와자 가문(히크마)','다르와자 가문','바이오·제약',False,['HIK.L']),
+('pentland','루빈 가문(펜틀랜드)','스티븐 루빈','소비재·식품',False,['JD.L']),
+('glazer','글레이저 가문(맨체스터 유나이티드)','글레이저 가문','엔터·미디어',False,['MANU']),
+('eand','이앤드(UAE, 옛 에티살랏)','이앤드','통신',True,['VOD']),
+('malone','존 말론(리버티 글로벌)','존 말론','통신',False,['LBTYB']),
+('daurella','다우렐라 가문(코베가, 스페인)','다우렐라 가문','소비재·식품',False,['CCEP'])]
+HOLD.update({'h_qia':('카타르투자청','public','qatar'),'h_darwazah':('다르와자 가문','holdco','darwazah'),'h_pentland':('펜틀랜드 그룹(루빈 가문)','holdco','pentland'),
+'h_glazer':('글레이저 가문','holdco','glazer'),'h_ratcliffe':('짐 랫클리프(이네오스)','person','ineos'),'h_eand':('이앤드','public','eand'),
+'h_olive':('올리브 파트너스(다우렐라 가문 등)','holdco','daurella'),'h_temasek':('테마섹(싱가포르)','public',None)})
+STK+=[('h_qia','BCS',6),('h_qia','SBRY.L',10),('h_darwazah','HIK.L',28),('h_pentland','JD.L',46),('h_glazer','MANU',49),('h_ratcliffe','MANU',29),
+('h_eand','VOD',15),('h_olive','CCEP',36),('h_temasek','STAN.L',16)]
+SRC.update({'w_manu':('위키백과, 맨체스터 유나이티드 소유 구조',W+'Ownership_of_Manchester_United_F.C.'),'w_hikma':('위키백과, 히크마 제약',W+'Hikma_Pharmaceuticals'),
+'w_jd':('위키백과, JD 스포츠',W+'JD_Sports'),'w_ccep':('위키백과, 코카콜라 유로퍼시픽 파트너스',W+'Coca-Cola_Europacific_Partners')})
+ENT+=[('ratcliffe','짐 랫클리프','재계','짐 랫클리프(이네오스 창업자, 2024년 맨체스터 유나이티드 지분 인수)')]
+REL+=[('o30','org','ratcliffe','짐 랫클리프','ineos','','w_manu','이네오스 창업자·회장',None),
+('o31','org','ratcliffe','짐 랫클리프','glazer','','w_manu','2024년 맨체스터 유나이티드 지분 약 29%를 인수해 글레이저 가문과 공동 소유',None)]

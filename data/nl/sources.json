@@ -1,0 +1,64 @@
+{
+ "sources": [
+  {
+   "id": "w_heineken",
+   "name": "위키백과, 샤를렌 데카르발류-하이네켄",
+   "url": "https://en.wikipedia.org/wiki/Charlene_de_Carvalho-Heineken"
+  },
+  {
+   "id": "w_exor",
+   "name": "위키백과, 엑소르",
+   "url": "https://en.wikipedia.org/wiki/Exor_(company)"
+  },
+  {
+   "id": "w_prosus",
+   "name": "위키백과, 프로서스",
+   "url": "https://en.wikipedia.org/wiki/Prosus"
+  },
+  {
+   "id": "w_abn",
+   "name": "위키백과, ABN 암로",
+   "url": "https://en.wikipedia.org/wiki/ABN_AMRO"
+  },
+  {
+   "id": "w_wa",
+   "name": "위키백과, 빌럼알렉산더르",
+   "url": "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+  },
+  {
+   "id": "w_rutte",
+   "name": "위키백과, 마르크 뤼터",
+   "url": "https://en.wikipedia.org/wiki/Mark_Rutte"
+  },
+  {
+   "id": "w_schoof",
+   "name": "위키백과, 딕 스호프",
+   "url": "https://en.wikipedia.org/wiki/Dick_Schoof"
+  },
+  {
+   "id": "w_hal",
+   "name": "위키백과, HAL 인베스트먼츠",
+   "url": "https://en.wikipedia.org/wiki/HAL_Investments"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

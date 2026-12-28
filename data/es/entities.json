@@ -1,0 +1,417 @@
+{
+ "_doc": "스페인 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "스페인 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "psoe",
+   "name": "사회노동당(PSOE)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도좌파 정당. 2018년부터 집권",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "pp",
+   "name": "국민당(PP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파 제1야당",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "sanchez",
+   "name": "산체스 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "페드로 산체스(총리 2018~)",
+   "pol": true
+  },
+  {
+   "id": "royal",
+   "name": "스페인 왕실(부르봉 가문)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "국왕 펠리페 6세(2014~). 부친 후안 카를로스 1세(재위 1975~2014)",
+   "pol": true
+  },
+  {
+   "id": "rato",
+   "name": "로드리고 라토",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 부총리·경제장관, 전 IMF 총재",
+   "pol": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_josmanuelsoria",
+   "name": "José Manuel Soria",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Minister of Industry, Energy and Tourism. (re"
+  },
+  {
+   "id": "offp_antoniohernndezman",
+   "name": "Antonio Hernández Mancha",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. retired senator of Senate of Spain and former"
+  },
+  {
+   "id": "offp_franciscopaesa",
+   "name": "Francisco Paesa",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. a former agent of the Spanish National Intell"
+  },
+  {
+   "id": "offp_lexcrivill",
+   "name": "Àlex Crivillé",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Spanish former Grand Prix motorcycle road rac"
+  },
+  {
+   "id": "offp_bertnosborne",
+   "name": "Bertín Osborne",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish singer and TV personality"
+  },
+  {
+   "id": "offp_pedroalmodvar",
+   "name": "페드로 알모도바르",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish film director, screenwriter, producer"
+  },
+  {
+   "id": "offp_agustnalmodvar",
+   "name": "아구스틴 알모도바르",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish film producer and younger brother of"
+  },
+  {
+   "id": "offp_imanolarias",
+   "name": "이마놀 아리아스",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish actor"
+  },
+  {
+   "id": "offp_mariovargasllosa",
+   "name": "마리오 바르가스 요사",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish-Peruvian writer, winner of the Nobel"
+  },
+  {
+   "id": "offp_juanluiscebrin",
+   "name": "후안 루이스 세브리안",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish journalist, co-founder of El País, CE"
+  },
+  {
+   "id": "offp_carmenlomana",
+   "name": "Carmen Lomana",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish celebrity and socialite"
+  },
+  {
+   "id": "offp_albertocortina",
+   "name": "Alberto Cortina",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Spanish businessmen, owners of Grupo ACS, the"
+  },
+  {
+   "id": "offp_javierdelarosa",
+   "name": "Javier de la Rosa",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Spanish businessman and lawyer."
+  },
+  {
+   "id": "offp_miguelblesa",
+   "name": "Miguel Blesa",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Spanish financial officer, banker and preside"
+  },
+  {
+   "id": "offp_eufemianofuentes",
+   "name": "Eufemiano Fuentes",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Spanish sports doctor, implicated in the Oper"
+  },
+  {
+   "id": "offp_carlosortegabusine",
+   "name": "Carlos Ortega",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. CEO of Pepe Jeans, Spanish clothing group"
+  },
+  {
+   "id": "offp_xaviertrias",
+   "name": "Xavier Trias",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Mayor of Barcelona"
+  },
+  {
+   "id": "offp_franciscocorreasnc",
+   "name": "Francisco Correa Sánchez",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. businessman and head of the Gürtel case"
+  },
+  {
+   "id": "offp_danielmat",
+   "name": "Daniel Maté",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. billionaire co-owner of Glencore"
+  },
+  {
+   "id": "offp_joanlaporta",
+   "name": "호안 라포르타",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. former president of FC Barcelona"
+  },
+  {
+   "id": "offp_juanvillalonga",
+   "name": "Juan Villalonga",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. former CEO of Telefónica"
+  },
+  {
+   "id": "offp_josmaracano",
+   "name": "José María Cano",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. painter and former member of Mecano"
+  },
+  {
+   "id": "offp_elcordobs",
+   "name": "El Cordobés",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. bullfighter"
+  },
+  {
+   "id": "offp_julioiglesias",
+   "name": "훌리오 이글레시아스",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_inssastre",
+   "name": "Inés Sastre",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. model and film actress"
+  },
+  {
+   "id": "offp_fernandoalonso",
+   "name": "페르난도 알론소",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. and his manager, Luis García Abad"
+  },
+  {
+   "id": "offp_xaviergarcaalbiol",
+   "name": "Xavier García Albiol",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. mayor of Badalona and former senator and memb"
+  },
+  {
+   "id": "offp_pepguardiola",
+   "name": "펩 과르디올라",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Spanish football manager"
+  },
+  {
+   "id": "offp_miguelbos",
+   "name": "미겔 보세",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish singer"
+  },
+  {
+   "id": "offp_palomasanbasilio",
+   "name": "팔로마 산바실리오",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish singer"
+  },
+  {
+   "id": "offp_josmaradolssamper",
+   "name": "José María Dols Samper",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Spanish bullfighter"
+  },
+  {
+   "id": "offp_ricardobofill",
+   "name": "리카르도 보필",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기타. Spanish architect"
+  },
+  {
+   "id": "offp_santiagocalatrava",
+   "name": "산티아고 칼라트라바",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기타. Spanish architect"
+  }
+ ]
+}

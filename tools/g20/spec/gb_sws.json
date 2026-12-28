@@ -1,0 +1,81 @@
+{
+"hold": {
+"hs_pinganassetmanagementc": [
+"핑안 자산운용(중국 핑안보험)",
+"holdco",
+null
+],
+"hs_qatarholdingllc": [
+"카타르 홀딩(카타르투자청)",
+"holdco",
+null
+],
+"hs_publicinvestmentcorpor": [
+"PIC(남아공 공무원연금 운용)",
+"holdco",
+null
+],
+"hs_gicprivatelimited": [
+"GIC(싱가포르 국부펀드)",
+"holdco",
+null
+],
+"hs_atlasinfrastructurehol": [
+"아틀라스 인프라스트럭처",
+"holdco",
+null
+],
+"hs_danoren": [
+"댄 오런",
+"person",
+null
+],
+"hs_robertduggan": [
+"로버트 더건",
+"person",
+null
+]
+},
+"stk": [
+[
+"hs_pinganassetmanagementc",
+"HSBC",
+8.8
+],
+[
+"hs_qatarholdingllc",
+"LSEG.L",
+6.6
+],
+[
+"hs_publicinvestmentcorpor",
+"AAL.L",
+5.9
+],
+[
+"hs_gicprivatelimited",
+"III.L",
+5.0
+],
+[
+"hs_atlasinfrastructurehol",
+"UU.L",
+5.3
+],
+[
+"hs_qatarholdingllc",
+"SVT.L",
+11.5
+],
+[
+"hs_danoren",
+"ROIV",
+13.6
+],
+[
+"hs_robertduggan",
+"SMMT",
+71.8
+]
+]
+}

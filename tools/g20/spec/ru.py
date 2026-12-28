@@ -1,8 +1,8 @@
 W='https://en.wikipedia.org/wiki/'
 META=dict(cc='ru',pre='ru',name='러시아',iso3='RUS',en='RUSSIA',en_short='러시아',lat=55.75,lon=37.62,capital='모스크바',market='MOEX',
- asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2022~2026 공시·보도',cmc='https://companiesmarketcap.com/russia/largest-companies-in-russia-by-market-cap/',
- title='러시아 경제는 국가와 어떤 재벌이 쥐고 있을까',total_n=17,total_cap=298,
- doc='러시아 기업: CompaniesMarketCap에 실린 러시아 상장사 14곳(10억 달러 이상, rank=시가총액 순위)과 비상장 국영·민간 주요 회사. 모스크바거래소 자료는 열리지 않아 VTB·얀덱스·X5 등 다른 상장사는 빠짐. mcapE=억 달러, 2026.12.26 시세.',
+ asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2022~2026 공시·보도',cmc='https://stockanalysis.com/list/largest-companies-in-russia/',srcname='StockAnalysis·CompaniesMarketCap',
+ title='러시아 경제는 국가와 어떤 재벌이 쥐고 있을까',total_n=181,total_cap=426,
+ doc='러시아 기업: CompaniesMarketCap 상위 14곳에 StockAnalysis의 러시아 상장사(시가총액 약 1억 달러 이상) 62곳을 더한 76곳과 비상장 국영·민간 주요 회사. 두 출처의 시가총액 기준이 달라 대략값이에요. mcapE=억 달러, 2026.12.26 시세. 얀덱스·T-뱅크·X5는 두 출처에 없어 빠졌어요.',
  gdoc='러시아 기업집단. 정부 지정 명단이 없어 국가와 지배 재벌(공개 보도 기준) 기준으로 묶음. 순위=상장 계열사 시가총액 합계.')
 F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약'
 KO={'SBER.ME':('스베르방크',F),'LKOH.ME':('루코일',E),'ROSN.ME':('로스네프트',E),'NVTK.ME':('노바텍',E),'GAZP.ME':('가스프롬',E),'GMKN.ME':('노릴스크 니켈',E),'TATN.ME':('타트네프트',E),
@@ -66,3 +66,47 @@ s6t='{n}개 재계 집안이 대통령·정부·의회와 이어져요',s6p='가
 s7p='국가가 스베르방크 50%·가스프롬 약 50%·로스네프트 40%(로스네프테가스)를 갖고, 인테로스가 노릴스크 니켈 약 37%, 모르다쇼프가 세베르스탈 약 77%, 리신이 NLMK 약 79%를 가져요. 제재 이후 바뀐 곳이 있어 대략값이에요.')
 FEAT='<li><b>국가 자본:</b> 스베르방크·가스프롬·로스네프트는 국가가 최대주주이고, 방산(로스테크)·원자력(로사톰)·철도는 비상장 국영기업이에요.</li><li><b>재벌(올리가르히):</b> 1990년대 민영화로 큰 포타닌·모르다쇼프·리신·미헬손 같은 재벌이 금속·비료·가스를 지배해요.</li><li><b>제재:</b> 2022년 이후 미국·EU·영국이 많은 회사와 인물을 제재했고, BP·토탈 같은 외국 주주는 철수를 발표했어요. 지분은 마지막으로 공개된 값이에요.</li><li><b>빠진 회사:</b> 모스크바거래소 자료를 열 수 없어 VTB·얀덱스·X5·알로사 같은 상장사는 아직 없어요.</li>'
 POL='공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 푸틴 대통령, 국영기업 CEO가 된 전직 고위 관료(세친·그레프), 푸틴과 함께 일했던 밀레르·체메조프, 1990년대 제1부총리였던 포타닌, 연방평의회 의원 케리모프, 미국 재무부가 측근으로 지목한 팀첸코예요.'
+
+MINCAP=0
+KO.update({'SIBN.ME':('가스프롬네프트',E),'VSMO.ME':('VSMPO-아비스마(티타늄)',E),'AKRN.ME':('아크론(비료)',E),'PIKK.ME':('PIK 그룹',B),'ALRS.ME':('알로사(다이아몬드)',E),
+'MAGN.ME':('마그니토고르스크 제철(MMK)',E),'HYDR.ME':('루스하이드로',P_),'0486.HK':('루살(알루미늄)',E),'IRKT.ME':('야코블레프(이르쿠트)',S_),'UNAC.ME':('통합항공기제작사(UAC)',S_),
+'IRAO.ME':('인테르 RAO',P_),'VTBR.ME':('VTB 은행',F),'RTKM.ME':('로스텔레콤',TEL),'TRNFP.ME':('트란스네프트',E),'RASP.ME':('라스파드스카야(석탄)',E),'MOEX.ME':('모스크바 거래소',F),
+'BANE.ME':('바시네프트',E),'SMLT.ME':('사몰룟 그룹',B),'CBOM.ME':('모스크바 신용은행',F),'NKNC.ME':('니즈네캄스크네프테힘',E),'AFKS.ME':('AFK 시스테마',X),'SGZH.ME':('세게자 그룹(목재)',E),
+'KZOS.ME':('카잔오르그신테즈',E),'MGTS.ME':('MGTS(모스크바 전화)',TEL),'FEES.ME':('로세티(연방송전망)',P_),'GCHE.ME':('체르키조보(육가공)',C),'NMTP.ME':('노보로시스크 상업항',T_),
+'APTK.ME':('약국 체인 36.6',C),'UPRO.ME':('우니프로(발전)',P_),'FLOT.ME':('소브콤플로트(해운)',T_),'YAKG.ME':('야쿠츠크 연료에너지',E),'FESH.ME':('FESCO(극동해운)',T_),
+'MSNG.ME':('모스에네르고',P_),'LSNG.ME':('로세티 렌에네르고',P_),'AVAN.ME':('아방가르드 은행',F),'KAZT.ME':('쿠이비셰프아조트',E),'IRGZ.ME':('이르쿠츠크에네르고',P_),'LENT.ME':('렌타(유통)',C),
+'AFLT.ME':('아에로플로트',T_),'OGKB.ME':('OGK-2(발전)',P_),'KMAZ.ME':('카마즈',A),'TRMK.ME':('TMK(강관)',E),'RGSS.ME':('로스고스스트라흐(보험)',F),'POSI.ME':('포지티브 테크놀로지스',I),
+'LSRG.ME':('LSR 그룹',B),'MTLR.ME':('메첼',E),'AQUA.ME':('이나르크티카(양식)',C),'MSRS.ME':('로세티 모스크바 지역',P_),'SELG.ME':('셀리그다르(금광)',E),'UKUZ.ME':('남쿠즈바스 석탄',E),
+'MVID.ME':('M.비디오',C),'BSPB.ME':('상트페테르부르크 은행',F),'TGKA.ME':('TGK-1(발전)',P_),'BELU.ME':('노바베브 그룹',C),'SFIN.ME':('SFI 투자',F),'UTAR.ME':('유테이르 항공',T_),
+'RENI.ME':('르네상스 보험',F),'RNFT.ME':('루스네프트',E),'MSTT.ME':('모스토트레스트(교량 건설)',B),'SPBE.ME':('SPB 거래소',F),'ABRD.ME':('아브라우-듀르소(와인)',C),'RKKE.ME':('RSC 에네르기야(우주)',S_)})
+def _addg(gid,ts):
+    for i,g in enumerate(GROUPS):
+        if g[0]==gid: GROUPS[i]=g[:5]+(g[5]+ts,)
+_addg('state',['SIBN.ME','ALRS.ME','HYDR.ME','IRKT.ME','UNAC.ME','IRAO.ME','VTBR.ME','RTKM.ME','TRNFP.ME','FEES.ME','AFLT.ME','FLOT.ME','KMAZ.ME','RKKE.ME','BANE.ME',
+ 'MSNG.ME','OGKB.ME','TGKA.ME','FESH.ME','NMTP.ME','UPRO.ME','LSNG.ME','MSRS.ME','VSMO.ME'])
+_addg('yevtushenkov',['AFKS.ME','SGZH.ME','MGTS.ME'])
+_addg('tatarstan',['NKNC.ME','KZOS.ME'])
+_addg('mordashov',['LENT.ME'])
+GROUPS+=[('deripaska','데리파스카(En+·루살)','올레크 데리파스카','에너지·화학·소재',False,['0486.HK']),('rashnikov','라시니코프(MMK)','빅토르 라시니코프','에너지·화학·소재',False,['MAGN.ME']),
+('kantor','칸토르(아크론)','뱌체슬라프 칸토르','에너지·화학·소재',False,['AKRN.ME']),('evraz','에브라즈 주주(아브라모비치·아브라모프 등)','로만 아브라모비치 등','에너지·화학·소재',False,['RASP.ME']),
+('gordeev','고르데예프(PIK)','세르게이 고르데예프','건설·기계',False,['PIKK.ME']),('babaev','바바예프 가문(체르키조보)','바바예프 가문','소비재·식품',False,['GCHE.ME']),
+('gutseriev','구체리예프 가문(사프마르)','미하일 구체리예프','에너지·화학·소재',False,['RNFT.ME','MVID.ME']),('zyuzin','쥬진(메첼)','이고르 쥬진','에너지·화학·소재',False,['MTLR.ME','UKUZ.ME']),
+('pumpyansky','품퍈스키(TMK)','드미트리 품퍈스키','에너지·화학·소재',False,['TRMK.ME']),('avdeev','압데예프(모스크바 신용은행)','로만 압데예프','금융',False,['CBOM.ME']),
+('rotenberg','로텐베르크 가문','아르카디 로텐베르크','건설·기계',False,['MSTT.ME'])]
+HOLD.update({'h_gazprom':('가스프롬','holdco','state'),'h_gpeh':('가스프롬 에네르고홀딩','holdco','state'),'h_rostec':('로스텍','public','state'),'h_rosim':('연방국유재산청','public','state'),
+'h_rosseti':('로세티','public','state'),'h_yakutia':('사하(야쿠티야) 공화국','public','state'),'h_cbr':('러시아 중앙은행','public','state'),'h_roscosmos':('로스코스모스','public','state'),
+'h_enplus':('En+ 그룹(데리파스카)','holdco','deripaska'),'h_rashnikov':('빅토르 라시니코프','holdco','rashnikov'),'h_kantor':('뱌체슬라프 칸토르','holdco','kantor'),'h_zyuzin':('쥬진 가문','holdco','zyuzin')})
+STK+=[('h_gazprom','SIBN.ME',96),('ROSN.ME','BANE.ME',57),('h_rosim','ALRS.ME',33),('h_yakutia','ALRS.ME',33),('h_rosim','HYDR.ME',62),('h_rostec','KMAZ.ME',47),('h_rosim','VTBR.ME',61),
+('h_rosim','AFLT.ME',73),('h_rosim','FLOT.ME',82),('h_rosseti','FEES.ME',80),('h_rosim','RTKM.ME',38),('h_cbr','MOEX.ME',12),('SBER.ME','MOEX.ME',10),('h_roscosmos','RKKE.ME',38),
+('h_gpeh','MSNG.ME',54),('h_gpeh','OGKB.ME',80),('h_gpeh','TGKA.ME',52),('UNAC.ME','IRKT.ME',93),('h_rostec','UNAC.ME',92),('AFKS.ME','MTSS.ME',42),('AFKS.ME','SGZH.ME',62),('MTSS.ME','MGTS.ME',95),
+('h_enplus','0486.HK',57),('h_rashnikov','MAGN.ME',80),('h_kantor','AKRN.ME',93),('h_zyuzin','MTLR.ME',49)]
+SRC.update({'w_shamalov':('위키백과, 키릴 샤말로프',W+'Kirill_Shamalov'),'w_rotenberg':('위키백과, 아르카디 로텐베르크',W+'Arkady_Rotenberg'),'w_deripaska':('위키백과, 올레크 데리파스카',W+'Oleg_Deripaska'),
+'w_kovalchuk':('위키백과, 유리 코발추크',W+'Yury_Kovalchuk'),'w_mostotrest':('위키백과, 모스토트레스트',W+'Mostotrest'),'w_chemezov':('위키백과, 세르게이 체메조프',W+'Sergey_Chemezov'),'w_kostin':('위키백과, 안드레이 코스틴',W+'Andrey_Kostin')})
+ENT+=[('shamalov','샤말로프 가문','정관계','니콜라이 샤말로프(로시야 은행 주주)와 아들 키릴(전 시부르 주주)'),('kovalchuk','코발추크 가문','정관계','유리 코발추크(로시야 은행 최대주주)')]
+REL+=[('m10','marriage','shamalov','키릴 샤말로프','putin','카테리나 티호노바','w_shamalov','2013년 결혼, 2018년 이혼 보도. 크렘린은 티호노바와 대통령의 관계를 확인하지 않음','uncertain'),
+('pr10','partner','rotenberg','아르카디 로텐베르크','putin','블라디미르 푸틴','w_rotenberg','어린 시절 유도를 함께 한 친구로 알려짐(보도)',None),
+('pr11','partner','kovalchuk','유리 코발추크','putin','블라디미르 푸틴','w_kovalchuk','1990년대 별장 협동조합(오제로) 공동 설립(보도)',None),
+('o10','org','rotenberg','아르카디 로텐베르크','rotenberg','','w_mostotrest','모스토트레스트 대주주였음(보도)','past')]
+PROF.update({'state:세르게이 체메조프':('로스텍 CEO',[],'w_chemezov'),'state:안드레이 코스틴':('VTB 은행 회장',[],'w_kostin'),'deripaska:올레크 데리파스카':('En+·루살 창업자',['En+ 그룹(약 35%, 보도)'],'w_deripaska'),
+'rotenberg:아르카디 로텐베르크':('기업인',[],'w_rotenberg'),'kovalchuk:유리 코발추크':('로시야 은행 최대주주',[],'w_kovalchuk')})
+OWN+=[('올레크 데리파스카','deripaska',None,None,'En+ → 루살'),('빅토르 라시니코프','rashnikov',None,None,'MMK 약 80%'),('뱌체슬라프 칸토르','kantor',None,None,'아크론 약 93%')]

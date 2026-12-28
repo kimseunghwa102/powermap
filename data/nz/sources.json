@@ -1,0 +1,39 @@
+{
+"sources": [
+{
+"id": "w_luxon",
+"name": "위키백과, 크리스토퍼 럭슨",
+"url": "https://en.wikipedia.org/wiki/Christopher_Luxon"
+},
+{
+"id": "w_ardern",
+"name": "위키백과, 저신다 아던",
+"url": "https://en.wikipedia.org/wiki/Jacinda_Ardern"
+},
+{
+"id": "w_key",
+"name": "위키백과, 존 키",
+"url": "https://en.wikipedia.org/wiki/John_Key"
+},
+{
+"id": "w_hart",
+"name": "위키백과, 그레이엄 하트",
+"url": "https://en.wikipedia.org/wiki/Graeme_Hart"
+},
+{
+"id": "w_mixed",
+"name": "위키백과, 혼합 소유 모델(뉴질랜드)",
+"url": "https://en.wikipedia.org/wiki/Mixed-ownership_model"
+},
+{
+"id": "w_airnz",
+"name": "위키백과, 에어뉴질랜드",
+"url": "https://en.wikipedia.org/wiki/Air_New_Zealand"
+},
+{
+"id": "w_todd",
+"name": "위키백과, 토드 코퍼레이션",
+"url": "https://en.wikipedia.org/wiki/Todd_Corporation"
+}
+]
+}

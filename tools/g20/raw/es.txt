@@ -1,0 +1,60 @@
+Industria de Diseño Textil (Inditex)|ITX.MC|198.55
+Iberdrola|IBE.MC|170.99
+Banco Santander|SAN.MC|164.46
+Banco Bilbao Vizcaya Argentaria|BBVA.MC|127.12
+CaixaBank|CABK.MC|80.44
+Endesa|ELE.MC|48.54
+Aena S.M.E.|AENA.MC|45.78
+Repsol|REP.MC|31.93
+Naturgy Energy|NTGY.MC|31.64
+Amadeus IT|AMS.MC|28.02
+ACS Actividades de Construcción|ACS.MC|25.09
+Telefónica|TEF.MC|22.61
+Cellnex Telecom|CLNX.MC|19.02
+Banco de Sabadell|SAB.MC|17.07
+EDP Renewables|EDPR.LS|15.96
+Mapfre|MAP.MC|13.48
+Indra Sistemas|IDR.MC|13.38
+Puig Brands|PUIG.MC|13.06
+Bankinter|BKT.MC|12.72
+Acciona|ANA.MC|10.74
+Redeia Corporación|RED.MC|9.88
+Unicaja Banco|UNI.MC|8.56
+MERLIN Properties SOCIMI|MRL.MC|7.64
+Acciona Energías Renovables|ANE.MC|6.90
+Grifols|GRF.MC|6.32
+Fomento de Construcciones y Contratas|FCC.MC|5.64
+Logista Integral|LOG.MC|5.26
+Enagás|ENG.MC|4.98
+General de Galerías Comerciales SOCIMI|GGC.MC|4.48
+Acerinox|ACX.MC|4.18
+Sacyr|SCYR.MC|3.93
+CIE Automotive|CIE.MC|3.90
+Fluidra|FDR.MC|3.83
+Cirsa Enterprises|CIRSA.MC|3.81
+Laboratorios Farmaceuticos Rovi|ROVI.MC|3.79
+Vidrala|VID.MC|3.76
+Colonial SFL Socimi|COL.MC|3.35
+Técnicas Reunidas|TRE.MC|3.01
+Distribuidora Internacional de Aliment|DIA.MC|2.99
+Ebro Foods|EBRO.MC|2.98
+Elecnor|ENO.MC|2.81
+Meliá Hotels International|MEL.MC|2.74
+Construcciones y Auxiliar de Ferrocarr|CAF.MC|2.66
+Cementos Molins|CMO.MC|2.62
+Viscofan|VIS.MC|2.61
+Almirall|ALM.MC|2.47
+DIGI Spain Telecom|DIGIS.MC|2.16
+Neinor Homes|HOME.MC|2.14
+Solaria Energía y Medio Ambiente|SLR.MC|2.03
+Gestamp Automoción|GEST.MC|2.01
+Inmocemento|IMC.MC|1.87
+Arteche Lantegi Elkartea|ART.MC|1.80
+Grenergy Renovables|GRE.MC|1.75
+Prosegur Compañía de Seguridad|PSG.MC|1.73
+Metrovacesa|MVC.MC|1.73
+Castellana Properties Socimi|YCPS.MC|1.69
+Faes Farma|FAE.MC|1.67
+Realia Business|RLIA.MC|1.63
+Línea Directa Aseguradora|LDA.MC|1.51
+Atalaya Mining Copper|ATYM.L|1.48

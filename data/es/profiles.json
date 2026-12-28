@@ -1,0 +1,91 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_ortega": {
+"name": "위키백과, 아만시오 오르테가",
+"url": "https://en.wikipedia.org/wiki/Amancio_Ortega"
+},
+"w_botin": {
+"name": "위키백과, 아나 보틴",
+"url": "https://en.wikipedia.org/wiki/Ana_Botín"
+},
+"w_criteria": {
+"name": "위키백과, 크리테리아카이샤",
+"url": "https://en.wikipedia.org/wiki/CriteriaCaixa"
+},
+"w_sepi": {
+"name": "위키백과, SEPI",
+"url": "https://en.wikipedia.org/wiki/Sociedad_Estatal_de_Participaciones_Industriales"
+},
+"w_tef": {
+"name": "위키백과, 텔레포니카",
+"url": "https://en.wikipedia.org/wiki/Telefónica"
+},
+"w_sanchez": {
+"name": "위키백과, 페드로 산체스",
+"url": "https://en.wikipedia.org/wiki/Pedro_Sánchez"
+},
+"w_felipe": {
+"name": "위키백과, 펠리페 6세",
+"url": "https://en.wikipedia.org/wiki/Felipe_VI"
+},
+"w_jc": {
+"name": "위키백과, 후안 카를로스 1세",
+"url": "https://en.wikipedia.org/wiki/Juan_Carlos_I"
+},
+"w_cristina": {
+"name": "위키백과, 크리스티나 공주",
+"url": "https://en.wikipedia.org/wiki/Infanta_Cristina_of_Spain"
+},
+"w_perez": {
+"name": "위키백과, 플로렌티노 페레스",
+"url": "https://en.wikipedia.org/wiki/Florentino_Pérez"
+},
+"w_acciona": {
+"name": "위키백과, 아시오나",
+"url": "https://en.wikipedia.org/wiki/Acciona"
+},
+"w_aena": {
+"name": "위키백과, 아에나",
+"url": "https://en.wikipedia.org/wiki/Aena"
+},
+"w_mapfre": {
+"name": "위키백과, 마프레",
+"url": "https://en.wikipedia.org/wiki/Mapfre"
+},
+"w_fcc": {
+"name": "위키백과, FCC",
+"url": "https://en.wikipedia.org/wiki/FCC_(company)"
+}
+},
+"profiles": {
+"ortega:아만시오 오르테가": {
+"role": "인디텍스 창업자",
+"holdings": [
+"인디텍스 약 59%(폰테가데아 등)"
+],
+"src": "w_ortega",
+"checked": false
+},
+"botin:아나 보틴": {
+"role": "산탄데르 회장",
+"holdings": [],
+"src": "w_botin",
+"checked": false
+},
+"perez:플로렌티노 페레스": {
+"role": "ACS 회장, 레알 마드리드 회장",
+"holdings": [
+"ACS 약 14%"
+],
+"src": "w_perez",
+"checked": false
+},
+"sanchez:페드로 산체스": {
+"role": "총리",
+"holdings": [],
+"src": "w_sanchez",
+"checked": false
+}
+}
+}

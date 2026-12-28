@@ -1,0 +1,238 @@
+{
+ "_doc": "파나마 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "mulino",
+    "person": "호세 라울 물리노"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mulino",
+   "note": "대통령(2024.7~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "martinelli",
+    "person": "리카르도 마르티넬리"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_martinelli",
+   "note": "대통령(2009~2014)"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "varela",
+    "person": "후안 카를로스 바렐라"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_varela",
+   "note": "대통령(2014~2019)"
+  },
+  {
+   "id": "p01",
+   "type": "partner",
+   "a": {
+    "entity": "mulino",
+    "person": "호세 라울 물리노"
+   },
+   "b": {
+    "entity": "martinelli",
+    "person": "리카르도 마르티넬리"
+   },
+   "status": "current",
+   "source": "w_mulino",
+   "note": "마르티넬리 정부 안보장관. 마르티넬리가 출마 자격을 잃자 대신 후보가 됨"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "fonseca",
+    "person": "라몬 폰세카 모라"
+   },
+   "b": {
+    "entity": "mossack",
+    "person": "라몬 폰세카 모라"
+   },
+   "status": "current",
+   "source": "w_mf",
+   "note": "모색 폰세카 공동 창업"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "mossack",
+    "person": "위르겐 모색"
+   },
+   "b": {
+    "entity": "mossack",
+    "person": "라몬 폰세카 모라"
+   },
+   "status": "current",
+   "source": "w_mf",
+   "note": "1977~1986년 함께 회사 설립"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_acp",
+   "note": "파나마운하청은 헌법상 독립 국가 기관"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_riccardofrancolini",
+    "person": "Riccardo Francolini"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Riccardo Francolini"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "fonseca",
+    "person": "라몬 폰세카 모라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ramón Fonseca Mora"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "mossack",
+    "person": "위르겐 모색"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Jürgen Mossack"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_aviancagroup",
+    "person": "아비앙카 항공 홀딩스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Avianca Group"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "martinelli",
+    "person": "리카르도 마르티넬리"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ricardo Martinelli"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_ernestoprezballada",
+    "person": "에르네스토 페레스바야다레스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ernesto Pérez Balladares"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "varela",
+    "person": "후안 카를로스 바렐라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Juan Carlos Varela"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_alemncorderogalind",
+    "person": "Alemán, Cordero, Galindo & Lee"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alemán, Cordero, Galindo & Lee"
+  }
+ ]
+}

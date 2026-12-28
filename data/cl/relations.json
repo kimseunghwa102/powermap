@@ -1,0 +1,157 @@
+{
+ "_doc": "칠레 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "ponce",
+    "person": "훌리오 폰세 레루"
+   },
+   "b": {
+    "entity": "pinochet",
+    "person": "베로니카 피노체트"
+   },
+   "status": "divorced",
+   "source": "w_ponce",
+   "note": "피노체트의 딸과 결혼(이혼). 피노체트 정권 때 국영 SQM을 민영화하며 인수"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "luksic",
+    "person": "故 안드로니코 룩식 아바로아"
+   },
+   "b": {
+    "entity": "luksic",
+    "person": "안드로니코 룩식"
+   },
+   "status": "current",
+   "source": "w_luksic",
+   "note": "부자. 룩식 가문은 칠레 최대 재벌"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "luksic",
+    "person": "故 안드로니코 룩식 아바로아"
+   },
+   "b": {
+    "entity": "luksic",
+    "person": "장파울로 룩식"
+   },
+   "status": "current",
+   "source": "w_luksic",
+   "note": "부자"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "angelini",
+    "person": "故 아나클레토 안헬리니"
+   },
+   "b": {
+    "entity": "angelini",
+    "person": "로베르토 안헬리니"
+   },
+   "status": "current",
+   "source": "w_angelini",
+   "note": "삼촌·조카"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "pinera",
+    "person": "세바스티안 피녜라"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pinera",
+   "note": "대통령(2010~2014, 2018~2022)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "boric",
+    "person": "가브리엘 보리치"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_boric",
+   "note": "대통령(2022.3~2026.3)"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "kast",
+    "person": "호세 안토니오 카스트"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_kast",
+   "note": "대통령(2026.3~)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_codelco",
+   "note": "코델코는 국가 100%"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_ivnzamorano",
+    "person": "이반 사모라노"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Iván Zamorano"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "pinera",
+    "person": "세바스티안 피녜라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Sebastián Piñera"
+  }
+ ]
+}

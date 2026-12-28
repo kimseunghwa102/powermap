@@ -1,0 +1,143 @@
+{
+"_doc": "태국 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(PTT 계열·재무부)",
+"owner": "태국 정부",
+"ownerCorp": true,
+"affiliates": 11,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "deltaint",
+"rank": 2,
+"name": "델타 일렉트로닉스(대만)",
+"owner": "델타 일렉트로닉스(대만)",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "반도체",
+"cap": null
+},
+{
+"id": "gulf",
+"rank": 3,
+"name": "걸프(사랏 라따나와디)",
+"owner": "사랏 라따나와디",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "cp",
+"rank": 4,
+"name": "CP 그룹(째라와논 가문)",
+"owner": "타닌 째라와논",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "crown",
+"rank": 5,
+"name": "국왕(왕실재산)",
+"owner": "국왕 와치랄롱꼰",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "lamsam",
+"rank": 6,
+"name": "람삼 가문(카시콘)",
+"owner": "반톤 람삼",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "central",
+"rank": 7,
+"name": "센트럴(찌랏티와트 가문)",
+"owner": "찌랏티와트 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "tcc",
+"rank": 8,
+"name": "TCC(시리와타나팍디 가문)",
+"owner": "짜른 시리와타나팍디",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "sophonpanich",
+"rank": 9,
+"name": "소폰파닛 가문(방콕은행)",
+"owner": "차시리 소폰파닛",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "prasarttong",
+"rank": 10,
+"name": "쁘라삿텅오솟 가문(BDMS)",
+"owner": "쁘라셋 쁘라삿텅오솟",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "mufg",
+"rank": 11,
+"name": "미쓰비시UFJ(일본)",
+"owner": "미쓰비시UFJ",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "lohia",
+"rank": 12,
+"name": "로히아 가문(인도라마)",
+"owner": "알록 로히아",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

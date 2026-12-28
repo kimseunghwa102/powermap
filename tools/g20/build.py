@@ -3,8 +3,26 @@ import json,sys,re,importlib.util,math
 cc=sys.argv[1];T='/home/user/tools/g20/';D=f'/home/user/site/data/{cc}/'
 import os;os.makedirs(D,exist_ok=True)
 sp=importlib.util.spec_from_file_location('s',T+f'spec/{cc}.py');S=importlib.util.module_from_spec(sp);sp.loader.exec_module(S)
+_swp=T+f'spec/{cc}_sws.json'
+if os.path.exists(_swp):
+    _sw=json.load(open(_swp))
+    for _k,_v in _sw['hold'].items():
+        if _k not in S.HOLD: S.HOLD[_k]=tuple(_v)
+    for _f,_t,_p in _sw['stk']:
+        if any(x[1]==_t and abs(x[2]-_p)<1.5 for x in S.STK): continue
+        S.STK.append((_f,_t,_p,'sws'))
+_ofp=T+f'spec/{cc}_off.json';OFF=None
+if os.path.exists(_ofp):
+    OFF=json.load(open(_ofp))
+    for _k,_v in OFF['hold'].items():
+        if _k not in S.HOLD: S.HOLD[_k]=tuple(_v)
+    for _e in OFF['stk']:
+        _f,_t,_p,_d=_e[:4];_rep=_e[4] if len(_e)>4 else None
+        if _rep: S.STK=[x for x in S.STK if not (x[0]==_rep and x[1]==_t)]
+        S.STK=[x for x in S.STK if not (x[0]==_f and x[1]==_t)]
+        S.STK.append((_f,_t,_p,'off',_d))
 M=S.META;P=M['pre']
-SUF={'.L':'LSE','.PA':'EPA','.DE':'XETRA','.F':'XETRA','.MI':'MIL','.TO':'TSX','.V':'TSXV','.AX':'ASX','.SA':'B3','.MX':'BMV','.BA':'BYMA','.ME':'MOEX','.SR':'TADAWUL','.IS':'BIST','.JO':'JSE','.HK':'HKEX','.AS':'AMS','.WA':'WSE','.VI':'VIE','.SW':'SIX','.CO':'CPH','.NE':'NEO','.SN':'BCS','.LM':'BVL'}
+SUF={'.L':'LSE','.PA':'EPA','.DE':'XETRA','.F':'XETRA','.MI':'MIL','.TO':'TSX','.V':'TSXV','.AX':'ASX','.SA':'B3','.MX':'BMV','.BA':'BYMA','.ME':'MOEX','.SR':'TADAWUL','.IS':'BIST','.JO':'JSE','.HK':'HKEX','.AS':'AMS','.WA':'WSE','.VI':'VIE','.SW':'SIX','.CO':'CPH','.NE':'NEO','.SN':'BCS','.LM':'BVL','.TA':'TASE','.NZ':'NZX','.MC':'BME','.LS':'ELI','.ST':'STO','.BK':'SET','.SI':'SGX','.PS':'PSE','.AD':'ADX','.DU':'DFM','.OL':'OSL','.BR':'EBR','.LU':'LUXSE','.AT':'ATHEX'}
 def mk(t):
     m=re.search(r'(\.[A-Z]+)$',t);return SUF.get(m.group(1),'USL') if m else M.get('defmk','USL')
 def cid(t): return P+re.sub(r'\.[A-Z]+$','',t).replace('-','').replace('.','').replace('&','')
@@ -70,7 +88,7 @@ for o in S.OWN: # (name, org, tickers|None, forbes|None, note)
     own.append(x)
 listed=[r for r in rows if r['market'] not in('UNLISTED','EXT')]
 tot=sum(r['mcapE'] for r in listed)
-json.dump({"_doc":M['doc'],"asOf":M['asof'],"defMarket":M['market'],"defAsof":M['asof']+" 시세","source":{"name":"CompaniesMarketCap, "+M['en_short']+" 본사 상장사 시가총액 ("+M['asofk']+")","url":M['cmc']},
+json.dump({"_doc":M['doc'],"asOf":M['asof'],"defMarket":M['market'],"defAsof":M['asof']+" 시세","source":{"name":M.get('srcname','CompaniesMarketCap')+", "+M['en_short']+" 본사 상장사 시가총액 ("+M['asofk']+")","url":M['cmc']},
  "industries":IND,"newGroups":[],"companies":rows,
  "owners":{"_doc":"상장사·그룹을 지배하는 가문·창업자(공개 자료). 재산 수치는 아직 넣지 않음","source":{"name":"회사 공시·위키백과","url":"https://en.wikipedia.org/"},"list":own}},open(D+'companies.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({"_doc":M['gdoc'],"asOf":M['asof'],"totals":{"groups":len(groups)},"sources":[],"extraSectors":{},"groups":groups},open(D+'groups2026.json','w'),ensure_ascii=False,indent=0)
@@ -103,24 +121,25 @@ for k,(n,kd,g) in S.HOLD.items():
     if g: assert g in gids,(k,g)
     H[k]={"name":n,"kind":kd,"group":g,"ja":""}
 st=[]
-for f,t,p in S.STK:
+for _x in S.STK:
+    f,t,p=_x[:3];_src=_x[3] if len(_x)>3 else 'pub'
     if f.startswith('P|'): assert f.split('|')[1] in gids or f.split('|')[1] in eids,f
     elif f in H: pass
     else: f=R(f)
-    st.append({"from":f,"to":R(t),"pct":p,"asof":M['stkasof'],"src":"pub"})
+    st.append({"from":f,"to":R(t),"pct":p,"asof":('2026-12 Simply Wall St' if _src=='sws' else (OFF['label']+' '+_x[4] if _src=='off' else M['stkasof'])),"src":_src})
 used={s['from'] for s in st}
-json.dump({"_doc":M['name']+" 상장사 주요주주. 회사 연차보고서·지분 공시·위키백과 등 공개 자료로 확인한 대주주(가문·국가·지주회사)만 넣음. 비율은 공시 시점 기준 대략값.","asOf":M['asof'],"source":{"name":"회사 연차보고서·지분 공시(공개 자료)","url":"https://en.wikipedia.org/"},
+json.dump({"_doc":M['name']+" 상장사 주요주주. "+((OFF['label']+"(공식 공시) 기준값을 우선하고, ") if OFF else "")+"회사 연차보고서·지분 공시·위키백과 등 공개 자료와 Simply Wall St 주주 명단(2026.12, 5% 이상, 운용사 제외)으로 확인한 대주주(가문·국가·지주회사·개인 10% 이상)만 넣음. 비율은 공시 시점 기준 대략값.","asOf":M['asof'],"source":{"name":"회사 연차보고서·지분 공시(공개 자료)","url":"https://en.wikipedia.org/"},
 "holders":{k:v for k,v in H.items() if k in used},"stakes":st,"totals":{}},open(D+'stakes.json','w'),ensure_ascii=False,separators=(',',':'))
 if not os.path.exists(D+'photos.json'): json.dump({"_doc":"자유 라이선스 사진만","photos":{}},open(D+'photos.json','w'))
-top=max(r['mcapE'] for r in listed)
+top=max([r['mcapE'] for r in listed] or [10])
 SITE=dict(S.SITE)
 SITE.setdefault('cur',' 달러');SITE['sizeScale']=round(19**2*1e4/top);SITE['topN']=len(listed);SITE['mapN']=max(300,len(listed))
 SITE.update({"rankBadge":"그룹","headLabel":"오너","affLabel":"지도 속 계열사","rankTitle":"기업집단 순위 (상장 계열사 시가총액 합계)",
 "cta":"관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
 "asof":f"데이터 기준: 상장사 시가총액 {M['asofk']} 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료","mcapAsof":M['asofk']+" 시세",
 "statLabels":{"G":"기업집단","A":"지도 속 계열사","C":"기업(상장·비상장)"},"s7t":"{name}이(가) 상장사 {n}곳의 대주주",
-"footer":f"출처: CompaniesMarketCap({M['asofk']} 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
-"asideFooter":"출처: CompaniesMarketCap 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요."})
+"footer":f"출처: {M.get('srcname','CompaniesMarketCap')}({M['asofk']} 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+"asideFooter":"출처: "+M.get('srcname','CompaniesMarketCap')+" 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요."})
 share=sum(mc.values())/tot*100 if tot else 0
 mar=sum(1 for r in rels if r['type']=='marriage')
 nl=len(listed);cov=round(tot/10/M['total_cap']*100) if M.get('total_cap') else None
@@ -129,11 +148,11 @@ gl=', '.join(g['name'] for g in groups[:12])
 srcli=''.join(f'<li><a href="{v[1]}" target="_blank" rel="noopener">{v[0]}</a></li>' for v in S.SRC.values())
 SITE['about']=f"""<h1 class="big">{M['name']} 파워맵은 이렇게 만들었어요</h1><p class="hlead">공개된 자료만으로 {M['name']} 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>
 <h2>무엇이 들어 있나</h2><ul>
-<li><b>기업 {len(rows)}곳:</b> CompaniesMarketCap 기준 {M['name']}에 본사를 둔 상장사 중 시가총액 상위 {nl}곳{' (10억 달러 미만 제외)' if getattr(S,'MINCAP',1.0)>0 else ''}{f', 다른 나라에 본사를 둔 관련 상장사 {len(ext)}곳({", ".join(r["name"] for r in ext)})' if ext else ''}, 비상장 주요 회사 {len(unl)}곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>
-<li><b>기준:</b> {M['name']}엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. CompaniesMarketCap에 잡힌 {M['name']} 본사 상장사 {M['total_n']}곳(합계 {M['total_cap']:,}억 달러) 중 이번에 넣은 {nl}곳이 가치의 약 {cov}%예요. 해외에 상장한 {M['name']} 본사 회사도 포함돼요.</li>
-<li><b>시가총액:</b> {M['asofk']} 시세(CompaniesMarketCap, 미국 달러)예요.</li>
+<li><b>기업 {len(rows)}곳:</b> {M.get('srcname','CompaniesMarketCap')} 기준 {M['name']}에 본사를 둔 상장사 중 시가총액 상위 {nl}곳{' (10억 달러 미만 제외)' if getattr(S,'MINCAP',1.0)>0 else ''}{f', 다른 나라에 본사를 둔 관련 상장사 {len(ext)}곳({", ".join(r["name"] for r in ext)})' if ext else ''}, 비상장 주요 회사 {len(unl)}곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>
+<li><b>기준:</b> {M['name']}엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. {M.get('srcname','CompaniesMarketCap')}에 잡힌 {M['name']} 본사 상장사 {M['total_n']}곳{('(합계 '+format(M['total_cap']*10,',')+'억 달러) 중 이번에 넣은 '+str(nl)+'곳이 가치의 약 '+str(cov)+'%예요.') if M.get('total_cap') else ' 가운데 시가총액 상위 '+str(nl)+'곳을 넣었어요.'} 해외에 상장한 {M['name']} 본사 회사도 포함돼요.</li>
+<li><b>시가총액:</b> {M['asofk']} 시세({M.get('srcname','CompaniesMarketCap')}, 미국 달러)예요.</li>
 <li><b>기업집단 {len(groups)}곳:</b> {gl}이에요.</li>
-<li><b>지분 {len(st)}건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>
+<li><b>지분 {len(st)}건:</b> {(OFF['about']+' ') if OFF else ''}회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>
 <li><b>관계 {len(rels)}건(혼인 {mar}건), 인물 파일 {len(prof)}명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>
 <h2>{M['name']}만의 특징</h2><ul>{S.FEAT}</ul>
 <h2>정부·정치</h2><p>{S.POL}</p>
@@ -141,7 +160,7 @@ SITE['about']=f"""<h1 class="big">{M['name']} 파워맵은 이렇게 만들었�
 <h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>
 <h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>
 <h2>업데이트 기록</h2><ul><li>2026.12.26 {M['name']}판 첫 공개: 기업 {len(rows)}곳, 기업집단 {len(groups)}곳, 지분 {len(st)}건, 관계 {len(rels)}건.</li></ul>
-<h2>출처</h2><ul><li><a href="{M['cmc']}" target="_blank" rel="noopener">CompaniesMarketCap, {M['name']} 시가총액 순위 ({M['asofk']})</a></li>{srcli}</ul>"""
+<h2>출처</h2><ul><li><a href="{M['cmc']}" target="_blank" rel="noopener">{M.get('srcname','CompaniesMarketCap')}, {M['name']} 시가총액 순위 ({M['asofk']})</a></li>{('<li><a href="'+OFF['url']+'" target="_blank" rel="noopener">'+OFF['label']+'</a></li>') if OFF else ''}{srcli}</ul>"""
 json.dump(SITE,open(D+'site.json','w'),ensure_ascii=False,indent=1)
 c=json.load(open('/home/user/site/data/countries.json'))
 x=next((x for x in c['countries'] if x['id']==cc),None)
@@ -150,6 +169,6 @@ mar=sum(1 for r in rels if r['type']=='marriage')
 x.update({"name":M['name'],"status":"ready","data":f"data/{cc}/","title":M['title'],"iso3":M['iso3'],"en":M['en'],"lat":M['lat'],"lon":M['lon'],"capital":M['capital'],"n":{"co":len(rows),"stk":len(st),"rel":len(rels),"mar":mar}})
 json.dump(c,open('/home/user/site/data/countries.json','w'),ensure_ascii=False,indent=1)
 print(cc,len(rows),len(listed),'tot',tot,'grp share',round(share,1),'groups',len(groups),'stk',len(st),'rel',len(rels),'mar',mar,'prof',len(prof),'own',len(own))
-print('top groups',[(g['name'],round(mc.get(g['id'],0)/tot*100,1)) for g in groups[:10]])
+print('top groups',[(g['name'],round(mc.get(g['id'],0)/(tot or 1)*100,1)) for g in groups[:10]])
 from collections import Counter;print(Counter(r['industry'] for r in listed).most_common())
 print('기타:',[r['ja'] for r in listed if r['industry']=='기타'][:40])

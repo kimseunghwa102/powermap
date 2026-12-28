@@ -1,0 +1,95 @@
+{
+ "_doc": "룩셈부르크 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "ducal",
+    "person": "앙리 대공"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "기욤 5세 대공"
+   },
+   "status": "current",
+   "source": "w_guillaume",
+   "note": "부자. 2025년 10월 왕위 계승"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "ducal",
+    "person": "기욤 5세 대공"
+   },
+   "b": {
+    "entity": "ducal",
+    "person": "스테파니 대공비"
+   },
+   "status": "current",
+   "source": "w_guillaume",
+   "note": "2012년 결혼"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "juncker",
+    "person": "장클로드 융커"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_juncker",
+   "note": "총리(1995~2013)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "frieden",
+    "person": "뤽 프리든"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_frieden",
+   "note": "총리(2023~)"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "mittal",
+    "person": "락슈미 미탈"
+   },
+   "b": {
+    "entity": "mittal",
+    "person": "아디트야 미탈"
+   },
+   "status": "current",
+   "source": "w_mittal",
+   "note": "부자. 아디트야가 아르셀로미탈 CEO"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ses",
+   "note": "국가가 SES 의결권 약 3분의 1을 보유"
+  }
+ ]
+}

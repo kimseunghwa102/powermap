@@ -1,0 +1,143 @@
+{
+"_doc": "필리핀 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "sy",
+"rank": 1,
+"name": "시 가문(SM)",
+"owner": "테레시타 시코손",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "razon",
+"rank": 2,
+"name": "라존 가문(ICTSI)",
+"owner": "엔리케 라존",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "ayala",
+"rank": 3,
+"name": "소벨 데 아얄라 가문",
+"owner": "하이메 아우구스토 소벨 데 아얄라",
+"ownerCorp": false,
+"affiliates": 6,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "pangilinan",
+"rank": 4,
+"name": "퍼스트퍼시픽(살림 가문·판길리난)",
+"owner": "마누엘 판길리난",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "aboitiz",
+"rank": 5,
+"name": "아보이티스 가문",
+"owner": "사비네 아보이티스",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "smc",
+"rank": 6,
+"name": "산미구엘(라몬 앙)",
+"owner": "라몬 앙",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "tan_l",
+"rank": 7,
+"name": "루시오 탄 가문",
+"owner": "루시오 탄",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "ty",
+"rank": 8,
+"name": "티 가문(메트로뱅크)",
+"owner": "티 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "gokongwei",
+"rank": 9,
+"name": "고콩웨이 가문(JG 서밋)",
+"owner": "랜스 고콩웨이",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "tan_a",
+"rank": 10,
+"name": "앤드루 탄(얼라이언스 글로벌)",
+"owner": "앤드루 탄",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "villar",
+"rank": 11,
+"name": "비야르 가문",
+"owner": "마누엘 비야르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "tan_c",
+"rank": 12,
+"name": "탄카크톤 가문(졸리비)",
+"owner": "토니 탄 칵티옹",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

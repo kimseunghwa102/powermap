@@ -3,12 +3,74 @@ Lukoil|LKOH.ME|44.50
 Rosneft|ROSN.ME|40.91
 Novatek|NVTK.ME|34.00
 Gazprom|GAZP.ME|26.72
+Gazprom Neft|SIBN.ME|22.51
 Nornickel|GMKN.ME|19.40
 Tatneft|TATN.ME|14.87
 Polyus|PLZL.ME|13.80
+Acron|AKRN.ME|8.25
+VSMPO-AVISMA|VSMO.ME|8.05
 PhosAgro|PHOR.ME|7.58
 Surgutneftegas|SNGS.ME|6.54
+PIK Group|PIKK.ME|6.11
+ALROSA|ALRS.ME|5.89
 Severstal|CHMF.ME|5.80
 Novolipetsk Steel (NLMK)|NLMK.ME|4.48
+Magnitogorsk Iron & Steel (MMK)|MAGN.ME|4.30
+RusHydro|HYDR.ME|4.27
+RUSAL|0486.HK|4.19
+Yakovlev (Irkut)|IRKT.ME|4.16
 Mobile TeleSystems (MTS)|MTSS.ME|4.13
+United Aircraft Corporation|UNAC.ME|4.03
+Inter RAO|IRAO.ME|3.06
+VTB Bank|VTBR.ME|2.98
+Rostelecom|RTKM.ME|2.72
+Transneft|TRNFP.ME|2.44
+Raspadskaya|RASP.ME|2.42
+Moscow Exchange|MOEX.ME|2.35
+Bashneft|BANE.ME|2.07
+Samolet Group|SMLT.ME|2.03
+Credit Bank of Moscow|CBOM.ME|2.01
 Magnit|MGNT.ME|1.86
+Nizhnekamskneftekhim|NKNC.ME|1.75
+Sistema|AFKS.ME|1.73
+Segezha Group|SGZH.ME|1.56
+Kazanorgsintez|KZOS.ME|1.53
+MGTS|MGTS.ME|1.43
+Rosseti (FGC UES)|FEES.ME|1.38
+Cherkizovo Group|GCHE.ME|1.37
+Novorossiysk Commercial Sea Port|NMTP.ME|1.25
+Pharmacy Chain 36.6|APTK.ME|1.17
+Unipro|UPRO.ME|1.13
+Sovcomflot|FLOT.ME|1.12
+Yakutsk Fuel and Energy (YATEC)|YAKG.ME|1.10
+FESCO|FESH.ME|1.10
+Mosenergo|MSNG.ME|0.94
+Rosseti Lenenergo|LSNG.ME|0.89
+KuibyshevAzot|KAZT.ME|0.84
+Avangard Bank|AVAN.ME|0.84
+Irkutskenergo|IRGZ.ME|0.82
+Lenta|LENT.ME|0.81
+Aeroflot|AFLT.ME|0.81
+OGK-2|OGKB.ME|0.79
+KAMAZ|KMAZ.ME|0.78
+TMK|TRMK.ME|0.77
+Rosgosstrakh|RGSS.ME|0.75
+Positive Technologies|POSI.ME|0.70
+LSR Group|LSRG.ME|0.67
+Mechel|MTLR.ME|0.60
+Inarctica|AQUA.ME|0.55
+Rosseti Moscow Region|MSRS.ME|0.52
+Seligdar|SELG.ME|0.49
+Southern Kuzbass Coal|UKUZ.ME|0.45
+M.video|MVID.ME|0.44
+Bank Saint-Petersburg|BSPB.ME|0.42
+TGK-1|TGKA.ME|0.40
+NovaBev Group|BELU.ME|0.39
+SFI|SFIN.ME|0.37
+UTair|UTAR.ME|0.35
+RussNeft|RNFT.ME|0.32
+Renaissance Insurance|RENI.ME|0.32
+Mostotrest|MSTT.ME|0.28
+SPB Exchange|SPBE.ME|0.23
+Abrau-Durso|ABRD.ME|0.21
+Energia (RSC)|RKKE.ME|0.13

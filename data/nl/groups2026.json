@@ -1,0 +1,88 @@
+{
+"_doc": "네덜란드 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "naspers",
+"rank": 1,
+"name": "내스퍼스(남아공)",
+"owner": "내스퍼스",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "heineken",
+"rank": 2,
+"name": "하이네켄 가문",
+"owner": "샤를렌 데카르발류-하이네켄",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "delpino",
+"rank": 3,
+"name": "델피노 가문(페로비알)",
+"owner": "라파엘 델피노",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "state",
+"rank": 4,
+"name": "국가(NLFI)",
+"owner": "네덜란드 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "agnelli",
+"rank": 5,
+"name": "아녤리 가문(엑소르)",
+"owner": "존 엘칸",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "vandervorm",
+"rank": 6,
+"name": "판데르포름 가문(HAL)",
+"owner": "판데르포름 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "batista",
+"rank": 7,
+"name": "바티스타 가문(브라질 JBS)",
+"owner": "바티스타 형제",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

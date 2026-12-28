@@ -1,0 +1,31 @@
+ArcelorMittal|MT|46.08
+Tenaris|TS|31.41
+Allegro.eu|ALE.WA|18.00
+Eurofins Scientific|ERF.PA|17.23
+Millicom International Cellular|TIGO|14.85
+Subsea 7|SUBC.OL|12.06
+Ternium|TX|10.47
+Zabka|ZAB.WA|7.60
+CPI Property Group|O5G.F|6.43
+RTL Group|RRTL.DE|5.00
+Reinet Investments|REINI.JO|4.52
+Corporación América Airports|CAAP|3.98
+Brederode|BREB.BR|3.23
+Ardagh Metal Packaging|AMBP|2.73
+Aperam|APAM.AS|2.65
+Samsonite|1910.HK|2.51
+Aroundtown|AT1.DE|2.29
+SES|SESG.PA|2.22
+Globant|GLOB|1.77
+Befesa|BFSA.DE|1.75
+Grand City Properties|GYC.DE|1.68
+Siem Industries|SEMUF|1.57
+tonies|TNIE.DE|1.53
+Luxempart|LXMPR.LU|1.51
+Kernel Holding|KER.WA|1.39
+Nexa Resources|NEXA|1.37
+Adecoagro|AGRO|1.25
+d'Amico International Shipping|DIS.MI|1.05
+Constellation Oil Services|COSH|1.02
+Socfinasia|SCFNS.LU|0.53
+Socfinaf|SOFAF.LU|0.38

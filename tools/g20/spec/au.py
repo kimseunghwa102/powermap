@@ -1,7 +1,7 @@
 W='https://en.wikipedia.org/wiki/'
 META=dict(cc='au',pre='au',name='호주',iso3='AUS',en='AUSTRALIA',en_short='호주',lat=-35.28,lon=149.13,capital='캔버라',market='ASX',
  asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://companiesmarketcap.com/australia/largest-companies-in-australia-by-market-cap/',
- title='호주 증시는 어떤 가문이 쥐고 있을까',total_n=386,total_cap=1897,
+ title='호주 증시는 어떤 가문이 쥐고 있을까',total_n=1687,total_cap=2000,
  doc='호주 기업: CompaniesMarketCap 기준 호주 본사 상장사 시가총액 상위 99곳(약 29억 달러 이상, rank=시가총액 순위)과 비상장 주요 회사. mcapE=억 달러, 2026.12.26 시세.',
  gdoc='호주 기업집단. 정부 지정 명단이 없어 지배 가문·창업자·외국 모회사·정부 기준으로 묶음. 순위=상장 계열사 시가총액 합계.')
 F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약'
@@ -86,3 +86,9 @@ s6t='{n}개 재계 집안이 총리·의회·정당과 이어져요',s6p='광산
 s7p='포레스트 가문의 타타망이 포테스큐 약 37%, 스톡스 가문이 세븐 그룹 약 60%, 뉴스코프가 REA 61%, 중국 국유기업이 얀콜 62%·MMG 67%를 가져요. 비율은 공시 시점 기준 대략값이에요.')
 FEAT='<li><b>분산 소유:</b> 4대 은행, BHP, CSL, 웨스파머스 같은 대기업은 퇴직연금(슈퍼애뉴에이션) 기금이 지분을 나눠 가져 지배 가문이 없어요.</li><li><b>자원 재벌:</b> 포레스트(포테스큐), 라인하트(핸콕), 파머(미네랄로지)처럼 철광석으로 부를 쌓은 가문이 많아요. 라인하트와 파머의 회사는 비상장이에요.</li><li><b>중국 국유기업:</b> 얀콜(옌쾅에너지)과 MMG(중국오광그룹)는 중국 국유기업이 지배해요.</li><li><b>미디어:</b> 머독 가문은 호주에서 시작해 미국 뉴스코프로 REA 그룹(부동산 포털)을 지배해요.</li>'
 POL='공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 앨버니지 총리, 맬컴 턴불 전 총리(부인 루시는 시드니 시장), 직접 정당을 세워 하원의원을 지낸 클라이브 파머예요.'
+
+# ---- 12-26 보강 ----
+KO.update({'SFR.AX':('샌드파이어 리소시스','에너지·화학·소재'),'DNL.AX':('다이노 노벨','에너지·화학·소재'),'EMR.AX':('에메랄드 리소시스','에너지·화학·소재')})
+HOLD.update({'h_white':('리처드 화이트','person','wisetech'),'h_pmfounders':('프로메디쿠스 공동창업자(후퍼트·홀)','person','promedicus'),
+'h_harvey':('제리 하비·케이티 페이지','person','harvey'),'h_wilsonfam':('윌슨 가문','holdco','wilson'),'h_atlassianf':('캐넌브룩스·파쿼(의결권)','person','atlassian')})
+STK+=[('h_white','WTC.AX',35),('h_pmfounders','PME.AX',47),('h_harvey','HVN.AX',35),('h_wilsonfam','REH.AX',60)]

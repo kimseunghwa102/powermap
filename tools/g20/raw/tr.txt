@@ -1,34 +1,100 @@
-Aselsan|ASELS.IS|32.18
-QNB Finansbank|QNBTR.IS|14.10
-Tüpraş|TUPRS.IS|12.88
-Garanti BBVA|GARAN.IS|11.36
+Aselsan|ASELS.IS|32.16
+QNB Bank|QNBTR.IS|14.11
+Tüpraş|TUPRS.IS|12.89
+Garanti BBVA|GARAN.IS|11.37
+Turkish Airlines|THYAO.IS|9.01
 BİM Birleşik Mağazalar|BIMAS.IS|9.01
-Turkish Airlines|THYAO.IS|8.96
 ENKA|ENKAI.IS|8.95
+Enpara Bank|ENPRA.IS|8.92
 Koç Holding|KCHOL.IS|8.83
-Türkiye İş Bankası|ISCTR.IS|6.58
-Akbank|AKBNK.IS|5.94
+Türkiye İş Bankası|ISCTR.IS|7.32
+Akbank|AKBNK.IS|5.95
 Halkbank|HALKB.IS|5.41
 Yapı Kredi|YKBNK.IS|5.40
-Coca-Cola İçecek|CCOLA.IS|4.13
-Ford Otosan|FROTO.IS|4.10
-Erdemir|EREGL.IS|4.06
-Turkcell|TCELL.IS|3.49
-VakıfBank|VAKBN.IS|3.44
-Sabancı Holding|SAHOL.IS|2.98
-İsdemir|ISDMR.IS|2.88
-Tofaş|TOASO.IS|2.77
+VakıfBank|VAKBN.IS|5.13
+Erdemir|EREGL.IS|4.23
+Coca-Cola İçecek|CCOLA.IS|4.14
+Ford Otosan|FROTO.IS|4.11
+Turkcell|TCELL.IS|3.39
+Sabancı Holding|SAHOL.IS|3.03
+Enerya Enerji|ENERY.IS|2.96
+İsdemir|ISDMR.IS|2.89
+Tofaş|TOASO.IS|2.78
 Türk Telekom|TTKOM.IS|2.76
-Enerjisa Enerji|ENJSA.IS|2.39
+Investco Holding|INVES.IS|2.52
+Ahlatcı Doğal Gaz|AHGAZ.IS|2.52
+Astor Enerji|ASTOR.IS|2.47
+Enerjisa Enerji|ENJSA.IS|2.40
 Türk Altın İşletmeleri|TRALT.IS|2.02
 TAV Airports|TAVHL.IS|1.98
-Şişecam|SISE.IS|1.81
-Gübretaş|GUBRF.IS|1.66
-Anadolu Efes|AEFES.IS|1.63
-Pegasus Airlines|PGSUS.IS|1.58
+Şişecam|SISE.IS|1.86
+Borusan Boru|BRSAN.IS|1.86
+Ziraat GYO|ZRGYO.IS|1.70
+Petrokent Turizm|PKENT.IS|1.68
+Gübretaş|GUBRF.IS|1.67
+MLP Sağlık (Medical Park)|MPARK.IS|1.66
+Anadolu Efes|AEFES.IS|1.64
+Pegasus Airlines|PGSUS.IS|1.59
+Katılımevim|KTLEV.IS|1.57
+Reysas GYO|RYGYO.IS|1.56
+Torunlar GYO|TRGYO.IS|1.55
 OYAK Çimento|OYAKC.IS|1.53
+QNB Finansleasing|QNBFK.IS|1.52
+Selçuk Ecza Deposu|SELEC.IS|1.50
 Aksa Enerji|AKSEN.IS|1.45
-Migros|MGROS.IS|1.39
-Sasa Polyester|SASA.IS|1.28
-QNB Finansleasing|QNBFK.IS|1.21
+Kent Gıda|KENT.IS|1.42
+Migros|MGROS.IS|1.42
+Tekfen Holding|TKFEN.IS|1.21
 Türkiye Kalkınma ve Yatırım Bankası|KLNMA.IS|1.08
+AG Anadolu Grubu Holding|AGHOL.IS|1.07
+Emlak Konut GYO|EKGYO.IS|1.07
+Sasa Polyester|SASA.IS|1.07
+Akfen İnşaat|AKFIS.IS|1.06
+Aygaz|AYGAZ.IS|1.03
+Türkiye Sigorta|TURSG.IS|1.00
+Rönesans Gayrimenkul|RGYAS.IS|0.97
+Doğan Holding|DOHOL.IS|0.95
+Türker Vangölü Enerji|VEYAS.IS|0.93
+Anadolu Sigorta|ANSGR.IS|0.87
+Reysas Lojistik|RYSAS.IS|0.87
+Alarko Holding|ALARK.IS|0.85
+TAB Gıda|TABGD.IS|0.85
+CVK Maden|CVKMD.IS|0.81
+Yeni Gimat GYO|YGGYO.IS|0.77
+Gülermak|GLRMK.IS|0.76
+TR Anadolu Metal Madencilik|TRMET.IS|0.75
+İş Yatırım|ISMEN.IS|0.74
+AgeSA Hayat ve Emeklilik|AGESA.IS|0.73
+Hepsiburada (D-Market)|HEPS.US|0.73
+Petkim|PETKM.IS|0.73
+Arçelik|ARCLK.IS|0.73
+Aksa Akrilik|AKSA.IS|0.71
+Kardemir|KRDMD.IS|0.71
+Çimsa|CIMSA.IS|0.69
+Anadolu Hayat Emeklilik|ANHYT.IS|0.68
+Otokar|OTKAR.IS|0.67
+Türk Traktör|TTRAK.IS|0.66
+Verusa Holding|VERUS.IS|0.65
+Efor Yatırım|EFOR.IS|0.63
+Destek Finans Faktoring|DSTKF.IS|0.63
+Türk Tuborg|TBORG.IS|0.63
+EİS Eczacıbaşı İlaç|ECILC.IS|0.63
+Borusan Yatırım|BRYAT.IS|0.61
+Global Yatırım Holding|GLYHO.IS|0.59
+Kardemir Çelik|KARCL.IS|0.56
+Çelebi Hava Servisi|CLEBI.IS|0.56
+Akçansa|AKCNS.IS|0.53
+Quick Sigorta|QUICK.IS|0.53
+Nuh Çimento|NUHCM.IS|0.49
+Orzaks İlaç|ORZAX.IS|0.48
+Türkiye Sınai Kalkınma Bankası|TSKB.IS|0.47
+Başkent Doğalgaz|BASGZ.IS|0.46
+Adra GYO|ADGYO.IS|0.46
+Kaleseramik|KLSER.IS|0.45
+Kiler Holding|KLRHO.IS|0.44
+Gür-Sel Turizm|GRSEL.IS|0.43
+Gen İlaç|GENIL.IS|0.42
+Şok Marketler|SOKM.IS|0.41
+Ülker Bisküvi|ULKER.IS|0.41
+Doğuş Otomotiv|DOAS.IS|0.40
+Brisa Bridgestone Sabancı|BRISA.IS|0.38

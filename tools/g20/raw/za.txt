@@ -1,39 +1,98 @@
 AngloGold Ashanti|ANG.JO|38.54
-Gold Fields|GFI.JO|32.37
-Naspers|NPN.JO|30.21
+Gold Fields|GFI.JO|33.72
+Naspers|NPN.JO|30.44
 Capitec Bank|CPI.JO|30.11
 FirstRand|FSR.JO|28.04
 Standard Bank Group|SBK.JO|26.56
-MTN Group|MTN.JO|23.35
+MTN Group|MTN.JO|23.48
 Vodacom|VOD.JO|21.56
-Discovery|DSY.JO|11.44
+Valterra Platinum|VAL.JO|17.50
+Discovery|DSY.JO|11.42
 Shoprite|SHP.JO|11.00
+Absa Group|ABG.JO|10.59
 Sanlam|SLM.JO|9.79
 Impala Platinum|IMP.JO|9.62
-Bid Corp|BID.JO|9.36
-Harmony Gold|HAR.JO|9.22
-OUTsurance Group|OUT.JO|9.12
-Nedbank|NED.JO|7.41
-Sasol|SOL.JO|7.07
-Remgro|REM.JO|6.60
-Sibanye-Stillwater|SSW.JO|6.22
-Bidvest|BVT.JO|4.92
-Aspen Pharmacare|APN.JO|4.55
+Bid Corp|BID.JO|9.37
+Harmony Gold|HAR.JO|9.31
+OUTsurance Group|OUT.JO|8.47
+Sasol|SOL.JO|6.93
+Nedbank|NED.JO|6.76
+Remgro|REM.JO|6.58
+Investec Group|INL.JO|6.05
+Northam Platinum|NPH.JO|5.77
+Sibanye-Stillwater|SSW.JO|5.70
+Bidvest|BVT.JO|4.93
+Aspen Pharmacare|APN.JO|4.51
 Pepkor|PPH.JO|3.94
-Old Mutual|OMU.JO|3.61
-Growthpoint Properties|GRT.JO|3.10
-Santam|SNT.JO|3.08
+Kumba Iron Ore|KIO.JO|3.74
+Old Mutual|OMU.JO|3.60
+Growthpoint Properties|GRT.JO|3.11
+Santam|SNT.JO|3.09
 Clicks Group|CLS.JO|2.84
-Momentum Metropolitan|MTM.JO|2.77
+Momentum Group|MTM.JO|2.74
 Exxaro Resources|EXX.JO|2.60
-Tiger Brands|TBS.JO|2.59
-Mr Price Group|MRP.JO|2.36
+Pan African Resources|PAF.L|2.56
+Tiger Brands|TBS.JO|2.55
+Mr Price Group|MRP.JO|2.37
 Redefine Properties|RDF.JO|2.35
-Telkom SA|TKG.JO|2.11
-Ninety One|N91.L|1.99
+Boxer Retail|BOX.JO|2.23
+PSG Financial Services|KST.JO|2.23
+Telkom SA|TKG.JO|2.14
+Vukile Property Fund|VKE.JO|2.10
+Premier Group|PMR.JO|1.96
+Ninety One|N91.L|1.95
 DRDGOLD|DRD.JO|1.95
-Fortress REIT|FFB.JO|1.88
-African Rainbow Minerals|ARI.JO|1.70
-AVI|AVI.JO|1.64
-Dis-Chem Pharmacies|DCP.JO|1.15
+ADvTECH|ADH.JO|1.84
+Woolworths Holdings|WHL.JO|1.82
+Fortress Real Estate|FFB.JO|1.76
+AVI|AVI.JO|1.65
+African Rainbow Minerals|ARI.JO|1.64
+Resilient REIT|RES.JO|1.43
+Datatec|DTC.JO|1.40
+Hyprop Investments|HYP.JO|1.29
+Netcare|NTC.JO|1.26
+Grindrod|GND.JO|1.17
+Dis-Chem Pharmacies|DCP.JO|1.16
 Pick n Pay|PIK.JO|1.12
+Omnia Holdings|OMN.JO|1.10
+Life Healthcare|LHC.JO|1.07
+Thungela Resources|TGA.JO|1.05
+Motus Holdings|MTH.JO|1.01
+Truworths International|TRU.JO|0.92
+Fairvest|FTA.JO|0.89
+Equites Property Fund|EQU.JO|0.87
+The Foschini Group|TFG.JO|0.84
+Southern Sun|SSU.JO|0.82
+Coronation Fund Managers|CML.JO|0.82
+Stadio Holdings|SDO.JO|0.80
+Attacq|ATT.JO|0.72
+PPC|PPC.JO|0.71
+JSE Limited|JSE.JO|0.71
+The SPAR Group|SPP.JO|0.67
+Hosken Consolidated Investments|HCI.JO|0.64
+We Buy Cars|WBC.JO|0.63
+Altron|AEL.JO|0.63
+Sun International|SUI.JO|0.62
+Alexander Forbes|AFH.JO|0.60
+AECI|AFE.JO|0.60
+Castleview Property Fund|CVW.JO|0.59
+SA Corporate Real Estate|SAC.JO|0.57
+Italtile|ITE.JO|0.49
+Cell C Holdings|CCD.JO|0.49
+Blu Label Unlimited|BLU.JO|0.48
+Heriot REIT|HET.JO|0.48
+Exemplar REITail|EXP.JO|0.47
+Stor-Age Property REIT|SSS.JO|0.47
+Oceana Group|OCE.JO|0.46
+Wilson Bayly Holmes-Ovcon|WBO.JO|0.44
+Dipula Properties|DIB.JO|0.43
+Reunert|RLO.JO|0.41
+Astral Foods|ARL.JO|0.41
+Burstone Group|BTN.JO|0.41
+Emira Property Fund|EMI.JO|0.40
+Raubex Group|RBX.JO|0.39
+Spear REIT|SEA.JO|0.38
+Tsogo Sun|TSG.JO|0.37
+KAP|KAP.JO|0.36
+Sabvest Capital|SBP.JO|0.36
+RCL Foods|RCL.JO|0.35

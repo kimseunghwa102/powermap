@@ -1,0 +1,60 @@
+Roche|ROP.SW|380.33
+Novartis|NOVN.SW|288.29
+Nestlé|NESN.SW|259.88
+ABB|ABBN.SW|146.73
+Chubb|CB|138.69
+UBS|UBSG.SW|133.89
+Zurich Insurance|ZURN.SW|122.16
+Compagnie Financière Richemont|CFR.SW|114.12
+Glencore|GLEN.L|72.55
+Lonza|LONN.SW|58.12
+Swiss Re|SREN.SW|50.68
+BeOne Medicines|6160.HK|50.55
+Galderma|GALD.SW|49.67
+Holcim|HOLN.SW|46.96
+Givaudan|GIVN.SW|45.60
+Swisscom|SCMN.SW|43.70
+Sandoz|SDZ.SW|42.37
+STMicroelectronics|STMPA.PA|39.99
+Alcon|ALC.SW|37.83
+Schindler|SCHN.SW|36.95
+Sika|SIKA.SW|36.30
+Mettler-Toledo International|MTD|33.66
+Swiss Life|SLHN.SW|31.53
+DSM-Firmenich|DSFIR.AS|31.44
+Kuehne + Nagel International|KNIN.SW|29.96
+Helvetia Baloise|HBAN.SW|27.02
+SGS|SGSN.SW|24.49
+Amrize|AMRZ.SW|24.26
+Coca-Cola HBC|CCH.L|22.69
+Chocoladefabriken Lindt & Sprüngli|LISN.SW|22.65
+Geberit|GEBN.SW|22.55
+Straumann|STMN.SW|21.93
+Sonova|SOON.SW|21.91
+EMS-Chemie|EMSN.SW|21.29
+Amcor|AMCR|19.12
+Partners Group|PGHN.SW|17.73
+VAT Group|VACN.SW|16.39
+Julius Bär Gruppe|BAER.SW|15.14
+Logitech International|LOGN.SW|13.74
+The Swatch Group|UHR.SW|12.79
+Banque Cantonale Vaudoise|BCVN.SW|12.55
+Swiss Prime Site|SPSN.SW|12.51
+Transocean|RIG|11.89
+BELIMO|BEAN.SW|11.69
+On Holding|ONON|9.58
+Barry Callebaut|BARN.SW|8.49
+VZ Holding|VZN.SW|8.46
+PSP Swiss Property|PSPN.SW|7.87
+Accelleron Industries|ACLN.SW|7.80
+Aptiv|APTV|7.61
+Allwyn|ALWN.AT|7.52
+Ypsomed|YPSN.SW|7.41
+Avolta|AVOL.SW|7.40
+Sulzer|SUN.SW|7.27
+Flughafen Zürich|FHZN.SW|7.25
+Luzerner Kantonalbank|LUKN.SW|7.19
+BKW|BKW.SW|7.15
+SIG Group|SIGN.SW|7.13
+SFS Group|SFSN.SW|6.70
+Graubündner Kantonalbank|GRKP.SW|6.43

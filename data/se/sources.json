@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_wall",
+   "name": "위키백과, 발렌베리 가문",
+   "url": "https://en.wikipedia.org/wiki/Wallenberg_family"
+  },
+  {
+   "id": "w_investor",
+   "name": "위키백과, 인베스터 AB",
+   "url": "https://en.wikipedia.org/wiki/Investor_AB"
+  },
+  {
+   "id": "w_indu",
+   "name": "위키백과, 인두스트리베르덴",
+   "url": "https://en.wikipedia.org/wiki/Industrivärden"
+  },
+  {
+   "id": "w_persson",
+   "name": "위키백과, 스테판 페르손",
+   "url": "https://en.wikipedia.org/wiki/Stefan_Persson"
+  },
+  {
+   "id": "w_kamprad",
+   "name": "위키백과, 잉바르 캄프라드",
+   "url": "https://en.wikipedia.org/wiki/Ingvar_Kamprad"
+  },
+  {
+   "id": "w_stenbeck",
+   "name": "위키백과, 키네빅",
+   "url": "https://en.wikipedia.org/wiki/Kinnevik"
+  },
+  {
+   "id": "w_telia",
+   "name": "위키백과, 텔리아",
+   "url": "https://en.wikipedia.org/wiki/Telia_Company"
+  },
+  {
+   "id": "w_cg",
+   "name": "위키백과, 칼 16세 구스타프",
+   "url": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+  },
+  {
+   "id": "w_kris",
+   "name": "위키백과, 울프 크리스테르손",
+   "url": "https://en.wikipedia.org/wiki/Ulf_Kristersson"
+  },
+  {
+   "id": "w_ek",
+   "name": "위키백과, 다니엘 에크",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Ek"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

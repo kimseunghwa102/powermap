@@ -1,0 +1,88 @@
+{
+"_doc": "스위스 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "hoffmann",
+"rank": 1,
+"name": "호프만·외리 가문(로슈)",
+"owner": "호프만·외리 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "rupert",
+"rank": 2,
+"name": "루퍼트 가문(남아공·리치몬트)",
+"owner": "요한 루퍼트",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "state",
+"rank": 3,
+"name": "연방·주정부(스위스콤 등)",
+"owner": "스위스 연방",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "schindler",
+"rank": 4,
+"name": "쉰들러·보날리 가문",
+"owner": "쉰들러·보날리 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "kuehne",
+"rank": 5,
+"name": "퀴네 가문",
+"owner": "클라우스미하엘 퀴네",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "blocher",
+"rank": 6,
+"name": "블로허 가문(엠스케미)",
+"owner": "마그달레나 마르툴로-블로허",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "hayek",
+"rank": 7,
+"name": "하이에크 가문(스와치)",
+"owner": "닉 하이에크",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

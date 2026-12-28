@@ -1,0 +1,44 @@
+{
+"_doc": "파나마 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 3
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "motta",
+"rank": 1,
+"name": "모타 가문",
+"owner": "스탠리 모타",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "state",
+"rank": 2,
+"name": "국가(운하청 등)",
+"owner": "파나마 정부",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "mossack",
+"rank": 3,
+"name": "모색 폰세카(법률회사)",
+"owner": "위르겐 모색·라몬 폰세카",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

@@ -1,0 +1,88 @@
+{
+"_doc": "룩셈부르크 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "mittal",
+"rank": 1,
+"name": "미탈 가문(인도)",
+"owner": "락슈미 미탈",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "rocca",
+"rank": 2,
+"name": "로카 가문(테친트)",
+"owner": "파올로 로카",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "mohn",
+"rank": 3,
+"name": "모 가문(베르텔스만)",
+"owner": "모 가문",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "rupert",
+"rank": 4,
+"name": "루퍼트 가문(남아공)",
+"owner": "요한 루퍼트",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "eurnekian",
+"rank": 5,
+"name": "에우르네키안 가문(아르헨티나)",
+"owner": "에두아르도 에우르네키안",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "state",
+"rank": 6,
+"name": "룩셈부르크 국가",
+"owner": "룩셈부르크 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "fabri",
+"rank": 7,
+"name": "파브리·볼로레 가문(소크핀)",
+"owner": "위베르 파브리",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

@@ -1,0 +1,54 @@
+ASML|ASML.AS|511.70
+ING Groep|INGA.AS|83.05
+Prosus|PRX.AS|74.40
+NXP Semiconductors|NXPI|67.43
+Heineken|HEIA.AS|48.46
+Ferrovial|FER.MC|45.01
+Universal Music|UMG.AS|35.55
+Koninklijke Ahold Delhaize|AD.AS|33.66
+ABN AMRO Bank|ABN.AS|33.51
+ASM International|ASM.AS|32.28
+Adyen|ADYEN.AS|28.68
+Koninklijke Philips|PHIA.AS|28.47
+Nebius|NBIS|27.88
+NN Group|NN.AS|23.56
+Heineken Holding|HEIO.AS|23.26
+Wolters Kluwer|WKL.AS|23.20
+Euronext|ENX.PA|19.58
+Koninklijke KPN|KPN.AS|19.53
+HAL Trust|HAL.AS|17.85
+ASR Nederland|ASRNL.AS|17.80
+Exor|EXO.AS|16.31
+LyondellBasell Industries|LYB|15.23
+JBS|JBS|14.83
+Aegon|AGN.AS|13.04
+The Magnum Ice Cream Company|MICC.AS|12.49
+Akzo Nobel|AKZA.AS|12.31
+BE Semiconductor Industries|BESI.AS|12.12
+Qiagen|QGEN|10.08
+Stellantis|STLAM.MI|9.23
+Elastic|ESTC|8.26
+Randstad|RAND.AS|8.09
+Airtel Africa (Mobile Commerce)|AMC.L|7.92
+Koninklijke Vopak|VPK.AS|7.41
+CTP|CTPNV.AS|7.24
+SBM Offshore|SBMO.AS|6.85
+IMCD|IMCD.AS|6.31
+NEPI Rockcastle|NRP.JO|5.93
+Topicus.com|TOI.V|5.14
+Aalberts|AALB.AS|4.72
+Arcadis|ARCAD.AS|4.57
+Koninklijke BAM Groep|BAMNB.AS|3.97
+Van Lanschot Kempen|VLK.AS|2.81
+NewAmsterdam Pharma|NAMS|2.78
+Cementir|CEM.MI|2.63
+Koninklijke Heijmans|HEIJM.AS|2.58
+Basic-Fit|BFIT.AS|2.33
+TKH Group|TWEKA.AS|2.05
+Signify|LIGHT.AS|1.87
+Eurocommercial Properties|ECMPA.AS|1.81
+Corbion|CRBN.AS|1.61
+Redcare Pharmacy|RDC.DE|1.41
+uniQure|QURE|1.34
+Flow Traders|FLOW.AS|1.10
+Fugro|FUR.AS|1.02

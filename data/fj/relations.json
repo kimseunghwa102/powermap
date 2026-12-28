@@ -1,0 +1,50 @@
+{
+ "_doc": "피지 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "rabuka",
+    "person": "시티베니 라부카"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_rabuka",
+   "note": "총리(2022.12~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "bainimarama",
+    "person": "프랭크 바이니마라마"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_bai",
+   "note": "총리(2007~2022)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_fnpf",
+   "note": "FNPF는 정부가 이사를 임명하는 국가 연금기금"
+  }
+ ]
+}

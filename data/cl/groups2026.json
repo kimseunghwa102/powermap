@@ -1,0 +1,121 @@
+{
+"_doc": "칠레 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 10
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "luksic",
+"rank": 1,
+"name": "룩식 가문",
+"owner": "안드로니코 룩식",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "solari",
+"rank": 2,
+"name": "솔라리·델리오 가문(팔라벨라)",
+"owner": "솔라리 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "santander",
+"rank": 3,
+"name": "산탄데르(스페인)",
+"owner": "산탄데르",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "ponce",
+"rank": 4,
+"name": "폰세 레루 가문(SQM)",
+"owner": "훌리오 폰세 레루",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "enel",
+"rank": 5,
+"name": "에넬(이탈리아 국영)",
+"owner": "에넬",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "yarur",
+"rank": 6,
+"name": "야루르 가문(BCI)",
+"owner": "루이스 엔리케 야루르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "angelini",
+"rank": 7,
+"name": "안헬리니 가문",
+"owner": "로베르토 안헬리니",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "matte",
+"rank": 8,
+"name": "마테 가문",
+"owner": "엘리오도로 마테",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "paulmann",
+"rank": 9,
+"name": "파울만 가문(센코수드)",
+"owner": "호르스트 파울만",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "state",
+"rank": 10,
+"name": "국가(코델코 등)",
+"owner": "칠레 정부",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

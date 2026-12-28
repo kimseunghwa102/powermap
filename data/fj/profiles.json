@@ -1,0 +1,33 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_fnpf": {
+"name": "위키백과, 피지 국민연금",
+"url": "https://en.wikipedia.org/wiki/Fiji_National_Provident_Fund"
+},
+"w_fa": {
+"name": "위키백과, 피지항공",
+"url": "https://en.wikipedia.org/wiki/Fiji_Airways"
+},
+"w_rabuka": {
+"name": "위키백과, 시티베니 라부카",
+"url": "https://en.wikipedia.org/wiki/Sitiveni_Rabuka"
+},
+"w_bai": {
+"name": "위키백과, 프랭크 바이니마라마",
+"url": "https://en.wikipedia.org/wiki/Frank_Bainimarama"
+},
+"w_spse": {
+"name": "위키백과, 남태평양 증권거래소",
+"url": "https://en.wikipedia.org/wiki/South_Pacific_Stock_Exchange"
+}
+},
+"profiles": {
+"rabuka:시티베니 라부카": {
+"role": "총리",
+"holdings": [],
+"src": "w_rabuka",
+"checked": false
+}
+}
+}

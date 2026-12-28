@@ -1,0 +1,77 @@
+{
+"_doc": "뉴질랜드 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 6
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(전력 3사·에어뉴질랜드)",
+"owner": "뉴질랜드 정부",
+"ownerCorp": true,
+"affiliates": 6,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "morrison",
+"rank": 2,
+"name": "모리슨(인프라틸 운용)",
+"owner": "모리슨 앤 코",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "fonterra",
+"rank": 3,
+"name": "폰테라(낙농 조합)",
+"owner": "조합원 농가",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "braid",
+"rank": 4,
+"name": "메인프레이트(돈 브레이드)",
+"owner": "돈 브레이드",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "hart",
+"rank": 5,
+"name": "하트 가문",
+"owner": "그레이엄 하트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "todd",
+"rank": 6,
+"name": "토드 가문",
+"owner": "토드 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

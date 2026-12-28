@@ -1,0 +1,822 @@
+{
+ "_doc": "스페인 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "ortega",
+    "person": "아만시오 오르테가"
+   },
+   "b": {
+    "entity": "ortega",
+    "person": "마르타 오르테가"
+   },
+   "status": "current",
+   "source": "w_ortega",
+   "note": "부녀. 마르타 오르테가는 인디텍스 회장(2022~)"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "ortega",
+    "person": "아만시오 오르테가"
+   },
+   "b": {
+    "entity": "ortega",
+    "person": "故 로살리아 메라"
+   },
+   "status": "divorced",
+   "source": "w_ortega",
+   "note": "인디텍스 공동 창업자. 1986년 이혼"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "ortega",
+    "person": "故 로살리아 메라"
+   },
+   "b": {
+    "entity": "ortega",
+    "person": "산드라 오르테가 메라"
+   },
+   "status": "current",
+   "source": "w_ortega",
+   "note": "모녀"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "botin",
+    "person": "故 에밀리오 보틴"
+   },
+   "b": {
+    "entity": "botin",
+    "person": "아나 보틴"
+   },
+   "status": "current",
+   "source": "w_botin",
+   "note": "부녀. 아나 보틴은 산탄데르 회장(2014~)"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "펠리페 6세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "레티시아 왕비"
+   },
+   "status": "current",
+   "source": "w_felipe",
+   "note": "2004년 결혼"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "펠리페 6세"
+   },
+   "status": "current",
+   "source": "w_jc",
+   "note": "부자"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "소피아 왕비"
+   },
+   "status": "current",
+   "source": "w_jc",
+   "note": "1962년 결혼"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "크리스티나 공주"
+   },
+   "status": "current",
+   "source": "w_cristina",
+   "note": "부녀"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "크리스티나 공주"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "이냐키 우르단가린"
+   },
+   "status": "divorced",
+   "source": "w_cristina",
+   "note": "1997년 결혼, 2024년 이혼"
+  },
+  {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "sanchez",
+    "person": "페드로 산체스"
+   },
+   "b": {
+    "entity": "sanchez",
+    "person": "베고냐 고메스"
+   },
+   "status": "current",
+   "source": "w_sanchez",
+   "note": "2006년 결혼"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "sanchez",
+    "person": "페드로 산체스"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sanchez",
+   "note": "총리(2018~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "sanchez",
+    "person": "페드로 산체스"
+   },
+   "b": {
+    "entity": "psoe",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sanchez",
+   "note": "사회노동당 사무총장"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "rato",
+    "person": "로드리고 라토"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sepi",
+   "note": "부총리·경제장관(1996~2004)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "rato",
+    "person": "로드리고 라토"
+   },
+   "b": {
+    "entity": "pp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sepi",
+   "note": "국민당 소속"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sepi",
+   "note": "SEPI는 재무부 산하 국가 지주회사"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_josmanuelsoria",
+    "person": "José Manuel Soria"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "José Manuel Soria"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "rato",
+    "person": "로드리고 라토"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Rodrigo Rato"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_antoniohernndezman",
+    "person": "Antonio Hernández Mancha"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Antonio Hernández Mancha"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "royal",
+    "person": "필라르 공주(후안 카를로스 1세의 누나)"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Infanta Pilar, Duchess of Badajoz"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "royal",
+    "person": "이냐키 우르단가린"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Iñaki Urdangarin"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_franciscopaesa",
+    "person": "Francisco Paesa"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Francisco Paesa"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_lexcrivill",
+    "person": "Àlex Crivillé"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Àlex Crivillé"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_bertnosborne",
+    "person": "Bertín Osborne"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Bertín Osborne"
+  },
+  {
+   "id": "off_009",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pedroalmodvar",
+    "person": "페드로 알모도바르"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Pedro Almodóvar"
+  },
+  {
+   "id": "off_010",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_agustnalmodvar",
+    "person": "아구스틴 알모도바르"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Agustín Almodóvar"
+  },
+  {
+   "id": "off_011",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_imanolarias",
+    "person": "이마놀 아리아스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Imanol Arias"
+  },
+  {
+   "id": "off_012",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_mariovargasllosa",
+    "person": "마리오 바르가스 요사"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스 · 판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) · 판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Mario Vargas Llosa"
+  },
+  {
+   "id": "off_013",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_juanluiscebrin",
+    "person": "후안 루이스 세브리안"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Juan Luis Cebrián"
+  },
+  {
+   "id": "off_014",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_carmenlomana",
+    "person": "Carmen Lomana"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Carmen Lomana"
+  },
+  {
+   "id": "off_015",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_albertocortina",
+    "person": "Alberto Cortina"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alberto Cortina"
+  },
+  {
+   "id": "off_016",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_javierdelarosa",
+    "person": "Javier de la Rosa"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Javier de la Rosa"
+  },
+  {
+   "id": "off_017",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_miguelblesa",
+    "person": "Miguel Blesa"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Miguel Blesa"
+  },
+  {
+   "id": "off_018",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_eufemianofuentes",
+    "person": "Eufemiano Fuentes"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Eufemiano Fuentes"
+  },
+  {
+   "id": "off_019",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_carlosortegabusine",
+    "person": "Carlos Ortega"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Carlos Ortega"
+  },
+  {
+   "id": "off_020",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_xaviertrias",
+    "person": "Xavier Trias"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Xavier Trias"
+  },
+  {
+   "id": "off_021",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_franciscocorreasnc",
+    "person": "Francisco Correa Sánchez"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스 · 판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) · 판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Francisco Correa Sánchez"
+  },
+  {
+   "id": "off_022",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_danielmat",
+    "person": "Daniel Maté"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Daniel Maté"
+  },
+  {
+   "id": "off_023",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_joanlaporta",
+    "person": "호안 라포르타"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Joan Laporta"
+  },
+  {
+   "id": "off_024",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_juanvillalonga",
+    "person": "Juan Villalonga"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Juan Villalonga"
+  },
+  {
+   "id": "off_025",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_josmaracano",
+    "person": "José María Cano"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "José María Cano"
+  },
+  {
+   "id": "off_026",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_elcordobs",
+    "person": "El Cordobés"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "El Cordobés"
+  },
+  {
+   "id": "off_027",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_julioiglesias",
+    "person": "훌리오 이글레시아스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스 · 판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) · 판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Julio Iglesias"
+  },
+  {
+   "id": "off_028",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_inssastre",
+    "person": "Inés Sastre"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Inés Sastre"
+  },
+  {
+   "id": "off_029",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_fernandoalonso",
+    "person": "페르난도 알론소"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Fernando Alonso"
+  },
+  {
+   "id": "off_030",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_xaviergarcaalbiol",
+    "person": "Xavier García Albiol"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Xavier García Albiol"
+  },
+  {
+   "id": "off_031",
+   "type": "offshore",
+   "a": {
+    "entity": "royal",
+    "person": "후안 카를로스 1세"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Juan Carlos I"
+  },
+  {
+   "id": "off_032",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pepguardiola",
+    "person": "펩 과르디올라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Pep Guardiola"
+  },
+  {
+   "id": "off_033",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_miguelbos",
+    "person": "미겔 보세"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Miguel Bosé"
+  },
+  {
+   "id": "off_034",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_palomasanbasilio",
+    "person": "팔로마 산바실리오"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Paloma San Basilio"
+  },
+  {
+   "id": "off_035",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_josmaradolssamper",
+    "person": "José María Dols Samper"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "José María Dols Samper"
+  },
+  {
+   "id": "off_036",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_ricardobofill",
+    "person": "리카르도 보필"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기타. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ricardo Bofill"
+  },
+  {
+   "id": "off_037",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_santiagocalatrava",
+    "person": "산티아고 칼라트라바"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기타. 역외회사 보유 자체는 불법이 아님",
+   "en": "Santiago Calatrava"
+  }
+ ]
+}

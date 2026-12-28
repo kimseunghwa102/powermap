@@ -1,0 +1,95 @@
+{
+ "_doc": "뉴질랜드 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "luxon",
+    "person": "크리스토퍼 럭슨"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_luxon",
+   "note": "총리(2023.11~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "luxon",
+    "person": "크리스토퍼 럭슨"
+   },
+   "b": {
+    "entity": "national",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_luxon",
+   "note": "국민당 대표"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "ardern",
+    "person": "저신다 아던"
+   },
+   "b": {
+    "entity": "labour",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ardern",
+   "note": "노동당 대표·총리(2017~2023)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "key",
+    "person": "존 키"
+   },
+   "b": {
+    "entity": "national",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_key",
+   "note": "국민당 대표·총리(2008~2016)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "luxon",
+    "person": "크리스토퍼 럭슨"
+   },
+   "b": {
+    "entity": "state",
+    "person": "에어뉴질랜드"
+   },
+   "status": "current",
+   "source": "w_luxon",
+   "note": "에어뉴질랜드 최고경영자(2012~2019)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mixed",
+   "note": "정부가 전력 3사와 에어뉴질랜드 51% 이상을 보유"
+  }
+ ]
+}

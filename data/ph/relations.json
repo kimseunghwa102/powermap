@@ -1,0 +1,311 @@
+{
+ "_doc": "필리핀 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "sy",
+    "person": "故 헨리 시"
+   },
+   "b": {
+    "entity": "sy",
+    "person": "테레시타 시코손"
+   },
+   "status": "current",
+   "source": "w_sy",
+   "note": "부녀. 헨리 시(1924~2019)가 SM 창업"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "sy",
+    "person": "故 헨리 시"
+   },
+   "b": {
+    "entity": "sy",
+    "person": "한스 시"
+   },
+   "status": "current",
+   "source": "w_sy",
+   "note": "부자"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "gokongwei",
+    "person": "故 존 고콩웨이"
+   },
+   "b": {
+    "entity": "gokongwei",
+    "person": "랜스 고콩웨이"
+   },
+   "status": "current",
+   "source": "w_jg",
+   "note": "부자"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "marcos",
+    "person": "故 페르디난드 마르코스"
+   },
+   "b": {
+    "entity": "marcos",
+    "person": "이멜다 마르코스"
+   },
+   "status": "current",
+   "source": "w_imelda",
+   "note": "1954년 결혼"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "marcos",
+    "person": "故 페르디난드 마르코스"
+   },
+   "b": {
+    "entity": "marcos",
+    "person": "페르디난드 마르코스 주니어"
+   },
+   "status": "current",
+   "source": "w_bbm",
+   "note": "부자"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "marcos",
+    "person": "故 페르디난드 마르코스"
+   },
+   "b": {
+    "entity": "marcos",
+    "person": "이미 마르코스"
+   },
+   "status": "current",
+   "source": "w_imee",
+   "note": "부녀. 이미 마르코스는 상원의원"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "marcos",
+    "person": "페르디난드 마르코스 주니어"
+   },
+   "b": {
+    "entity": "marcos",
+    "person": "리자 아라네타마르코스"
+   },
+   "status": "current",
+   "source": "w_bbm",
+   "note": "1993년 결혼"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "duterte",
+    "person": "로드리고 두테르테"
+   },
+   "b": {
+    "entity": "duterte",
+    "person": "사라 두테르테"
+   },
+   "status": "current",
+   "source": "w_sara",
+   "note": "부녀"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "marcos",
+    "person": "페르디난드 마르코스 주니어"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_bbm",
+   "note": "대통령(2022~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "duterte",
+    "person": "사라 두테르테"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sara",
+   "note": "부통령(2022~)"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "marcos",
+    "person": "이미 마르코스"
+   },
+   "b": {
+    "entity": "senate",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_imee",
+   "note": "상원의원(2019~)"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "villar_p",
+    "person": "마누엘 비야르"
+   },
+   "b": {
+    "entity": "villar_p",
+    "person": "신시아 비야르"
+   },
+   "status": "current",
+   "source": "w_villar",
+   "note": "부부. 신시아 비야르는 상원의원"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "villar_p",
+    "person": "마누엘 비야르"
+   },
+   "b": {
+    "entity": "senate",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_villar",
+   "note": "상원의장(2006~2008)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "villar_p",
+    "person": "마누엘 비야르"
+   },
+   "b": {
+    "entity": "villar",
+    "person": "마누엘 비야르"
+   },
+   "status": "current",
+   "source": "w_villar",
+   "note": "비야르 랜드·비스타 랜드 창업"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "marcos",
+    "person": "이미 마르코스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Imee Marcos"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_irenemarcos",
+    "person": "Irene Marcos"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Irene Marcos"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_arthurtugade",
+    "person": "Arthur Tugade"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Arthur Tugade"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_andresbautista",
+    "person": "Andres Bautista"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Andres Bautista"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_dennisuy",
+    "person": "Dennis Uy"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Dennis Uy"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "razon",
+    "person": "엔리케 라존"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Enrique K. Razon"
+  }
+ ]
+}

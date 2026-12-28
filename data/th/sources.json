@@ -1,0 +1,64 @@
+{
+"sources": [
+{
+"id": "w_cp",
+"name": "위키백과, 짜런폭판 그룹",
+"url": "https://en.wikipedia.org/wiki/Charoen_Pokphand"
+},
+{
+"id": "w_dhanin",
+"name": "위키백과, 타닌 째라와논",
+"url": "https://en.wikipedia.org/wiki/Dhanin_Chearavanont"
+},
+{
+"id": "w_tcc",
+"name": "위키백과, 짜른 시리와타나팍디",
+"url": "https://en.wikipedia.org/wiki/Charoen_Sirivadhanabhakdi"
+},
+{
+"id": "w_cpb",
+"name": "위키백과, 왕실재산관리국",
+"url": "https://en.wikipedia.org/wiki/Crown_Property_Bureau"
+},
+{
+"id": "w_ptt",
+"name": "위키백과, PTT",
+"url": "https://en.wikipedia.org/wiki/PTT_Public_Company_Limited"
+},
+{
+"id": "w_thaksin",
+"name": "위키백과, 탁신 친나왓",
+"url": "https://en.wikipedia.org/wiki/Thaksin_Shinawatra"
+},
+{
+"id": "w_paetongtarn",
+"name": "위키백과, 패통탄 친나왓",
+"url": "https://en.wikipedia.org/wiki/Paetongtarn_Shinawatra"
+},
+{
+"id": "w_yingluck",
+"name": "위키백과, 잉락 친나왓",
+"url": "https://en.wikipedia.org/wiki/Yingluck_Shinawatra"
+},
+{
+"id": "w_anutin",
+"name": "위키백과, 아누틴 찬위라꾼",
+"url": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul"
+},
+{
+"id": "w_gulf",
+"name": "위키백과, 사랏 라따나와디",
+"url": "https://en.wikipedia.org/wiki/Sarath_Ratanavadi"
+},
+{
+"id": "w_central",
+"name": "위키백과, 센트럴 그룹",
+"url": "https://en.wikipedia.org/wiki/Central_Group"
+},
+{
+"id": "w_bbl",
+"name": "위키백과, 방콕 은행",
+"url": "https://en.wikipedia.org/wiki/Bangkok_Bank"
+}
+]
+}

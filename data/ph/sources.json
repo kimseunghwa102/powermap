@@ -1,0 +1,89 @@
+{
+ "sources": [
+  {
+   "id": "w_sy",
+   "name": "위키백과, 헨리 시",
+   "url": "https://en.wikipedia.org/wiki/Henry_Sy"
+  },
+  {
+   "id": "w_ayala",
+   "name": "위키백과, 아얄라 코퍼레이션",
+   "url": "https://en.wikipedia.org/wiki/Ayala_Corporation"
+  },
+  {
+   "id": "w_razon",
+   "name": "위키백과, 엔리케 라존",
+   "url": "https://en.wikipedia.org/wiki/Enrique_K._Razon"
+  },
+  {
+   "id": "w_smc",
+   "name": "위키백과, 라몬 앙",
+   "url": "https://en.wikipedia.org/wiki/Ramon_Ang"
+  },
+  {
+   "id": "w_jg",
+   "name": "위키백과, 존 고콩웨이",
+   "url": "https://en.wikipedia.org/wiki/John_Gokongwei"
+  },
+  {
+   "id": "w_lt",
+   "name": "위키백과, 루시오 탄",
+   "url": "https://en.wikipedia.org/wiki/Lucio_Tan"
+  },
+  {
+   "id": "w_mvp",
+   "name": "위키백과, 마누엘 판길리난",
+   "url": "https://en.wikipedia.org/wiki/Manuel_V._Pangilinan"
+  },
+  {
+   "id": "w_villar",
+   "name": "위키백과, 마누엘 비야르",
+   "url": "https://en.wikipedia.org/wiki/Manny_Villar"
+  },
+  {
+   "id": "w_bbm",
+   "name": "위키백과, 봉봉 마르코스",
+   "url": "https://en.wikipedia.org/wiki/Bongbong_Marcos"
+  },
+  {
+   "id": "w_imelda",
+   "name": "위키백과, 이멜다 마르코스",
+   "url": "https://en.wikipedia.org/wiki/Imelda_Marcos"
+  },
+  {
+   "id": "w_imee",
+   "name": "위키백과, 이미 마르코스",
+   "url": "https://en.wikipedia.org/wiki/Imee_Marcos"
+  },
+  {
+   "id": "w_duterte",
+   "name": "위키백과, 로드리고 두테르테",
+   "url": "https://en.wikipedia.org/wiki/Rodrigo_Duterte"
+  },
+  {
+   "id": "w_sara",
+   "name": "위키백과, 사라 두테르테",
+   "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

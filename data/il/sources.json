@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_ofer",
+   "name": "위키백과, 이단 오페르",
+   "url": "https://en.wikipedia.org/wiki/Idan_Ofer"
+  },
+  {
+   "id": "w_eofer",
+   "name": "위키백과, 에얄 오페르",
+   "url": "https://en.wikipedia.org/wiki/Eyal_Ofer"
+  },
+  {
+   "id": "w_federmann",
+   "name": "위키백과, 미하엘 페더만",
+   "url": "https://en.wikipedia.org/wiki/Michael_Federmann"
+  },
+  {
+   "id": "w_azrieli",
+   "name": "위키백과, 다비드 아즈리엘리",
+   "url": "https://en.wikipedia.org/wiki/David_Azrieli"
+  },
+  {
+   "id": "w_tshuva",
+   "name": "위키백과, 이츠하크 츄바",
+   "url": "https://en.wikipedia.org/wiki/Yitzhak_Tshuva"
+  },
+  {
+   "id": "w_strauss",
+   "name": "위키백과, 오프라 슈트라우스",
+   "url": "https://en.wikipedia.org/wiki/Ofra_Strauss"
+  },
+  {
+   "id": "w_netanyahu",
+   "name": "위키백과, 베냐민 네타냐후",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+  },
+  {
+   "id": "w_icl",
+   "name": "위키백과, ICL 그룹",
+   "url": "https://en.wikipedia.org/wiki/ICL_Group"
+  },
+  {
+   "id": "w_elbit",
+   "name": "위키백과, 엘빗 시스템스",
+   "url": "https://en.wikipedia.org/wiki/Elbit_Systems"
+  },
+  {
+   "id": "w_iai",
+   "name": "위키백과, 이스라엘 항공우주산업",
+   "url": "https://en.wikipedia.org/wiki/Israel_Aerospace_Industries"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

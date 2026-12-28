@@ -1,0 +1,71 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_wall": {
+"name": "위키백과, 발렌베리 가문",
+"url": "https://en.wikipedia.org/wiki/Wallenberg_family"
+},
+"w_investor": {
+"name": "위키백과, 인베스터 AB",
+"url": "https://en.wikipedia.org/wiki/Investor_AB"
+},
+"w_indu": {
+"name": "위키백과, 인두스트리베르덴",
+"url": "https://en.wikipedia.org/wiki/Industrivärden"
+},
+"w_persson": {
+"name": "위키백과, 스테판 페르손",
+"url": "https://en.wikipedia.org/wiki/Stefan_Persson"
+},
+"w_kamprad": {
+"name": "위키백과, 잉바르 캄프라드",
+"url": "https://en.wikipedia.org/wiki/Ingvar_Kamprad"
+},
+"w_stenbeck": {
+"name": "위키백과, 키네빅",
+"url": "https://en.wikipedia.org/wiki/Kinnevik"
+},
+"w_telia": {
+"name": "위키백과, 텔리아",
+"url": "https://en.wikipedia.org/wiki/Telia_Company"
+},
+"w_cg": {
+"name": "위키백과, 칼 16세 구스타프",
+"url": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
+},
+"w_kris": {
+"name": "위키백과, 울프 크리스테르손",
+"url": "https://en.wikipedia.org/wiki/Ulf_Kristersson"
+},
+"w_ek": {
+"name": "위키백과, 다니엘 에크",
+"url": "https://en.wikipedia.org/wiki/Daniel_Ek"
+}
+},
+"profiles": {
+"wallenberg:야코브 발렌베리": {
+"role": "인베스터 AB 회장",
+"holdings": [
+"인베스터 AB(재단 경유 의결권 과반)"
+],
+"src": "w_investor",
+"checked": false
+},
+"persson:스테판 페르손": {
+"role": "H&M 대주주",
+"holdings": [
+"H&M 과반(람스버리 경유)"
+],
+"src": "w_persson",
+"checked": false
+},
+"ek:다니엘 에크": {
+"role": "스포티파이 창업자",
+"holdings": [
+"스포티파이 약 15%"
+],
+"src": "w_ek",
+"checked": false
+}
+}
+}

@@ -1,0 +1,37 @@
+Saudi Aramco|2222.SR|1694.0
+Al Rajhi Bank|1120.SR|94.27
+Ma'aden|1211.SR|57.42
+The Saudi National Bank|1180.SR|57.07
+Saudi Telecom Company|7010.SR|54.39
+SABIC|2010.SR|38.68
+ACWA Power|2082.SR|34.32
+Riyad Bank|1010.SR|21.11
+Dr. Sulaiman Al Habib Medical|4013.SR|18.49
+Saudi Electricity|5110.SR|17.53
+The Saudi British Bank (SAB)|1060.SR|17.26
+Alinma Bank|1150.SR|16.75
+SABIC Agri-Nutrients (SAFCO)|2020.SR|13.83
+Elm Company|7203.SR|13.24
+Etihad Etisalat (Mobily)|7020.SR|12.27
+Kingdom Holding|4280.SR|12.22
+Banque Saudi Fransi|1050.SR|12.09
+Arab National Bank|1080.SR|11.08
+Almarai|2280.SR|10.67
+Bank Albilad|1140.SR|7.95
+Petro Rabigh|2380.SR|7.61
+solutions by stc (AICS)|7202.SR|6.01
+Umm Al Qura Development|4325.SR|5.85
+Bupa Arabia|8210.SR|5.78
+Dar Al Arkan|4300.SR|5.64
+Tawuniya|8010.SR|5.48
+Jabal Omar Development|4250.SR|5.43
+ADES Holding|2382.SR|4.86
+Jarir|4190.SR|4.84
+Luberef|2223.SR|4.67
+Bahri|4030.SR|4.58
+Yanbu National Petrochemical (Yansab)|2290.SR|4.57
+Saudi Investment Bank|1030.SR|4.15
+Riyadh Cables|4142.SR|3.65
+Bank AlJazira|1020.SR|3.48
+SAL Saudi Logistics|4263.SR|3.36
+Makkah Construction & Development|4100.SR|3.32

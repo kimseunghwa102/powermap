@@ -1,0 +1,55 @@
+Petrobras|PBR|105.55
+Itaú Unibanco|ITUB|76.82
+Nu Holdings|NU.US|64.88
+JBS N.V.|JBS.US|45.52
+Vale|VALE|41.32
+Ambev|ABEV|40.07
+BTG Pactual|BPAC3.SA|39.59
+Banco Santander Brasil|BSBR|36.09
+WEG|WEGE3.SA|34.98
+Banco Bradesco|BBD|28.13
+Itaúsa|ITSA3.SA|26.09
+AXIA Energia (ex-Eletrobras)|AXIA3.SA|21.51
+Telefonica Brasil|VIV|20.43
+Klabin|KLBN11.SA|17.69
+Sabesp|SBS|17.24
+Embraer|EMBJ|14.59
+Banco do Brasil|BBAS3.SA|14.59
+Rede D'Or Sao Luiz|RDOR3.SA|14.06
+B3|B3SA3.SA|13.51
+BB Seguridade|BBSE3.SA|12.46
+Suzano|SUZ|10.51
+TIM S.A.|TIMB|9.24
+CPFL Energia|CPFE3.SA|8.62
+Gerdau|GGB|8.59
+XP Inc.|XP.US|8.31
+COPEL|ELPC|8.01
+Prio (Petro Rio)|PRIO3.SA|7.92
+Equatorial Energia|EQTL3.SA|7.78
+Taesa|TAEE11.SA|7.12
+ENGIE Brasil|EGIE3.SA|6.56
+Ultrapar|UGP|6.00
+Localiza|RENT3.SA|5.72
+Cemig|CIG|5.43
+Energisa|ENGI3.SA|5.37
+Rumo|RAIL3.SA|5.20
+RaiaDrogasil|RADL3.SA|4.96
+CSN Mineração|CMIN3.SA|4.60
+Porto Seguro|PSSA3.SA|4.57
+MBRF (Marfrig)|MBRF3.SA|4.46
+TOTVS|TOTS3.SA|3.09
+Comgás|CGAS5.SA|2.59
+Multiplan|MULT3.SA|2.43
+Sendas (Assaí)|ASAI3.SA|2.32
+PagSeguro|PAGS.US|2.18
+Cosan|CSAN3.SA|2.17
+Inter & Co|INTR.US|1.79
+Sanepar|SAPR4.SA|1.75
+StoneCo|STNE.US|1.72
+OdontoPrev|ODPV3.SA|1.59
+Lojas Renner|LREN3.SA|1.44
+Agibank|AGBK.US|1.38
+Magazine Luiza|MGLU3.SA|1.23
+Celesc|CLSC4.SA|1.13
+IMC Rare Earths|IMC.US|1.07
+Afya|AFYA.US|1.06

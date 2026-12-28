@@ -1,0 +1,85 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_sy": {
+"name": "위키백과, 헨리 시",
+"url": "https://en.wikipedia.org/wiki/Henry_Sy"
+},
+"w_ayala": {
+"name": "위키백과, 아얄라 코퍼레이션",
+"url": "https://en.wikipedia.org/wiki/Ayala_Corporation"
+},
+"w_razon": {
+"name": "위키백과, 엔리케 라존",
+"url": "https://en.wikipedia.org/wiki/Enrique_K._Razon"
+},
+"w_smc": {
+"name": "위키백과, 라몬 앙",
+"url": "https://en.wikipedia.org/wiki/Ramon_Ang"
+},
+"w_jg": {
+"name": "위키백과, 존 고콩웨이",
+"url": "https://en.wikipedia.org/wiki/John_Gokongwei"
+},
+"w_lt": {
+"name": "위키백과, 루시오 탄",
+"url": "https://en.wikipedia.org/wiki/Lucio_Tan"
+},
+"w_mvp": {
+"name": "위키백과, 마누엘 판길리난",
+"url": "https://en.wikipedia.org/wiki/Manuel_V._Pangilinan"
+},
+"w_villar": {
+"name": "위키백과, 마누엘 비야르",
+"url": "https://en.wikipedia.org/wiki/Manny_Villar"
+},
+"w_bbm": {
+"name": "위키백과, 봉봉 마르코스",
+"url": "https://en.wikipedia.org/wiki/Bongbong_Marcos"
+},
+"w_imelda": {
+"name": "위키백과, 이멜다 마르코스",
+"url": "https://en.wikipedia.org/wiki/Imelda_Marcos"
+},
+"w_imee": {
+"name": "위키백과, 이미 마르코스",
+"url": "https://en.wikipedia.org/wiki/Imee_Marcos"
+},
+"w_duterte": {
+"name": "위키백과, 로드리고 두테르테",
+"url": "https://en.wikipedia.org/wiki/Rodrigo_Duterte"
+},
+"w_sara": {
+"name": "위키백과, 사라 두테르테",
+"url": "https://en.wikipedia.org/wiki/Sara_Duterte"
+}
+},
+"profiles": {
+"razon:엔리케 라존": {
+"role": "ICTSI·블룸베리 회장",
+"holdings": [
+"ICTSI 과반"
+],
+"src": "w_razon",
+"checked": false
+},
+"smc:라몬 앙": {
+"role": "산미구엘 회장",
+"holdings": [],
+"src": "w_smc",
+"checked": false
+},
+"pangilinan:마누엘 판길리난": {
+"role": "퍼스트퍼시픽·PLDT·메랄코 회장",
+"holdings": [],
+"src": "w_mvp",
+"checked": false
+},
+"marcos:페르디난드 마르코스 주니어": {
+"role": "대통령",
+"holdings": [],
+"src": "w_bbm",
+"checked": false
+}
+}
+}

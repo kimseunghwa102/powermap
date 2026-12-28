@@ -1,0 +1,143 @@
+{
+"_doc": "스페인 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "ortega",
+"rank": 1,
+"name": "오르테가 가문(인디텍스)",
+"owner": "아만시오 오르테가",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "botin",
+"rank": 2,
+"name": "보틴 가문(산탄데르)",
+"owner": "아나 보틴",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "caixa",
+"rank": 3,
+"name": "라카이샤 재단(크리테리아)",
+"owner": "라카이샤 은행재단",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "state",
+"rank": 4,
+"name": "국가(SEPI·에나이레)",
+"owner": "스페인 정부",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "perez",
+"rank": 5,
+"name": "플로렌티노 페레스(ACS)",
+"owner": "플로렌티노 페레스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "entrecanales",
+"rank": 6,
+"name": "엔트레카날레스 가문(아시오나)",
+"owner": "호세 마누엘 엔트레카날레스",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "mapfre",
+"rank": 7,
+"name": "마프레 재단",
+"owner": "마프레 재단",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "puig",
+"rank": 8,
+"name": "푸이그 가문",
+"owner": "마르크 푸이그",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "grifols",
+"rank": 9,
+"name": "그리폴스 가문",
+"owner": "그리폴스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "slim",
+"rank": 10,
+"name": "슬림 가문(멕시코)",
+"owner": "카를로스 슬림",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "escarrer",
+"rank": 11,
+"name": "에스카레르 가문(멜리아)",
+"owner": "가브리엘 에스카레르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "roig",
+"rank": 12,
+"name": "로이그 가문(메르카도나)",
+"owner": "후안 로이그",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

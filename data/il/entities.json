@@ -1,0 +1,198 @@
+{
+ "_doc": "이스라엘 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "이스라엘 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "knesset",
+   "name": "크네세트(의회)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "이스라엘 단원제 의회(120석)",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "likud",
+   "name": "리쿠드당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "우파 정당. 베냐민 네타냐후가 대표",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "netanyahu",
+   "name": "네타냐후 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "베냐민 네타냐후(총리 1996~1999, 2009~2021, 2022~). 부친 벤시온 네타냐후는 역사학자",
+   "pol": true
+  },
+  {
+   "id": "gallant",
+   "name": "요아브 갈란트",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 국방장관(2022~2024)",
+   "pol": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_teddysagi",
+   "name": "Teddy Sagi",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. a London-based Israeli billionaire businessma"
+  },
+  {
+   "id": "offp_jacobengel",
+   "name": "Jacob Engel",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli businessman active in the African min"
+  },
+  {
+   "id": "offp_dangertler",
+   "name": "Dan Gertler",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli billionaire businessman, founder and"
+  },
+  {
+   "id": "offp_jacobweinroth",
+   "name": "Jacob Weinroth",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli attorney, founding partner of Dr. J."
+  },
+  {
+   "id": "offp_levavnerovichlevie",
+   "name": "Lev Avnerovich Leviev",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli businessman, philanthropist, investor"
+  },
+  {
+   "id": "offp_benysteinmetz",
+   "name": "Beny Steinmetz",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli businessman, with diamond-mining, eng"
+  },
+  {
+   "id": "offp_markscheinberg",
+   "name": "마크 쉐인버그",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founders of PokerStars"
+  },
+  {
+   "id": "offp_nirbarkat",
+   "name": "Nir Barkat",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former mayor of Jerusalem and current member"
+  },
+  {
+   "id": "offp_haimramon",
+   "name": "Haim Ramon",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Vice Prime Minister of Israel"
+  },
+  {
+   "id": "offp_moshehogeg",
+   "name": "Moshe Hogeg",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli businessperson"
+  },
+  {
+   "id": "offp_eytanstibbe",
+   "name": "Eytan Stibbe",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli businessperson and astronaut"
+  },
+  {
+   "id": "offp_arnonmilchan",
+   "name": "아넌 밀천",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Israeli billionaire and film producer"
+  }
+ ]
+}

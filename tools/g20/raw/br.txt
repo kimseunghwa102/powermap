@@ -1,55 +1,105 @@
-Petrobras|PBR|105.55
-Itaú Unibanco|ITUB|76.82
+Petrobras|PBR|100.61
+Itaú Unibanco|ITUB|81.49
 Nu Holdings|NU.US|64.88
+BTG Pactual|BPAC3.SA|46.75
 JBS N.V.|JBS.US|45.52
-Vale|VALE|41.32
-Ambev|ABEV|40.07
-BTG Pactual|BPAC3.SA|39.59
-Banco Santander Brasil|BSBR|36.09
-WEG|WEGE3.SA|34.98
-Banco Bradesco|BBD|28.13
-Itaúsa|ITSA3.SA|26.09
-AXIA Energia (ex-Eletrobras)|AXIA3.SA|21.51
-Telefonica Brasil|VIV|20.43
-Klabin|KLBN11.SA|17.69
-Sabesp|SBS|17.24
-Embraer|EMBJ|14.59
+Vale|VALE|41.51
+Ambev|ABEV|40.91
+WEG|WEGE3.SA|34.97
+Itaúsa|ITSA3.SA|25.67
+Banco Bradesco|BBD|25.54
+AXIA Energia (ex-Eletrobras)|AXIA3.SA|24.94
+Telefonica Brasil|VIV|20.42
+Banco Santander Brasil|BSBR|17.89
+Sabesp|SBS|17.11
 Banco do Brasil|BBAS3.SA|14.59
-Rede D'Or Sao Luiz|RDOR3.SA|14.06
-B3|B3SA3.SA|13.51
+Embraer|EMBJ|14.55
+Rede D'Or Sao Luiz|RDOR3.SA|14.09
+B3|B3SA3.SA|13.52
 BB Seguridade|BBSE3.SA|12.46
-Suzano|SUZ|10.51
-TIM S.A.|TIMB|9.24
+Suzano|SUZ|10.54
+Caixa Seguridade|CXSE3.SA|9.99
+Eneva|ENEV3.SA|9.20
+TIM S.A.|TIMB|9.18
 CPFL Energia|CPFE3.SA|8.62
-Gerdau|GGB|8.59
 XP Inc.|XP.US|8.31
-COPEL|ELPC|8.01
-Prio (Petro Rio)|PRIO3.SA|7.92
-Equatorial Energia|EQTL3.SA|7.78
-Taesa|TAEE11.SA|7.12
-ENGIE Brasil|EGIE3.SA|6.56
-Ultrapar|UGP|6.00
+Gerdau|GGB|8.12
+COPEL|ELPC|7.99
+Prio (Petro Rio)|PRIO3.SA|7.93
+Equatorial Energia|EQTL3.SA|7.76
+Bradsaúde|SAUD3.SA|7.63
+Vibra Energia|VBBR3.SA|6.80
+ENGIE Brasil|EGIE3.SA|6.57
+Cemig|CIG|6.56
+Ultrapar|UGP|5.98
 Localiza|RENT3.SA|5.72
-Cemig|CIG|5.43
-Energisa|ENGI3.SA|5.37
+Motiva (ex-CCR)|MOTV3.SA|5.64
 Rumo|RAIL3.SA|5.20
 RaiaDrogasil|RADL3.SA|4.96
 CSN Mineração|CMIN3.SA|4.60
 Porto Seguro|PSSA3.SA|4.57
 MBRF (Marfrig)|MBRF3.SA|4.46
-TOTVS|TOTS3.SA|3.09
-Comgás|CGAS5.SA|2.59
-Multiplan|MULT3.SA|2.43
-Sendas (Assaí)|ASAI3.SA|2.32
+Naturgy CEG|CEGR3.SA|4.16
+Copasa|CSMG3.SA|3.87
+ISA Energia Brasil|ISAE4.SA|3.74
+Energisa|ENGI3.SA|3.38
+TOTVS|TOTS3.SA|3.10
+MRS Logística|MRSA3B.SA|3.08
+Klabin|KLBN11.SA|3.04
+Hypera|HYPE3.SA|2.78
+Compass Gás e Energia|PASS3.SA|2.73
+Comgás|CGAS5.SA|2.58
+Metalúrgica Gerdau|GOAU4.SA|2.50
+Multiplan|MULT3.SA|2.44
+Allos|ALOS3.SA|2.41
+Taesa|TAEE11.SA|2.38
+Sendas (Assaí)|ASAI3.SA|2.33
+Rede Energia|REDE3.SA|2.29
+Auren Energia|AURE3.SA|2.22
 PagSeguro|PAGS.US|2.18
 Cosan|CSAN3.SA|2.17
-Inter & Co|INTR.US|1.79
-Sanepar|SAPR4.SA|1.75
+Smart Fit|SMFT3.SA|2.15
+Fleury|FLRY3.SA|2.10
+Coelba|CEEB3.SA|2.08
+Alupar|ALUP3.SA|1.90
+Banco do Nordeste|BNBR3.SA|1.86
+Sanepar|SAPR4.SA|1.82
+Inter & Co|INTR.US|1.80
+Equatorial Pará|EQPA3.SA|1.77
+Orizon|ORVR3.SA|1.74
+Grupo Mateus|GMAT3.SA|1.74
 StoneCo|STNE.US|1.72
 OdontoPrev|ODPV3.SA|1.59
+Cyrela|CYRE3.SA|1.53
+SLC Agrícola|SLCE3.SA|1.50
+Cury|CURY3.SA|1.46
+GPS Participações|GGPS3.SA|1.44
 Lojas Renner|LREN3.SA|1.44
+Elektro|EKTR4.SA|1.44
 Agibank|AGBK.US|1.38
+CBA (Alumínio)|CBAV3.SA|1.32
 Magazine Luiza|MGLU3.SA|1.23
-Celesc|CLSC4.SA|1.13
-IMC Rare Earths|IMC.US|1.07
-Afya|AFYA.US|1.06
+BTG Pactual Logística FII|BTLG11.SA|1.20
+Iguatemi|IGTI11.SA|1.20
+JHSF|JHSF3.SA|1.14
+Banco ABC Brasil|ABCB4.SA|1.12
+Alpargatas|ALPA4.SA|1.09
+Celesc|CLSC4.SA|1.08
+IMC Rare Earths|IMC.US|1.08
+Afya|AFYA.US|1.07
+Banrisul|BRSR6.SA|1.04
+Casan|CASN3.SA|1.02
+Bradespar|BRAP3.SA|1.02
+Três Tentos|TTEN3.SA|1.01
+Energisa Mato Grosso|ENMT4.SA|1.01
+Banco Mercantil do Brasil|BMEB4.SA|1.00
+Natura|NATU3.SA|0.99
+Frasle Mobility|FRAS3.SA|0.97
+Usiminas|USIM5.SA|0.97
+São Martinho|SMTO3.SA|0.95
+Schulz|SHUL4.SA|0.95
+Intelbras|INTB3.SA|0.92
+M. Dias Branco|MDIA3.SA|0.91
+Equatorial Maranhão|EQMA3B.SA|0.88
+Brava Energia|BRAV3.SA|0.88
+Direcional|DIRR3.SA|0.86

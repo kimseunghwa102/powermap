@@ -1,0 +1,40 @@
+International Holding Company|IHC.AD|183.89
+ADNOC Gas|ADNOCGAS.AD|77.50
+Emirates NBD Bank|EMIRATESNBD.DU|67.59
+First Abu Dhabi Bank|FAB.AD|65.70
+Emirates Telecommunications (e&)|ETISALAT.AD|61.19
+Abu Dhabi Commercial Bank|ADCB.AD|41.06
+Dubai Electricity and Water Authority|DEWA.DU|40.44
+Emaar Properties|EMAAR.DU|34.99
+ADNOC Drilling|ADNOCDRILL.AD|26.00
+Abu Dhabi Islamic Bank|ADIB.AD|22.88
+Dubai Islamic Bank|DIB.DU|21.65
+Aldar Properties|ALDAR.AD|20.75
+Borouge|BOROUGE.AD|20.64
+Alpha Dhabi|ALPHADHABI.AD|20.31
+ADNOC Logistics & Services|ADNOCLS.AD|18.84
+Emirates Integrated Telecom (du)|DU.DU|18.54
+Mashreqbank|MASQ.DU|17.43
+Emaar Development|EMAARDEV.DU|16.03
+Modon|MODON.AD|14.91
+ADNOC Distribution|ADNOCDIST.AD|13.54
+Salik|SALIK.DU|12.42
+Pure Health|PUREHEALTH.AD|8.53
+MBME Group|MBME.AD|8.07
+Commercial Bank of Dubai|CBD.DU|7.97
+Talabat|TALABAT.DU|7.42
+Air Arabia|AIRARABIA.DU|6.67
+Two Point Zero|2POINTZERO.AD|6.34
+National Bank of Ras Al-Khaimah|RAKBANK.AD|6.30
+Americana Restaurants|AMR.AD|5.86
+NMDC|NMDC.AD|5.72
+Parkin|PARKIN.DU|5.51
+Presight AI|PRESIGHT.AD|5.42
+Fertiglobe|FERTIGLB.AD|5.21
+VEON|VEON|5.17
+Dubai Investments|DIC.DU|4.82
+Dubai Residential REIT|DUBAIRESI.DU|4.73
+TECOM|TECOM.DU|4.70
+Emirates Central Cooling (Empower)|EMPOWER.DU|4.57
+Agility Global|AGILITY.AD|4.11
+Sharjah Islamic Bank|SIB.AD|3.79

@@ -1,0 +1,88 @@
+{
+"_doc": "이스라엘 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "federmann",
+"rank": 1,
+"name": "페더만 가문",
+"owner": "미하엘 페더만",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "ofer",
+"rank": 2,
+"name": "오페르 가문(이단 오페르)",
+"owner": "이단 오페르",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "azrieli",
+"rank": 3,
+"name": "아즈리엘리 가문",
+"owner": "다나 아즈리엘리",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "tshuva",
+"rank": 4,
+"name": "츄바 가문(델렉)",
+"owner": "이츠하크 츄바",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "strauss",
+"rank": 5,
+"name": "슈트라우스 가문",
+"owner": "오프라 슈트라우스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "fattal",
+"rank": 6,
+"name": "파탈 가문",
+"owner": "다비드 파탈",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "state",
+"rank": 7,
+"name": "국가(국영 방산·전력)",
+"owner": "이스라엘 정부",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+}
+]
+}

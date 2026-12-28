@@ -6,7 +6,8 @@ LEAK={'PA':'파나마 페이퍼스(2016)','PR':'파라다이스 페이퍼스(201
 CAT={'HS':'국가원수','HG':'정부 수반','PO':'정치인·공직자','RL':'정치인 가족·측근','BZ':'기업인','SP':'스포츠','MD':'연예·미디어','CR':'범죄 연루 혐의자','OR':'기업·기관','RG':'종교 단체 관계자','OT':'기타'}
 SEC={'HS':'정관계','HG':'정관계','PO':'정관계','RL':'정관계','BZ':'금융','SP':'미디어','MD':'미디어','CR':'기타','OR':'기타','RG':'기타','OT':'기타'}
 OFFC='#b46cff'
-MAN={'Vinod Adani':('in','adani','비노드 아다니'),'K P Singh':('in','dlf','K. P. 싱'),'Jorge Macri':('ar','macri','호르헤 마크리'),'Mauricio Macri':('ar','macripol','마우리시오 마크리'),
+MAN={'Idan Ofer':('il','ofer','이단 오페르'),'Eyal Ofer':('il','ofer','에얄 오페르'),'Khalifa bin Zayed Al Nahyan':('ae','zayed','故 칼리파 빈 자이드'),'Mohammed bin Rashid Al Maktoum':('ae','rashid','무함마드 빈 라시드'),
+'Infanta Pilar, Duchess of Badajoz':('es','royal','필라르 공주(후안 카를로스 1세의 누나)'),'Ramón Fonseca Mora':('pa','fonseca','라몬 폰세카 모라'),'Jürgen Mossack':('pa','mossack','위르겐 모색'),'Vinod Adani':('in','adani','비노드 아다니'),'K P Singh':('in','dlf','K. P. 싱'),'Jorge Macri':('ar','macri','호르헤 마크리'),'Mauricio Macri':('ar','macripol','마우리시오 마크리'),
 'Zulema María Eva Menem':('ar','hx_menem','술레마 메넴'),'Mohd Nazifuddin Najib':('my','razak','모드 나지푸딘 나집'),'Boris Romanovich Rotenberg':('ru','rotenberg','보리스 로텐베르크'),
 'Arkady Rotenberg':('ru','rotenberg','아르카디 로텐베르크'),'Mikhail Gutseriyev':('ru','gutseriev','미하일 구체리예프'),'Siemens':('de','siemens','지멘스'),'Sixt':('de','sixt','식스트'),
 'Stephen Bronfman':('ca','hx_bronfman','스티븐 브론프먼'),'Lino Saputo':('ca','saputo','리노 사푸토'),'Nike, Inc.':('us','nike','나이키'),'Amazon (company)':('us','amazon','아마존'),

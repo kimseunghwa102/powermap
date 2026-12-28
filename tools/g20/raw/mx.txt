@@ -1,30 +1,100 @@
-Grupo México|GMEXICOB.MX|82.86
-America Movil|AMXB.MX|76.06
-FEMSA|FEMSAUBD.MX|43.53
-Walmex|WALMEX.MX|42.01
-Banorte|GFNORTEO.MX|28.33
+Grupo México|GMEXICOB.MX|83.50
+América Móvil|AMXB.MX|75.95
+Walmex|WALMEX.MX|42.85
+FEMSA|FEMSAUBD.MX|37.44
+Banorte|GFNORTEO.MX|28.36
 Coca-Cola FEMSA|KOFUBL.MX|23.59
-Fresnillo|FRES.L|22.09
-Arca Continental|AC.MX|21.55
+Fresnillo|FRES.L|21.81
+Arca Continental|AC.MX|21.51
 Grupo Carso|GCARSOA1.MX|19.43
-Grupo Bimbo|BIMBOA.MX|16.69
+Grupo Bimbo|BIMBOA.MX|16.64
 Industrias Peñoles|PE&OLES.MX|14.12
-Grupo Aeroportuario del Pacífico|GAPB.MX|13.30
-Cemex|CEMEXCPO.MX|13.20
-Grupo Financiero Inbursa|GFINBURO.MX|12.90
-BBB Foods (Tiendas 3B)|TBBB.US|7.75
-ASUR|ASURB.MX|7.75
-Vista Energy|VISTAA.MX|5.69
-Kimberly-Clark de México|KIMBERA.MX|5.49
-Gruma|GRUMAB.MX|5.21
+Grupo Aeroportuario del Pacífico|GAPB.MX|13.33
+Cemex|CEMEXCPO.MX|13.31
+Grupo Financiero Inbursa|GFINBURO.MX|12.91
+GMéxico Transportes|GMXT.MX|10.62
+BBB Foods (Tiendas 3B)|TBBB.US|8.14
+ASUR|ASURB.MX|7.77
+FIBRA Prologis|FIBRAPL14.MX|7.54
+El Puerto de Liverpool|LIVEPOLC1.MX|7.11
+FIBRA UNO|FUNO11.MX|7.03
+PINFRA|PINFRA.MX|6.79
+Sigma Foods|SIGMAFA.MX|6.07
+IDEAL|IDEALB1.MX|5.96
+Vista Energy|VISTAA.MX|5.74
+Kimberly-Clark de México|KIMBERA.MX|5.58
+Grupo Comercial Chedraui|CHDRAUIB.MX|5.31
+Gruma|GRUMAB.MX|5.22
 OMA|OMAB.MX|4.81
-Grupo Simec|SIMECB.MX|3.64
-Vesta|VESTA.MX|3.38
-Banco del Bajío|BBAJIOO.MX|3.28
-Gentera|GENTERA.MX|3.18
-Megacable|MEGACPO.MX|2.81
-Grupo Aeromexico|AEROMEX.MX|2.78
-Becle (Jose Cuervo)|CUERVO.MX|2.34
-Esentia Energy Systems|ESENTIAII.MX|1.36
+Opsimex (Sites)|FSITES20.MX|4.44
+Fibra Mty|FMTY14.MX|4.14
+Quálitas|Q.MX|3.94
+Corporación Moctezuma|CMOCTEZ.MX|3.70
+Soriana|SORIANAB.MX|3.53
+Grupo Simec|SIMECB.MX|3.52
+Industrias CH|ICHB.MX|3.44
+Vesta|VESTA.MX|3.40
+Banco del Bajío|BBAJIOO.MX|3.29
+Gentera|GENTERA.MX|3.19
+Fibra Educa|EDUCA18.MX|3.08
+GCC|GCC.MX|2.82
+Megacable|MEGACPO.MX|2.78
+Grupo Aeromexico|AEROMEX.MX|2.61
+Regional|RA.MX|2.56
+Fibra Danhos|DANHOS13.MX|2.42
+Becle (Jose Cuervo)|CUERVO.MX|2.35
+Alsea|ALSEA.MX|2.30
+Corporativo Fragua|FRAGUAB.MX|2.27
+Fibra SOMA|SOMA21.MX|2.20
+Fibra Next|NEXT25.MX|1.97
+FIBRA Macquarie|FIBRAMQ12.MX|1.77
+Sinda|SIND.US|1.77
+Grupo Profuturo|GPROFUT.MX|1.72
+Orbia|ORBIA.MX|1.67
+La Comer|LACOMERUBC.MX|1.65
+Grupo Gigante|GIGANTE.MX|1.63
+Sitios Latinoamérica|LASITE.MX|1.55
+Alpek|ALPEKA.MX|1.52
+Corporativo GBM|GBMO.MX|1.45
+Grupo Lamosa|LAMOSA.MX|1.42
+Esentia Energy Systems|ESENTIAII.MX|1.37
+FCFE18|FCFE18.MX|1.36
+Fibra Nova|FNOVA17.MX|1.33
+Infraestructura Viable|FVIA16.MX|1.32
+México Infrastructure Partners|FEXI21.MX|1.26
+Kuo|KUOB.MX|1.22
+GNP Seguros|GNP.MX|1.15
 BMV|BOLSAA.MX|1.11
-Televisa|TLEVISACPO.MX|1.06
+Televisa|TLEVISACPO.MX|1.07
+Volaris|VOLARA.MX|0.97
+RLH Properties|RLHA.MX|0.94
+CIE|CIEB.MX|0.90
+INVEX|INVEXA.MX|0.87
+Grupo Herdez|HERDEZ.MX|0.84
+Cydsa|CYDSASAA.MX|0.82
+Palacio de Hierro|GPH1.MX|0.80
+DINE|DINEB.MX|0.73
+Grupo Posadas|POSADASA.MX|0.73
+Genomma Lab|LABB.MX|0.65
+Actinver|ACTINVRB.MX|0.57
+Axtel|AXTELCPO.MX|0.55
+Betterware|BWMX.US|0.55
+FMX23|FMX23.MX|0.51
+Fibra Shop|FSHOP13.MX|0.48
+Vinte|VINTE.MX|0.47
+Nemak|NEMAKA.MX|0.46
+Ollamani|AGUILASCPO.MX|0.40
+Acosta Verde|GAVA.MX|0.37
+Rotoplas|AGUA.MX|0.34
+Traxión|TRAXIONA.MX|0.34
+Cultiba|CULTIBAB.MX|0.33
+FIBRA Storage|STORAGE18.MX|0.33
+Fibra Hotelera|FIHO12.MX|0.31
+Consorcio ARA|ARA.MX|0.31
+Controladora Axtel|CTAXTELA.MX|0.30
+PASA|PASAB.MX|0.29
+FHipo|FHIPO14.MX|0.27
+Médica Sur|MEDICAB.MX|0.27
+GISSA|GISSAA.MX|0.23
+Fibra Plus|FPLUS16.MX|0.22
+Gicsa|GICSAB.MX|0.21

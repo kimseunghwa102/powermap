@@ -1,8 +1,8 @@
 W='https://en.wikipedia.org/wiki/'
 META=dict(cc='br',pre='br',name='브라질',iso3='BRA',en='BRAZIL',en_short='브라질',lat=-15.79,lon=-47.88,capital='브라질리아',market='B3',defmk='B3',
- asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://companiesmarketcap.com/brazil/largest-companies-in-brazil-by-market-cap/',
- title='브라질 증시는 어떤 가문과 국가가 쥐고 있을까',total_n=91,total_cap=862,
- doc='브라질 기업: CompaniesMarketCap 기준 브라질 본사 상장사 시가총액 상위 55곳(10억 달러 이상, rank=시가총액 순위)과 비상장 주요 회사. 미국에만 상장한 회사는 미국 상장으로 표시. mcapE=억 달러, 2026.12.26 시세.',
+ asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://stockanalysis.com/list/largest-companies-in-brazil/',srcname='StockAnalysis',
+ title='브라질 증시는 어떤 가문과 국가가 쥐고 있을까',total_n=368,total_cap=973,
+ doc='브라질 기업: StockAnalysis 기준 브라질 본사 상장사 시가총액 상위 100곳에 미국 상장 브라질 기업(JBS·XP 등)을 더한 105곳(전체 가치의 약 95%, rank=시가총액 순위)과 비상장 주요 회사. 미국에만 상장한 회사는 미국 상장으로 표시. mcapE=억 달러, 2026.12.26 시세.',
  gdoc='브라질 기업집단. 정부 지정 명단이 없어 지배 가문·연방·주 정부·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.')
 F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약'
 KO={'PBR':('페트로브라스',E),'ITUB':('이타우 우니방코',F),'NU.US':('누뱅크(Nu 홀딩스)',F),'JBS.US':('JBS',C),'VALE':('발리',E),'ABEV':('암베브',C),'BPAC3.SA':('BTG 팍투알',F),
@@ -107,3 +107,46 @@ s7p='연방 정부가 페트로브라스 약 37%(의결권 약 50%)·방쿠 두 
 FEAT='<li><b>국가 지분:</b> 연방 정부가 페트로브라스·방쿠 두 브라질·BNDES·카이샤를 지배하고, 주 정부가 전력·수도 회사를 가져요. 엘레트로브라스(지금 악시아)는 2022년 민영화됐지만 정부가 지분 약 40%를 남겼어요(의결권 10% 상한).</li><li><b>가문 재벌:</b> 이타우사, 바치스타(J&F), 사프라, 보토란칭, 글로부처럼 가문 지주회사가 많고, 사프라·보토란칭·글로부는 비상장이에요.</li><li><b>3G 캐피털:</b> 레만·텔레스·시쿠피라는 AB 인베브(암베브), 캐나다의 레스토랑 브랜즈, 미국 크래프트하인즈까지 지배권을 넓혔어요.</li><li><b>외국 모회사:</b> 산탄데르, 텔레포니카, TIM, 엔지, 중국 국가전망이 자회사를 상장시켜 지배해요.</li>'
 POL='공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 룰라·보우소나루·테메르 대통령, BTG 공동 창업자 파울루 게지스와 로칼리자 창업자 살링 마타르(보우소나루 정부 장관), J&F 이사회 의장 출신 엔히키 메이렐리스(재무장관), 올라부 세투발(외무장관), 바우테르 모레이라 살레스(재무장관)예요.'
 REL_NOTE='하나님의 왕국 보편교회를 세운 에지르 마세두가 방송사 헤지 헤코르를 소유하고 있어(보도) 조직 관계로 넣었어요. 개인의 신앙은 추정하지 않아요.'
+
+# ---- 12-26 확대: StockAnalysis 상위 100곳 ----
+MINCAP=0
+R='건설·기계'
+KO.update({'CXSE3.SA':('카이샤 세구리다지',F),'ENEV3.SA':('에네바',E),'SAUD3.SA':('브라드사우지',F),'VBBR3.SA':('비브라 에네르지아',E),'MOTV3.SA':('모치바(옛 CCR)',T_),
+'CEGR3.SA':('나투르지 CEG(리우 가스)',E),'CSMG3.SA':('코파사(미나스 수도)',P_),'ISAE4.SA':('ISA 에네르지아 브라질',P_),'MRSA3B.SA':('MRS 로지스치카(철도)',T_),'HYPE3.SA':('이페라(제약)',H),
+'PASS3.SA':('콤파스 가스·에너지',E),'GOAU4.SA':('메탈루르지카 제르다우',X),'ALOS3.SA':('알로스(쇼핑몰)',R),'ASAI3.SA':('아사이(센다스)',C),'REDE3.SA':('헤지 에네르지아',P_),
+'AURE3.SA':('아우렌 에네르지아',P_),'SMFT3.SA':('스마트핏',C),'FLRY3.SA':('플뢰리(진단)',H),'CEEB3.SA':('코엘바(바이아 전력)',P_),'ALUP3.SA':('알루파르',P_),
+'BNBR3.SA':('방쿠 두 노르데스치',F),'EQPA3.SA':('에콰토리알 파라',P_),'ORVR3.SA':('오리존(폐기물)',B),'GMAT3.SA':('그루푸 마테우스',C),'CYRE3.SA':('시렐라',R),
+'SLCE3.SA':('SLC 아그리콜라',C),'CURY3.SA':('쿠리 건설',R),'GGPS3.SA':('GPS(시설관리)',B),'EKTR4.SA':('엘렉트루',P_),'CBAV3.SA':('CBA(브라질 알루미늄)',E),
+'BTLG11.SA':('BTG 물류 리츠',R),'IGTI11.SA':('이과테미(쇼핑몰)',R),'JHSF3.SA':('JHSF',R),'ABCB4.SA':('방쿠 ABC 브라질',F),'ALPA4.SA':('아우파르가타스(아바이아나스)',C),
+'BRSR6.SA':('반히술(히우그란지두술 은행)',F),'CASN3.SA':('카산(산타카타리나 수도)',P_),'BRAP3.SA':('브라데스파르',X),'TTEN3.SA':('트레스 텐투스(곡물)',C),'ENMT4.SA':('에네르지자 마투그로수',P_),
+'BMEB4.SA':('방쿠 메르칸칠',F),'NATU3.SA':('나투라',C),'FRAS3.SA':('프라슬리 모빌리티',A),'USIM5.SA':('우지미나스',E),'SMTO3.SA':('상마르치뉴(설탕·에탄올)',C),
+'SHUL4.SA':('슐츠',A),'INTB3.SA':('인텔브라스',I),'MDIA3.SA':('M. 지아스 브랑쿠(식품)',C),'EQMA3B.SA':('에콰토리알 마라냥',P_),'BRAV3.SA':('브라바 에네르지아',E),'DIRR3.SA':('지레시오나우(건설)',R)})
+def _addg(g,ts):
+    for i,x in enumerate(GROUPS):
+        if x[0]==g: GROUPS[i]=x[:5]+(x[5]+ts,)
+_addg('uniao',['CXSE3.SA','BNBR3.SA'])
+_addg('states',['CSMG3.SA','BRSR6.SA','CASN3.SA'])
+_addg('bradesco',['SAUD3.SA','BRAP3.SA'])
+_addg('cosan',['PASS3.SA'])
+_addg('gerdau',['GOAU4.SA'])
+_addg('botelho',['REDE3.SA','ENMT4.SA'])
+_addg('votorantim',['AURE3.SA','CBAV3.SA'])
+_addg('itausa',['ALPA4.SA'])
+_addg('btg',['BTLG11.SA'])
+GROUPS+=[('iberdrola','이베르드롤라(스페인, 네오에네르지아)','이베르드롤라','전력·전선',True,['CEEB3.SA','EKTR4.SA']),
+('isa','ISA(콜롬비아)','인테르코넥시온 엘렉트리카','전력·전선',True,['ISAE4.SA']),
+('naturgy','나투르지(스페인)','나투르지','에너지·화학·소재',True,['CEGR3.SA']),
+('ternium','테르니움(테친트, 아르헨티나 로카 가문)','테르니움','에너지·화학·소재',True,['USIM5.SA']),
+('equatorial','에콰토리알 계열','에콰토리알','전력·전선',False,['EQPA3.SA','EQMA3B.SA']),
+('queiroz','케이로스 가문(이페라)','주앙 아우베스 지 케이로스 필류','바이오·제약',False,['HYPE3.SA']),
+('mateus','이우송 마테우스','이우송 마테우스','소비재·식품',False,['GMAT3.SA']),
+('horn','엘리 오른(시렐라)','엘리 오른','건설·기계',False,['CYRE3.SA']),
+('logemann','로게만 가문(SLC)','로게만 가문','소비재·식품',False,['SLCE3.SA']),
+('jereissati','제레이사치 가문(이과테미)','제레이사치 가문','건설·기계',False,['IGTI11.SA']),
+('natura','나투라 창업자(세아브라·레아우·파수스)','루이스 세아브라','소비재·식품',False,['NATU3.SA']),
+('randon','한동 가문(프라슬리)','한동 가문','자동차',False,['FRAS3.SA']),
+('saomartinho','오메투 가문(상마르치뉴)','주앙 길례르미 오메투 가문','소비재·식품',False,['SMTO3.SA']),
+('diasbranco','지아스 브랑쿠 가문','지아스 브랑쿠 가문','소비재·식품',False,['MDIA3.SA'])]
+STK+=[('GOAU4.SA','GGB',32)]
+SRC.update({'w_votorantim':('위키백과, 보토란칭 그룹',W+'Votorantim_Group'),'w_natura':('위키백과, 나투라',W+'Natura_%26Co'),'w_usiminas':('위키백과, 우지미나스',W+'Usiminas'),
+'w_cyrela':('위키백과, 시렐라',W+'Cyrela_Brazil_Realty'),'w_hypera':('위키백과, 이페라',W+'Hypera_Pharma')})

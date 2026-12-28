@@ -1,0 +1,55 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_heineken": {
+"name": "위키백과, 샤를렌 데카르발류-하이네켄",
+"url": "https://en.wikipedia.org/wiki/Charlene_de_Carvalho-Heineken"
+},
+"w_exor": {
+"name": "위키백과, 엑소르",
+"url": "https://en.wikipedia.org/wiki/Exor_(company)"
+},
+"w_prosus": {
+"name": "위키백과, 프로서스",
+"url": "https://en.wikipedia.org/wiki/Prosus"
+},
+"w_abn": {
+"name": "위키백과, ABN 암로",
+"url": "https://en.wikipedia.org/wiki/ABN_AMRO"
+},
+"w_wa": {
+"name": "위키백과, 빌럼알렉산더르",
+"url": "https://en.wikipedia.org/wiki/Willem-Alexander_of_the_Netherlands"
+},
+"w_rutte": {
+"name": "위키백과, 마르크 뤼터",
+"url": "https://en.wikipedia.org/wiki/Mark_Rutte"
+},
+"w_schoof": {
+"name": "위키백과, 딕 스호프",
+"url": "https://en.wikipedia.org/wiki/Dick_Schoof"
+},
+"w_hal": {
+"name": "위키백과, HAL 인베스트먼츠",
+"url": "https://en.wikipedia.org/wiki/HAL_Investments"
+}
+},
+"profiles": {
+"heineken:샤를렌 데카르발류-하이네켄": {
+"role": "하이네켄 홀딩 지배주주·이사",
+"holdings": [
+"하이네켄 홀딩 과반(라르시 그린)"
+],
+"src": "w_heineken",
+"checked": false
+},
+"agnelli:존 엘칸": {
+"role": "엑소르 CEO, 스텔란티스 회장",
+"holdings": [
+"엑소르(조반니 아녤리 B.V. 경유)"
+],
+"src": "w_exor",
+"checked": false
+}
+}
+}

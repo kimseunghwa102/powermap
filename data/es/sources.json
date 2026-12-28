@@ -1,0 +1,94 @@
+{
+ "sources": [
+  {
+   "id": "w_ortega",
+   "name": "위키백과, 아만시오 오르테가",
+   "url": "https://en.wikipedia.org/wiki/Amancio_Ortega"
+  },
+  {
+   "id": "w_botin",
+   "name": "위키백과, 아나 보틴",
+   "url": "https://en.wikipedia.org/wiki/Ana_Botín"
+  },
+  {
+   "id": "w_criteria",
+   "name": "위키백과, 크리테리아카이샤",
+   "url": "https://en.wikipedia.org/wiki/CriteriaCaixa"
+  },
+  {
+   "id": "w_sepi",
+   "name": "위키백과, SEPI",
+   "url": "https://en.wikipedia.org/wiki/Sociedad_Estatal_de_Participaciones_Industriales"
+  },
+  {
+   "id": "w_tef",
+   "name": "위키백과, 텔레포니카",
+   "url": "https://en.wikipedia.org/wiki/Telefónica"
+  },
+  {
+   "id": "w_sanchez",
+   "name": "위키백과, 페드로 산체스",
+   "url": "https://en.wikipedia.org/wiki/Pedro_Sánchez"
+  },
+  {
+   "id": "w_felipe",
+   "name": "위키백과, 펠리페 6세",
+   "url": "https://en.wikipedia.org/wiki/Felipe_VI"
+  },
+  {
+   "id": "w_jc",
+   "name": "위키백과, 후안 카를로스 1세",
+   "url": "https://en.wikipedia.org/wiki/Juan_Carlos_I"
+  },
+  {
+   "id": "w_cristina",
+   "name": "위키백과, 크리스티나 공주",
+   "url": "https://en.wikipedia.org/wiki/Infanta_Cristina_of_Spain"
+  },
+  {
+   "id": "w_perez",
+   "name": "위키백과, 플로렌티노 페레스",
+   "url": "https://en.wikipedia.org/wiki/Florentino_Pérez"
+  },
+  {
+   "id": "w_acciona",
+   "name": "위키백과, 아시오나",
+   "url": "https://en.wikipedia.org/wiki/Acciona"
+  },
+  {
+   "id": "w_aena",
+   "name": "위키백과, 아에나",
+   "url": "https://en.wikipedia.org/wiki/Aena"
+  },
+  {
+   "id": "w_mapfre",
+   "name": "위키백과, 마프레",
+   "url": "https://en.wikipedia.org/wiki/Mapfre"
+  },
+  {
+   "id": "w_fcc",
+   "name": "위키백과, FCC",
+   "url": "https://en.wikipedia.org/wiki/FCC_(company)"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

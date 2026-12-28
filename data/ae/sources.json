@@ -1,0 +1,64 @@
+{
+ "sources": [
+  {
+   "id": "w_mbz",
+   "name": "위키백과, 무함마드 빈 자이드",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan"
+  },
+  {
+   "id": "w_mansour",
+   "name": "위키백과, 만수르 빈 자이드",
+   "url": "https://en.wikipedia.org/wiki/Mansour_bin_Zayed_Al_Nahyan"
+  },
+  {
+   "id": "w_tahnoun",
+   "name": "위키백과, 타흐눈 빈 자이드",
+   "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan"
+  },
+  {
+   "id": "w_mbr",
+   "name": "위키백과, 무함마드 빈 라시드",
+   "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Rashid_Al_Maktoum"
+  },
+  {
+   "id": "w_ihc",
+   "name": "위키백과, 인터내셔널 홀딩 컴퍼니",
+   "url": "https://en.wikipedia.org/wiki/International_Holding_Company"
+  },
+  {
+   "id": "w_icd",
+   "name": "위키백과, 두바이투자공사",
+   "url": "https://en.wikipedia.org/wiki/Investment_Corporation_of_Dubai"
+  },
+  {
+   "id": "w_khalifa",
+   "name": "위키백과, 칼리파 빈 자이드",
+   "url": "https://en.wikipedia.org/wiki/Khalifa_bin_Zayed_Al_Nahyan"
+  },
+  {
+   "id": "w_alabbar",
+   "name": "위키백과, 무함마드 알아바르",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Alabbar"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

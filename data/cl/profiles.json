@@ -1,0 +1,73 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_luksic": {
+"name": "위키백과, 룩식 그룹",
+"url": "https://en.wikipedia.org/wiki/Luksic_Group"
+},
+"w_angelini": {
+"name": "위키백과, 안헬리니 그룹",
+"url": "https://en.wikipedia.org/wiki/Angelini_Group"
+},
+"w_paulmann": {
+"name": "위키백과, 호르스트 파울만",
+"url": "https://en.wikipedia.org/wiki/Horst_Paulmann"
+},
+"w_matte": {
+"name": "위키백과, 엘리오도로 마테",
+"url": "https://en.wikipedia.org/wiki/Eliodoro_Matte"
+},
+"w_ponce": {
+"name": "위키백과, 훌리오 폰세 레루",
+"url": "https://en.wikipedia.org/wiki/Julio_Ponce_Lerou"
+},
+"w_pinera": {
+"name": "위키백과, 세바스티안 피녜라",
+"url": "https://en.wikipedia.org/wiki/Sebastián_Piñera"
+},
+"w_boric": {
+"name": "위키백과, 가브리엘 보리치",
+"url": "https://en.wikipedia.org/wiki/Gabriel_Boric"
+},
+"w_kast": {
+"name": "위키백과, 호세 안토니오 카스트",
+"url": "https://en.wikipedia.org/wiki/José_Antonio_Kast"
+},
+"w_codelco": {
+"name": "위키백과, 코델코",
+"url": "https://en.wikipedia.org/wiki/Codelco"
+}
+},
+"profiles": {
+"luksic:안드로니코 룩식": {
+"role": "키녠코 회장",
+"holdings": [
+"키녠코(가문 지배)"
+],
+"src": "w_luksic",
+"checked": false
+},
+"paulmann:호르스트 파울만": {
+"role": "센코수드 창업자",
+"holdings": [
+"센코수드 과반(가문)"
+],
+"src": "w_paulmann",
+"checked": false
+},
+"ponce:훌리오 폰세 레루": {
+"role": "SQM 전 회장",
+"holdings": [
+"SQM(파우 지주회사 경유)"
+],
+"src": "w_ponce",
+"checked": false
+},
+"pinera:세바스티안 피녜라": {
+"role": "전 대통령",
+"holdings": [],
+"src": "w_pinera",
+"checked": false
+}
+}
+}

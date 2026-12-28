@@ -1,0 +1,33 @@
+{
+ "example": [
+  "ayala",
+  "marcos"
+ ],
+ "groupSrcNote": "필리핀엔 정부가 지정한 기업집단 명단이 없어요. 재벌 가문(시·소벨 데 아얄라·고콩웨이·라존 등)과 외국 계열(퍼스트퍼시픽) 기준으로 묶었어요.",
+ "lead": "본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 시 가문(SM)과 아얄라 가문이 은행·부동산·통신을 나눠 가져요.",
+ "heroCap": "재벌 가문과 마르코스·두테르테·비야르 정치 가문의 연결. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "마르코스 주니어 대통령은 독재자 페르디난드 마르코스와 이멜다의 아들이에요. 부동산 재벌 비야르 가문은 부부·아들이 상원의원을 지냈어요.",
+ "s6t": "{n}개 재계 집안이 정부·정당과 이어져요",
+ "s6p": "마르코스 집안(대통령·상원의원), 두테르테 부녀, 비야르 집안을 넣었어요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "아얄라 가문 지주회사 메르맥이 아얄라 코퍼레이션 약 47%, 아얄라가 BPI 약 49%·글로브 약 30%, SM 인베스트먼츠가 BDO 약 45%, 퍼스트퍼시픽이 PLDT 약 26%를 가져요. 비율은 공시 시점 기준 대략값이에요.",
+ "cur": " 달러",
+ "sizeScale": 14510,
+ "topN": 40,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 28일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 28일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: StockAnalysis(2026년 12월 28일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: StockAnalysis 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">필리핀 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 필리핀 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 42곳:</b> StockAnalysis 기준 필리핀에 본사를 둔 상장사 중 시가총액 상위 40곳, 비상장 주요 회사 2곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 필리핀엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. StockAnalysis에 잡힌 필리핀 본사 상장사 273곳 가운데 시가총액 상위 40곳을 넣었어요. 해외에 상장한 필리핀 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 28일 시세(StockAnalysis, 미국 달러)예요.</li>\n<li><b>기업집단 12곳:</b> 시 가문(SM), 라존 가문(ICTSI), 소벨 데 아얄라 가문, 퍼스트퍼시픽(살림 가문·판길리난), 아보이티스 가문, 산미구엘(라몬 앙), 루시오 탄 가문, 티 가문(메트로뱅크), 고콩웨이 가문(JG 서밋), 앤드루 탄(얼라이언스 글로벌), 비야르 가문, 탄카크톤 가문(졸리비)이에요.</li>\n<li><b>지분 10건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 14건(혼인 3건), 인물 파일 4명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>필리핀만의 특징</h2><ul><li><b>재벌과 정치 가문:</b> 부동산 재벌 비야르 가문처럼 기업과 상원 의석을 함께 가진 집안이 많아요.</li><li><b>화교 재벌:</b> 시·고콩웨이·루시오 탄 가문은 중국계 이민 출신이에요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책과 가족 관계만 넣었어요. 마르코스 집안, 두테르테 부녀, 비야르 집안이에요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 필리핀판 첫 공개: 기업 42곳, 기업집단 12곳, 지분 10건, 관계 14건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://stockanalysis.com/list/largest-companies-in-the-philippines/\" target=\"_blank\" rel=\"noopener\">StockAnalysis, 필리핀 시가총액 순위 (2026년 12월 28일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Henry_Sy\" target=\"_blank\" rel=\"noopener\">위키백과, 헨리 시</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ayala_Corporation\" target=\"_blank\" rel=\"noopener\">위키백과, 아얄라 코퍼레이션</a></li><li><a href=\"https://en.wikipedia.org/wiki/Enrique_K._Razon\" target=\"_blank\" rel=\"noopener\">위키백과, 엔리케 라존</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ramon_Ang\" target=\"_blank\" rel=\"noopener\">위키백과, 라몬 앙</a></li><li><a href=\"https://en.wikipedia.org/wiki/John_Gokongwei\" target=\"_blank\" rel=\"noopener\">위키백과, 존 고콩웨이</a></li><li><a href=\"https://en.wikipedia.org/wiki/Lucio_Tan\" target=\"_blank\" rel=\"noopener\">위키백과, 루시오 탄</a></li><li><a href=\"https://en.wikipedia.org/wiki/Manuel_V._Pangilinan\" target=\"_blank\" rel=\"noopener\">위키백과, 마누엘 판길리난</a></li><li><a href=\"https://en.wikipedia.org/wiki/Manny_Villar\" target=\"_blank\" rel=\"noopener\">위키백과, 마누엘 비야르</a></li><li><a href=\"https://en.wikipedia.org/wiki/Bongbong_Marcos\" target=\"_blank\" rel=\"noopener\">위키백과, 봉봉 마르코스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Imelda_Marcos\" target=\"_blank\" rel=\"noopener\">위키백과, 이멜다 마르코스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Imee_Marcos\" target=\"_blank\" rel=\"noopener\">위키백과, 이미 마르코스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Rodrigo_Duterte\" target=\"_blank\" rel=\"noopener\">위키백과, 로드리고 두테르테</a></li><li><a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\" target=\"_blank\" rel=\"noopener\">위키백과, 사라 두테르테</a></li></ul>"
+}

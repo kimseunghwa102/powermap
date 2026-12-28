@@ -1,0 +1,53 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_mf": {
+"name": "위키백과, 모색 폰세카",
+"url": "https://en.wikipedia.org/wiki/Mossack_Fonseca"
+},
+"w_pp": {
+"name": "위키백과, 파나마 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Panama_Papers"
+},
+"w_martinelli": {
+"name": "위키백과, 리카르도 마르티넬리",
+"url": "https://en.wikipedia.org/wiki/Ricardo_Martinelli"
+},
+"w_mulino": {
+"name": "위키백과, 호세 라울 물리노",
+"url": "https://en.wikipedia.org/wiki/José_Raúl_Mulino"
+},
+"w_varela": {
+"name": "위키백과, 후안 카를로스 바렐라",
+"url": "https://en.wikipedia.org/wiki/Juan_Carlos_Varela"
+},
+"w_copa": {
+"name": "위키백과, 코파 홀딩스",
+"url": "https://en.wikipedia.org/wiki/Copa_Holdings"
+},
+"w_acp": {
+"name": "위키백과, 파나마운하청",
+"url": "https://en.wikipedia.org/wiki/Panama_Canal_Authority"
+}
+},
+"profiles": {
+"mossack:위르겐 모색": {
+"role": "모색 폰세카 공동 창업자",
+"holdings": [],
+"src": "w_mf",
+"checked": false
+},
+"martinelli:리카르도 마르티넬리": {
+"role": "전 대통령, 수퍼99 창업자",
+"holdings": [],
+"src": "w_martinelli",
+"checked": false
+},
+"motta:스탠리 모타": {
+"role": "코파 홀딩스 회장, 모타 그룹",
+"holdings": [],
+"src": "w_copa",
+"checked": false
+}
+}
+}

@@ -97,3 +97,6 @@ Bank of Queensland|BOQ.AX|3.00
 Telix Pharmaceuticals|TLX.AX|2.92
 Breville Group|BRG.AX|2.89
 Eagers Automotive|APE.AX|2.89
+Sandfire Resources|SFR.AX|5.85
+Dyno Nobel|DNL.AX|3.90
+Emerald Resources|EMR.AX|3.17

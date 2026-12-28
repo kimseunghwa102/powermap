@@ -1,0 +1,40 @@
+International Container Terminal Services|ICT.PS|24.88
+SM Investments|SM.PS|11.96
+BDO Unibank|BDO.PS|10.24
+Bank of the Philippine Islands|BPI.PS|8.26
+Mynt (GCash)|GCASH.PS|8.25
+Manila Electric|MER.PS|7.88
+SM Prime Holdings|SMPH.PS|7.55
+Aboitiz Power|AP.PS|4.98
+Ayala Corporation|AC.PS|4.98
+Metropolitan Bank & Trust|MBT.PS|4.33
+San Miguel Food and Beverage|FB.PS|4.10
+Emperador|EMI.PS|3.77
+Villar Land|VLC.PS|3.52
+Ayala Land|ALI.PS|3.24
+PLDT|TEL.PS|3.20
+Aboitiz Equity Ventures|AEV.PS|3.03
+Globe Telecom|GLO.PS|2.82
+Jollibee Foods|JFC.PS|2.62
+LT Group|LTG.PS|2.56
+San Miguel Corporation|SMC.PS|2.40
+China Banking|CBC.PS|2.34
+AREIT|AREIT.PS|2.11
+JG Summit Holdings|JGS.PS|2.09
+Philippine National Bank|PNB.PS|2.05
+Universal Robina|URC.PS|1.99
+Maynilad Water Services|MYNLD.PS|1.93
+RL Commercial REIT|RCR.PS|1.92
+Monde Nissin|MONDE.PS|1.91
+Puregold Price Club|PGOLD.PS|1.82
+Synergy Grid & Development|SGP.PS|1.81
+Century Pacific Food|CNPF.PS|1.66
+Apex Mining|APX.PS|1.43
+Manila Water|MWC.PS|1.42
+GT Capital Holdings|GTCAP.PS|1.41
+Philippine Trust|PTC.PS|1.38
+ACEN|ACEN.PS|1.38
+PAL Holdings|PAL.PS|1.36
+MREIT|MREIT.PS|1.34
+Robinsons Land|RLC.PS|1.18
+Alliance Global Group|AGI.PS|1.16

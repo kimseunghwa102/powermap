@@ -1,0 +1,116 @@
+{
+ "_doc": "네덜란드 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "네덜란드 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "royal",
+   "name": "네덜란드 왕실(오라녜나사우 가문)",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "국왕 빌럼알렉산더르(2013~)",
+   "pol": true
+  },
+  {
+   "id": "schoof",
+   "name": "딕 스호프",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "총리(2024.7 취임). 2025년 연정이 무너진 뒤 과도 내각",
+   "pol": true
+  },
+  {
+   "id": "rutte",
+   "name": "마르크 뤼터",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 총리(2010~2024), NATO 사무총장(2024~)",
+   "pol": true
+  },
+  {
+   "id": "hoekstra",
+   "name": "봅커 훅스트라",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 재무장관·부총리, EU 기후 담당 집행위원(2023~). 판도라 페이퍼스에 이름이 나옴",
+   "pol": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_sanderwesterveld",
+   "name": "산더르 베스테르벨트",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Dutch retired goalkeeper, current coach of Aj"
+  },
+  {
+   "id": "offp_clarenceseedorf",
+   "name": "클라렌스 세이도르프",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Dutch retired footballer"
+  },
+  {
+   "id": "offp_rattanchadha",
+   "name": "Rattan Chadha",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian-born Dutch businessman, founder of Mex"
+  },
+  {
+   "id": "offp_bertmeerstadt",
+   "name": "Bert Meerstadt",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. board member of ABN-AMRO bank and former head"
+  }
+ ]
+}

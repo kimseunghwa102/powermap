@@ -1,0 +1,60 @@
+Fisher & Paykel Healthcare|FPH.NZ|15.70
+Xero|XRO.AX|8.80
+Auckland International Airport|AIA.NZ|8.46
+Meridian Energy|MEL.NZ|8.16
+Infratil|IFT.NZ|7.75
+Fonterra Co-operative|FCG.NZ|7.35
+Mercury NZ|MCY.NZ|5.62
+Contact Energy|CEN.NZ|5.33
+Mainfreight|MFT.NZ|3.83
+Port of Tauranga|POT.NZ|3.00
+The a2 Milk Company|ATM.NZ|2.85
+Vector|VCT.NZ|2.48
+Spark New Zealand|SPK.NZ|2.35
+Chorus|CNU.NZ|2.18
+Fletcher Building|FBU.NZ|2.02
+Genesis Energy|GNE.NZ|1.74
+Goodman Property Trust|GNZ.NZ|1.60
+Freightways|FRW.NZ|1.22
+Precinct Properties New Zealand|PCT.NZ|0.91
+Skellerup|SKL.NZ|0.89
+Ryman Healthcare|RYM.NZ|0.88
+Kiwi Property|KPG.NZ|0.84
+Summerset|SUM.NZ|0.77
+Channel Infrastructure NZ|CHI.NZ|0.74
+Vital Healthcare Property Trust|VHP.NZ|0.74
+Heartland|HGH.NZ|0.69
+Air New Zealand|AIR.NZ|0.67
+Property For Industry|PFI.NZ|0.62
+Scales|SCL.NZ|0.56
+Vulcan Steel|VSL.AX|0.53
+Briscoe|BGP.NZ|0.52
+Argosy Property|ARG.NZ|0.51
+Hallenstein Glasson|HLG.NZ|0.43
+SkyCity Entertainment|SKC.NZ|0.40
+Napier Port|NPH.NZ|0.40
+Tower|TWR.NZ|0.40
+Turners Automotive|TRA.NZ|0.38
+Vista International|VGL.NZ|0.36
+Tourism Holdings|THL.NZ|0.35
+Sanford|SAN.NZ|0.35
+Stride Property|SPG.NZ|0.34
+Gentrack|GTK.NZ|0.33
+AFT Pharmaceuticals|AFT.NZ|0.32
+SKY Network Television|SKT.NZ|0.30
+NZX|NZX.NZ|0.28
+Oceania Healthcare|OCA.NZ|0.26
+Delegat|DGL.NZ|0.24
+Lodestone Energy|LOD.NZ|0.24
+Pacific Edge|PEB.NZ|0.23
+Millennium & Copthorne Hotels NZ|MCK.NZ|0.22
+Investore Property|IPL.NZ|0.22
+Winton Land|WIN.NZ|0.17
+Synlait Milk|SML.NZ|0.17
+Green Cross Health|GXH.NZ|0.15
+T&G Global|TGG.NZ|0.14
+Seeka|SEK.NZ|0.13
+The Warehouse|WHS.NZ|0.13
+Aroa Biosurgery|ARX.AX|0.12
+The Colonial Motor Company|CMO.NZ|0.12
+South Port New Zealand|SPN.NZ|0.12

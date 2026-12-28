@@ -1,8 +1,8 @@
 W='https://en.wikipedia.org/wiki/'
 META=dict(cc='mx',pre='mx',name='멕시코',iso3='MEX',en='MEXICO',en_short='멕시코',lat=19.43,lon=-99.13,capital='멕시코시티',market='BMV',defmk='BMV',
- asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://companiesmarketcap.com/mexico/largest-companies-in-mexico-by-market-cap/',
- title='멕시코 증시는 어떤 가문이 쥐고 있을까',total_n=34,total_cap=495,
- doc='멕시코 기업: CompaniesMarketCap 기준 멕시코 본사 상장사 시가총액 상위 30곳(10억 달러 이상, rank=시가총액 순위)과 비상장 주요 회사. mcapE=억 달러, 2026.12.26 시세.',
+ asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://stockanalysis.com/list/largest-companies-in-mexico/',srcname='StockAnalysis',
+ title='멕시코 증시는 어떤 가문이 쥐고 있을까',total_n=132,total_cap=628,
+ doc='멕시코 기업: StockAnalysis 기준 멕시코 본사 상장사 시가총액 상위 100곳(전체 132곳 가치의 약 99.6%, rank=시가총액 순위)과 비상장 주요 회사. mcapE=억 달러, 2026.12.26 시세.',
  gdoc='멕시코 기업집단. 정부 지정 명단이 없어 지배 가문·연방 정부·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.')
 F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약'
 KO={'GMEXICOB.MX':('그루포 멕시코',E),'AMXB.MX':('아메리카 모빌',TEL),'FEMSAUBD.MX':('펨사(FEMSA)',C),'WALMEX.MX':('월멕스(월마트 멕시코)',C),'GFNORTEO.MX':('바노르테',F),
@@ -72,3 +72,42 @@ s6t='{n}개 재계 집안이 대통령·정당과 이어져요',s6p='카를로�
 s7p='슬림 가문이 아메리카 모빌 약 47%, 페뇰레스가 프레스니요 75%, 월마트가 월멕스 70%, 펨사가 코카콜라 펨사 47%를 가져요. 비율은 공시 시점 기준 대략값이에요.')
 FEAT='<li><b>가문 재벌:</b> 슬림(통신·건설·금융), 라레아(구리·철도), 바예레스(은·보험·백화점), 가르사(펨사)처럼 소수 가문이 증시 가치 대부분을 지배해요. 그루포 멕시코는 미국 상장 서던 코퍼의 대주주이기도 해요.</li><li><b>국영기업:</b> 석유(페멕스)와 전력(CFE)은 연방 정부가 100% 가진 비상장 회사예요.</li><li><b>민영화:</b> 1990년대 국영 통신사 텔멕스, 은행 등이 민영화되며 지금의 재벌이 커졌어요.</li><li><b>외국 모회사:</b> 월마트와 킴벌리클라크가 멕시코 법인을 상장시켜 지배해요.</li>'
 POL='공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 셰인바움·로페스 오브라도르 대통령(모레나), 텔멕스를 민영화한 살리나스 데고르타리 전 대통령, 제도혁명당 정치인 카를로스 앙크 곤살레스(바노르테 앙크 가문), 텔레비사의 에밀리오 아스카라가 밀모예요.'
+
+# ---- 12-26 확대: StockAnalysis 상위 100곳 ----
+MINCAP=0
+R='건설·기계'
+KO.update({'GMXT.MX':('GMXT(멕시코 철도)',T_),'FIBRAPL14.MX':('피브라 프롤로지스',R),'LIVEPOLC1.MX':('엘푸에르토 데리버풀',C),'FUNO11.MX':('피브라 우노',R),
+'PINFRA.MX':('핀프라(도로 인프라)',B),'SIGMAFA.MX':('시그마 푸드(구 알파)',C),'IDEALB1.MX':('IDEAL(인프라)',B),'CHDRAUIB.MX':('체드라우이',C),'FSITES20.MX':('옵시멕스(통신탑 신탁)',TEL),
+'FMTY14.MX':('피브라 몬테레이',R),'Q.MX':('콸리타스(자동차보험)',F),'CMOCTEZ.MX':('모크테수마 시멘트',B),'SORIANAB.MX':('소리아나',C),'ICHB.MX':('인두스트리아스 CH',E),
+'EDUCA18.MX':('피브라 에두카',R),'GCC.MX':('GCC(치와와 시멘트)',B),'RA.MX':('레히오날(은행)',F),'DANHOS13.MX':('피브라 단호스',R),'ALSEA.MX':('알세아(외식)',C),
+'FRAGUAB.MX':('프라과(약국)',C),'SOMA21.MX':('피브라 소마',R),'NEXT25.MX':('피브라 넥스트',R),'FIBRAMQ12.MX':('피브라 맥쿼리',R),'SIND.US':('신다',I),
+'GPROFUT.MX':('그루포 프로푸투로(연금)',F),'ORBIA.MX':('오르비아',E),'LACOMERUBC.MX':('라코메르',C),'GIGANTE.MX':('그루포 히간테',X),'LASITE.MX':('시티오스 라티노아메리카(통신탑)',TEL),
+'ALPEKA.MX':('알펙(석유화학)',E),'GBMO.MX':('GBM(증권)',F),'LAMOSA.MX':('라모사(타일)',B),'FCFE18.MX':('FCFE18(에너지 신탁)',E),'FNOVA17.MX':('피브라 노바',R),
+'FVIA16.MX':('인프라 비아블레(도로 신탁)',B),'FEXI21.MX':('멕시코 인프라 파트너스',B),'KUOB.MX':('KUO',X),'GNP.MX':('GNP 보험',F),'VOLARA.MX':('볼라리스',T_),
+'RLHA.MX':('RLH 프로퍼티스(호텔)',R),'CIEB.MX':('CIE(엔터테인먼트)',M_),'INVEXA.MX':('인벡스',F),'HERDEZ.MX':('그루포 에르데스',C),'CYDSASAA.MX':('시드사',E),
+'GPH1.MX':('팔라시오 데이에로',C),'DINEB.MX':('DINE(부동산)',R),'POSADASA.MX':('그루포 포사다스(호텔)',C),'LABB.MX':('헤놈마 랩',H),'ACTINVRB.MX':('악틴베르',F),
+'AXTELCPO.MX':('악스텔',TEL),'BWMX.US':('베터웨어',C),'FMX23.MX':('FMX23(신탁)',R),'FSHOP13.MX':('피브라 숍',R),'VINTE.MX':('빈테(주택)',B),
+'NEMAKA.MX':('네막(자동차 부품)',A),'AGUILASCPO.MX':('올라마니(아길라스·아스테카 경기장)',M_),'GAVA.MX':('아코스타 베르데',R),'AGUA.MX':('로토플라스',B),'TRAXIONA.MX':('트락시온(물류)',T_),
+'CULTIBAB.MX':('쿨티바',C),'STORAGE18.MX':('피브라 스토리지',R),'FIHO12.MX':('피브라 오텔레라',R),'ARA.MX':('콘소르시오 ARA(주택)',B),'CTAXTELA.MX':('콘트롤라도라 악스텔',TEL),
+'PASAB.MX':('PASA(환경)',B),'FHIPO14.MX':('FHipo(주택담보 신탁)',F),'MEDICAB.MX':('메디카 수르(병원)',H),'GISSAA.MX':('GISSA',A),'FPLUS16.MX':('피브라 플러스',R),'GICSAB.MX':('힉사',R)})
+UNLISTED=[u for u in UNLISTED if u[0]!='mx_gnp']
+def _addg(g,ts):
+    for i,x in enumerate(GROUPS):
+        if x[0]==g: GROUPS[i]=x[:5]+([t for t in x[5] if t!='mx_gnp']+ts,)
+_addg('slim',['IDEALB1.MX','LASITE.MX'])
+_addg('larrea',['GMXT.MX'])
+_addg('bailleres',['GNP.MX','GPH1.MX','GPROFUT.MX'])
+_addg('azcarraga',['AGUILASCPO.MX'])
+GROUPS+=[('alfa','가르사 사다 가문(알파)','가르사 사다 가문','에너지·화학·소재',False,['SIGMAFA.MX','ALPEKA.MX','NEMAKA.MX','AXTELCPO.MX','CTAXTELA.MX']),
+('chedraui','체드라우이 가문','체드라우이 가문','소비재·식품',False,['CHDRAUIB.MX']),
+('soriana','마르틴 브링가스 가문(소리아나)','마르틴 브링가스 가문','소비재·식품',False,['SORIANAB.MX']),
+('lacomer','곤살레스 노바 가문(라코메르)','곤살레스 노바 가문','소비재·식품',False,['LACOMERUBC.MX']),
+('vigil','비힐 가문(인두스트리아스 CH)','루피노 비힐 곤살레스 가문','에너지·화학·소재',False,['ICHB.MX','SIMECB.MX']),
+('senderos','센데로스 가문(KUO)','센데로스 가문','지주·종합',False,['KUOB.MX','DINEB.MX']),
+('delvalle','델바예 가문(칼루스)','안토니오 델바예 가문','에너지·화학·소재',False,['ORBIA.MX']),
+('losada','로사다 가문(히간테)','앙헬 로사다 모레노','지주·종합',False,['GIGANTE.MX']),
+('vinci','뱅시(프랑스)','뱅시 공항','운송·물류',True,['OMAB.MX'])]
+HOLD.update({'h_vinci':('뱅시 공항(프랑스)','holdco','vinci')})
+STK+=[('GMEXICOB.MX','GMXT.MX',70),('h_vinci','OMAB.MX',30)]
+SRC.update({'w_alfa':('위키백과, 알파(멕시코)',W+'Alfa_(Mexican_company)'),'w_gmxt':('위키백과, 그루포 멕시코',W+'Grupo_M%C3%A9xico'),'w_oma':('위키백과, OMA',W+'Grupo_Aeroportuario_Centro_Norte'),
+'w_orbia':('위키백과, 오르비아',W+'Orbia'),'w_gph':('위키백과, 엘팔라시오 데이에로',W+'El_Palacio_de_Hierro')})

@@ -1,0 +1,116 @@
+{
+ "_doc": "파나마 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "대통령·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "파나마 대통령과 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "mulino",
+   "name": "호세 라울 물리노",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "대통령(2024~). 마르티넬리 전 대통령의 지지로 당선",
+   "pol": true
+  },
+  {
+   "id": "martinelli",
+   "name": "마르티넬리 집안",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "리카르도 마르티넬리(대통령 2009~2014). 슈퍼마켓 체인 수퍼99 창업자. 돈세탁 유죄 판결",
+   "pol": true
+  },
+  {
+   "id": "fonseca",
+   "name": "라몬 폰세카 모라",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "모색 폰세카 공동 창업자, 전 바렐라 대통령 고문·파나메냐당 대표",
+   "pol": true
+  },
+  {
+   "id": "varela",
+   "name": "후안 카를로스 바렐라",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "대통령(2014~2019). 럼주 회사 바렐라 에르마노스 가문",
+   "pol": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_riccardofrancolini",
+   "name": "Riccardo Francolini",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former chairman of the state-owned Savings Ba"
+  },
+  {
+   "id": "offp_aviancagroup",
+   "name": "아비앙카 항공 홀딩스",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Avianca Holdings"
+  },
+  {
+   "id": "offp_ernestoprezballada",
+   "name": "에르네스토 페레스바야다레스",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "국가원수. former president of Panama"
+  },
+  {
+   "id": "offp_alemncorderogalind",
+   "name": "Alemán, Cordero, Galindo & Lee",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Panamanian law firm"
+  }
+ ]
+}

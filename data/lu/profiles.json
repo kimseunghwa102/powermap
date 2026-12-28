@@ -1,0 +1,55 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_mittal": {
+"name": "위키백과, 락슈미 미탈",
+"url": "https://en.wikipedia.org/wiki/Lakshmi_Mittal"
+},
+"w_techint": {
+"name": "위키백과, 테친트",
+"url": "https://en.wikipedia.org/wiki/Techint"
+},
+"w_rtl": {
+"name": "위키백과, RTL 그룹",
+"url": "https://en.wikipedia.org/wiki/RTL_Group"
+},
+"w_ses": {
+"name": "위키백과, SES",
+"url": "https://en.wikipedia.org/wiki/SES_S.A."
+},
+"w_juncker": {
+"name": "위키백과, 장클로드 융커",
+"url": "https://en.wikipedia.org/wiki/Jean-Claude_Juncker"
+},
+"w_luxleaks": {
+"name": "위키백과, 룩스리크스",
+"url": "https://en.wikipedia.org/wiki/Luxembourg_Leaks"
+},
+"w_guillaume": {
+"name": "위키백과, 기욤 5세",
+"url": "https://en.wikipedia.org/wiki/Guillaume_V,_Grand_Duke_of_Luxembourg"
+},
+"w_frieden": {
+"name": "위키백과, 뤽 프리든",
+"url": "https://en.wikipedia.org/wiki/Luc_Frieden"
+}
+},
+"profiles": {
+"mittal:락슈미 미탈": {
+"role": "아르셀로미탈 회장",
+"holdings": [
+"아르셀로미탈 약 40%"
+],
+"src": "w_mittal",
+"checked": false
+},
+"rocca:파올로 로카": {
+"role": "테친트 그룹 회장",
+"holdings": [
+"테나리스·테르니움(산파우스틴 경유)"
+],
+"src": "w_techint",
+"checked": false
+}
+}
+}

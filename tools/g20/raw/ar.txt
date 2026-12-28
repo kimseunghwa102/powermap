@@ -14,3 +14,24 @@ IRSA|IRS|1.00
 Celulosa Argentina|CELU.BA|0.94
 Edenor|EDN|0.71
 Grupo Supervielle|SUPV|0.52
+BYMA (Bolsas y Mercados Argentinos)|BYMA.BA|1.15
+Cablevisión Holding|CVH.BA|1.05
+Transener|TRAN.BA|0.92
+MetroGAS|METR.BA|0.82
+Transportadora de Gas del Norte|TGNO4.BA|0.81
+Banco Patagonia|BPAT.BA|0.70
+Cresud|CRES.BA|0.66
+Molinos Agro|MOLA.BA|0.63
+Consultatio|CTIO.BA|0.50
+RAGHSA|RAGH.BA|0.44
+A3 Mercados|A3.BA|0.42
+Ecogas Inversiones|ECOG.BA|0.39
+Banco de Valores|VALO.BA|0.38
+Camuzzi Gas Pampeana|CGPA2.BA|0.36
+Capex|CAPX.BA|0.33
+Naturgy BAN|GBAN.BA|0.32
+Molinos Río de la Plata|MOLI.BA|0.32
+La Anónima (SA Importadora y Exportadora de la Patagonia)|PATA.BA|0.31
+EDESA Holding|EDSH.BA|0.28
+Holcim Argentina|HARG.BA|0.27
+Banco Hipotecario|BHIP.BA|0.21

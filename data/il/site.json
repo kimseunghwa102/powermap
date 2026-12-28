@@ -1,0 +1,33 @@
+{
+ "example": [
+  "ofer",
+  "netanyahu"
+ ],
+ "groupSrcNote": "이스라엘엔 정부가 지정한 기업집단 명단이 없어요. 지배 가문(오페르·페더만·아즈리엘리·츄바 등)과 국가(국영 방산·전력) 기준으로 묶었어요.",
+ "lead": "본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 테바·체크포인트 같은 기술 대형사는 지분이 흩어져 있고, 은행·보험은 기관이 나눠 가져요.",
+ "heroCap": "오페르·아즈리엘리 같은 재계 가문과 네타냐후 총리·정당의 연결. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "이단·에얄 오페르 형제는 해운 재벌 새미 오페르의 아들들이에요. 다나 아즈리엘리는 부친 다비드 아즈리엘리가 세운 그룹을 이끌어요.",
+ "s6t": "{n}개 재계 집안이 정부·정당과 이어져요",
+ "s6p": "네타냐후 총리와 리쿠드당, 전 국방장관 요아브 갈란트를 넣었어요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "페더만 엔터프라이즈가 엘빗 시스템스 약 44%, 오페르 가문의 이스라엘 코퍼레이션이 ICL 약 44%를 가져요. 방산 회사 IAI·라파엘과 전력공사는 국가 소유예요. 비율은 공시 시점 기준 대략값이에요.",
+ "cur": " 달러",
+ "sizeScale": 7578,
+ "topN": 60,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 28일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 28일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: StockAnalysis(2026년 12월 28일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: StockAnalysis 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">이스라엘 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 이스라엘 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 66곳:</b> StockAnalysis 기준 이스라엘에 본사를 둔 상장사 중 시가총액 상위 60곳, 비상장 주요 회사 6곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 이스라엘엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. StockAnalysis에 잡힌 이스라엘 본사 상장사 641곳 가운데 시가총액 상위 60곳을 넣었어요. 해외에 상장한 이스라엘 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 28일 시세(StockAnalysis, 미국 달러)예요.</li>\n<li><b>기업집단 7곳:</b> 페더만 가문, 오페르 가문(이단 오페르), 아즈리엘리 가문, 츄바 가문(델렉), 슈트라우스 가문, 파탈 가문, 국가(국영 방산·전력)이에요.</li>\n<li><b>지분 5건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 10건(혼인 1건), 인물 파일 5명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>이스라엘만의 특징</h2><ul><li><b>방산은 국가 소유:</b> IAI·라파엘은 국영, 엘빗만 민간(페더만 가문)이에요.</li><li><b>가문 지주회사:</b> 오페르 가문은 이스라엘 코퍼레이션·케넌을 통해 화학·전력·해운을 쥐어요.</li><li><b>미국 상장 기술 기업:</b> 체크포인트·윅스·먼데이닷컴은 나스닥에 상장돼 있어요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책과 가족 관계만 넣었어요. 네타냐후 총리(리쿠드당 대표)와 부인 사라 네타냐후예요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 이스라엘판 첫 공개: 기업 66곳, 기업집단 7곳, 지분 5건, 관계 10건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://stockanalysis.com/list/largest-companies-in-israel/\" target=\"_blank\" rel=\"noopener\">StockAnalysis, 이스라엘 시가총액 순위 (2026년 12월 28일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Idan_Ofer\" target=\"_blank\" rel=\"noopener\">위키백과, 이단 오페르</a></li><li><a href=\"https://en.wikipedia.org/wiki/Eyal_Ofer\" target=\"_blank\" rel=\"noopener\">위키백과, 에얄 오페르</a></li><li><a href=\"https://en.wikipedia.org/wiki/Michael_Federmann\" target=\"_blank\" rel=\"noopener\">위키백과, 미하엘 페더만</a></li><li><a href=\"https://en.wikipedia.org/wiki/David_Azrieli\" target=\"_blank\" rel=\"noopener\">위키백과, 다비드 아즈리엘리</a></li><li><a href=\"https://en.wikipedia.org/wiki/Yitzhak_Tshuva\" target=\"_blank\" rel=\"noopener\">위키백과, 이츠하크 츄바</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ofra_Strauss\" target=\"_blank\" rel=\"noopener\">위키백과, 오프라 슈트라우스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\" target=\"_blank\" rel=\"noopener\">위키백과, 베냐민 네타냐후</a></li><li><a href=\"https://en.wikipedia.org/wiki/ICL_Group\" target=\"_blank\" rel=\"noopener\">위키백과, ICL 그룹</a></li><li><a href=\"https://en.wikipedia.org/wiki/Elbit_Systems\" target=\"_blank\" rel=\"noopener\">위키백과, 엘빗 시스템스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Israel_Aerospace_Industries\" target=\"_blank\" rel=\"noopener\">위키백과, 이스라엘 항공우주산업</a></li></ul>"
+}

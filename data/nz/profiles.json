@@ -1,0 +1,49 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_luxon": {
+"name": "위키백과, 크리스토퍼 럭슨",
+"url": "https://en.wikipedia.org/wiki/Christopher_Luxon"
+},
+"w_ardern": {
+"name": "위키백과, 저신다 아던",
+"url": "https://en.wikipedia.org/wiki/Jacinda_Ardern"
+},
+"w_key": {
+"name": "위키백과, 존 키",
+"url": "https://en.wikipedia.org/wiki/John_Key"
+},
+"w_hart": {
+"name": "위키백과, 그레이엄 하트",
+"url": "https://en.wikipedia.org/wiki/Graeme_Hart"
+},
+"w_mixed": {
+"name": "위키백과, 혼합 소유 모델(뉴질랜드)",
+"url": "https://en.wikipedia.org/wiki/Mixed-ownership_model"
+},
+"w_airnz": {
+"name": "위키백과, 에어뉴질랜드",
+"url": "https://en.wikipedia.org/wiki/Air_New_Zealand"
+},
+"w_todd": {
+"name": "위키백과, 토드 코퍼레이션",
+"url": "https://en.wikipedia.org/wiki/Todd_Corporation"
+}
+},
+"profiles": {
+"luxon:크리스토퍼 럭슨": {
+"role": "총리, 전 에어뉴질랜드 CEO",
+"holdings": [],
+"src": "w_luxon",
+"checked": false
+},
+"hart:그레이엄 하트": {
+"role": "랭크 그룹 소유주",
+"holdings": [
+"랭크 그룹 100%"
+],
+"src": "w_hart",
+"checked": false
+}
+}
+}

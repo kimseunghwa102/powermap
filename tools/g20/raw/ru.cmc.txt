@@ -1,0 +1,14 @@
+Sberbank|SBER.ME|72.85
+Lukoil|LKOH.ME|44.50
+Rosneft|ROSN.ME|40.91
+Novatek|NVTK.ME|34.00
+Gazprom|GAZP.ME|26.72
+Nornickel|GMKN.ME|19.40
+Tatneft|TATN.ME|14.87
+Polyus|PLZL.ME|13.80
+PhosAgro|PHOR.ME|7.58
+Surgutneftegas|SNGS.ME|6.54
+Severstal|CHMF.ME|5.80
+Novolipetsk Steel (NLMK)|NLMK.ME|4.48
+Mobile TeleSystems (MTS)|MTSS.ME|4.13
+Magnit|MGNT.ME|1.86

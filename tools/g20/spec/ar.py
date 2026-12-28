@@ -1,9 +1,9 @@
 W='https://en.wikipedia.org/wiki/'
 MINCAP=0.5
 META=dict(cc='ar',pre='ar',name='아르헨티나',iso3='ARG',en='ARGENTINA',en_short='아르헨티나',lat=-34.60,lon=-58.38,capital='부에노스아이레스',market='BYMA',defmk='BYMA',
- asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://companiesmarketcap.com/argentina/largest-companies-in-argentina-by-market-cap/',
- title='아르헨티나 경제는 어떤 가문과 국가가 쥐고 있을까',total_n=18,total_cap=126,
- doc='아르헨티나 기업: CompaniesMarketCap 기준 아르헨티나 본사 상장사 시가총액 상위 16곳(5억 달러 이상, rank=시가총액 순위)과 비상장 주요 회사. 대부분 미국에도 상장했지만 부에노스아이레스 거래소(BYMA)로 표시, 메르카도리브레는 미국 상장. mcapE=억 달러, 2026.12.26 시세.',
+ asof='2026-12-26',asofk='2026년 12월 26일',stkasof='2025~2026 공시',cmc='https://stockanalysis.com/list/largest-companies-in-argentina/',srcname='StockAnalysis·CompaniesMarketCap',
+ title='아르헨티나 경제는 어떤 가문과 국가가 쥐고 있을까',total_n=73,total_cap=142,
+ doc='아르헨티나 기업: StockAnalysis·CompaniesMarketCap 기준 아르헨티나 본사 상장사 시가총액 상위 37곳(전체 73곳 가치의 약 99%, rank=시가총액 순위)과 비상장 주요 회사. 대부분 미국에도 상장했지만 부에노스아이레스 거래소(BYMA)로 표시, 메르카도리브레는 미국 상장. mcapE=억 달러, 2026.12.26 시세.',
  gdoc='아르헨티나 기업집단. 정부 지정 명단이 없어 지배 가문·국가·외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.')
 F,E,P_,I,T_,C,B,S_,A,M_,TEL,X,H='금융','에너지·화학·소재','전력·전선','인터넷·IT·게임','운송·물류','소비재·식품','건설·기계','조선·방산·항공','자동차','엔터·미디어','통신','지주·종합','바이오·제약'
 KO={'MELI.US':('메르카도리브레',I),'YPF':('YPF',E),'GGAL':('갈리시아 금융그룹',F),'TEO':('텔레콤 아르헨티나',TEL),'PAM':('팜파 에네르히아',P_),'BMA':('방코 마크로',F),
@@ -61,3 +61,27 @@ s6t='{n}개 재계 집안이 대통령·정당과 이어져요',s6p='밀레이 �
 s7p='연방 정부가 YPF 51%, BBVA가 BBVA 아르헨티나 66%, 테르니움이 테르니움 아르헨티나 62%, 클라린 측이 텔레콤 아르헨티나 약 39%를 가져요. 비율은 공시 시점 기준 대략값이에요.')
 FEAT='<li><b>작은 증시:</b> 아르헨티나 상장사는 18곳 정도이고 메르카도리브레 한 곳이 가치의 절반이 넘어요. 그래서 기준을 5억 달러로 낮췄어요.</li><li><b>국유화:</b> 2012년 정부가 스페인 렙솔에게서 YPF 지분 51%를 국유화했어요.</li><li><b>해외 본사:</b> 아르헨티나 최대 산업 그룹 테친트의 테나리스·테르니움은 룩셈부르크 법인으로 해외 상장해 비상장 지주회사로만 넣었어요.</li><li><b>미디어 권력:</b> 클라린 그룹은 텔레콤 아르헨티나를 지배하고, 키르치네르 정부와 오래 다퉜어요.</li>'
 POL='공개 자료로 확인한 직책만 빨간 선으로 넣었어요. 밀레이 대통령(코르포라시온 아메리카 출신), 마크리 전 대통령(마크리 그룹), 키르치네르 집안(YPF 국유화, 클라린과 분쟁)이에요.'
+
+# ---- 12-26 확대: StockAnalysis 상위 37곳 ----
+MINCAP=0
+KO.update({'BYMA.BA':('BYMA(증권거래소)','금융'),'CVH.BA':('카블레비시온 홀딩','통신'),'TRAN.BA':('트란세네르(송전)','전력·전선'),'METR.BA':('메트로가스','에너지·화학·소재'),
+'TGNO4.BA':('북부가스수송(TGN)','에너지·화학·소재'),'BPAT.BA':('방코 파타고니아','금융'),'CRES.BA':('크레수드(농업·부동산)','소비재·식품'),'MOLA.BA':('몰리노스 아그로','소비재·식품'),
+'CTIO.BA':('콘술타티오(부동산)','건설·기계'),'RAGH.BA':('RAGHSA(부동산)','건설·기계'),'A3.BA':('A3 메르카도스','금융'),'ECOG.BA':('에코가스','에너지·화학·소재'),'VALO.BA':('방코 데 발로레스','금융'),
+'CGPA2.BA':('카무치 가스 팜페아나','에너지·화학·소재'),'CAPX.BA':('카펙스(에너지)','에너지·화학·소재'),'GBAN.BA':('나투르지 BAN','에너지·화학·소재'),'MOLI.BA':('몰리노스 리오 데라플라타','소비재·식품'),
+'PATA.BA':('라 아노니마(슈퍼마켓)','소비재·식품'),'EDSH.BA':('EDESA 홀딩(전력)','전력·전선'),'HARG.BA':('올심 아르헨티나','건설·기계'),'BHIP.BA':('방코 이포테카리오','금융')})
+def _addg(g,ts):
+    for i,x in enumerate(GROUPS):
+        if x[0]==g: GROUPS[i]=x[:5]+(x[5]+ts,)
+_addg('clarin',['CVH.BA'])
+_addg('elsztain',['CRES.BA'])
+_addg('state',['METR.BA'])
+GROUPS+=[('perezcompanc','페레스 콤판크 가문(몰리노스)','루이스 페레스 콤판크','소비재·식품',False,['MOLA.BA','MOLI.BA']),
+('costantini','에두아르도 코스탄티니(콘술타티오)','에두아르도 코스탄티니','건설·기계',False,['CTIO.BA']),
+('bdbrasil','방쿠 두 브라질(브라질 국영)','방쿠 두 브라질','금융',True,['BPAT.BA']),
+('holcim','올심(스위스)','올심','건설·기계',True,['HARG.BA']),
+('naturgy','나투르지(스페인)','나투르지','에너지·화학·소재',True,['GBAN.BA'])]
+SRC.update({'w_perezcompanc':('위키백과, 그레고리오 페레스 콤판크',W+'Gregorio_P%C3%A9rez_Companc'),'w_costantini':('위키백과, 에두아르도 코스탄티니',W+'Eduardo_Costantini'),
+'w_cresud':('위키백과, 크레수드',W+'Cresud')})
+ENT+=[('perezc','그레고리오 페레스 콤판크','재계','그레고리오 페레스 콤판크(1934~). 옛 페레스 콤판크 그룹 창업자, 몰리노스 지배 가문 수장')]
+REL+=[('f20','family','perezc','그레고리오 페레스 콤판크','perezcompanc','루이스 페레스 콤판크','w_perezcompanc','부자. 아들 루이스가 몰리노스 회장',None),
+('o20','org','elsztain','에두아르도 엘스타인','elsztain','','w_cresud','크레수드가 IRSA의 지배주주',None)]

@@ -1,0 +1,185 @@
+{
+ "_doc": "태국 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "shinawatra",
+    "person": "탁신 친나왓"
+   },
+   "b": {
+    "entity": "shinawatra",
+    "person": "패통탄 친나왓"
+   },
+   "status": "current",
+   "source": "w_paetongtarn",
+   "note": "부녀. 패통탄은 총리(2024.8~2025.8, 헌법재판소 해임)"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "shinawatra",
+    "person": "탁신 친나왓"
+   },
+   "b": {
+    "entity": "shinawatra",
+    "person": "잉락 친나왓"
+   },
+   "status": "current",
+   "source": "w_yingluck",
+   "note": "남매. 잉락은 총리(2011~2014)"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "shinawatra",
+    "person": "탁신 친나왓"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_thaksin",
+   "note": "총리(2001~2006, 군사 쿠데타로 축출)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "shinawatra",
+    "person": "패통탄 친나왓"
+   },
+   "b": {
+    "entity": "pheu",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_paetongtarn",
+   "note": "프아타이당 대표"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "shinawatra",
+    "person": "패통탄 친나왓"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_paetongtarn",
+   "note": "총리(2024~2025)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "anutin",
+    "person": "아누틴 찬위라꾼"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_anutin",
+   "note": "총리(2025.9~)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "anutin",
+    "person": "아누틴 찬위라꾼"
+   },
+   "b": {
+    "entity": "bhum",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_anutin",
+   "note": "품짜이타이당 대표"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "cp",
+    "person": "故 짜런폭판 창업 형제"
+   },
+   "b": {
+    "entity": "cp",
+    "person": "타닌 째라와논"
+   },
+   "status": "current",
+   "source": "w_dhanin",
+   "note": "창업 가문 2세. 타닌이 CP 그룹을 키움"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "cp",
+    "person": "타닌 째라와논"
+   },
+   "b": {
+    "entity": "cp",
+    "person": "수파친 째라와논"
+   },
+   "status": "current",
+   "source": "w_dhanin",
+   "note": "부자. 수파친이 CP 그룹 CEO"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "tcc",
+    "person": "짜른 시리와타나팍디"
+   },
+   "b": {
+    "entity": "tcc",
+    "person": "타팟 시리와타나팍디"
+   },
+   "status": "current",
+   "source": "w_tcc",
+   "note": "부자. 타팟이 타이베버리지 CEO"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "crown",
+    "person": "국왕 와치랄롱꼰"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "국왕 와치랄롱꼰"
+   },
+   "status": "current",
+   "source": "w_cpb",
+   "note": "2018년 왕실재산이 국왕 개인 명의가 됨"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ptt",
+   "note": "재무부가 PTT 약 51%를 보유"
+  }
+ ]
+}

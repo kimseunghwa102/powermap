@@ -35,3 +35,66 @@ Riyadh Cables|4142.SR|3.65
 Bank AlJazira|1020.SR|3.48
 SAL Saudi Logistics|4263.SR|3.36
 Makkah Construction & Development|4100.SR|3.32
+Saudi Tadawul Group|1111.SR|3.26
+Marafiq (Jubail & Yanbu Power and Water)|2083.SR|3.20
+Nahdi Medical|4164.SR|3.13
+Rasan Information Technology|8313.SR|3.04
+Mouwasat Medical Services|4002.SR|2.98
+Aldrees Petroleum and Transport|4200.SR|2.91
+Electrical Industries|1303.SR|2.72
+Al Rajhi Takaful|8230.SR|2.48
+Astra Industrial Group|1212.SR|2.24
+Al Moammar Information Systems|7200.SR|2.20
+Arabian Drilling|2381.SR|2.15
+Sipchem|2310.SR|2.13
+Jamjoom Pharmaceuticals|4015.SR|2.12
+Zain KSA|7030.SR|2.11
+Taiba Investment|4090.SR|2.04
+Saudi Industrial Investment Group|2250.SR|2.02
+Saudi Kayan Petrochemical|2350.SR|1.96
+Dallah Healthcare|4004.SR|1.79
+Knowledge Economic City|4310.SR|1.77
+Flynas|4264.SR|1.77
+Dr. Soliman Fakeeh Hospital|4017.SR|1.71
+Savola Group|2050.SR|1.69
+Arabian Centres|4321.SR|1.64
+SADAFCO|2270.SR|1.60
+Advanced Petrochemical|2330.SR|1.54
+Derayah Financial|4084.SR|1.42
+Saudi Real Estate (Alakaria)|4020.SR|1.39
+Al Masane Al Kobra Mining|1322.SR|1.39
+Emaar The Economic City|4220.SR|1.38
+United Electronics (eXtra)|4003.SR|1.36
+Saudi Chemical Holding|2230.SR|1.30
+MBC Group|4072.SR|1.30
+Seera Holding|1810.SR|1.28
+Qassim Cement|3040.SR|1.27
+GASCO|2080.SR|1.25
+East Pipes|1321.SR|1.23
+BinDawood Holding|4161.SR|1.21
+Almoosa Health|4018.SR|1.19
+Tasnee|2060.SR|1.15
+National Company for Learning and Education|4291.SR|1.14
+CATRION|6004.SR|1.10
+Saudi Re|8200.SR|1.09
+National Medical Care|4005.SR|1.07
+Leejam Sports|1830.SR|1.06
+Yamama Cement|3020.SR|0.96
+Saudi Cement|3030.SR|0.94
+Saudi Ground Services|4031.SR|0.94
+Arriyadh Development|4150.SR|0.90
+Al Majed for Oud|4165.SR|0.88
+NADEC|6010.SR|0.86
+First Milling|2283.SR|0.84
+Saudi Research and Media Group|4210.SR|0.84
+Al-Babtain Power and Telecom|2320.SR|0.82
+Abdullah Al-Othaim Markets|4001.SR|0.82
+Al-Dawaa Medical|4163.SR|0.80
+Almunajem Foods|4162.SR|0.80
+Retal Urban Development|4322.SR|0.79
+SISCO Holding|2190.SR|0.78
+Al Hammadi Holding|4007.SR|0.78
+Specialized Medical|4019.SR|0.75
+United International Transportation (Budget)|4260.SR|0.71
+SPIMACO|2070.SR|0.71
+Alkhorayef Water and Power|2081.SR|0.70
