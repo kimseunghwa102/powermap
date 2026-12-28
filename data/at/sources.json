@@ -1,0 +1,84 @@
+{
+ "sources": [
+  {
+   "id": "w_omv",
+   "name": "위키백과, OMV",
+   "url": "https://en.wikipedia.org/wiki/OMV"
+  },
+  {
+   "id": "w_oebag",
+   "name": "위키백과, ÖBAG",
+   "url": "https://en.wikipedia.org/wiki/%C3%96sterreichische_Beteiligungs_AG"
+  },
+  {
+   "id": "w_rb",
+   "name": "위키백과, 레드불",
+   "url": "https://en.wikipedia.org/wiki/Red_Bull_GmbH"
+  },
+  {
+   "id": "w_mm",
+   "name": "위키백과, 마크 마테시츠",
+   "url": "https://en.wikipedia.org/wiki/Mark_Mateschitz"
+  },
+  {
+   "id": "w_dm",
+   "name": "위키백과, 디트리히 마테시츠",
+   "url": "https://en.wikipedia.org/wiki/Dietrich_Mateschitz"
+  },
+  {
+   "id": "w_ph",
+   "name": "위키백과, 포르쉐 홀딩",
+   "url": "https://en.wikipedia.org/wiki/Porsche_Holding"
+  },
+  {
+   "id": "w_benko",
+   "name": "위키백과, 르네 벤코",
+   "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Benko"
+  },
+  {
+   "id": "w_kurz",
+   "name": "위키백과, 제바스티안 쿠르츠",
+   "url": "https://en.wikipedia.org/wiki/Sebastian_Kurz"
+  },
+  {
+   "id": "w_stocker",
+   "name": "위키백과, 크리스티안 슈토커",
+   "url": "https://en.wikipedia.org/wiki/Christian_Stocker"
+  },
+  {
+   "id": "w_vdb",
+   "name": "위키백과, 알렉산더 판데어벨렌",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+  },
+  {
+   "id": "w_tka",
+   "name": "위키백과, A1 텔레콤 오스트리아",
+   "url": "https://en.wikipedia.org/wiki/A1_Telekom_Austria_Group"
+  },
+  {
+   "id": "w_str",
+   "name": "위키백과, 슈트라바크",
+   "url": "https://en.wikipedia.org/wiki/Strabag"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

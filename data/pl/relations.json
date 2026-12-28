@@ -1,0 +1,171 @@
+{
+ "_doc": "폴란드 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "kulczyk",
+    "person": "故 얀 쿨치크"
+   },
+   "b": {
+    "entity": "kulczyk",
+    "person": "도미니카 쿨치크"
+   },
+   "status": "current",
+   "source": "w_kul",
+   "note": "부녀"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "kulczyk",
+    "person": "故 얀 쿨치크"
+   },
+   "b": {
+    "entity": "kulczyk",
+    "person": "세바스티안 쿨치크"
+   },
+   "status": "current",
+   "source": "w_kul",
+   "note": "부자"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "solorz",
+    "person": "지그문트 솔로시"
+   },
+   "b": {
+    "entity": "solorz",
+    "person": "토비아시·표트르·알렉산드라 솔로시"
+   },
+   "status": "current",
+   "source": "w_solorz",
+   "note": "부자녀. 2024년 지배권을 두고 자녀들과 분쟁"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "lech",
+    "person": "故 레흐 카친스키"
+   },
+   "b": {
+    "entity": "kaczynski",
+    "person": "야로스와프 카친스키"
+   },
+   "status": "current",
+   "source": "w_kacz",
+   "note": "쌍둥이 형제. 레흐는 대통령 재임 중 2010년 스몰렌스크 비행기 사고로 숨짐"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "tusk",
+    "person": "도날드 투스크"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tusk",
+   "note": "총리(2023.12~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "tusk",
+    "person": "도날드 투스크"
+   },
+   "b": {
+    "entity": "ko",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tusk",
+   "note": "시민연합 대표"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "nawrocki",
+    "person": "카롤 나브로츠키"
+   },
+   "b": {
+    "entity": "president",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_naw",
+   "note": "대통령(2025.8~)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "kaczynski",
+    "person": "야로스와프 카친스키"
+   },
+   "b": {
+    "entity": "pis",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_kacz",
+   "note": "법과정의당 대표"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_soe",
+   "note": "국고부가 오를렌 약 49.9%, PKO 약 29%, PZU 약 34%, KGHM 약 32%, PGE 약 60%를 보유"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "pis",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_obajtek",
+   "note": "법과정의당 정부 시기 다니엘 오바이텍 오를렌 CEO가 언론사 인수(폴스카 프레스) 등을 이끌어 정치 개입 논란"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pawepiskorski",
+    "person": "Paweł Piskorski"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Paweł Piskorski"
+  }
+ ]
+}

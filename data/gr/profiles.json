@@ -1,0 +1,87 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_km": {
+"name": "위키백과, 키리아코스 미초타키스",
+"url": "https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis"
+},
+"w_kom": {
+"name": "위키백과, 콘스탄티노스 미초타키스",
+"url": "https://en.wikipedia.org/wiki/Konstantinos_Mitsotakis"
+},
+"w_dora": {
+"name": "위키백과, 도라 바코야니",
+"url": "https://en.wikipedia.org/wiki/Dora_Bakoyannis"
+},
+"w_pap": {
+"name": "위키백과, 파판드레우 가문",
+"url": "https://en.wikipedia.org/wiki/Papandreou_family"
+},
+"w_kar": {
+"name": "위키백과, 코스타스 카라만리스",
+"url": "https://en.wikipedia.org/wiki/Kostas_Karamanlis"
+},
+"w_mar": {
+"name": "위키백과, 에반겔로스 마리나키스",
+"url": "https://en.wikipedia.org/wiki/Evangelos_Marinakis"
+},
+"w_latsis": {
+"name": "위키백과, 스피로스 라치스",
+"url": "https://en.wikipedia.org/wiki/Spiro_Latsis"
+},
+"w_vard": {
+"name": "위키백과, 모터 오일 헬라스",
+"url": "https://en.wikipedia.org/wiki/Motor_Oil_Hellas"
+},
+"w_myt": {
+"name": "위키백과, 메틀렌",
+"url": "https://en.wikipedia.org/wiki/Metlen_Energy_%26_Metals"
+},
+"w_fr": {
+"name": "위키백과, 안젤리키 프랑구",
+"url": "https://en.wikipedia.org/wiki/Angeliki_Frangou"
+},
+"w_ppa": {
+"name": "위키백과, 피레우스 항만공사",
+"url": "https://en.wikipedia.org/wiki/Piraeus_Port_Authority"
+},
+"w_ote": {
+"name": "위키백과, OTE",
+"url": "https://en.wikipedia.org/wiki/OTE"
+},
+"w_ang": {
+"name": "위키백과, 존 안젤리쿠시스",
+"url": "https://en.wikipedia.org/wiki/John_Angelicoussis"
+},
+"w_hf": {
+"name": "위키백과, 그리스 슈퍼펀드",
+"url": "https://en.wikipedia.org/wiki/Hellenic_Corporation_of_Assets_and_Participations"
+}
+},
+"profiles": {
+"marinakis:에반겔로스 마리나키스": {
+"role": "캐피털 마리타임 회장. 올림피아코스·노팅엄 포레스트 구단주",
+"holdings": [
+"캐피털 계열 상장사"
+],
+"src": "w_mar",
+"checked": false
+},
+"frangou:안젤리키 프랑구": {
+"role": "나비오스 CEO",
+"holdings": [
+"나비오스 마리타임"
+],
+"src": "w_fr",
+"checked": false
+},
+"mytilineos:에반겔로스 미틸리네오스": {
+"role": "메틀렌 회장",
+"holdings": [
+"메틀렌 약 15%"
+],
+"src": "w_myt",
+"checked": false
+}
+}
+}

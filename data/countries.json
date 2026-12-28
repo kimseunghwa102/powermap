@@ -666,6 +666,294 @@
     "rel": 3,
     "mar": 0
    }
+  },
+  {
+   "id": "no",
+   "name": "노르웨이",
+   "status": "ready",
+   "data": "data/no/",
+   "title": "노르웨이 경제는 누가 쥐고 있을까",
+   "iso3": "NOR",
+   "en": "NORWAY",
+   "lat": 59.91,
+   "lon": 10.75,
+   "capital": "오슬로",
+   "n": {
+    "co": 48,
+    "stk": 15,
+    "rel": 7,
+    "mar": 2
+   }
+  },
+  {
+   "id": "dk",
+   "name": "덴마크",
+   "status": "ready",
+   "data": "data/dk/",
+   "title": "덴마크 경제는 어떤 재단이 쥐고 있을까",
+   "iso3": "DNK",
+   "en": "DENMARK",
+   "lat": 55.68,
+   "lon": 12.57,
+   "capital": "코펜하겐",
+   "n": {
+    "co": 50,
+    "stk": 10,
+    "rel": 12,
+    "mar": 1
+   }
+  },
+  {
+   "id": "fi",
+   "name": "핀란드",
+   "status": "ready",
+   "data": "data/fi/",
+   "title": "핀란드 경제는 누가 쥐고 있을까",
+   "iso3": "FIN",
+   "en": "FINLAND",
+   "lat": 60.17,
+   "lon": 24.94,
+   "capital": "헬싱키",
+   "n": {
+    "co": 44,
+    "stk": 9,
+    "rel": 5,
+    "mar": 0
+   }
+  },
+  {
+   "id": "ie",
+   "name": "아일랜드",
+   "status": "ready",
+   "data": "data/ie/",
+   "title": "아일랜드 경제는 누가 쥐고 있을까",
+   "iso3": "IRL",
+   "en": "IRELAND",
+   "lat": 53.35,
+   "lon": -6.26,
+   "capital": "더블린",
+   "n": {
+    "co": 46,
+    "stk": 4,
+    "rel": 14,
+    "mar": 0
+   }
+  },
+  {
+   "id": "be",
+   "name": "벨기에",
+   "status": "ready",
+   "data": "data/be/",
+   "title": "벨기에 경제는 어떤 가문이 쥐고 있을까",
+   "iso3": "BEL",
+   "en": "BELGIUM",
+   "lat": 50.85,
+   "lon": 4.35,
+   "capital": "브뤼셀",
+   "n": {
+    "co": 45,
+    "stk": 10,
+    "rel": 9,
+    "mar": 2
+   }
+  },
+  {
+   "id": "pl",
+   "name": "폴란드",
+   "status": "ready",
+   "data": "data/pl/",
+   "title": "폴란드 경제는 누가 쥐고 있을까",
+   "iso3": "POL",
+   "en": "POLAND",
+   "lat": 52.23,
+   "lon": 21.01,
+   "capital": "바르샤바",
+   "n": {
+    "co": 44,
+    "stk": 18,
+    "rel": 11,
+    "mar": 0
+   }
+  },
+  {
+   "id": "pt",
+   "name": "포르투갈",
+   "status": "ready",
+   "data": "data/pt/",
+   "title": "포르투갈 경제는 어떤 가문이 쥐고 있을까",
+   "iso3": "PRT",
+   "en": "PORTUGAL",
+   "lat": 38.72,
+   "lon": -9.14,
+   "capital": "리스본",
+   "n": {
+    "co": 32,
+    "stk": 7,
+    "rel": 8,
+    "mar": 0
+   }
+  },
+  {
+   "id": "gr",
+   "name": "그리스",
+   "status": "ready",
+   "data": "data/gr/",
+   "title": "그리스 경제는 어떤 가문이 쥐고 있을까",
+   "iso3": "GRC",
+   "en": "GREECE",
+   "lat": 37.98,
+   "lon": 23.73,
+   "capital": "아테네",
+   "n": {
+    "co": 44,
+    "stk": 8,
+    "rel": 20,
+    "mar": 0
+   }
+  },
+  {
+   "id": "cz",
+   "name": "체코",
+   "status": "ready",
+   "data": "data/cz/",
+   "title": "체코 경제는 누가 쥐고 있을까",
+   "iso3": "CZE",
+   "en": "CZECHIA",
+   "lat": 50.08,
+   "lon": 14.44,
+   "capital": "프라하",
+   "n": {
+    "co": 15,
+    "stk": 6,
+    "rel": 7,
+    "mar": 1
+   }
+  },
+  {
+   "id": "hu",
+   "name": "헝가리",
+   "status": "ready",
+   "data": "data/hu/",
+   "title": "헝가리 경제는 누가 쥐고 있을까",
+   "iso3": "HUN",
+   "en": "HUNGARY",
+   "lat": 47.5,
+   "lon": 19.04,
+   "capital": "부다페스트",
+   "n": {
+    "co": 25,
+    "stk": 4,
+    "rel": 6,
+    "mar": 1
+   }
+  },
+  {
+   "id": "ro",
+   "name": "루마니아",
+   "status": "ready",
+   "data": "data/ro/",
+   "title": "루마니아 경제는 누가 쥐고 있을까",
+   "iso3": "ROU",
+   "en": "ROMANIA",
+   "lat": 44.43,
+   "lon": 26.1,
+   "capital": "부쿠레슈티",
+   "n": {
+    "co": 32,
+    "stk": 11,
+    "rel": 5,
+    "mar": 0
+   }
+  },
+  {
+   "id": "pe",
+   "name": "페루",
+   "status": "ready",
+   "data": "data/pe/",
+   "title": "페루 경제는 어떤 가문이 쥐고 있을까",
+   "iso3": "PER",
+   "en": "PERU",
+   "lat": -12.05,
+   "lon": -77.04,
+   "capital": "리마",
+   "n": {
+    "co": 33,
+    "stk": 6,
+    "rel": 7,
+    "mar": 0
+   }
+  },
+  {
+   "id": "co",
+   "name": "콜롬비아",
+   "status": "ready",
+   "data": "data/co/",
+   "title": "콜롬비아 경제는 어떤 가문이 쥐고 있을까",
+   "iso3": "COL",
+   "en": "COLOMBIA",
+   "lat": 4.71,
+   "lon": -74.07,
+   "capital": "보고타",
+   "n": {
+    "co": 34,
+    "stk": 10,
+    "rel": 21,
+    "mar": 0
+   }
+  },
+  {
+   "id": "kh",
+   "name": "캄보디아",
+   "status": "ready",
+   "data": "data/kh/",
+   "title": "캄보디아 경제는 누가 쥐고 있을까",
+   "iso3": "KHM",
+   "en": "CAMBODIA",
+   "lat": 11.56,
+   "lon": 104.92,
+   "capital": "프놈펜",
+   "n": {
+    "co": 9,
+    "stk": 0,
+    "rel": 15,
+    "mar": 4
+   }
+  },
+  {
+   "id": "cr",
+   "name": "코스타리카",
+   "status": "ready",
+   "data": "data/cr/",
+   "title": "코스타리카 경제는 누가 쥐고 있을까",
+   "iso3": "CRI",
+   "en": "COSTA RICA",
+   "lat": 9.93,
+   "lon": -84.08,
+   "capital": "산호세",
+   "n": {
+    "co": 8,
+    "stk": 0,
+    "rel": 6,
+    "mar": 0
+   }
+  },
+  {
+   "id": "at",
+   "name": "오스트리아",
+   "status": "ready",
+   "data": "data/at/",
+   "title": "오스트리아 경제는 누가 쥐고 있을까",
+   "iso3": "AUT",
+   "en": "AUSTRIA",
+   "lat": 48.21,
+   "lon": 16.37,
+   "capital": "빈",
+   "n": {
+    "co": 46,
+    "stk": 8,
+    "rel": 9,
+    "mar": 0
+   }
   }
  ]
 }

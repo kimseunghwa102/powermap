@@ -1,0 +1,115 @@
+{
+ "_doc": "캄보디아 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "캄보디아 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "cpp",
+   "name": "캄보디아 인민당(CPP)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "1979년부터 집권",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "hunsen",
+   "name": "훈 센 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "훈 센 전 총리(1985~2023)와 자녀",
+   "pol": true
+  },
+  {
+   "id": "sokan",
+   "name": "속 안 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "故 속 안 전 부총리 집안",
+   "pol": true
+  },
+  {
+   "id": "yimchhayly",
+   "name": "임 차이 리 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "임 차이 리 전 부총리 집안",
+   "pol": true
+  },
+  {
+   "id": "hoklundy",
+   "name": "혹 룬디 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "故 혹 룬디 전 경찰청장 집안",
+   "pol": true
+  },
+  {
+   "id": "pichsophoan",
+   "name": "삑 소포안 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "삑 소포안 전 노동부 국무장관 집안",
+   "pol": true
+  },
+  {
+   "id": "ustreas",
+   "name": "미국 재무부(OFAC·FinCEN)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "제재·자금세탁 지정 기관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_angvongvathana",
+   "name": "Ang Vong Vathana",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Minister of Justice"
+  }
+ ]
+}

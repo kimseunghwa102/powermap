@@ -1,0 +1,95 @@
+{
+ "_doc": "헝가리 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "orban",
+    "person": "오르반 빅토르"
+   },
+   "b": {
+    "entity": "orban",
+    "person": "오르반 라헬"
+   },
+   "status": "current",
+   "source": "w_orban",
+   "note": "부녀"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "orban",
+    "person": "오르반 라헬"
+   },
+   "b": {
+    "entity": "tiborcz",
+    "person": "티보르츠 이슈트반"
+   },
+   "status": "current",
+   "source": "w_tib",
+   "note": "부부(2013년 결혼). 티보르츠는 오르반 총리의 사위. 그의 옛 회사 엘리오스의 가로등 사업은 EU 부패방지청(OLAF)이 문제를 지적"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "meszaros",
+    "person": ""
+   },
+   "b": {
+    "entity": "orban",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mes",
+   "note": "메사로시는 오르반의 고향 펠추트 친구이자 전 펠추트 시장. 2010년 이후 공공 사업으로 헝가리 최고 부자가 됨"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "orbanfam",
+    "person": ""
+   },
+   "b": {
+    "entity": "borban",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mcc",
+   "note": "오르반 벌라시가 MCC 이사회 의장. 2020년 국가가 MOL·리히터 지분 10%씩을 MCC에 넘김"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "orban",
+    "person": "오르반 빅토르"
+   },
+   "b": {
+    "entity": "fidesz",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_orban",
+   "note": "피데스 대표"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "orban",
+    "person": "오르반 빅토르"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_orban",
+   "note": "총리(2010~)"
+  }
+ ]
+}

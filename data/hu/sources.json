@@ -1,0 +1,54 @@
+{
+"sources": [
+{
+"id": "w_orban",
+"name": "위키백과, 오르반 빅토르",
+"url": "https://en.wikipedia.org/wiki/Viktor_Orb%C3%A1n"
+},
+{
+"id": "w_mes",
+"name": "위키백과, 메사로시 로린츠",
+"url": "https://en.wikipedia.org/wiki/L%C5%91rinc_M%C3%A9sz%C3%A1ros"
+},
+{
+"id": "w_tib",
+"name": "위키백과, 티보르츠 이슈트반",
+"url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_Tiborcz"
+},
+{
+"id": "w_mcc",
+"name": "위키백과, 마차시 코르비누스 콜레기움",
+"url": "https://en.wikipedia.org/wiki/Mathias_Corvinus_Collegium"
+},
+{
+"id": "w_otp",
+"name": "위키백과, OTP 은행",
+"url": "https://en.wikipedia.org/wiki/OTP_Bank"
+},
+{
+"id": "w_csanyi",
+"name": "위키백과, 처니 샨도르",
+"url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_Cs%C3%A1nyi"
+},
+{
+"id": "w_mol",
+"name": "위키백과, MOL",
+"url": "https://en.wikipedia.org/wiki/MOL_(company)"
+},
+{
+"id": "w_mt",
+"name": "위키백과, 마자르 텔레콤",
+"url": "https://en.wikipedia.org/wiki/Magyar_Telekom"
+},
+{
+"id": "w_wizz",
+"name": "위키백과, 위즈에어",
+"url": "https://en.wikipedia.org/wiki/Wizz_Air"
+},
+{
+"id": "w_4ig",
+"name": "위키백과, 4iG",
+"url": "https://en.wikipedia.org/wiki/4iG"
+}
+]
+}

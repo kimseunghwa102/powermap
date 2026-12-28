@@ -14,6 +14,9 @@ MAN={'Idan Ofer':('il','ofer','이단 오페르'),'Eyal Ofer':('il','ofer','에�
 'Walmart':('us','walton','월마트'),'Blackstone Inc.':('us','blackstone','블랙스톤'),'Stephen A. Schwarzman':('us','blackstone','스티븐 슈워츠먼'),'Bakr bin Laden':('sa','binladin','바크르 빈라덴'),
 'Salman bin Abdulaziz Al Saud (born 1982)':('sa','hx_saud','살만 빈 압둘아지즈(1982년생 왕족)'),'Muhammad bin Nayef':('sa','hx_saud','무함마드 빈 나예프'),'Khalid bin Sultan Al Saud':('sa','hx_saud','칼리드 빈 술탄'),
 'Salman of Saudi Arabia':('sa','hx_saud','살만 국왕'),'Deng Jiagui':('cn','hx_xi','덩자구이(邓家贵)')}
+MAN.update({'Andrej Babiš':('cz','babisp','안드레이 바비시'),'Juan Manuel Santos':('co','santos','후안 마누엘 산토스'),'Luis Carlos Sarmiento':('co','sarmiento','루이스 카를로스 사르미엔토 앙굴로'),'Alejandro Santo Domingo':('co','santodomingo','알레한드로 산토도밍고'),
+'Isaac Gilinski Sragowicz':('co','gilinski','이사크 길린스키'),'Ion Țiriac':('ro','tiriac','이온 치리악'),'José María Figueres':('cr','figueres','호세 마리아 피게레스'),'Vardis Vardinogiannis':('gr','vardinoyannis','故 바르디스 바르디노야니스'),'Giannis Vardinogiannis':('gr','vardinoyannis','야니스 바르디노야니스'),
+'Nikolas Tsakos':('gr','tsakos','니콜라스 차코스'),'Giannis Alafouzos':('gr','alafouzos','야니스 알라푸조스')})
 SRC={'id':'icij_leaks','name':'ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)','url':'https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers'}
 SRCS=[SRC,{'id':'icij_pa','name':'위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록','url':'https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers'},
 {'id':'icij_pr','name':'위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록','url':'https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers'},

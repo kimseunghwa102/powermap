@@ -1,0 +1,71 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_orlen": {
+"name": "위키백과, 오를렌",
+"url": "https://en.wikipedia.org/wiki/Orlen"
+},
+"w_soe": {
+"name": "위키백과, 폴란드 국고부",
+"url": "https://en.wikipedia.org/wiki/Ministry_of_State_Assets"
+},
+"w_solorz": {
+"name": "위키백과, 지그문트 솔로시",
+"url": "https://en.wikipedia.org/wiki/Zygmunt_Solorz"
+},
+"w_kul": {
+"name": "위키백과, 얀 쿨치크",
+"url": "https://en.wikipedia.org/wiki/Jan_Kulczyk"
+},
+"w_lpp": {
+"name": "위키백과, LPP",
+"url": "https://en.wikipedia.org/wiki/LPP_(company)"
+},
+"w_dino": {
+"name": "위키백과, 디노 폴스카",
+"url": "https://en.wikipedia.org/wiki/Dino_Polska"
+},
+"w_cdp": {
+"name": "위키백과, CD 프로젝트",
+"url": "https://en.wikipedia.org/wiki/CD_Projekt"
+},
+"w_tusk": {
+"name": "위키백과, 도날드 투스크",
+"url": "https://en.wikipedia.org/wiki/Donald_Tusk"
+},
+"w_naw": {
+"name": "위키백과, 카롤 나브로츠키",
+"url": "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+},
+"w_kacz": {
+"name": "위키백과, 야로스와프 카친스키",
+"url": "https://en.wikipedia.org/wiki/Jaros%C5%82aw_Kaczy%C5%84ski"
+},
+"w_sol": {
+"name": "위키백과, 미하우 솔로보프",
+"url": "https://en.wikipedia.org/wiki/Micha%C5%82_So%C5%82owow"
+},
+"w_obajtek": {
+"name": "위키백과, 다니엘 오바이텍",
+"url": "https://en.wikipedia.org/wiki/Daniel_Obajtek"
+}
+},
+"profiles": {
+"solorz:지그문트 솔로시": {
+"role": "폴사트 창업자",
+"holdings": [
+"치프로비 폴사트 약 57%(재단 경유)"
+],
+"src": "w_solorz",
+"checked": false
+},
+"biernacki:토마시 비에르나츠키": {
+"role": "디노 창업자",
+"holdings": [
+"디노 폴스카 약 51%"
+],
+"src": "w_dino",
+"checked": false
+}
+}
+}

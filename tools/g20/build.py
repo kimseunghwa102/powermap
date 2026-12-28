@@ -22,7 +22,7 @@ if os.path.exists(_ofp):
         S.STK=[x for x in S.STK if not (x[0]==_f and x[1]==_t)]
         S.STK.append((_f,_t,_p,'off',_d))
 M=S.META;P=M['pre']
-SUF={'.L':'LSE','.PA':'EPA','.DE':'XETRA','.F':'XETRA','.MI':'MIL','.TO':'TSX','.V':'TSXV','.AX':'ASX','.SA':'B3','.MX':'BMV','.BA':'BYMA','.ME':'MOEX','.SR':'TADAWUL','.IS':'BIST','.JO':'JSE','.HK':'HKEX','.AS':'AMS','.WA':'WSE','.VI':'VIE','.SW':'SIX','.CO':'CPH','.NE':'NEO','.SN':'BCS','.LM':'BVL','.TA':'TASE','.NZ':'NZX','.MC':'BME','.LS':'ELI','.ST':'STO','.BK':'SET','.SI':'SGX','.PS':'PSE','.AD':'ADX','.DU':'DFM','.OL':'OSL','.BR':'EBR','.LU':'LUXSE','.AT':'ATHEX'}
+SUF={'.L':'LSE','.PA':'EPA','.DE':'XETRA','.F':'XETRA','.MI':'MIL','.TO':'TSX','.V':'TSXV','.AX':'ASX','.SA':'B3','.MX':'BMV','.BA':'BYMA','.ME':'MOEX','.SR':'TADAWUL','.IS':'BIST','.JO':'JSE','.HK':'HKEX','.AS':'AMS','.WA':'WSE','.VI':'VIE','.SW':'SIX','.CO':'CPH','.NE':'NEO','.SN':'BCS','.LM':'BVL','.TA':'TASE','.NZ':'NZX','.MC':'BME','.LS':'ELI','.ST':'STO','.BK':'SET','.SI':'SGX','.PS':'PSE','.AD':'ADX','.DU':'DFM','.OL':'OSL','.BR':'EBR','.LU':'LUXSE','.AT':'ATHEX','.HE':'HEL','.IR':'ISE','.PR':'PX','.BD':'BET','.RO':'BVB','.CN':'BVC'}
 def mk(t):
     m=re.search(r'(\.[A-Z]+)$',t);return SUF.get(m.group(1),'USL') if m else M.get('defmk','USL')
 def cid(t): return P+re.sub(r'\.[A-Z]+$','',t).replace('-','').replace('.','').replace('&','')

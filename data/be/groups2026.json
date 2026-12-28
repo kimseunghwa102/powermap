@@ -1,0 +1,143 @@
+{
+"_doc": "벨기에 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "abi",
+"rank": 1,
+"name": "AB 인베브 재단(벨기에 가문·3G)",
+"owner": "AB 인베브 재단",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "janssen",
+"rank": 2,
+"name": "얀센 가문(UCB)",
+"owner": "얀센 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "kbc",
+"rank": 3,
+"name": "KBC 핵심주주(세라·보에렌본트)",
+"owner": "KBC 앙코라",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "state",
+"rank": 4,
+"name": "국가(연방·지자체)",
+"owner": "벨기에 정부",
+"ownerCorp": true,
+"affiliates": 4,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "ackermans",
+"rank": 5,
+"name": "AvH",
+"owner": "아커만스 앤 반 하런",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "solvay",
+"rank": 6,
+"name": "솔베이 가문(솔박)",
+"owner": "솔베이 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "boone",
+"rank": 7,
+"name": "부네 가문(로터스)",
+"owner": "부네 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "boel",
+"rank": 8,
+"name": "뵐 가문(소피나)",
+"owner": "뵐 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "frere",
+"rank": 9,
+"name": "프레르 가문(GBL)",
+"owner": "프레르·데마레 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "dieteren",
+"rank": 10,
+"name": "디테렌 가문",
+"owner": "디테렌 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "stassinopoulos",
+"rank": 11,
+"name": "스타시노풀로스 가문(비오할코)",
+"owner": "스타시노풀로스 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "colruyt",
+"rank": 12,
+"name": "콜뤼트 가문",
+"owner": "콜뤼트 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

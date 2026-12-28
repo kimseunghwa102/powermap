@@ -1,0 +1,110 @@
+{
+ "_doc": "노르웨이 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "fredriksen",
+    "person": "존 프레드릭센"
+   },
+   "b": {
+    "entity": "fredriksen",
+    "person": "캐트린·세실리에 프레드릭센"
+   },
+   "status": "current",
+   "source": "w_fred",
+   "note": "부녀. 쌍둥이 딸이 가문 회사 이사로 활동"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "하랄 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "호콘 왕세자"
+   },
+   "status": "current",
+   "source": "w_h5",
+   "note": "부자"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "호콘 왕세자"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "메테마리트 왕세자비"
+   },
+   "status": "current",
+   "source": "w_haakon",
+   "note": "2001년 결혼"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "하랄 5세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "소냐 왕비"
+   },
+   "status": "current",
+   "source": "w_h5",
+   "note": "1968년 결혼. 평민 출신 왕비"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "store",
+    "person": "요나스 가르 스퇴레"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_store",
+   "note": "총리(2021~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "store",
+    "person": "요나스 가르 스퇴레"
+   },
+   "b": {
+    "entity": "labour",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_store",
+   "note": "노동당 대표"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_soe",
+   "note": "산업부가 에퀴노르 약 67%, 텔레노르 약 54%, DNB 약 34%를 보유"
+  }
+ ]
+}

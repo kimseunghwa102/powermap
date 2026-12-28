@@ -1,0 +1,80 @@
+{
+ "_doc": "핀란드 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "herlin",
+    "person": "故 페카 헤를린"
+   },
+   "b": {
+    "entity": "herlin",
+    "person": "안티 헤를린"
+   },
+   "status": "current",
+   "source": "w_herlin",
+   "note": "부자. 4대째 코네를 이끔"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "orpo",
+    "person": "페테리 오르포"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_orpo",
+   "note": "총리(2023~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "orpo",
+    "person": "페테리 오르포"
+   },
+   "b": {
+    "entity": "ncp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_orpo",
+   "note": "국민연합당 대표"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "stubb",
+    "person": "알렉산데르 스투브"
+   },
+   "b": {
+    "entity": "president",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_stubb",
+   "note": "대통령(2024~). 국민연합당 출신 전 총리"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_fortum",
+   "note": "정부가 포르툼 약 51%, 네스테 약 44%, 핀에어 약 56%를 보유"
+  }
+ ]
+}

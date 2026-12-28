@@ -1,0 +1,110 @@
+{
+"_doc": "아일랜드 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 9
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "smurfit",
+"rank": 1,
+"name": "스머핏 가문",
+"owner": "스머핏 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "kerry",
+"rank": 2,
+"name": "케리 협동조합",
+"owner": "케리 협동조합",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "murtagh",
+"rank": 3,
+"name": "머타 가문(킹스팬)",
+"owner": "유진 머타",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "glanbia",
+"rank": 4,
+"name": "글랜비아 협동조합",
+"owner": "티를란",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "state",
+"rank": 5,
+"name": "국가",
+"owner": "아일랜드 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "collison",
+"rank": 6,
+"name": "콜리슨 형제(스트라이프)",
+"owner": "패트릭·존 콜리슨",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "dunne",
+"rank": 7,
+"name": "더니 가문",
+"owner": "마거릿 헤퍼넌",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "musgrave",
+"rank": 8,
+"name": "머스그레이브 가문",
+"owner": "머스그레이브 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "obrien",
+"rank": 9,
+"name": "데니스 오브라이언",
+"owner": "데니스 오브라이언",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+}
+]
+}

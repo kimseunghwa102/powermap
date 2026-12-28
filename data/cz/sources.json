@@ -1,0 +1,69 @@
+{
+ "sources": [
+  {
+   "id": "w_ppf",
+   "name": "위키백과, PPF 그룹",
+   "url": "https://en.wikipedia.org/wiki/PPF_Group"
+  },
+  {
+   "id": "w_kel",
+   "name": "위키백과, 페트르 켈네르",
+   "url": "https://en.wikipedia.org/wiki/Petr_Kellner"
+  },
+  {
+   "id": "w_kret",
+   "name": "위키백과, 다니엘 크르제틴스키",
+   "url": "https://en.wikipedia.org/wiki/Daniel_K%C5%99et%C3%ADnsk%C3%BD"
+  },
+  {
+   "id": "w_babis",
+   "name": "위키백과, 안드레이 바비시",
+   "url": "https://en.wikipedia.org/wiki/Andrej_Babi%C5%A1"
+  },
+  {
+   "id": "w_agro",
+   "name": "위키백과, 아그로페르트",
+   "url": "https://en.wikipedia.org/wiki/Agrofert"
+  },
+  {
+   "id": "w_csg",
+   "name": "위키백과, CSG",
+   "url": "https://en.wikipedia.org/wiki/Czechoslovak_Group"
+  },
+  {
+   "id": "w_cez",
+   "name": "위키백과, ČEZ",
+   "url": "https://en.wikipedia.org/wiki/%C4%8CEZ_Group"
+  },
+  {
+   "id": "w_pavel",
+   "name": "위키백과, 페트르 파벨",
+   "url": "https://en.wikipedia.org/wiki/Petr_Pavel"
+  },
+  {
+   "id": "w_pp",
+   "name": "위키백과, 판도라 페이퍼스",
+   "url": "https://en.wikipedia.org/wiki/Pandora_Papers"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

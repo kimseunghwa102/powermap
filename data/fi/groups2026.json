@@ -1,0 +1,88 @@
+{
+"_doc": "핀란드 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(솔리디움 등)",
+"owner": "핀란드 정부",
+"ownerCorp": true,
+"affiliates": 6,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "herlin",
+"rank": 2,
+"name": "헤를린 가문(코네)",
+"owner": "안티 헤를린",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "anta",
+"rank": 3,
+"name": "안타(중국)",
+"owner": "딩스중",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "wallenberg",
+"rank": 4,
+"name": "발렌베리 가문(스웨덴)",
+"owner": "인베스터 AB",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "ahlstrom",
+"rank": 5,
+"name": "알스트룀 가문",
+"owner": "알스트룀 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "metsa",
+"rank": 6,
+"name": "메차 그룹",
+"owner": "메차리토 협동조합",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "tencent",
+"rank": 7,
+"name": "텐센트(중국)",
+"owner": "텐센트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+}
+]
+}

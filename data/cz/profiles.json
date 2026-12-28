@@ -1,0 +1,67 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_ppf": {
+"name": "위키백과, PPF 그룹",
+"url": "https://en.wikipedia.org/wiki/PPF_Group"
+},
+"w_kel": {
+"name": "위키백과, 페트르 켈네르",
+"url": "https://en.wikipedia.org/wiki/Petr_Kellner"
+},
+"w_kret": {
+"name": "위키백과, 다니엘 크르제틴스키",
+"url": "https://en.wikipedia.org/wiki/Daniel_K%C5%99et%C3%ADnsk%C3%BD"
+},
+"w_babis": {
+"name": "위키백과, 안드레이 바비시",
+"url": "https://en.wikipedia.org/wiki/Andrej_Babi%C5%A1"
+},
+"w_agro": {
+"name": "위키백과, 아그로페르트",
+"url": "https://en.wikipedia.org/wiki/Agrofert"
+},
+"w_csg": {
+"name": "위키백과, CSG",
+"url": "https://en.wikipedia.org/wiki/Czechoslovak_Group"
+},
+"w_cez": {
+"name": "위키백과, ČEZ",
+"url": "https://en.wikipedia.org/wiki/%C4%8CEZ_Group"
+},
+"w_pavel": {
+"name": "위키백과, 페트르 파벨",
+"url": "https://en.wikipedia.org/wiki/Petr_Pavel"
+},
+"w_pp": {
+"name": "위키백과, 판도라 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Pandora_Papers"
+}
+},
+"profiles": {
+"kretinsky:다니엘 크르제틴스키": {
+"role": "EPH 회장. 카지노·로열메일·웨스트햄 지분",
+"holdings": [
+"EPH 과반"
+],
+"src": "w_kret",
+"checked": false
+},
+"kellner:레나타 켈네로바": {
+"role": "PPF 최대주주",
+"holdings": [
+"PPF 과반 상속"
+],
+"src": "w_ppf",
+"checked": false
+},
+"strnad:미하우 스트르나드": {
+"role": "CSG 소유주",
+"holdings": [
+"CSG 과반"
+],
+"src": "w_csg",
+"checked": false
+}
+}
+}

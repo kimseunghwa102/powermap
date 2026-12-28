@@ -1,0 +1,221 @@
+{
+ "_doc": "아일랜드 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "collison",
+    "person": "패트릭 콜리슨"
+   },
+   "b": {
+    "entity": "collison",
+    "person": "존 콜리슨"
+   },
+   "status": "current",
+   "source": "w_coll",
+   "note": "형제. 2010년 스트라이프 공동 창업"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "dunne",
+    "person": "故 벤 더니"
+   },
+   "b": {
+    "entity": "dunne",
+    "person": "마거릿 헤퍼넌"
+   },
+   "status": "current",
+   "source": "w_dunnes",
+   "note": "부녀. 아버지가 더니스 스토어스 창업"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "smurfit",
+    "person": "故 마이클 스머핏 경"
+   },
+   "b": {
+    "entity": "smurfit",
+    "person": "토니 스머핏"
+   },
+   "status": "current",
+   "source": "w_smurfit",
+   "note": "부자. 토니 스머핏이 스머핏 웨스트록 CEO"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "murtagh",
+    "person": "유진 머타"
+   },
+   "b": {
+    "entity": "murtagh",
+    "person": "진 머타"
+   },
+   "status": "current",
+   "source": "w_kingspan",
+   "note": "부자. 아버지가 킹스팬 창업, 아들이 CEO"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "obrien",
+    "person": "데니스 오브라이언"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mor",
+   "note": "모리아티 재판소(2011)가 1990년대 이동통신 면허 과정에 장관의 부당한 개입이 있었다고 결론. 오브라이언은 부인"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "martin",
+    "person": "미할 마틴"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_martin",
+   "note": "총리(2025.1~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "martin",
+    "person": "미할 마틴"
+   },
+   "b": {
+    "entity": "ff",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_martin",
+   "note": "공화당 대표"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ptsb",
+   "note": "정부가 퍼머넌트 TSB 약 57%를 보유"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_frankflannery",
+    "person": "Frank Flannery"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Frank Flannery"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_dermotdesmond",
+    "person": "더멋 데즈먼드"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Dermot Desmond"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pdraigharrington",
+    "person": "파드리그 해링턴"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Pádraig Harrington"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_paulmcguinness",
+    "person": "Paul McGuinness"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Paul McGuinness"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_seanmulryan",
+    "person": "Sean Mulryan"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Sean Mulryan"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_bono",
+    "person": "보노"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Bono"
+  }
+ ]
+}

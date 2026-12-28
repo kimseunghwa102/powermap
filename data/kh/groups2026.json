@@ -1,0 +1,88 @@
+{
+"_doc": "캄보디아 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가",
+"owner": "캄보디아 정부",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "acleda",
+"rank": 2,
+"name": "아클레다",
+"owner": "인 찬니",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "kithmeng",
+"rank": 3,
+"name": "키트 멩(로열 그룹)",
+"owner": "키트 멩",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "lyyongphat",
+"rank": 4,
+"name": "리 용 팟(LYP)",
+"owner": "리 용 팟",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "chenzhi",
+"rank": 5,
+"name": "천즈(프린스 그룹)",
+"owner": "천즈",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "huione",
+"rank": 6,
+"name": "후이원 그룹",
+"owner": "후이원 그룹",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "pungkheav",
+"rank": 7,
+"name": "풍 키아브 세(캐나디아)",
+"owner": "풍 키아브 세",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

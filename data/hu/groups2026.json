@@ -1,0 +1,99 @@
+{
+"_doc": "헝가리 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 8
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "csanyi",
+"rank": 1,
+"name": "처니 샨도르(OTP)",
+"owner": "처니 샨도르",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "dt",
+"rank": 2,
+"name": "도이체텔레콤(독일)",
+"owner": "도이체텔레콤",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "meszaros",
+"rank": 3,
+"name": "메사로시 로린츠",
+"owner": "메사로시 로린츠",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "varadi",
+"rank": 4,
+"name": "바러디 요제프(위즈에어)",
+"owner": "바러디 요제프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "jaszai",
+"rank": 5,
+"name": "야사이 겔레르트(4iG)",
+"owner": "야사이 겔레르트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "state",
+"rank": 6,
+"name": "국가",
+"owner": "헝가리 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "orbanfam",
+"rank": 7,
+"name": "MCC 재단",
+"owner": "마차시 코르비누스 콜레기움",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "tiborcz",
+"rank": 8,
+"name": "티보르츠 이슈트반",
+"owner": "티보르츠 이슈트반",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+}
+]
+}

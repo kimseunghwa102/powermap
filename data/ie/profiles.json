@@ -1,0 +1,71 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_stripe": {
+"name": "위키백과, 스트라이프",
+"url": "https://en.wikipedia.org/wiki/Stripe,_Inc."
+},
+"w_coll": {
+"name": "위키백과, 패트릭 콜리슨",
+"url": "https://en.wikipedia.org/wiki/Patrick_Collison"
+},
+"w_dunnes": {
+"name": "위키백과, 더니스 스토어스",
+"url": "https://en.wikipedia.org/wiki/Dunnes_Stores"
+},
+"w_dob": {
+"name": "위키백과, 데니스 오브라이언",
+"url": "https://en.wikipedia.org/wiki/Denis_O%27Brien"
+},
+"w_mor": {
+"name": "위키백과, 모리아티 재판소",
+"url": "https://en.wikipedia.org/wiki/Moriarty_Tribunal"
+},
+"w_ptsb": {
+"name": "위키백과, 퍼머넌트 TSB",
+"url": "https://en.wikipedia.org/wiki/Permanent_TSB"
+},
+"w_martin": {
+"name": "위키백과, 미할 마틴",
+"url": "https://en.wikipedia.org/wiki/Miche%C3%A1l_Martin"
+},
+"w_kingspan": {
+"name": "위키백과, 킹스팬",
+"url": "https://en.wikipedia.org/wiki/Kingspan_Group"
+},
+"w_smurfit": {
+"name": "위키백과, 스머핏 카파",
+"url": "https://en.wikipedia.org/wiki/Smurfit_Kappa"
+},
+"w_ryan": {
+"name": "위키백과, 라이언에어",
+"url": "https://en.wikipedia.org/wiki/Ryanair"
+}
+},
+"profiles": {
+"collison:패트릭 콜리슨": {
+"role": "스트라이프 CEO",
+"holdings": [
+"스트라이프 지분(형제 합쳐 상당 부분)"
+],
+"src": "w_coll",
+"checked": false
+},
+"obrien:데니스 오브라이언": {
+"role": "디지셀 창업자",
+"holdings": [
+"디지셀·커뮤니코프"
+],
+"src": "w_dob",
+"checked": false
+},
+"oleary:마이클 오리어리": {
+"role": "라이언에어 CEO",
+"holdings": [
+"라이언에어 약 4%"
+],
+"src": "w_ryan",
+"checked": false
+}
+}
+}

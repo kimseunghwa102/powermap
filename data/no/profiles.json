@@ -1,0 +1,83 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_eq": {
+"name": "위키백과, 에퀴노르",
+"url": "https://en.wikipedia.org/wiki/Equinor"
+},
+"w_gpfg": {
+"name": "위키백과, 노르웨이 국부펀드",
+"url": "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+},
+"w_rokke": {
+"name": "위키백과, 셸 인게 뢰케",
+"url": "https://en.wikipedia.org/wiki/Kjell_Inge_R%C3%B8kke"
+},
+"w_fred": {
+"name": "위키백과, 존 프레드릭센",
+"url": "https://en.wikipedia.org/wiki/John_Fredriksen"
+},
+"w_hagen": {
+"name": "위키백과, 스테인 에리크 하겐",
+"url": "https://en.wikipedia.org/wiki/Stein_Erik_Hagen"
+},
+"w_salmar": {
+"name": "위키백과, 살마르",
+"url": "https://en.wikipedia.org/wiki/SalMar"
+},
+"w_aus": {
+"name": "위키백과, 아우스테볼 시푸드",
+"url": "https://en.wikipedia.org/wiki/Austevoll_Seafood"
+},
+"w_wil": {
+"name": "위키백과, 빌헬름센",
+"url": "https://en.wikipedia.org/wiki/Wilh._Wilhelmsen"
+},
+"w_sch": {
+"name": "위키백과, 십스테드",
+"url": "https://en.wikipedia.org/wiki/Schibsted"
+},
+"w_h5": {
+"name": "위키백과, 하랄 5세",
+"url": "https://en.wikipedia.org/wiki/Harald_V"
+},
+"w_haakon": {
+"name": "위키백과, 호콘 왕세자",
+"url": "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+},
+"w_store": {
+"name": "위키백과, 요나스 가르 스퇴레",
+"url": "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
+},
+"w_soe": {
+"name": "위키백과, 노르웨이 국영기업",
+"url": "https://en.wikipedia.org/wiki/List_of_state-owned_enterprises_of_Norway"
+}
+},
+"profiles": {
+"aker:셸 인게 뢰케": {
+"role": "아커 최대주주",
+"holdings": [
+"아커 ASA 약 68%(TRG 경유)"
+],
+"src": "w_rokke",
+"checked": false
+},
+"fredriksen:존 프레드릭센": {
+"role": "선박왕. 모위·프론트라인 대주주",
+"holdings": [
+"모위 약 14%(게베란 경유)"
+],
+"src": "w_fred",
+"checked": false
+},
+"hagen:스테인 에리크 하겐": {
+"role": "오르클라 회장",
+"holdings": [
+"오르클라 약 25%(카니카 경유)"
+],
+"src": "w_hagen",
+"checked": false
+}
+}
+}

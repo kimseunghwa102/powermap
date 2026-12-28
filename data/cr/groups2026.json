@@ -1,0 +1,55 @@
+{
+"_doc": "코스타리카 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 4
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가",
+"owner": "코스타리카 정부",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "fifco",
+"rank": 2,
+"name": "피프코",
+"owner": "피프코",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "dospinos",
+"rank": 3,
+"name": "도스 피노스 협동조합",
+"owner": "도스 피노스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "purdy",
+"rank": 4,
+"name": "푸르디 가문",
+"owner": "푸르디 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+}
+]
+}

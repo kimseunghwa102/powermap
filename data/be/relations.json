@@ -1,0 +1,141 @@
+{
+ "_doc": "벨기에 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "frere",
+    "person": "세골렌 프레르"
+   },
+   "b": {
+    "entity": "frere",
+    "person": "이안 갈리엔"
+   },
+   "status": "current",
+   "source": "w_gall",
+   "note": "부부. 알베르 프레르의 사위 이안 갈리엔이 GBL CEO"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "frere",
+    "person": "故 알베르 프레르"
+   },
+   "b": {
+    "entity": "frere",
+    "person": "제라르 프레르"
+   },
+   "status": "current",
+   "source": "w_frere",
+   "note": "부자"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "frere",
+    "person": ""
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_gbl",
+   "note": "프레르 가문과 캐나다 데마레 가문이 GBL을 공동 지배"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "필리프 국왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "마틸드 왕비"
+   },
+   "status": "current",
+   "source": "w_phil",
+   "note": "1999년 결혼"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "필리프 국왕"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "엘리자베트 왕세녀"
+   },
+   "status": "current",
+   "source": "w_phil",
+   "note": "부녀"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "dewever",
+    "person": "바르트 더 베버르"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_dw",
+   "note": "총리(2025.2~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "dewever",
+    "person": "바르트 더 베버르"
+   },
+   "b": {
+    "entity": "nva",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_dw",
+   "note": "N-VA 대표"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_prox",
+   "note": "정부가 프록시무스 약 54%, 벨피우스 100%를 보유"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_patokhchodiev",
+    "person": "Patokh Chodiev"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Patokh Chodiev"
+  }
+ ]
+}

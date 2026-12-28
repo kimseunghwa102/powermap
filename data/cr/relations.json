@@ -1,0 +1,96 @@
+{
+ "_doc": "코스타리카 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "figueres",
+    "person": "故 호세 피게레스 페레르"
+   },
+   "b": {
+    "entity": "figueres",
+    "person": "호세 마리아 피게레스"
+   },
+   "status": "current",
+   "source": "w_jmf",
+   "note": "부자. 아버지는 1948년 군대를 없앤 대통령, 아들도 대통령(1994~1998)"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "figueres",
+    "person": "故 호세 피게레스 페레르"
+   },
+   "b": {
+    "entity": "pln",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_jff",
+   "note": "민족해방당 창당"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "arias",
+    "person": "오스카르 아리아스"
+   },
+   "b": {
+    "entity": "pln",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_arias",
+   "note": "민족해방당 출신 대통령"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "chaves",
+    "person": "로드리고 차베스"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_chaves",
+   "note": "대통령(2022.5~2026.5)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ice",
+   "note": "국가가 ICE·국립은행·INS를 100% 보유"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "figueres",
+    "person": "호세 마리아 피게레스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "José María Figueres"
+  }
+ ]
+}

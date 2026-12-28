@@ -1,0 +1,69 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_hs": {
+"name": "위키백과, 훈 센",
+"url": "https://en.wikipedia.org/wiki/Hun_Sen"
+},
+"w_hm": {
+"name": "위키백과, 훈 마넷",
+"url": "https://en.wikipedia.org/wiki/Hun_Manet"
+},
+"w_hmany": {
+"name": "위키백과, 훈 마니",
+"url": "https://en.wikipedia.org/wiki/Hun_Many"
+},
+"w_hmanith": {
+"name": "위키백과, 훈 마니트",
+"url": "https://en.wikipedia.org/wiki/Hun_Manith"
+},
+"w_gw": {
+"name": "글로벌 위트니스, Hostile Takeover(2016)",
+"url": "https://www.globalwitness.org/en/campaigns/cambodia/hostile-takeover/"
+},
+"w_lyp": {
+"name": "미국 재무부, 리 용 팟 제재(2024.9)",
+"url": "https://home.treasury.gov/news/press-releases/jy2581"
+},
+"w_prince": {
+"name": "위키백과, 프린스 그룹",
+"url": "https://en.wikipedia.org/wiki/Prince_Group"
+},
+"w_huione": {
+"name": "위키백과, 후이원 그룹",
+"url": "https://en.wikipedia.org/wiki/Huione_Group"
+},
+"w_royal": {
+"name": "위키백과, 로열 그룹",
+"url": "https://en.wikipedia.org/wiki/Royal_Group_(Cambodia)"
+},
+"w_acleda": {
+"name": "위키백과, 아클레다 은행",
+"url": "https://en.wikipedia.org/wiki/ACLEDA_Bank"
+}
+},
+"profiles": {
+"kithmeng:키트 멩": {
+"role": "로열 그룹 회장",
+"holdings": [
+"로열 그룹"
+],
+"src": "w_royal",
+"checked": false
+},
+"lyyongphat:리 용 팟": {
+"role": "LYP 그룹 회장·CPP 상원의원. 2024년 미국 제재",
+"holdings": [
+"LYP 그룹"
+],
+"src": "w_lyp",
+"checked": false
+},
+"chenzhi:천즈": {
+"role": "프린스 그룹 회장. 2025년 미국 기소",
+"holdings": [],
+"src": "w_prince",
+"checked": false
+}
+}
+}

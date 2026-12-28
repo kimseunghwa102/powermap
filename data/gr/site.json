@@ -1,0 +1,33 @@
+{
+ "example": [
+  "marinakis",
+  "mitsofam"
+ ],
+ "groupSrcNote": "그리스엔 정부가 지정한 기업집단 명단이 없어요. 해운·정유 가문, 국가(슈퍼펀드), 외국 대주주 기준으로 묶었어요.",
+ "lead": "본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 해운 가문이 세계 최대급 선단을 가졌고, 많은 회사가 뉴욕·오슬로에 상장했어요.",
+ "heroCap": "정치 가문과 재계의 연결. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "미초타키스·파판드레우·카라만리스 세 집안이 총리 7명을 냈어요. 해운 재벌 마리나키스는 축구 구단도 가졌어요.",
+ "s6t": "{n}개 재계 집안이 정부·정당과 이어져요",
+ "s6p": "미초타키스 총리와 정치 가문 세 곳을 넣었어요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "중국 코스코가 피레우스 항만 약 67%, 도이체텔레콤이 OTE 약 53%, 라치스 가문이 헬레니크 에너지 약 41%, 캐나다 페어팩스가 유로뱅크 약 33%를 가져요.",
+ "cur": " 달러",
+ "sizeScale": 19588,
+ "topN": 40,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 28일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 28일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: StockAnalysis(2026년 12월 28일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: StockAnalysis 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">그리스 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 그리스 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 44곳:</b> StockAnalysis 기준 그리스에 본사를 둔 상장사 중 시가총액 상위 40곳, 비상장 주요 회사 4곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 그리스엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. StockAnalysis에 잡힌 그리스 본사 상장사 169곳 가운데 시가총액 상위 40곳을 넣었어요. 해외에 상장한 그리스 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 28일 시세(StockAnalysis, 미국 달러)예요.</li>\n<li><b>기업집단 14곳:</b> 국가(슈퍼펀드), 페어팩스(캐나다), 도이체텔레콤(독일), 미틸리네오스(메틀렌), 바르디노야니스 가문, 라치스 가문, 마리나키스 가문(캐피털), 알라푸조스 가문(오케아니스), 쿠스타스 가문(다나오스), 프랑구(나비오스), 차코스 가문, 코스코(중국)이에요.</li>\n<li><b>지분 8건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 11건(혼인 0건), 인물 파일 3명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>그리스만의 특징</h2><ul><li><b>해운 가문:</b> 그리스 선주들이 세계 선대의 약 5분의 1을 가져요.</li><li><b>정치 왕조:</b> 미초타키스·파판드레우·카라만리스 집안이 대를 이어 총리를 냈어요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책과 가족 관계만 넣었어요. 미초타키스·파판드레우·카라만리스 집안이에요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 그리스판 첫 공개: 기업 44곳, 기업집단 14곳, 지분 8건, 관계 11건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://stockanalysis.com/list/largest-companies-in-greece/\" target=\"_blank\" rel=\"noopener\">StockAnalysis, 그리스 시가총액 순위 (2026년 12월 28일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis\" target=\"_blank\" rel=\"noopener\">위키백과, 키리아코스 미초타키스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Konstantinos_Mitsotakis\" target=\"_blank\" rel=\"noopener\">위키백과, 콘스탄티노스 미초타키스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Dora_Bakoyannis\" target=\"_blank\" rel=\"noopener\">위키백과, 도라 바코야니</a></li><li><a href=\"https://en.wikipedia.org/wiki/Papandreou_family\" target=\"_blank\" rel=\"noopener\">위키백과, 파판드레우 가문</a></li><li><a href=\"https://en.wikipedia.org/wiki/Kostas_Karamanlis\" target=\"_blank\" rel=\"noopener\">위키백과, 코스타스 카라만리스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Evangelos_Marinakis\" target=\"_blank\" rel=\"noopener\">위키백과, 에반겔로스 마리나키스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Spiro_Latsis\" target=\"_blank\" rel=\"noopener\">위키백과, 스피로스 라치스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Motor_Oil_Hellas\" target=\"_blank\" rel=\"noopener\">위키백과, 모터 오일 헬라스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Metlen_Energy_%26_Metals\" target=\"_blank\" rel=\"noopener\">위키백과, 메틀렌</a></li><li><a href=\"https://en.wikipedia.org/wiki/Angeliki_Frangou\" target=\"_blank\" rel=\"noopener\">위키백과, 안젤리키 프랑구</a></li><li><a href=\"https://en.wikipedia.org/wiki/Piraeus_Port_Authority\" target=\"_blank\" rel=\"noopener\">위키백과, 피레우스 항만공사</a></li><li><a href=\"https://en.wikipedia.org/wiki/OTE\" target=\"_blank\" rel=\"noopener\">위키백과, OTE</a></li><li><a href=\"https://en.wikipedia.org/wiki/John_Angelicoussis\" target=\"_blank\" rel=\"noopener\">위키백과, 존 안젤리쿠시스</a></li><li><a href=\"https://en.wikipedia.org/wiki/Hellenic_Corporation_of_Assets_and_Participations\" target=\"_blank\" rel=\"noopener\">위키백과, 그리스 슈퍼펀드</a></li></ul>"
+}

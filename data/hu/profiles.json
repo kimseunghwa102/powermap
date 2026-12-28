@@ -1,0 +1,72 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_orban": {
+"name": "위키백과, 오르반 빅토르",
+"url": "https://en.wikipedia.org/wiki/Viktor_Orb%C3%A1n"
+},
+"w_mes": {
+"name": "위키백과, 메사로시 로린츠",
+"url": "https://en.wikipedia.org/wiki/L%C5%91rinc_M%C3%A9sz%C3%A1ros"
+},
+"w_tib": {
+"name": "위키백과, 티보르츠 이슈트반",
+"url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_Tiborcz"
+},
+"w_mcc": {
+"name": "위키백과, 마차시 코르비누스 콜레기움",
+"url": "https://en.wikipedia.org/wiki/Mathias_Corvinus_Collegium"
+},
+"w_otp": {
+"name": "위키백과, OTP 은행",
+"url": "https://en.wikipedia.org/wiki/OTP_Bank"
+},
+"w_csanyi": {
+"name": "위키백과, 처니 샨도르",
+"url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_Cs%C3%A1nyi"
+},
+"w_mol": {
+"name": "위키백과, MOL",
+"url": "https://en.wikipedia.org/wiki/MOL_(company)"
+},
+"w_mt": {
+"name": "위키백과, 마자르 텔레콤",
+"url": "https://en.wikipedia.org/wiki/Magyar_Telekom"
+},
+"w_wizz": {
+"name": "위키백과, 위즈에어",
+"url": "https://en.wikipedia.org/wiki/Wizz_Air"
+},
+"w_4ig": {
+"name": "위키백과, 4iG",
+"url": "https://en.wikipedia.org/wiki/4iG"
+}
+},
+"profiles": {
+"meszaros:메사로시 로린츠": {
+"role": "메사로시 그룹 소유주. 헝가리 최고 부자",
+"holdings": [
+"오푸스 글로벌",
+"MBH 은행 지분"
+],
+"src": "w_mes",
+"checked": false
+},
+"csanyi:처니 샨도르": {
+"role": "OTP CEO",
+"holdings": [
+"OTP 약 4%"
+],
+"src": "w_csanyi",
+"checked": false
+},
+"tiborcz:티보르츠 이슈트반": {
+"role": "BDPST 소유주. 오르반 총리 사위",
+"holdings": [
+"BDPST 그룹"
+],
+"src": "w_tib",
+"checked": false
+}
+}
+}

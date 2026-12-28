@@ -1,0 +1,132 @@
+{
+"_doc": "덴마크 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 11
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "novo",
+"rank": 1,
+"name": "노보 노디스크 재단",
+"owner": "노보 홀딩스",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "maersk",
+"rank": 2,
+"name": "머스크 가문(묄러)",
+"owner": "로베르트 머스크 우글라",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "state",
+"rank": 3,
+"name": "국가",
+"owner": "덴마크 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "carlsberg",
+"rank": 4,
+"name": "칼스버그 재단",
+"owner": "칼스버그 재단",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "lundbeck",
+"rank": 5,
+"name": "룬드벡 재단",
+"owner": "룬드벡 재단",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "lh",
+"rank": 6,
+"name": "루이스-한센 가문",
+"owner": "루이스-한센 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "tryg",
+"rank": 7,
+"name": "트뤼그헤드 그룹",
+"owner": "트뤼그헤드 그룹(회원 소유)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "demant",
+"rank": 8,
+"name": "데만트 재단",
+"owner": "윌리엄 데만트 재단",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+},
+{
+"id": "lego",
+"rank": 9,
+"name": "커크 크리스티안센 가문(레고)",
+"owner": "쇨 커크 크리스티안센",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "povlsen",
+"rank": 10,
+"name": "홀크 포울센 가문(베스트셀러)",
+"owner": "안데르스 홀크 포울센",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "clausen",
+"rank": 11,
+"name": "클라우센 가문(단포스)",
+"owner": "클라우센 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+}
+]
+}

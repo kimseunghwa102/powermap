@@ -1,0 +1,111 @@
+{
+ "_doc": "체코 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "kellner",
+    "person": "故 페트르 켈네르"
+   },
+   "b": {
+    "entity": "kellner",
+    "person": "레나타 켈네로바"
+   },
+   "status": "current",
+   "source": "w_kel",
+   "note": "부부. 2021년 켈네르 사망 뒤 아내가 PPF 지분 상속"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "babis",
+    "person": ""
+   },
+   "b": {
+    "entity": "babisp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_babis",
+   "note": "바비시가 아그로페르트를 세우고 2017년 신탁에 넣음. EU 감사가 이해충돌 판단"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "babisp",
+    "person": "안드레이 바비시"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_babis",
+   "note": "총리(2025.12~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "babisp",
+    "person": "안드레이 바비시"
+   },
+   "b": {
+    "entity": "ano",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_babis",
+   "note": "ANO 대표"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "pavel",
+    "person": "페트르 파벨"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pavel",
+   "note": "대통령(2023~)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_cez",
+   "note": "정부가 ČEZ 약 70%를 보유"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "babisp",
+    "person": "안드레이 바비시"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정부 수반. 역외회사 보유 자체는 불법이 아님",
+   "en": "Andrej Babiš"
+  }
+ ]
+}

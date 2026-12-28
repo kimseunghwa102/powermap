@@ -1,0 +1,125 @@
+{
+ "_doc": "포르투갈 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "amorim",
+    "person": "故 아메리쿠 아모링"
+   },
+   "b": {
+    "entity": "amorim",
+    "person": "파울라 아모링"
+   },
+   "status": "current",
+   "source": "w_amorim",
+   "note": "부녀. 딸이 갈프 회장"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "azevedo",
+    "person": "故 벨미루 드 아제베두"
+   },
+   "b": {
+    "entity": "azevedo",
+    "person": "파울루 드 아제베두"
+   },
+   "status": "current",
+   "source": "w_belmiro",
+   "note": "부자"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "azevedo",
+    "person": "파울루 드 아제베두"
+   },
+   "b": {
+    "entity": "azevedo",
+    "person": "클라우디아 아제베두"
+   },
+   "status": "current",
+   "source": "w_sonae",
+   "note": "부녀. 딸이 소나이 CEO"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "amorim",
+    "person": ""
+   },
+   "b": {
+    "entity": "isabel",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ll",
+   "note": "이자벨 두스 산투스가 앙골라 국영 소낭골과 함께 아모링 에네르지아 지분을 가졌음. 2020년 루안다 리크스(ICIJ) 보도 뒤 포르투갈에서 자산 동결"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "amorim",
+    "person": ""
+   },
+   "b": {
+    "entity": "angola",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_galp",
+   "note": "아모링 에네르지아에 앙골라 자본이 참여"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "montenegro",
+    "person": "루이스 몬테네그루"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mont",
+   "note": "총리(2024.4~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "montenegro",
+    "person": "루이스 몬테네그루"
+   },
+   "b": {
+    "entity": "psd",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mont",
+   "note": "사회민주당 대표"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ren",
+   "note": "국가가 카이샤 제랄 100%를 보유. REN은 중국 국가전망이 약 25%"
+  }
+ ]
+}

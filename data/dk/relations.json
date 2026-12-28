@@ -1,0 +1,187 @@
+{
+ "_doc": "덴마크 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "maersk",
+    "person": "故 메르스크 맥키니 묄러"
+   },
+   "b": {
+    "entity": "maersk",
+    "person": "아네 머스크 묄러 우글라"
+   },
+   "status": "current",
+   "source": "w_mmm",
+   "note": "부녀"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "maersk",
+    "person": "아네 머스크 묄러 우글라"
+   },
+   "b": {
+    "entity": "maersk",
+    "person": "로베르트 머스크 우글라"
+   },
+   "status": "current",
+   "source": "w_maersk",
+   "note": "모자. 아들이 AP 묄러 홀딩 대표·머스크 이사회 의장"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "lego",
+    "person": "故 올레 커크 크리스티안센"
+   },
+   "b": {
+    "entity": "lego",
+    "person": "쇨 커크 크리스티안센"
+   },
+   "status": "current",
+   "source": "w_lego",
+   "note": "조손. 할아버지가 레고 창업(1932)"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "lego",
+    "person": "쇨 커크 크리스티안센"
+   },
+   "b": {
+    "entity": "lego",
+    "person": "토마스 커크 크리스티안센"
+   },
+   "status": "current",
+   "source": "w_kkk",
+   "note": "부자. 4대째"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "povlsen",
+    "person": "트로엘스 홀크 포울센"
+   },
+   "b": {
+    "entity": "povlsen",
+    "person": "안데르스 홀크 포울센"
+   },
+   "status": "current",
+   "source": "w_ahp",
+   "note": "부자. 부모가 베스트셀러 창업(1975)"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "royal",
+    "person": "프레데리크 10세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "메리 왕비"
+   },
+   "status": "current",
+   "source": "w_f10",
+   "note": "2004년 결혼. 호주 출신"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "royal",
+    "person": "마르그레테 2세"
+   },
+   "b": {
+    "entity": "royal",
+    "person": "프레데리크 10세"
+   },
+   "status": "current",
+   "source": "w_f10",
+   "note": "모자. 2024년 1월 양위"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "frederiksen",
+    "person": "메테 프레데릭센"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mf",
+   "note": "총리(2019~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "frederiksen",
+    "person": "메테 프레데릭센"
+   },
+   "b": {
+    "entity": "socdem",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mf",
+   "note": "사회민주당 대표"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_orsted",
+   "note": "정부가 외르스테드 약 50%를 보유"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_briansteennielsen",
+    "person": "브리안 스텐 닐센"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Brian Steen Nielsen"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_marcrieper",
+    "person": "Marc Rieper"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Marc Rieper"
+  }
+ ]
+}

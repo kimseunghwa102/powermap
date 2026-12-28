@@ -1,0 +1,333 @@
+{
+ "_doc": "콜롬비아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "santos",
+    "person": "故 에두아르도 산토스"
+   },
+   "b": {
+    "entity": "santos",
+    "person": "후안 마누엘 산토스"
+   },
+   "status": "current",
+   "source": "w_jms",
+   "note": "큰할아버지와 조카손자. 에두아르도도 대통령(1938~1942)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "sarmiento",
+    "person": ""
+   },
+   "b": {
+    "entity": "santos",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_et",
+   "note": "2012년 사르미엔토 앙굴로가 산토스 가문과 스페인 플라네타에게서 엘 티엠포를 인수"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "petro",
+    "person": "구스타보 페트로"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_petro",
+   "note": "대통령(2022.8~2026.8)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "petro",
+    "person": "구스타보 페트로"
+   },
+   "b": {
+    "entity": "pacto",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_petro",
+   "note": "역사적 협약 대표 후보"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "santos",
+    "person": "후안 마누엘 산토스"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_jms",
+   "note": "대통령(2010~2018). 2016년 노벨 평화상"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "uribe",
+    "person": "알바로 우리베"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_uribe",
+   "note": "대통령(2002~2010). 2025년 증인 매수 혐의 1심 유죄, 항소심에서 뒤집힘"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_eco",
+   "note": "정부가 에코페트롤 약 88.5%를 보유하고 에코페트롤이 ISA 약 51%를 가짐"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "santodomingo",
+    "person": "故 훌리오 마리오 산토도밍고"
+   },
+   "b": {
+    "entity": "santodomingo",
+    "person": "알레한드로 산토도밍고"
+   },
+   "status": "current",
+   "source": "w_sd",
+   "note": "부자. 바바리아 맥주를 SAB밀러에 팔고 AB 인베브 대주주가 됨"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_juanes",
+    "person": "후아네스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Juanes"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "santos",
+    "person": "후안 마누엘 산토스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Juan Manuel Santos"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_shakira",
+    "person": "샤키라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스 · 판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) · 판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Shakira"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_csargaviria",
+    "person": "세사르 가비리아"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "César Gaviria"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_andrspastranaarang",
+    "person": "안드레스 파스트라나"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Andrés Pastrana Arango"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_guillermobotero",
+    "person": "Guillermo Botero"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Guillermo Botero"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_alejandrocharchalj",
+    "person": "Alejandro Char Chaljub"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alejandro Char Chaljub"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_arturocharchaljub",
+    "person": "Arturo Char Chaljub"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Arturo Char Chaljub"
+  },
+  {
+   "id": "off_009",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_davidcharnavas",
+    "person": "David Char Navas"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "David Char Navas"
+  },
+  {
+   "id": "off_010",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_martalucaramrez",
+    "person": "마르타 루시아 라미레스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Marta Lucía Ramírez"
+  },
+  {
+   "id": "off_011",
+   "type": "offshore",
+   "a": {
+    "entity": "santodomingo",
+    "person": "알레한드로 산토도밍고"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alejandro Santo Domingo"
+  },
+  {
+   "id": "off_012",
+   "type": "offshore",
+   "a": {
+    "entity": "sarmiento",
+    "person": "루이스 카를로스 사르미엔토 앙굴로"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Luis Carlos Sarmiento"
+  },
+  {
+   "id": "off_013",
+   "type": "offshore",
+   "a": {
+    "entity": "gilinski",
+    "person": "이사크 길린스키"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Isaac Gilinski Sragowicz"
+  }
+ ]
+}

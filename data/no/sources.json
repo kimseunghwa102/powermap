@@ -1,0 +1,69 @@
+{
+"sources": [
+{
+"id": "w_eq",
+"name": "위키백과, 에퀴노르",
+"url": "https://en.wikipedia.org/wiki/Equinor"
+},
+{
+"id": "w_gpfg",
+"name": "위키백과, 노르웨이 국부펀드",
+"url": "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+},
+{
+"id": "w_rokke",
+"name": "위키백과, 셸 인게 뢰케",
+"url": "https://en.wikipedia.org/wiki/Kjell_Inge_R%C3%B8kke"
+},
+{
+"id": "w_fred",
+"name": "위키백과, 존 프레드릭센",
+"url": "https://en.wikipedia.org/wiki/John_Fredriksen"
+},
+{
+"id": "w_hagen",
+"name": "위키백과, 스테인 에리크 하겐",
+"url": "https://en.wikipedia.org/wiki/Stein_Erik_Hagen"
+},
+{
+"id": "w_salmar",
+"name": "위키백과, 살마르",
+"url": "https://en.wikipedia.org/wiki/SalMar"
+},
+{
+"id": "w_aus",
+"name": "위키백과, 아우스테볼 시푸드",
+"url": "https://en.wikipedia.org/wiki/Austevoll_Seafood"
+},
+{
+"id": "w_wil",
+"name": "위키백과, 빌헬름센",
+"url": "https://en.wikipedia.org/wiki/Wilh._Wilhelmsen"
+},
+{
+"id": "w_sch",
+"name": "위키백과, 십스테드",
+"url": "https://en.wikipedia.org/wiki/Schibsted"
+},
+{
+"id": "w_h5",
+"name": "위키백과, 하랄 5세",
+"url": "https://en.wikipedia.org/wiki/Harald_V"
+},
+{
+"id": "w_haakon",
+"name": "위키백과, 호콘 왕세자",
+"url": "https://en.wikipedia.org/wiki/Haakon,_Crown_Prince_of_Norway"
+},
+{
+"id": "w_store",
+"name": "위키백과, 요나스 가르 스퇴레",
+"url": "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
+},
+{
+"id": "w_soe",
+"name": "위키백과, 노르웨이 국영기업",
+"url": "https://en.wikipedia.org/wiki/List_of_state-owned_enterprises_of_Norway"
+}
+]
+}

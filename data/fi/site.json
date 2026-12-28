@@ -1,0 +1,33 @@
+{
+ "example": [
+  "state",
+  "herlin"
+ ],
+ "groupSrcNote": "핀란드엔 정부가 지정한 기업집단 명단이 없어요. 국가(솔리디움 포함), 지배 가문(헤를린), 외국 대주주(발렌베리·안타·텐센트) 기준으로 묶었어요.",
+ "lead": "본사 상장사 상위 {n}곳의 가치 {total} 가운데 {share}가 기업집단 {groups}의 몫이에요. 국가가 포르툼·네스테·핀에어의 최대주주예요.",
+ "heroCap": "대통령·총리와 기업의 연결. 원이 클수록 연결이 많고, 누르면 지도에서 열려요.",
+ "s3p": "헤를린 가문이 4대째 코네를 이끌어요. 아머 스포츠는 중국 안타가, 슈퍼셀은 텐센트가 대주주예요.",
+ "s6t": "{n}개 재계 집안이 정부·정당과 이어져요",
+ "s6p": "오르포 총리와 스투브 대통령(국민연합당)을 넣었어요. 막대는 집안마다 이어진 정부 기구 수예요({npol}곳).",
+ "s7p": "정부가 포르툼 약 51%, 핀에어 약 56%, 네스테 약 44%를 가져요. 스웨덴 인베스터 AB가 바르질라 약 17%, 안타가 아머 스포츠 약 37%를 가져요.",
+ "cur": " 달러",
+ "sizeScale": 6198,
+ "topN": 40,
+ "mapN": 300,
+ "rankBadge": "그룹",
+ "headLabel": "오너",
+ "affLabel": "지도 속 계열사",
+ "rankTitle": "기업집단 순위 (상장 계열사 시가총액 합계)",
+ "cta": "관계 지도에서 두 그룹·집안을 고르면 누구와 누구의 혼인·혈연·직책으로 몇 다리 건너 이어지는지 보여 줘요.",
+ "asof": "데이터 기준: 상장사 시가총액 2026년 12월 28일 시세 · 주주 구성은 회사 공시(대략) · 관계는 공개 자료",
+ "mcapAsof": "2026년 12월 28일 시세",
+ "statLabels": {
+  "G": "기업집단",
+  "A": "지도 속 계열사",
+  "C": "기업(상장·비상장)"
+ },
+ "s7t": "{name}이(가) 상장사 {n}곳의 대주주",
+ "footer": "출처: StockAnalysis(2026년 12월 28일 시세), 회사 연차보고서·공시, 위키백과·보도. 자세한 출처와 주의할 점은 <a href=\"#about\">소개</a>에 있어요.",
+ "asideFooter": "출처: StockAnalysis 시가총액, 회사 공시, 공개 자료. 관계는 공개된 자료로 확인한 것만 넣었어요.",
+ "about": "<h1 class=\"big\">핀란드 파워맵은 이렇게 만들었어요</h1><p class=\"hlead\">공개된 자료만으로 핀란드 증시를 쥔 가문·국가·지주회사와 그 뒤의 정치 연결을 보여 주는 지도예요.</p>\n<h2>무엇이 들어 있나</h2><ul>\n<li><b>기업 44곳:</b> StockAnalysis 기준 핀란드에 본사를 둔 상장사 중 시가총액 상위 40곳, 비상장 주요 회사 4곳이에요. 회사 이름(한국어·영문)이나 종목코드로 검색하면 나와요.</li>\n<li><b>기준:</b> 핀란드엔 정부가 지정한 대기업 명단이 없어서 상장사를 시가총액 순으로 넣었어요. StockAnalysis에 잡힌 핀란드 본사 상장사 190곳 가운데 시가총액 상위 40곳을 넣었어요. 해외에 상장한 핀란드 본사 회사도 포함돼요.</li>\n<li><b>시가총액:</b> 2026년 12월 28일 시세(StockAnalysis, 미국 달러)예요.</li>\n<li><b>기업집단 7곳:</b> 국가(솔리디움 등), 헤를린 가문(코네), 안타(중국), 발렌베리 가문(스웨덴), 알스트룀 가문, 메차 그룹, 텐센트(중국)이에요.</li>\n<li><b>지분 9건:</b> 회사 연차보고서·지분 공시·위키백과에 나온 가문·국가·지주회사 대주주만 넣었어요. 비율은 공시 시점 기준 대략값이고, 운용사·연기금 지분은 넣지 않았어요.</li>\n<li><b>관계 5건(혼인 0건), 인물 파일 1명:</b> 위키백과·보도로 확인한 것만 넣었어요.</li></ul>\n<h2>핀란드만의 특징</h2><ul><li><b>국가 지분:</b> 국가 투자회사 솔리디움이 상장사 지분을 관리해요.</li><li><b>스웨덴 자본:</b> 발렌베리 가문이 바르질라·노르디아 등에 오래 투자했어요.</li></ul>\n<h2>정부·정치</h2><p>공개 자료로 확인한 직책만 넣었어요. 오르포 총리와 스투브 대통령이에요.</p>\n<h2>종교</h2><p>종교 단체가 상장사의 대주주라는 공시나 보도를 찾지 못해 넣지 않았어요. 개인의 신앙은 추정하지 않아요.</p>\n<h2>담지 않는 정보</h2><p>집 주소·거주지, 사생활, 임원이 아닌 가족의 개인 재산은 넣지 않아요.</p>\n<h2>주의할 점</h2><ul><li>지분율은 공개 자료에 나온 대략값이에요. 최신 공시와 다를 수 있어요.</li><li>포브스 부자 순위와 재산은 아직 넣지 않았어요.</li><li>한국어 이름은 주요 회사만 직접 옮겼고, 나머지는 영문 이름 그대로예요. 업종은 일부 회사 이름으로 자동 분류했어요.</li><li>정부가 기업집단 자산을 공시하는 제도가 없어 자산총액은 비워 두고, 상장 계열사 시가총액 합계로 순위를 매겼어요.</li></ul>\n<h2>업데이트 기록</h2><ul><li>2026.12.26 핀란드판 첫 공개: 기업 44곳, 기업집단 7곳, 지분 9건, 관계 5건.</li></ul>\n<h2>출처</h2><ul><li><a href=\"https://stockanalysis.com/list/largest-companies-in-finland/\" target=\"_blank\" rel=\"noopener\">StockAnalysis, 핀란드 시가총액 순위 (2026년 12월 28일)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Solidium\" target=\"_blank\" rel=\"noopener\">위키백과, 솔리디움</a></li><li><a href=\"https://en.wikipedia.org/wiki/Fortum\" target=\"_blank\" rel=\"noopener\">위키백과, 포르툼</a></li><li><a href=\"https://en.wikipedia.org/wiki/Neste\" target=\"_blank\" rel=\"noopener\">위키백과, 네스테</a></li><li><a href=\"https://en.wikipedia.org/wiki/Kone\" target=\"_blank\" rel=\"noopener\">위키백과, 코네</a></li><li><a href=\"https://en.wikipedia.org/wiki/Antti_Herlin\" target=\"_blank\" rel=\"noopener\">위키백과, 안티 헤를린</a></li><li><a href=\"https://en.wikipedia.org/wiki/Amer_Sports\" target=\"_blank\" rel=\"noopener\">위키백과, 아머 스포츠</a></li><li><a href=\"https://en.wikipedia.org/wiki/Supercell_(video_game_company)\" target=\"_blank\" rel=\"noopener\">위키백과, 슈퍼셀</a></li><li><a href=\"https://en.wikipedia.org/wiki/Petteri_Orpo\" target=\"_blank\" rel=\"noopener\">위키백과, 페테리 오르포</a></li><li><a href=\"https://en.wikipedia.org/wiki/Alexander_Stubb\" target=\"_blank\" rel=\"noopener\">위키백과, 알렉산데르 스투브</a></li><li><a href=\"https://en.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4\" target=\"_blank\" rel=\"noopener\">위키백과, 바르질라</a></li><li><a href=\"https://en.wikipedia.org/wiki/Finnair\" target=\"_blank\" rel=\"noopener\">위키백과, 핀에어</a></li></ul>"
+}

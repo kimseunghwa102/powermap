@@ -1,0 +1,63 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_aval": {
+"name": "위키백과, 그루포 아발",
+"url": "https://en.wikipedia.org/wiki/Grupo_Aval"
+},
+"w_lcsa": {
+"name": "위키백과, 루이스 카를로스 사르미엔토",
+"url": "https://en.wikipedia.org/wiki/Luis_Carlos_Sarmiento"
+},
+"w_et": {
+"name": "위키백과, 엘 티엠포",
+"url": "https://en.wikipedia.org/wiki/El_Tiempo_(Colombia)"
+},
+"w_jms": {
+"name": "위키백과, 후안 마누엘 산토스",
+"url": "https://en.wikipedia.org/wiki/Juan_Manuel_Santos"
+},
+"w_petro": {
+"name": "위키백과, 구스타보 페트로",
+"url": "https://en.wikipedia.org/wiki/Gustavo_Petro"
+},
+"w_eco": {
+"name": "위키백과, 에코페트롤",
+"url": "https://en.wikipedia.org/wiki/Ecopetrol"
+},
+"w_nut": {
+"name": "위키백과, 그루포 누트레사",
+"url": "https://en.wikipedia.org/wiki/Grupo_Nutresa"
+},
+"w_gea": {
+"name": "위키백과, 안티오키아 재계 그룹",
+"url": "https://en.wikipedia.org/wiki/Grupo_Empresarial_Antioque%C3%B1o"
+},
+"w_sd": {
+"name": "위키백과, 산토도밍고 가문",
+"url": "https://en.wikipedia.org/wiki/Julio_Mario_Santo_Domingo"
+},
+"w_uribe": {
+"name": "위키백과, 알바로 우리베",
+"url": "https://en.wikipedia.org/wiki/%C3%81lvaro_Uribe"
+}
+},
+"profiles": {
+"sarmiento:루이스 카를로스 사르미엔토 앙굴로": {
+"role": "그루포 아발 창업자. 콜롬비아 최고 부자",
+"holdings": [
+"그루포 아발 과반"
+],
+"src": "w_lcsa",
+"checked": false
+},
+"gilinski:하이메 길린스키": {
+"role": "길린스키 그룹 회장",
+"holdings": [
+"누트레사 약 87%(IHC와 함께)"
+],
+"src": "w_nut",
+"checked": false
+}
+}
+}

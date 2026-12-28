@@ -1,0 +1,167 @@
+{
+ "_doc": "콜롬비아 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "대통령·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "콜롬비아 대통령과 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "petro",
+   "name": "구스타보 페트로",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "대통령(2022~2026). 좌파 첫 대통령",
+   "pol": true
+  },
+  {
+   "id": "santos",
+   "name": "산토스 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "엘 티엠포 신문 가문. 후안 마누엘 산토스 전 대통령",
+   "pol": true
+  },
+  {
+   "id": "uribe",
+   "name": "알바로 우리베",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "전 대통령(2002~2010)",
+   "pol": true
+  },
+  {
+   "id": "pacto",
+   "name": "역사적 협약(Pacto Histórico)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "페트로의 좌파 연합",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_juanes",
+   "name": "후아네스",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Colombian singer"
+  },
+  {
+   "id": "offp_shakira",
+   "name": "샤키라",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_csargaviria",
+   "name": "세사르 가비리아",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "국가원수. former president of Colombia."
+  },
+  {
+   "id": "offp_andrspastranaarang",
+   "name": "안드레스 파스트라나",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "국가원수. former president of Colombia."
+  },
+  {
+   "id": "offp_guillermobotero",
+   "name": "Guillermo Botero",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Colombian Ambassador to Chile and former Mini"
+  },
+  {
+   "id": "offp_alejandrocharchalj",
+   "name": "Alejandro Char Chaljub",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former mayor of Barranquilla and former gover"
+  },
+  {
+   "id": "offp_arturocharchaljub",
+   "name": "Arturo Char Chaljub",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. senator and former president of Congress."
+  },
+  {
+   "id": "offp_davidcharnavas",
+   "name": "David Char Navas",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former congressman indicted for colliding wit"
+  },
+  {
+   "id": "offp_martalucaramrez",
+   "name": "마르타 루시아 라미레스",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Vice President of Colombia."
+  }
+ ]
+}

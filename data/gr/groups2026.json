@@ -1,0 +1,165 @@
+{
+"_doc": "그리스 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 14
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(슈퍼펀드)",
+"owner": "그리스 정부",
+"ownerCorp": true,
+"affiliates": 5,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "fairfax",
+"rank": 2,
+"name": "페어팩스(캐나다)",
+"owner": "프렘 왓사",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "dt",
+"rank": 3,
+"name": "도이체텔레콤(독일)",
+"owner": "도이체텔레콤",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "mytilineos",
+"rank": 4,
+"name": "미틸리네오스(메틀렌)",
+"owner": "에반겔로스 미틸리네오스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "vardinoyannis",
+"rank": 5,
+"name": "바르디노야니스 가문",
+"owner": "바르디노야니스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "latsis",
+"rank": 6,
+"name": "라치스 가문",
+"owner": "라치스 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "marinakis",
+"rank": 7,
+"name": "마리나키스 가문(캐피털)",
+"owner": "에반겔로스 마리나키스",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "alafouzos",
+"rank": 8,
+"name": "알라푸조스 가문(오케아니스)",
+"owner": "알라푸조스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "coustas",
+"rank": 9,
+"name": "쿠스타스 가문(다나오스)",
+"owner": "존 쿠스타스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "frangou",
+"rank": 10,
+"name": "프랑구(나비오스)",
+"owner": "안젤리키 프랑구",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "tsakos",
+"rank": 11,
+"name": "차코스 가문",
+"owner": "차코스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "cosco",
+"rank": 12,
+"name": "코스코(중국)",
+"owner": "코스코",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "vassilakis",
+"rank": 13,
+"name": "바실라키스 가문(에게안)",
+"owner": "바실라키스 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "angelicoussis",
+"rank": 14,
+"name": "안젤리쿠시스 가문",
+"owner": "마리아 안젤리쿠시스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+}
+]
+}

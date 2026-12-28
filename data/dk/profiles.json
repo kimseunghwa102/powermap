@@ -1,0 +1,80 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_novo": {
+"name": "위키백과, 노보 노디스크 재단",
+"url": "https://en.wikipedia.org/wiki/Novo_Nordisk_Foundation"
+},
+"w_maersk": {
+"name": "위키백과, AP 묄러-머스크",
+"url": "https://en.wikipedia.org/wiki/A.P._Moller-Maersk"
+},
+"w_mmm": {
+"name": "위키백과, 메르스크 맥키니 묄러",
+"url": "https://en.wikipedia.org/wiki/M%C3%A6rsk_Mc-Kinney_M%C3%B8ller"
+},
+"w_carl": {
+"name": "위키백과, 칼스버그 재단",
+"url": "https://en.wikipedia.org/wiki/Carlsberg_Foundation"
+},
+"w_lund": {
+"name": "위키백과, 룬드벡 재단",
+"url": "https://en.wikipedia.org/wiki/Lundbeck_Foundation"
+},
+"w_lego": {
+"name": "위키백과, 레고 그룹",
+"url": "https://en.wikipedia.org/wiki/The_Lego_Group"
+},
+"w_kkk": {
+"name": "위키백과, 쇨 커크 크리스티안센",
+"url": "https://en.wikipedia.org/wiki/Kjeld_Kirk_Kristiansen"
+},
+"w_ahp": {
+"name": "위키백과, 안데르스 홀크 포울센",
+"url": "https://en.wikipedia.org/wiki/Anders_Holch_Povlsen"
+},
+"w_dan": {
+"name": "위키백과, 단포스",
+"url": "https://en.wikipedia.org/wiki/Danfoss"
+},
+"w_f10": {
+"name": "위키백과, 프레데리크 10세",
+"url": "https://en.wikipedia.org/wiki/Frederik_X"
+},
+"w_mf": {
+"name": "위키백과, 메테 프레데릭센",
+"url": "https://en.wikipedia.org/wiki/Mette_Frederiksen"
+},
+"w_orsted": {
+"name": "위키백과, 외르스테드",
+"url": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)"
+}
+},
+"profiles": {
+"povlsen:안데르스 홀크 포울센": {
+"role": "베스트셀러 소유주. 덴마크 최고 부자권",
+"holdings": [
+"베스트셀러 100%",
+"자란도·아소스 지분(하트랜드 경유)"
+],
+"src": "w_ahp",
+"checked": false
+},
+"lego:쇨 커크 크리스티안센": {
+"role": "레고 3대 오너",
+"holdings": [
+"KIRKBI 경유 레고 75%"
+],
+"src": "w_kkk",
+"checked": false
+},
+"maersk:로베르트 머스크 우글라": {
+"role": "AP 묄러 홀딩 대표",
+"holdings": [
+"머스크 의결권 과반(홀딩·재단 경유)"
+],
+"src": "w_maersk",
+"checked": false
+}
+}
+}

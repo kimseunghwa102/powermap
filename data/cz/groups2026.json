@@ -1,0 +1,110 @@
+{
+"_doc": "체코 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 9
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가",
+"owner": "체코 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "strnad",
+"rank": 2,
+"name": "스트르나드 가문(CSG)",
+"owner": "미하우 스트르나드",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "조선·방산·항공",
+"cap": null
+},
+{
+"id": "socgen",
+"rank": 3,
+"name": "소시에테제네랄(프랑스)",
+"owner": "소시에테제네랄",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "kellner",
+"rank": 4,
+"name": "켈네르 가문(PPF)",
+"owner": "레나타 켈네로바",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "pm",
+"rank": 5,
+"name": "필립모리스(미국)",
+"owner": "필립모리스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "doosan",
+"rank": 6,
+"name": "두산(한국)",
+"owner": "두산에너빌리티",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "kretinsky",
+"rank": 7,
+"name": "크르제틴스키(EPH)",
+"owner": "다니엘 크르제틴스키",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "babis",
+"rank": 8,
+"name": "바비시(아그로페르트)",
+"owner": "안드레이 바비시",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "vw",
+"rank": 9,
+"name": "폭스바겐(독일)",
+"owner": "폭스바겐",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+}
+]
+}

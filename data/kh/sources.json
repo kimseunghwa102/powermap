@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_hs",
+   "name": "위키백과, 훈 센",
+   "url": "https://en.wikipedia.org/wiki/Hun_Sen"
+  },
+  {
+   "id": "w_hm",
+   "name": "위키백과, 훈 마넷",
+   "url": "https://en.wikipedia.org/wiki/Hun_Manet"
+  },
+  {
+   "id": "w_hmany",
+   "name": "위키백과, 훈 마니",
+   "url": "https://en.wikipedia.org/wiki/Hun_Many"
+  },
+  {
+   "id": "w_hmanith",
+   "name": "위키백과, 훈 마니트",
+   "url": "https://en.wikipedia.org/wiki/Hun_Manith"
+  },
+  {
+   "id": "w_gw",
+   "name": "글로벌 위트니스, Hostile Takeover(2016)",
+   "url": "https://www.globalwitness.org/en/campaigns/cambodia/hostile-takeover/"
+  },
+  {
+   "id": "w_lyp",
+   "name": "미국 재무부, 리 용 팟 제재(2024.9)",
+   "url": "https://home.treasury.gov/news/press-releases/jy2581"
+  },
+  {
+   "id": "w_prince",
+   "name": "위키백과, 프린스 그룹",
+   "url": "https://en.wikipedia.org/wiki/Prince_Group"
+  },
+  {
+   "id": "w_huione",
+   "name": "위키백과, 후이원 그룹",
+   "url": "https://en.wikipedia.org/wiki/Huione_Group"
+  },
+  {
+   "id": "w_royal",
+   "name": "위키백과, 로열 그룹",
+   "url": "https://en.wikipedia.org/wiki/Royal_Group_(Cambodia)"
+  },
+  {
+   "id": "w_acleda",
+   "name": "위키백과, 아클레다 은행",
+   "url": "https://en.wikipedia.org/wiki/ACLEDA_Bank"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

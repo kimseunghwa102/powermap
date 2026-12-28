@@ -1,0 +1,84 @@
+{
+ "sources": [
+  {
+   "id": "w_orlen",
+   "name": "위키백과, 오를렌",
+   "url": "https://en.wikipedia.org/wiki/Orlen"
+  },
+  {
+   "id": "w_soe",
+   "name": "위키백과, 폴란드 국고부",
+   "url": "https://en.wikipedia.org/wiki/Ministry_of_State_Assets"
+  },
+  {
+   "id": "w_solorz",
+   "name": "위키백과, 지그문트 솔로시",
+   "url": "https://en.wikipedia.org/wiki/Zygmunt_Solorz"
+  },
+  {
+   "id": "w_kul",
+   "name": "위키백과, 얀 쿨치크",
+   "url": "https://en.wikipedia.org/wiki/Jan_Kulczyk"
+  },
+  {
+   "id": "w_lpp",
+   "name": "위키백과, LPP",
+   "url": "https://en.wikipedia.org/wiki/LPP_(company)"
+  },
+  {
+   "id": "w_dino",
+   "name": "위키백과, 디노 폴스카",
+   "url": "https://en.wikipedia.org/wiki/Dino_Polska"
+  },
+  {
+   "id": "w_cdp",
+   "name": "위키백과, CD 프로젝트",
+   "url": "https://en.wikipedia.org/wiki/CD_Projekt"
+  },
+  {
+   "id": "w_tusk",
+   "name": "위키백과, 도날드 투스크",
+   "url": "https://en.wikipedia.org/wiki/Donald_Tusk"
+  },
+  {
+   "id": "w_naw",
+   "name": "위키백과, 카롤 나브로츠키",
+   "url": "https://en.wikipedia.org/wiki/Karol_Nawrocki"
+  },
+  {
+   "id": "w_kacz",
+   "name": "위키백과, 야로스와프 카친스키",
+   "url": "https://en.wikipedia.org/wiki/Jaros%C5%82aw_Kaczy%C5%84ski"
+  },
+  {
+   "id": "w_sol",
+   "name": "위키백과, 미하우 솔로보프",
+   "url": "https://en.wikipedia.org/wiki/Micha%C5%82_So%C5%82owow"
+  },
+  {
+   "id": "w_obajtek",
+   "name": "위키백과, 다니엘 오바이텍",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Obajtek"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

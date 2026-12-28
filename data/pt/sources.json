@@ -1,0 +1,59 @@
+{
+"sources": [
+{
+"id": "w_edp",
+"name": "위키백과, EDP",
+"url": "https://en.wikipedia.org/wiki/EDP_Group"
+},
+{
+"id": "w_galp",
+"name": "위키백과, 갈프",
+"url": "https://en.wikipedia.org/wiki/Galp_Energia"
+},
+{
+"id": "w_amorim",
+"name": "위키백과, 아메리쿠 아모링",
+"url": "https://en.wikipedia.org/wiki/Am%C3%A9rico_Amorim"
+},
+{
+"id": "w_sonae",
+"name": "위키백과, 소나이",
+"url": "https://en.wikipedia.org/wiki/Sonae"
+},
+{
+"id": "w_belmiro",
+"name": "위키백과, 벨미루 드 아제베두",
+"url": "https://en.wikipedia.org/wiki/Belmiro_de_Azevedo"
+},
+{
+"id": "w_jm",
+"name": "위키백과, 제로니무 마르팅스",
+"url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimo_Martins"
+},
+{
+"id": "w_isabel",
+"name": "위키백과, 이자벨 두스 산투스",
+"url": "https://en.wikipedia.org/wiki/Isabel_dos_Santos"
+},
+{
+"id": "w_ll",
+"name": "위키백과, 루안다 리크스",
+"url": "https://en.wikipedia.org/wiki/Luanda_Leaks"
+},
+{
+"id": "w_mont",
+"name": "위키백과, 루이스 몬테네그루",
+"url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Montenegro"
+},
+{
+"id": "w_bcp",
+"name": "위키백과, 밀레니엄 BCP",
+"url": "https://en.wikipedia.org/wiki/Millennium_BCP"
+},
+{
+"id": "w_ren",
+"name": "위키백과, REN",
+"url": "https://en.wikipedia.org/wiki/Redes_Energ%C3%A9ticas_Nacionais"
+}
+]
+}

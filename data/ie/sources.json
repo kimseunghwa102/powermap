@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_stripe",
+   "name": "위키백과, 스트라이프",
+   "url": "https://en.wikipedia.org/wiki/Stripe,_Inc."
+  },
+  {
+   "id": "w_coll",
+   "name": "위키백과, 패트릭 콜리슨",
+   "url": "https://en.wikipedia.org/wiki/Patrick_Collison"
+  },
+  {
+   "id": "w_dunnes",
+   "name": "위키백과, 더니스 스토어스",
+   "url": "https://en.wikipedia.org/wiki/Dunnes_Stores"
+  },
+  {
+   "id": "w_dob",
+   "name": "위키백과, 데니스 오브라이언",
+   "url": "https://en.wikipedia.org/wiki/Denis_O%27Brien"
+  },
+  {
+   "id": "w_mor",
+   "name": "위키백과, 모리아티 재판소",
+   "url": "https://en.wikipedia.org/wiki/Moriarty_Tribunal"
+  },
+  {
+   "id": "w_ptsb",
+   "name": "위키백과, 퍼머넌트 TSB",
+   "url": "https://en.wikipedia.org/wiki/Permanent_TSB"
+  },
+  {
+   "id": "w_martin",
+   "name": "위키백과, 미할 마틴",
+   "url": "https://en.wikipedia.org/wiki/Miche%C3%A1l_Martin"
+  },
+  {
+   "id": "w_kingspan",
+   "name": "위키백과, 킹스팬",
+   "url": "https://en.wikipedia.org/wiki/Kingspan_Group"
+  },
+  {
+   "id": "w_smurfit",
+   "name": "위키백과, 스머핏 카파",
+   "url": "https://en.wikipedia.org/wiki/Smurfit_Kappa"
+  },
+  {
+   "id": "w_ryan",
+   "name": "위키백과, 라이언에어",
+   "url": "https://en.wikipedia.org/wiki/Ryanair"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

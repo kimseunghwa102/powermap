@@ -1,0 +1,132 @@
+{
+"_doc": "콜롬비아 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 11
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "gilinski",
+"rank": 1,
+"name": "길린스키 가문",
+"owner": "하이메 길린스키",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "gea",
+"rank": 2,
+"name": "안티오키아 재계(GEA: 수라·아르고스)",
+"owner": "그루포 수라",
+"ownerCorp": false,
+"affiliates": 5,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "state",
+"rank": 3,
+"name": "국가",
+"owner": "콜롬비아 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "sarmiento",
+"rank": 4,
+"name": "사르미엔토 앙굴로 가문(아발)",
+"owner": "루이스 카를로스 사르미엔토 앙굴로",
+"ownerCorp": false,
+"affiliates": 7,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "bolivar",
+"rank": 5,
+"name": "볼리바르(코르테스 가문)",
+"owner": "볼리바르 그룹",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "bogota",
+"rank": 6,
+"name": "보고타시",
+"owner": "보고타시",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "telefonica",
+"rank": 7,
+"name": "텔레포니카(스페인)",
+"owner": "텔레포니카",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "calleja",
+"rank": 8,
+"name": "칼레하 그룹(엘살바도르)",
+"owner": "칼레하 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ardila",
+"rank": 9,
+"name": "아르딜라 륄레 가문",
+"owner": "아르딜라 륄레 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "copec",
+"rank": 10,
+"name": "코펙(칠레 안젤리니)",
+"owner": "안젤리니 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "santodomingo",
+"rank": 11,
+"name": "산토도밍고 가문",
+"owner": "산토도밍고 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+}
+]
+}

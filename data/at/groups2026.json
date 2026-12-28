@@ -1,0 +1,132 @@
+{
+"_doc": "오스트리아 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 11
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(ÖBAG·주정부)",
+"owner": "오스트리아 정부",
+"ownerCorp": true,
+"affiliates": 6,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "erste",
+"rank": 2,
+"name": "에르스테 재단",
+"owner": "에르스테 재단",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "raiffeisen",
+"rank": 3,
+"name": "라이파이젠 계열",
+"owner": "지역 라이파이젠 은행",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "haselsteiner",
+"rank": 4,
+"name": "하젤슈타이너 가문",
+"owner": "한스 페터 하젤슈타이너",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "leitner",
+"rank": 5,
+"name": "라이트너(안드리츠)",
+"owner": "볼프강 라이트너",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "americamovil",
+"rank": 6,
+"name": "아메리카 모빌(멕시코)",
+"owner": "카를로스 슬림",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "bajaj",
+"rank": 7,
+"name": "바자즈(인도)",
+"owner": "바자즈 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "redbull",
+"rank": 8,
+"name": "마테시츠·유위티야 가문(레드불)",
+"owner": "마크 마테시츠",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "porsche",
+"rank": 9,
+"name": "포르쉐·피에히 가문",
+"owner": "포르쉐·피에히 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "자동차",
+"cap": null
+},
+{
+"id": "swarovski",
+"rank": 10,
+"name": "스와로브스키 가문",
+"owner": "스와로브스키 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "benko",
+"rank": 11,
+"name": "르네 벤코(시그나)",
+"owner": "르네 벤코",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+}
+]
+}

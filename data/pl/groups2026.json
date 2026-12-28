@@ -1,0 +1,143 @@
+{
+"_doc": "폴란드 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 12
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(국고부)",
+"owner": "폴란드 정부",
+"ownerCorp": true,
+"affiliates": 13,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "erste",
+"rank": 2,
+"name": "에르스테(오스트리아)",
+"owner": "에르스테",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "commerzbank",
+"rank": 3,
+"name": "코메르츠방크(독일)",
+"owner": "코메르츠방크",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "lpp",
+"rank": 4,
+"name": "LPP 창업자",
+"owner": "마레크 피에호츠키",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "ing",
+"rank": 5,
+"name": "ING(네덜란드)",
+"owner": "ING",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "biernacki",
+"rank": 6,
+"name": "비에르나츠키(디노)",
+"owner": "토마시 비에르나츠키",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "cdp",
+"rank": 7,
+"name": "CD 프로젝트 창업자",
+"owner": "마르친 이빈스키",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+},
+{
+"id": "orange",
+"rank": 8,
+"name": "오랑주(프랑스)",
+"owner": "오랑주",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "통신",
+"cap": null
+},
+{
+"id": "ferrovial",
+"rank": 9,
+"name": "페로비알(스페인)",
+"owner": "페로비알",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "solorz",
+"rank": 10,
+"name": "솔로시 가문(폴사트)",
+"owner": "지그문트 솔로시",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "kulczyk",
+"rank": 11,
+"name": "쿨치크 가문",
+"owner": "도미니카·세바스티안 쿨치크",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "solowow",
+"rank": 12,
+"name": "솔로보프",
+"owner": "미하우 솔로보프",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

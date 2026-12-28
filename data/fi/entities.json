@@ -1,0 +1,69 @@
+{
+ "_doc": "핀란드 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "핀란드 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "president",
+   "name": "대통령",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "외교·안보를 맡는 국가원수",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "ncp",
+   "name": "국민연합당",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파. 2023년부터 집권",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "orpo",
+   "name": "페테리 오르포",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "총리(2023~)",
+   "pol": true
+  },
+  {
+   "id": "stubb",
+   "name": "알렉산데르 스투브",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "대통령(2024~)",
+   "pol": true
+  }
+ ]
+}

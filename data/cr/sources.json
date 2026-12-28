@@ -1,0 +1,59 @@
+{
+ "sources": [
+  {
+   "id": "w_ice",
+   "name": "위키백과, ICE",
+   "url": "https://en.wikipedia.org/wiki/Instituto_Costarricense_de_Electricidad"
+  },
+  {
+   "id": "w_chaves",
+   "name": "위키백과, 로드리고 차베스",
+   "url": "https://en.wikipedia.org/wiki/Rodrigo_Chaves_Robles"
+  },
+  {
+   "id": "w_jff",
+   "name": "위키백과, 호세 피게레스 페레르",
+   "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Figueres_Ferrer"
+  },
+  {
+   "id": "w_jmf",
+   "name": "위키백과, 호세 마리아 피게레스",
+   "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Figueres"
+  },
+  {
+   "id": "w_arias",
+   "name": "위키백과, 오스카르 아리아스",
+   "url": "https://en.wikipedia.org/wiki/%C3%93scar_Arias"
+  },
+  {
+   "id": "w_fifco",
+   "name": "위키백과, 피프코",
+   "url": "https://en.wikipedia.org/wiki/Florida_Ice_and_Farm_Company"
+  },
+  {
+   "id": "w_bnv",
+   "name": "위키백과, BNV",
+   "url": "https://en.wikipedia.org/wiki/Bolsa_Nacional_de_Valores"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

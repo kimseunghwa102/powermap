@@ -11,6 +11,7 @@ NM={'US':'us','USA':'us','United States':'us','India':'in','IN':'in','Spain':'es
 'FR/MA':'ma','SA/PS':'sa','BE':'be','Costa Rica':'cr','Liberia':'lr','Austria':'at','EU':'lt','US/GB':'gb','PL/BR/CO/BO':'br','CH/ZA/AU':'ch','CH/AO':'ch','ES/US/BE/IL':'ch','HU/US':'us',
 'Bermuda':'bm','Isle of Man':'im','Singapore':'sg','Cyprus':'cy','Peru':'pe','Ivory Coast':'ci','CZE':'cz','Bahrain':'bh','Haiti':'ht','Mozambique':'mz','Uganda':'ug','Sri Lanka':'lk','Tunisia':'tn',
 'Chad':'bg','Belize':'bz','Nepal':'np','Montenegro':'me','Zimbabwe':'zw','South Korea':'kr','KR':'kr','Monaco':'mc','GA':'ga'}
+NM.update({'CZE':'cz','Czech Republic':'cz','Peru':'pe','Norway':'no','Denmark':'dk','Finland':'fi','Ireland':'ie','IE':'ie','Belgium':'be','BE':'be','Austria':'at','Poland':'pl','PL':'pl','Portugal':'pt','Hungary':'hu','Romania':'ro','Cambodia':'kh','Costa Rica':'cr'})
 # 국적 표시가 빈 줄: 이름·설명으로 정함
 BL={'Darío Loperfido':'ar','Newton Cardoso Jr':'br','Júlíus Vífill Ingvarsson':'is','Dov Weissglass':'il','Kim Chol-sam':'kp','Osman Saifullah':'pk','Salim Saifullah Khan':'pk','Riccardo Francolini':'pa',
 'Emmanuel Ndahiro':'rw','Muhammad bin Fahd':'sa','Ignacio González González':'es','Jesús Villanueva':'ve','Frank Flannery':'ie','Solomon Humes':'bs','David Ho (businessman)':'ca','Shishir Bajoria':'in',

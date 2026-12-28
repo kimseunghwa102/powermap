@@ -1,0 +1,111 @@
+{
+ "_doc": "페루 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "fujimori",
+    "person": "故 알베르토 후지모리"
+   },
+   "b": {
+    "entity": "fujimori",
+    "person": "게이코 후지모리"
+   },
+   "status": "current",
+   "source": "w_af",
+   "note": "부녀. 아버지는 대통령(1990~2000), 인권 범죄로 복역 뒤 2024년 사망"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "fujimori",
+    "person": "故 알베르토 후지모리"
+   },
+   "b": {
+    "entity": "fujimori",
+    "person": "겐지 후지모리"
+   },
+   "status": "current",
+   "source": "w_af",
+   "note": "부자. 전 국회의원"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "fujimori",
+    "person": "게이코 후지모리"
+   },
+   "b": {
+    "entity": "fp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_kf",
+   "note": "민중의힘 대표. 대선 세 번 결선 진출"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "romero",
+    "person": ""
+   },
+   "b": {
+    "entity": "fujimori",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_kf",
+   "note": "디오니시오 로메로가 2011년 게이코 후지모리 캠프에 거액을 전달했다고 2019년 진술. 검찰 수사 대상"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "fujimori",
+    "person": ""
+   },
+   "b": {
+    "entity": "odebrecht",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ode",
+   "note": "오데브레시트가 게이코 후지모리 캠프 등에 불법 자금을 줬다는 혐의로 기소(재판은 2025년 헌법재판소 결정으로 중단)"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "benavides",
+    "person": "故 알베르토 베나비데스"
+   },
+   "b": {
+    "entity": "benavides",
+    "person": "로케 베나비데스"
+   },
+   "status": "current",
+   "source": "w_bvn",
+   "note": "부자. 아버지가 부에나벤투라 창업(1953)"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pedropablokuczynsk",
+    "person": "페드로 파블로 쿠친스키"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Pedro Pablo Kuczynski"
+  }
+ ]
+}

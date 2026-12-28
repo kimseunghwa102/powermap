@@ -1,0 +1,51 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_h2o": {
+"name": "위키백과, 히드로엘렉트리카",
+"url": "https://en.wikipedia.org/wiki/Hidroelectrica"
+},
+"w_petrom": {
+"name": "위키백과, OMV 페트롬",
+"url": "https://en.wikipedia.org/wiki/OMV_Petrom"
+},
+"w_digi": {
+"name": "위키백과, 디지 커뮤니케이션스",
+"url": "https://en.wikipedia.org/wiki/Digi_Communications"
+},
+"w_tiriac": {
+"name": "위키백과, 이온 치리악",
+"url": "https://en.wikipedia.org/wiki/Ion_%C8%9Airiac"
+},
+"w_dan": {
+"name": "위키백과, 니쿠쇼르 단",
+"url": "https://en.wikipedia.org/wiki/Nicu%C8%99or_Dan"
+},
+"w_bol": {
+"name": "위키백과, 일리에 볼로얀",
+"url": "https://en.wikipedia.org/wiki/Ilie_Bolojan"
+},
+"w_rr": {
+"name": "위키백과, 롬페트롤",
+"url": "https://en.wikipedia.org/wiki/Rompetrol"
+}
+},
+"profiles": {
+"tiriac:이온 치리악": {
+"role": "치리악 홀딩스 창업자. 전 테니스 선수",
+"holdings": [
+"치리악 홀딩스"
+],
+"src": "w_tiriac",
+"checked": false
+},
+"teszari:테사리 졸탄": {
+"role": "디지 창업자",
+"holdings": [
+"디지 약 57%"
+],
+"src": "w_digi",
+"checked": false
+}
+}
+}

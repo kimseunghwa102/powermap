@@ -1,0 +1,68 @@
+{
+ "_doc": "포르투갈 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "포르투갈 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "psd",
+   "name": "사회민주당(PSD)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "montenegro",
+   "name": "루이스 몬테네그루",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "총리(2024~)",
+   "pol": true
+  },
+  {
+   "id": "isabel",
+   "name": "이자벨 두스 산투스",
+   "kind": "family",
+   "sector": "재계",
+   "count": null,
+   "note": "앙골라 전 대통령 딸. 아모링 에네르지아 지분을 가졌던 사업가",
+   "pol": true
+  },
+  {
+   "id": "angola",
+   "name": "앙골라 국영 석유(소낭골)",
+   "kind": "family",
+   "sector": "재계",
+   "count": null,
+   "note": "아모링 에네르지아 지분",
+   "pol": true
+  }
+ ]
+}

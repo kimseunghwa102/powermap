@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_aval",
+   "name": "위키백과, 그루포 아발",
+   "url": "https://en.wikipedia.org/wiki/Grupo_Aval"
+  },
+  {
+   "id": "w_lcsa",
+   "name": "위키백과, 루이스 카를로스 사르미엔토",
+   "url": "https://en.wikipedia.org/wiki/Luis_Carlos_Sarmiento"
+  },
+  {
+   "id": "w_et",
+   "name": "위키백과, 엘 티엠포",
+   "url": "https://en.wikipedia.org/wiki/El_Tiempo_(Colombia)"
+  },
+  {
+   "id": "w_jms",
+   "name": "위키백과, 후안 마누엘 산토스",
+   "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Santos"
+  },
+  {
+   "id": "w_petro",
+   "name": "위키백과, 구스타보 페트로",
+   "url": "https://en.wikipedia.org/wiki/Gustavo_Petro"
+  },
+  {
+   "id": "w_eco",
+   "name": "위키백과, 에코페트롤",
+   "url": "https://en.wikipedia.org/wiki/Ecopetrol"
+  },
+  {
+   "id": "w_nut",
+   "name": "위키백과, 그루포 누트레사",
+   "url": "https://en.wikipedia.org/wiki/Grupo_Nutresa"
+  },
+  {
+   "id": "w_gea",
+   "name": "위키백과, 안티오키아 재계 그룹",
+   "url": "https://en.wikipedia.org/wiki/Grupo_Empresarial_Antioque%C3%B1o"
+  },
+  {
+   "id": "w_sd",
+   "name": "위키백과, 산토도밍고 가문",
+   "url": "https://en.wikipedia.org/wiki/Julio_Mario_Santo_Domingo"
+  },
+  {
+   "id": "w_uribe",
+   "name": "위키백과, 알바로 우리베",
+   "url": "https://en.wikipedia.org/wiki/%C3%81lvaro_Uribe"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

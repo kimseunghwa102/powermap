@@ -1,0 +1,84 @@
+{
+ "sources": [
+  {
+   "id": "w_novo",
+   "name": "위키백과, 노보 노디스크 재단",
+   "url": "https://en.wikipedia.org/wiki/Novo_Nordisk_Foundation"
+  },
+  {
+   "id": "w_maersk",
+   "name": "위키백과, AP 묄러-머스크",
+   "url": "https://en.wikipedia.org/wiki/A.P._Moller-Maersk"
+  },
+  {
+   "id": "w_mmm",
+   "name": "위키백과, 메르스크 맥키니 묄러",
+   "url": "https://en.wikipedia.org/wiki/M%C3%A6rsk_Mc-Kinney_M%C3%B8ller"
+  },
+  {
+   "id": "w_carl",
+   "name": "위키백과, 칼스버그 재단",
+   "url": "https://en.wikipedia.org/wiki/Carlsberg_Foundation"
+  },
+  {
+   "id": "w_lund",
+   "name": "위키백과, 룬드벡 재단",
+   "url": "https://en.wikipedia.org/wiki/Lundbeck_Foundation"
+  },
+  {
+   "id": "w_lego",
+   "name": "위키백과, 레고 그룹",
+   "url": "https://en.wikipedia.org/wiki/The_Lego_Group"
+  },
+  {
+   "id": "w_kkk",
+   "name": "위키백과, 쇨 커크 크리스티안센",
+   "url": "https://en.wikipedia.org/wiki/Kjeld_Kirk_Kristiansen"
+  },
+  {
+   "id": "w_ahp",
+   "name": "위키백과, 안데르스 홀크 포울센",
+   "url": "https://en.wikipedia.org/wiki/Anders_Holch_Povlsen"
+  },
+  {
+   "id": "w_dan",
+   "name": "위키백과, 단포스",
+   "url": "https://en.wikipedia.org/wiki/Danfoss"
+  },
+  {
+   "id": "w_f10",
+   "name": "위키백과, 프레데리크 10세",
+   "url": "https://en.wikipedia.org/wiki/Frederik_X"
+  },
+  {
+   "id": "w_mf",
+   "name": "위키백과, 메테 프레데릭센",
+   "url": "https://en.wikipedia.org/wiki/Mette_Frederiksen"
+  },
+  {
+   "id": "w_orsted",
+   "name": "위키백과, 외르스테드",
+   "url": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

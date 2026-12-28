@@ -1,0 +1,110 @@
+{
+"_doc": "노르웨이 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 9
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가(산업부·국부펀드)",
+"owner": "노르웨이 정부",
+"ownerCorp": true,
+"affiliates": 8,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "aker",
+"rank": 2,
+"name": "뢰케 가문(아커)",
+"owner": "셸 인게 뢰케",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "gjensidige",
+"rank": 3,
+"name": "귀엔시디게 재단",
+"owner": "귀엔시디게 재단",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "fredriksen",
+"rank": 4,
+"name": "프레드릭센 가문",
+"owner": "존 프레드릭센",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "wilhelmsen",
+"rank": 5,
+"name": "빌헬름센 가문",
+"owner": "빌헬름 빌헬름센",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "hagen",
+"rank": 6,
+"name": "하겐 가문",
+"owner": "스테인 에리크 하겐",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "witzoe",
+"rank": 7,
+"name": "비트쇠 가문",
+"owner": "구스타브 비트쇠",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "schibsted",
+"rank": 8,
+"name": "십스테드(티니우스 재단)",
+"owner": "티니우스 트러스트",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "mogster",
+"rank": 9,
+"name": "뫼그스테르 가문",
+"owner": "헬게 뫼그스테르",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+}
+]
+}

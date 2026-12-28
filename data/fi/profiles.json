@@ -1,0 +1,59 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_sol": {
+"name": "위키백과, 솔리디움",
+"url": "https://en.wikipedia.org/wiki/Solidium"
+},
+"w_fortum": {
+"name": "위키백과, 포르툼",
+"url": "https://en.wikipedia.org/wiki/Fortum"
+},
+"w_neste": {
+"name": "위키백과, 네스테",
+"url": "https://en.wikipedia.org/wiki/Neste"
+},
+"w_kone": {
+"name": "위키백과, 코네",
+"url": "https://en.wikipedia.org/wiki/Kone"
+},
+"w_herlin": {
+"name": "위키백과, 안티 헤를린",
+"url": "https://en.wikipedia.org/wiki/Antti_Herlin"
+},
+"w_amer": {
+"name": "위키백과, 아머 스포츠",
+"url": "https://en.wikipedia.org/wiki/Amer_Sports"
+},
+"w_super": {
+"name": "위키백과, 슈퍼셀",
+"url": "https://en.wikipedia.org/wiki/Supercell_(video_game_company)"
+},
+"w_orpo": {
+"name": "위키백과, 페테리 오르포",
+"url": "https://en.wikipedia.org/wiki/Petteri_Orpo"
+},
+"w_stubb": {
+"name": "위키백과, 알렉산데르 스투브",
+"url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+},
+"w_wart": {
+"name": "위키백과, 바르질라",
+"url": "https://en.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4"
+},
+"w_finnair": {
+"name": "위키백과, 핀에어",
+"url": "https://en.wikipedia.org/wiki/Finnair"
+}
+},
+"profiles": {
+"herlin:안티 헤를린": {
+"role": "코네 이사회 의장",
+"holdings": [
+"코네 의결권 과반(홀딩 마누타스 경유)"
+],
+"src": "w_herlin",
+"checked": false
+}
+}
+}

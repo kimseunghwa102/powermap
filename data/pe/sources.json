@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "id": "w_cred",
+   "name": "위키백과, 크레디코프",
+   "url": "https://en.wikipedia.org/wiki/Credicorp"
+  },
+  {
+   "id": "w_romero",
+   "name": "위키백과, 로메로 그룹",
+   "url": "https://en.wikipedia.org/wiki/Grupo_Romero"
+  },
+  {
+   "id": "w_breca",
+   "name": "위키백과, 브레카",
+   "url": "https://en.wikipedia.org/wiki/Breca"
+  },
+  {
+   "id": "w_cpr",
+   "name": "위키백과, 카를로스 로드리게스파스토르",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Rodr%C3%ADguez-Pastor"
+  },
+  {
+   "id": "w_bvn",
+   "name": "위키백과, 부에나벤투라",
+   "url": "https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Minas_Buenaventura"
+  },
+  {
+   "id": "w_af",
+   "name": "위키백과, 알베르토 후지모리",
+   "url": "https://en.wikipedia.org/wiki/Alberto_Fujimori"
+  },
+  {
+   "id": "w_kf",
+   "name": "위키백과, 게이코 후지모리",
+   "url": "https://en.wikipedia.org/wiki/Keiko_Fujimori"
+  },
+  {
+   "id": "w_ode",
+   "name": "위키백과, 오데브레시트 사건",
+   "url": "https://en.wikipedia.org/wiki/Odebrecht%E2%80%93Car_Wash_leniency_agreement"
+  },
+  {
+   "id": "w_chancay",
+   "name": "위키백과, 찬카이 항",
+   "url": "https://en.wikipedia.org/wiki/Port_of_Chancay"
+  },
+  {
+   "id": "w_cv",
+   "name": "위키백과, 세로 베르데",
+   "url": "https://en.wikipedia.org/wiki/Cerro_Verde_mine"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

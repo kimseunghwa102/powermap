@@ -1,0 +1,138 @@
+{
+ "_doc": "아일랜드 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "총리(타냐스테)·내각",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "아일랜드 총리와 장관",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "ff",
+   "name": "공화당(피어너 팔)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도. 2025년부터 피너 게일과 연정",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "fg",
+   "name": "통일아일랜드당(피너 게일)",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "중도우파",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "martin",
+   "name": "미할 마틴",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "총리(2020~2022, 2025~)",
+   "pol": true
+  },
+  {
+   "id": "oleary",
+   "name": "마이클 오리어리",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "라이언에어 CEO",
+   "pol": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_frankflannery",
+   "name": "Frank Flannery",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. political consultant and Fine Gael's former D"
+  },
+  {
+   "id": "offp_dermotdesmond",
+   "name": "더멋 데즈먼드",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Irish businessman and majority shareholder of"
+  },
+  {
+   "id": "offp_pdraigharrington",
+   "name": "파드리그 해링턴",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Irish professional golfer on the European Tou"
+  },
+  {
+   "id": "offp_paulmcguinness",
+   "name": "Paul McGuinness",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Irish manager of Irish rock group U2"
+  },
+  {
+   "id": "offp_seanmulryan",
+   "name": "Sean Mulryan",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Irish property developer"
+  },
+  {
+   "id": "offp_bono",
+   "name": "보노",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer and philanthropist"
+  }
+ ]
+}

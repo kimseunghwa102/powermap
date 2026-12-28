@@ -1,0 +1,110 @@
+{
+"_doc": "포르투갈 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 9
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "ctg",
+"rank": 1,
+"name": "중국 싼샤(CTG)",
+"owner": "중국 싼샤그룹",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "fosun",
+"rank": 2,
+"name": "푸싱(중국)",
+"owner": "궈광창",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "amorim",
+"rank": 3,
+"name": "아모링 가문",
+"owner": "아모링 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "santos",
+"rank": 4,
+"name": "소아레스 두스 산투스 가문",
+"owner": "소아레스 두스 산투스 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "azevedo",
+"rank": 5,
+"name": "아제베두 가문(소나이)",
+"owner": "클라우디아 아제베두",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "queiroz",
+"rank": 6,
+"name": "케이로스 페레이라 가문(세마파)",
+"owner": "케이로스 페레이라 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "sgcc",
+"rank": 7,
+"name": "중국 국가전망",
+"owner": "중국 국가전망공사",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "mota",
+"rank": 8,
+"name": "모타 가문",
+"owner": "모타 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "state",
+"rank": 9,
+"name": "국가",
+"owner": "포르투갈 정부",
+"ownerCorp": true,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

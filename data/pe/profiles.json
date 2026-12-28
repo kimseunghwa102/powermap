@@ -1,0 +1,63 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_cred": {
+"name": "위키백과, 크레디코프",
+"url": "https://en.wikipedia.org/wiki/Credicorp"
+},
+"w_romero": {
+"name": "위키백과, 로메로 그룹",
+"url": "https://en.wikipedia.org/wiki/Grupo_Romero"
+},
+"w_breca": {
+"name": "위키백과, 브레카",
+"url": "https://en.wikipedia.org/wiki/Breca"
+},
+"w_cpr": {
+"name": "위키백과, 카를로스 로드리게스파스토르",
+"url": "https://en.wikipedia.org/wiki/Carlos_Rodr%C3%ADguez-Pastor"
+},
+"w_bvn": {
+"name": "위키백과, 부에나벤투라",
+"url": "https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Minas_Buenaventura"
+},
+"w_af": {
+"name": "위키백과, 알베르토 후지모리",
+"url": "https://en.wikipedia.org/wiki/Alberto_Fujimori"
+},
+"w_kf": {
+"name": "위키백과, 게이코 후지모리",
+"url": "https://en.wikipedia.org/wiki/Keiko_Fujimori"
+},
+"w_ode": {
+"name": "위키백과, 오데브레시트 사건",
+"url": "https://en.wikipedia.org/wiki/Odebrecht%E2%80%93Car_Wash_leniency_agreement"
+},
+"w_chancay": {
+"name": "위키백과, 찬카이 항",
+"url": "https://en.wikipedia.org/wiki/Port_of_Chancay"
+},
+"w_cv": {
+"name": "위키백과, 세로 베르데",
+"url": "https://en.wikipedia.org/wiki/Cerro_Verde_mine"
+}
+},
+"profiles": {
+"romero:디오니시오 로메로 파올레티": {
+"role": "크레디코프·알리코프 회장",
+"holdings": [
+"크레디코프 약 14%(가문 합계)"
+],
+"src": "w_romero",
+"checked": false
+},
+"rodpastor:카를로스 로드리게스파스토르": {
+"role": "인터코프 회장. 페루 최고 부자권",
+"holdings": [
+"인터코프 과반"
+],
+"src": "w_cpr",
+"checked": false
+}
+}
+}

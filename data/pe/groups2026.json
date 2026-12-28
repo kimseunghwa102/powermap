@@ -1,0 +1,165 @@
+{
+"_doc": "페루 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 14
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "romero",
+"rank": 1,
+"name": "로메로 가문",
+"owner": "디오니시오 로메로 파올레티",
+"ownerCorp": false,
+"affiliates": 4,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "freeport",
+"rank": 2,
+"name": "프리포트(미국)",
+"owner": "프리포트맥모런",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "abi",
+"rank": 3,
+"name": "AB 인베브",
+"owner": "AB 인베브",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "rodpastor",
+"rank": 4,
+"name": "로드리게스파스토르(인터코프)",
+"owner": "카를로스 로드리게스파스토르",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "brescia",
+"rank": 5,
+"name": "브레시아 가문(브레카)",
+"owner": "브레시아 가문",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "benavides",
+"rank": 6,
+"name": "베나비데스 가문(부에나벤투라)",
+"owner": "로케 베나비데스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "gmexico",
+"rank": 7,
+"name": "그루포 멕시코",
+"owner": "헤르만 라레아",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "shougang",
+"rank": 8,
+"name": "서우강(중국)",
+"owner": "서우강그룹",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "ctg",
+"rank": 9,
+"name": "중국 싼샤",
+"owner": "중국 싼샤",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "전력·전선",
+"cap": null
+},
+{
+"id": "gloria",
+"rank": 10,
+"name": "로드리게스 가문(글로리아)",
+"owner": "로드리게스 가문",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "rizopatron",
+"rank": 11,
+"name": "리소파트론 가문(UNACEM)",
+"owner": "리소파트론 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "hochschild",
+"rank": 12,
+"name": "호흐실트 가문",
+"owner": "에두아르도 호흐실트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "cosco",
+"rank": 13,
+"name": "코스코(중국)",
+"owner": "코스코",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "state",
+"rank": 14,
+"name": "국가",
+"owner": "페루 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+}
+]
+}

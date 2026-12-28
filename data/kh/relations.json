@@ -1,0 +1,231 @@
+{
+ "_doc": "캄보디아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 센"
+   },
+   "b": {
+    "entity": "hunsen",
+    "person": "훈 마넷"
+   },
+   "status": "current",
+   "source": "w_hm",
+   "note": "부자. 2023년 아버지에게서 총리직을 물려받음"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 센"
+   },
+   "b": {
+    "entity": "hunsen",
+    "person": "훈 마니"
+   },
+   "status": "current",
+   "source": "w_hmany",
+   "note": "부자. 아들은 공무원부 장관"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 센"
+   },
+   "b": {
+    "entity": "hunsen",
+    "person": "훈 마니트"
+   },
+   "status": "current",
+   "source": "w_hmanith",
+   "note": "부자. 아들은 군 정보 책임자"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 마넷"
+   },
+   "b": {
+    "entity": "pichsophoan",
+    "person": "삑 찬모니"
+   },
+   "status": "current",
+   "source": "w_gw",
+   "note": "부부. 아내는 삑 소포안 전 국무장관의 딸"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 마니"
+   },
+   "b": {
+    "entity": "yimchhayly",
+    "person": "임 레악스미"
+   },
+   "status": "current",
+   "source": "w_gw",
+   "note": "부부. 아내는 임 차이 리 전 부총리의 딸"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 마니트"
+   },
+   "b": {
+    "entity": "hoklundy",
+    "person": "혹 첸다비"
+   },
+   "status": "current",
+   "source": "w_gw",
+   "note": "부부. 아내는 故 혹 룬디 전 경찰청장의 딸"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 마나"
+   },
+   "b": {
+    "entity": "sokan",
+    "person": "속 푸티붓"
+   },
+   "status": "current",
+   "source": "w_gw",
+   "note": "부부였음(이혼). 남편은 故 속 안 부총리의 아들"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 마넷"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_hm",
+   "note": "총리(2023~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "hunsen",
+    "person": "훈 센"
+   },
+   "b": {
+    "entity": "cpp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_hs",
+   "note": "CPP 대표. 2024년부터 상원의장"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "lyyongphat",
+    "person": ""
+   },
+   "b": {
+    "entity": "ustreas",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_lyp",
+   "note": "2024년 9월 미국 재무부가 LYP 그룹 시설의 강제노동·온라인 사기를 이유로 리 용 팟을 제재"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "chenzhi",
+    "person": ""
+   },
+   "b": {
+    "entity": "ustreas",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_prince",
+   "note": "2025년 10월 미국·영국이 프린스 그룹을 제재하고 천즈를 기소. 미국은 비트코인 약 12만 7천 개 몰수 소송"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "huione",
+    "person": ""
+   },
+   "b": {
+    "entity": "ustreas",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_huione",
+   "note": "2025년 미국 재무부(FinCEN)가 후이원을 자금세탁 주요 우려 기관으로 지정"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "huione",
+    "person": ""
+   },
+   "b": {
+    "entity": "hunsen",
+    "person": ""
+   },
+   "status": "보도",
+   "source": "w_huione",
+   "note": "훈 마넷 총리의 사촌 훈 토가 후이원 계열 회사 이사로 보도됨"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "lyyongphat",
+    "person": ""
+   },
+   "b": {
+    "entity": "cpp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_lyp",
+   "note": "리 용 팟은 CPP 상원의원"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_angvongvathana",
+    "person": "Ang Vong Vathana"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ang Vong Vathana"
+  }
+ ]
+}

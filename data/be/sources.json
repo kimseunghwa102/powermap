@@ -1,0 +1,79 @@
+{
+ "sources": [
+  {
+   "id": "w_abi",
+   "name": "위키백과, AB 인베브",
+   "url": "https://en.wikipedia.org/wiki/AB_InBev"
+  },
+  {
+   "id": "w_ucb",
+   "name": "위키백과, UCB",
+   "url": "https://en.wikipedia.org/wiki/UCB_(company)"
+  },
+  {
+   "id": "w_kbc",
+   "name": "위키백과, KBC 은행",
+   "url": "https://en.wikipedia.org/wiki/KBC_Bank"
+  },
+  {
+   "id": "w_gbl",
+   "name": "위키백과, 브뤼셀 람베르",
+   "url": "https://en.wikipedia.org/wiki/Groupe_Bruxelles_Lambert"
+  },
+  {
+   "id": "w_frere",
+   "name": "위키백과, 알베르 프레르",
+   "url": "https://en.wikipedia.org/wiki/Albert_Fr%C3%A8re"
+  },
+  {
+   "id": "w_gall",
+   "name": "위키백과, 이안 갈리엔",
+   "url": "https://en.wikipedia.org/wiki/Ian_Gallienne"
+  },
+  {
+   "id": "w_sofina",
+   "name": "위키백과, 소피나",
+   "url": "https://en.wikipedia.org/wiki/Sofina"
+  },
+  {
+   "id": "w_solvay",
+   "name": "위키백과, 솔베이",
+   "url": "https://en.wikipedia.org/wiki/Solvay_S.A."
+  },
+  {
+   "id": "w_phil",
+   "name": "위키백과, 필리프 국왕",
+   "url": "https://en.wikipedia.org/wiki/Philippe_of_Belgium"
+  },
+  {
+   "id": "w_dw",
+   "name": "위키백과, 바르트 더 베버르",
+   "url": "https://en.wikipedia.org/wiki/Bart_De_Wever"
+  },
+  {
+   "id": "w_prox",
+   "name": "위키백과, 프록시무스",
+   "url": "https://en.wikipedia.org/wiki/Proximus_Group"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}
