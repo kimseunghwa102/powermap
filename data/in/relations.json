@@ -360,6 +360,3166 @@
    "status": "current",
    "source": "screener",
    "note": "2022년 상장. 정부 지분 90%(2026년 9월 분기)"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 인디라 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 자와할랄 네루"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "인디라 간디의 아버지 자와할랄 네루 (위키데이터)",
+   "wd": [
+    "Q1149",
+    "Q1047"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 라지브 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 인디라 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지브 간디의 어머니 인디라 간디 (위키데이터)",
+   "wd": [
+    "Q4593",
+    "Q1149"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "라훌 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 라지브 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라훌 간디의 아버지 라지브 간디 (위키데이터)",
+   "wd": [
+    "Q10218",
+    "Q4593"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "소냐 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 라지브 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소냐 간디와 라지브 간디는 부부 (위키데이터)",
+   "wd": [
+    "Q163225",
+    "Q4593"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "故 Harivansh Rai Bachchan"
+   },
+   "b": {
+    "entity": "hx_bachchan",
+    "person": "아미타브 바찬"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Harivansh Rai Bachchan의 아들 아미타브 바찬 (위키데이터)",
+   "wd": [
+    "Q9575",
+    "Q9570"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "아비셱 바찬"
+   },
+   "b": {
+    "entity": "hx_bachchan",
+    "person": "아미타브 바찬"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아비셱 바찬의 아버지 아미타브 바찬 (위키데이터)",
+   "wd": [
+    "Q187058",
+    "Q9570"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "소냐 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "라훌 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소냐 간디의 아들 라훌 간디 (위키데이터)",
+   "wd": [
+    "Q163225",
+    "Q10218"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "사이프 알리 칸"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "카리나 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사이프 알리 칸과 카리나 카푸르는 부부 (위키데이터)",
+   "wd": [
+    "Q252290",
+    "Q184885"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "故 라지 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "故 리시 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지 카푸르의 아들 리시 카푸르 (위키데이터)",
+   "wd": [
+    "Q55407",
+    "Q258820"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 마하트마 간디"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 카스토르바이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하트마 간디와 카스토르바이는 부부 (위키데이터)",
+   "wd": [
+    "Q1001",
+    "Q264908"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 자와할랄 네루"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Motilal Nehru"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자와할랄 네루의 아버지 Motilal Nehru (위키데이터)",
+   "wd": [
+    "Q1047",
+    "Q380148"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "아미타브 바찬"
+   },
+   "b": {
+    "entity": "hx_bachchan",
+    "person": "자야 바찬"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아미타브 바찬과 자야 바찬은 부부 (위키데이터)",
+   "wd": [
+    "Q9570",
+    "Q464932"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "아비셱 바찬"
+   },
+   "b": {
+    "entity": "hx_bachchan",
+    "person": "자야 바찬"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아비셱 바찬의 어머니 자야 바찬 (위키데이터)",
+   "wd": [
+    "Q187058",
+    "Q464932"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "사이프 알리 칸"
+   },
+   "b": {
+    "entity": "hx_pataudi",
+    "person": "샤밀라 타고르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사이프 알리 칸의 어머니 샤밀라 타고르 (위키데이터)",
+   "wd": [
+    "Q252290",
+    "Q465830"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 인디라 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Feroze Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "인디라 간디와 Feroze Gandhi는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1149",
+    "Q554175"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 라지브 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Feroze Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지브 간디의 아버지 Feroze Gandhi (위키데이터)",
+   "wd": [
+    "Q4593",
+    "Q554175"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "故 라지 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "故 프리스비라지 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지 카푸르의 아버지 프리스비라지 카푸르 (위키데이터)",
+   "wd": [
+    "Q55407",
+    "Q560197"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 라지브 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "프리양카 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지브 간디의 딸 프리양카 간디 (위키데이터)",
+   "wd": [
+    "Q4593",
+    "Q607685"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "소냐 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "프리양카 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소냐 간디의 딸 프리양카 간디 (위키데이터)",
+   "wd": [
+    "Q163225",
+    "Q607685"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 인디라 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 산자이 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "인디라 간디의 아들 산자이 간디 (위키데이터)",
+   "wd": [
+    "Q1149",
+    "Q730045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 마하트마 간디"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 Devdas Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하트마 간디의 아들 Devdas Gandhi (위키데이터)",
+   "wd": [
+    "Q1001",
+    "Q732728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "사이프 알리 칸"
+   },
+   "b": {
+    "entity": "hx_pataudi",
+    "person": "故 Mansoor Ali Khan Pataudi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사이프 알리 칸의 아버지 Mansoor Ali Khan Pataudi (위키데이터)",
+   "wd": [
+    "Q252290",
+    "Q983454"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 마하트마 간디"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 Manilal Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하트마 간디의 아들 Manilal Gandhi (위키데이터)",
+   "wd": [
+    "Q1001",
+    "Q1280678"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 마하트마 간디"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 할리랄 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하트마 간디의 아들 할리랄 간디 (위키데이터)",
+   "wd": [
+    "Q1001",
+    "Q1390715"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "marriage",
+   "a": {
+    "entity": "jinnah",
+    "person": "故 무하마드 알리 진나"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "故 Rattanbai Jinnah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무하마드 알리 진나와 Rattanbai Jinnah는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q160554",
+    "Q2556435"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "故 라지 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "란디르 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지 카푸르의 아들 란디르 카푸르 (위키데이터)",
+   "wd": [
+    "Q55407",
+    "Q2700318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "카리나 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "란디르 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카리나 카푸르의 아버지 란디르 카푸르 (위키데이터)",
+   "wd": [
+    "Q184885",
+    "Q2700318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "hx_tagore",
+    "person": "故 라빈드라나트 타고르"
+   },
+   "b": {
+    "entity": "hx_tagore",
+    "person": "故 Debendranath Tagore"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라빈드라나트 타고르의 아버지 Debendranath Tagore (위키데이터)",
+   "wd": [
+    "Q7241",
+    "Q3020852"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 자와할랄 네루"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Kamala Nehru"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자와할랄 네루와 Kamala Nehru는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1047",
+    "Q3633365"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 인디라 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Kamala Nehru"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "인디라 간디의 어머니 Kamala Nehru (위키데이터)",
+   "wd": [
+    "Q1149",
+    "Q3633365"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_thackeray",
+    "person": "故 Bal Thackeray"
+   },
+   "b": {
+    "entity": "hx_thackeray",
+    "person": "Uddhav Thackeray"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bal Thackeray의 아들 Uddhav Thackeray (위키데이터)",
+   "wd": [
+    "Q61193",
+    "Q3634346"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "jinnah",
+    "person": "故 무하마드 알리 진나"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "故 Dina Wadia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무하마드 알리 진나의 딸 Dina Wadia (위키데이터)",
+   "wd": [
+    "Q160554",
+    "Q5277871"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "故 라지 카푸르"
+   },
+   "b": {
+    "entity": "hx_bachchan",
+    "person": "故 리투 난다"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라지 카푸르의 딸 리투 난다 (위키데이터)",
+   "wd": [
+    "Q55407",
+    "Q7336836"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "bajaj",
+    "person": "故 Jamnalal Bajaj"
+   },
+   "b": {
+    "entity": "bajaj",
+    "person": "故 Kamalnayan Bajaj"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Jamnalal Bajaj의 아들 Kamalnayan Bajaj (위키데이터)",
+   "wd": [
+    "Q217098",
+    "Q19892412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "카리나 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "Prince Taimur Ali Khan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카리나 카푸르의 아들 Prince Taimur Ali Khan (위키데이터)",
+   "wd": [
+    "Q184885",
+    "Q58419501"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "사이프 알리 칸"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "Prince Taimur Ali Khan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사이프 알리 칸의 아들 Prince Taimur Ali Khan (위키데이터)",
+   "wd": [
+    "Q252290",
+    "Q58419501"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "카리나 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "Prince Jehangir Ali Khan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카리나 카푸르의 아들 Prince Jehangir Ali Khan (위키데이터)",
+   "wd": [
+    "Q184885",
+    "Q115729749"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 비자야 락슈미 판디트"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Motilal Nehru"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비자야 락슈미 판디트의 아버지 Motilal Nehru (위키데이터)",
+   "wd": [
+    "Q465047",
+    "Q380148"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 비자야 락슈미 판디트"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "Nayantara Sahgal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비자야 락슈미 판디트의 딸 Nayantara Sahgal (위키데이터)",
+   "wd": [
+    "Q465047",
+    "Q448399"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_pataudi",
+    "person": "소하 알리 칸"
+   },
+   "b": {
+    "entity": "hx_pataudi",
+    "person": "샤밀라 타고르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소하 알리 칸의 어머니 샤밀라 타고르 (위키데이터)",
+   "wd": [
+    "Q434435",
+    "Q465830"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "무케시 암바니"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "故 Dhirubhai Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무케시 암바니의 아버지 Dhirubhai Ambani (위키데이터)",
+   "wd": [
+    "Q298547",
+    "Q468364"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "ambanianil",
+    "person": "Anil Ambani"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "故 Dhirubhai Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anil Ambani의 아버지 Dhirubhai Ambani (위키데이터)",
+   "wd": [
+    "Q381748",
+    "Q468364"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "故 샤시 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "故 프리스비라지 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤시 카푸르의 아버지 프리스비라지 카푸르 (위키데이터)",
+   "wd": [
+    "Q379171",
+    "Q560197"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 카스토르바이"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 Devdas Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카스토르바이의 아들 Devdas Gandhi (위키데이터)",
+   "wd": [
+    "Q264908",
+    "Q732728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_pataudi",
+    "person": "소하 알리 칸"
+   },
+   "b": {
+    "entity": "hx_pataudi",
+    "person": "故 Mansoor Ali Khan Pataudi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소하 알리 칸의 아버지 Mansoor Ali Khan Pataudi (위키데이터)",
+   "wd": [
+    "Q434435",
+    "Q983454"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_pataudi",
+    "person": "샤밀라 타고르"
+   },
+   "b": {
+    "entity": "hx_pataudi",
+    "person": "故 Mansoor Ali Khan Pataudi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤밀라 타고르와 Mansoor Ali Khan Pataudi는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q465830",
+    "Q983454"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "故 리시 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "란비르 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리시 카푸르의 아들 란비르 카푸르 (위키데이터)",
+   "wd": [
+    "Q258820",
+    "Q1063412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "故 잠셋지 타타"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "故 Dorabji Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "잠셋지 타타의 아들 Dorabji Tata (위키데이터)",
+   "wd": [
+    "Q320109",
+    "Q1243687"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 카스토르바이"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 Manilal Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카스토르바이의 아들 Manilal Gandhi (위키데이터)",
+   "wd": [
+    "Q264908",
+    "Q1280678"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 카스토르바이"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 할리랄 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카스토르바이의 아들 할리랄 간디 (위키데이터)",
+   "wd": [
+    "Q264908",
+    "Q1390715"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "카리스마 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "란디르 카푸르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카리스마 카푸르의 아버지 란디르 카푸르 (위키데이터)",
+   "wd": [
+    "Q464578",
+    "Q2700318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "marriage",
+   "a": {
+    "entity": "ambanianil",
+    "person": "Anil Ambani"
+   },
+   "b": {
+    "entity": "ambanianil",
+    "person": "Tina Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anil Ambani와(과) Tina Ambani는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q381748",
+    "Q2721694"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "hx_mulayam",
+    "person": "Akhilesh Yadav"
+   },
+   "b": {
+    "entity": "hx_mulayam",
+    "person": "故 Mulayam Singh Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Akhilesh Yadav의 아버지 Mulayam Singh Yadav (위키데이터)",
+   "wd": [
+    "Q417657",
+    "Q2736550"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "故 잠셋지 타타"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "故 Ratanji Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "잠셋지 타타의 아들 Ratanji Tata (위키데이터)",
+   "wd": [
+    "Q320109",
+    "Q4664507"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "쿠마르 망갈람 비를라"
+   },
+   "b": {
+    "entity": "birla",
+    "person": "故 Aditya Vikram Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쿠마르 망갈람 비를라의 아버지 Aditya Vikram Birla (위키데이터)",
+   "wd": [
+    "Q391072",
+    "Q4683095"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mulayam",
+    "person": "Akhilesh Yadav"
+   },
+   "b": {
+    "entity": "hx_mulayam",
+    "person": "Dimple Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Akhilesh Yadav와(과) Dimple Yadav는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q417657",
+    "Q5277786"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 Motilal Nehru"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Krishna Hutheesing"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Motilal Nehru의 딸 Krishna Hutheesing (위키데이터)",
+   "wd": [
+    "Q380148",
+    "Q6437416"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "reliance",
+    "person": "무케시 암바니"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "니타 암바니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무케시 암바니와 니타 암바니는 부부 (위키데이터)",
+   "wd": [
+    "Q298547",
+    "Q7041178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "hx_pilot",
+    "person": "Sachin Pilot"
+   },
+   "b": {
+    "entity": "hx_pilot",
+    "person": "故 Rajesh Pilot"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Sachin Pilot의 아버지 Rajesh Pilot (위키데이터)",
+   "wd": [
+    "Q314351",
+    "Q7286080"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "쿠마르 망갈람 비를라"
+   },
+   "b": {
+    "entity": "birla",
+    "person": "Rajashree Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쿠마르 망갈람 비를라의 어머니 Rajashree Birla (위키데이터)",
+   "wd": [
+    "Q391072",
+    "Q17505041"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "라탄 타타"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "故 Naval Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라탄 타타의 아버지 Naval Tata (위키데이터)",
+   "wd": [
+    "Q333460",
+    "Q19893611"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "무케시 암바니"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "Isha Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무케시 암바니의 딸 Isha Ambani (위키데이터)",
+   "wd": [
+    "Q298547",
+    "Q23799828"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "쿠마르 망갈람 비를라"
+   },
+   "b": {
+    "entity": "birla",
+    "person": "Ananya Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쿠마르 망갈람 비를라의 딸 Ananya Birla (위키데이터)",
+   "wd": [
+    "Q391072",
+    "Q28529974"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_pilot",
+    "person": "Sachin Pilot"
+   },
+   "b": {
+    "entity": "hx_abdullah",
+    "person": "Sara Pilot"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Sachin Pilot와(과) Sara Pilot는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q314351",
+    "Q62746064"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "family",
+   "a": {
+    "entity": "wipro",
+    "person": "아짐 프렘지"
+   },
+   "b": {
+    "entity": "wipro",
+    "person": "Rishad Premji"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아짐 프렘지의 아들 Rishad Premji (위키데이터)",
+   "wd": [
+    "Q380152",
+    "Q64746875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "무케시 암바니"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "Anant Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무케시 암바니의 아들 Anant Ambani (위키데이터)",
+   "wd": [
+    "Q298547",
+    "Q94524844"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "family",
+   "a": {
+    "entity": "hx_rajaji",
+    "person": "故 C. Rajagopalachari"
+   },
+   "b": {
+    "entity": "hx_rajaji",
+    "person": "Lakshmi Rajagopalachari"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "C. Rajagopalachari의 딸 Lakshmi Rajagopalachari (위키데이터)",
+   "wd": [
+    "Q378404",
+    "Q99924218"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "사이프 알리 칸"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "Prince Jehangir Ali Khan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사이프 알리 칸의 아들 Prince Jehangir Ali Khan (위키데이터)",
+   "wd": [
+    "Q252290",
+    "Q115729749"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "무케시 암바니"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "Kokilaben Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무케시 암바니의 어머니 Kokilaben Ambani (위키데이터)",
+   "wd": [
+    "Q298547",
+    "Q124435495"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "family",
+   "a": {
+    "entity": "ambanianil",
+    "person": "Anil Ambani"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "Kokilaben Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anil Ambani의 어머니 Kokilaben Ambani (위키데이터)",
+   "wd": [
+    "Q381748",
+    "Q124435495"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "marriage",
+   "a": {
+    "entity": "jindal",
+    "person": "Savitri Jindal"
+   },
+   "b": {
+    "entity": "jindal",
+    "person": "故 O. P. Jindal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Savitri Jindal와(과) O. P. Jindal는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q541662",
+    "Q260004"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "family",
+   "a": {
+    "entity": "hx_karunanidhi",
+    "person": "故 무투벨 카루나니디"
+   },
+   "b": {
+    "entity": "hx_karunanidhi",
+    "person": "Kanimozhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무투벨 카루나니디의 딸 Kanimozhi (위키데이터)",
+   "wd": [
+    "Q470875",
+    "Q467231"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "family",
+   "a": {
+    "entity": "hx_karunanidhi",
+    "person": "M. K. Alagiri"
+   },
+   "b": {
+    "entity": "hx_karunanidhi",
+    "person": "故 무투벨 카루나니디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "M. K. Alagiri의 아버지 무투벨 카루나니디 (위키데이터)",
+   "wd": [
+    "Q540605",
+    "Q470875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "family",
+   "a": {
+    "entity": "hx_karunanidhi",
+    "person": "M. K. Stalin"
+   },
+   "b": {
+    "entity": "hx_karunanidhi",
+    "person": "故 무투벨 카루나니디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "M. K. Stalin의 아버지 무투벨 카루나니디 (위키데이터)",
+   "wd": [
+    "Q983475",
+    "Q470875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 산자이 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "故 Feroze Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "산자이 간디의 아버지 Feroze Gandhi (위키데이터)",
+   "wd": [
+    "Q730045",
+    "Q554175"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "Rajmohan Gandhi"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 Devdas Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rajmohan Gandhi의 아버지 Devdas Gandhi (위키데이터)",
+   "wd": [
+    "Q734521",
+    "Q732728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 산자이 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "바룬 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "산자이 간디의 아들 바룬 간디 (위키데이터)",
+   "wd": [
+    "Q730045",
+    "Q2728775"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "故 산자이 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "마네카 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "산자이 간디와 마네카 간디는 부부 (위키데이터)",
+   "wd": [
+    "Q730045",
+    "Q2739159"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 Devdas Gandhi"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "Gopalkrishna Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Devdas Gandhi의 아들 Gopalkrishna Gandhi (위키데이터)",
+   "wd": [
+    "Q732728",
+    "Q3347330"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_lalu",
+    "person": "Lalu Prasad Yadav"
+   },
+   "b": {
+    "entity": "hx_lalu",
+    "person": "Rabri Devi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lalu Prasad Yadav와(과) Rabri Devi는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q561812",
+    "Q3503625"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "family",
+   "a": {
+    "entity": "hx_karunanidhi",
+    "person": "M. K. Stalin"
+   },
+   "b": {
+    "entity": "hx_karunanidhi",
+    "person": "Udhayanidhi Stalin"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "M. K. Stalin의 아들 Udhayanidhi Stalin (위키데이터)",
+   "wd": [
+    "Q983475",
+    "Q3524779"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "family",
+   "a": {
+    "entity": "hx_pataudi",
+    "person": "故 Mansoor Ali Khan Pataudi"
+   },
+   "b": {
+    "entity": "hx_pataudi",
+    "person": "故 Iftikhar Ali Khan Pataudi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mansoor Ali Khan Pataudi의 아버지 Iftikhar Ali Khan Pataudi (위키데이터)",
+   "wd": [
+    "Q983454",
+    "Q3526347"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx083",
+   "type": "family",
+   "a": {
+    "entity": "hx_patnaik",
+    "person": "故 Gita Mehta"
+   },
+   "b": {
+    "entity": "hx_patnaik",
+    "person": "故 Biju Patnaik"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gita Mehta의 아버지 Biju Patnaik (위키데이터)",
+   "wd": [
+    "Q538719",
+    "Q3526595"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx084",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "프리양카 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "Robert Vadra"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리양카 간디와 Robert Vadra는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q607685",
+    "Q4231920"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx085",
+   "type": "family",
+   "a": {
+    "entity": "jindal",
+    "person": "Savitri Jindal"
+   },
+   "b": {
+    "entity": "jindal",
+    "person": "Naveen Jindal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Savitri Jindal의 아들 Naveen Jindal (위키데이터)",
+   "wd": [
+    "Q541662",
+    "Q7077154"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx086",
+   "type": "family",
+   "a": {
+    "entity": "jindal",
+    "person": "Savitri Jindal"
+   },
+   "b": {
+    "entity": "jsw",
+    "person": "Sajjan Jindal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Savitri Jindal의 아들 Sajjan Jindal (위키데이터)",
+   "wd": [
+    "Q541662",
+    "Q7402688"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx087",
+   "type": "family",
+   "a": {
+    "entity": "hx_lalu",
+    "person": "Lalu Prasad Yadav"
+   },
+   "b": {
+    "entity": "hx_lalu",
+    "person": "Tejashwi Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lalu Prasad Yadav의 아들 Tejashwi Yadav (위키데이터)",
+   "wd": [
+    "Q561812",
+    "Q14317045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx088",
+   "type": "family",
+   "a": {
+    "entity": "hx_lalu",
+    "person": "Lalu Prasad Yadav"
+   },
+   "b": {
+    "entity": "hx_lalu",
+    "person": "Tej Pratap Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lalu Prasad Yadav의 아들 Tej Pratap Yadav (위키데이터)",
+   "wd": [
+    "Q561812",
+    "Q21516723"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx089",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 Devdas Gandhi"
+   },
+   "b": {
+    "entity": "hx_rajaji",
+    "person": "Lakshmi Rajagopalachari"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Devdas Gandhi와(과) Lakshmi Rajagopalachari는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q732728",
+    "Q99924218"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx090",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "Rajmohan Gandhi"
+   },
+   "b": {
+    "entity": "hx_rajaji",
+    "person": "Lakshmi Rajagopalachari"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rajmohan Gandhi의 어머니 Lakshmi Rajagopalachari (위키데이터)",
+   "wd": [
+    "Q734521",
+    "Q99924218"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx091",
+   "type": "marriage",
+   "a": {
+    "entity": "reliance",
+    "person": "故 Dhirubhai Ambani"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "Kokilaben Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Dhirubhai Ambani와(과) Kokilaben Ambani는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q468364",
+    "Q124435495"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx092",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "엘라 간디"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 Manilal Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘라 간디의 아버지 Manilal Gandhi (위키데이터)",
+   "wd": [
+    "Q1324757",
+    "Q1280678"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx093",
+   "type": "family",
+   "a": {
+    "entity": "hx_scindia",
+    "person": "故 Madhavrao Scindia"
+   },
+   "b": {
+    "entity": "hx_scindia",
+    "person": "故 Vijaya Raje Scindia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Madhavrao Scindia의 어머니 Vijaya Raje Scindia (위키데이터)",
+   "wd": [
+    "Q1854649",
+    "Q1452301"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx094",
+   "type": "family",
+   "a": {
+    "entity": "mistry",
+    "person": "故 Pallonji Mistry"
+   },
+   "b": {
+    "entity": "mistry",
+    "person": "故 Cyrus Mistry"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Pallonji Mistry의 아들 Cyrus Mistry (위키데이터)",
+   "wd": [
+    "Q2377725",
+    "Q2038037"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx095",
+   "type": "family",
+   "a": {
+    "entity": "hx_nehru",
+    "person": "마네카 간디"
+   },
+   "b": {
+    "entity": "hx_nehru",
+    "person": "바룬 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마네카 간디의 아들 바룬 간디 (위키데이터)",
+   "wd": [
+    "Q2739159",
+    "Q2728775"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx096",
+   "type": "family",
+   "a": {
+    "entity": "hx_scindia",
+    "person": "故 Vijaya Raje Scindia"
+   },
+   "b": {
+    "entity": "hx_scindia",
+    "person": "바순다라 라제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Vijaya Raje Scindia의 딸 바순다라 라제 (위키데이터)",
+   "wd": [
+    "Q1452301",
+    "Q2997305"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx097",
+   "type": "family",
+   "a": {
+    "entity": "hx_tagore",
+    "person": "故 Dwarkanath Tagore"
+   },
+   "b": {
+    "entity": "hx_tagore",
+    "person": "故 Debendranath Tagore"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Dwarkanath Tagore의 아들 Debendranath Tagore (위키데이터)",
+   "wd": [
+    "Q1268423",
+    "Q3020852"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx098",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 Manilal Gandhi"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "故 아룬 마닐랄 간디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Manilal Gandhi의 아들 아룬 마닐랄 간디 (위키데이터)",
+   "wd": [
+    "Q1280678",
+    "Q3426281"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx099",
+   "type": "family",
+   "a": {
+    "entity": "hx_abdullah",
+    "person": "Omar Abdullah"
+   },
+   "b": {
+    "entity": "hx_abdullah",
+    "person": "Farooq Abdullah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Omar Abdullah의 아버지 Farooq Abdullah (위키데이터)",
+   "wd": [
+    "Q2745305",
+    "Q3517911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx100",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_murthy",
+    "person": "나라야나 무르티"
+   },
+   "b": {
+    "entity": "hx_murthy",
+    "person": "수다 무르티"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나라야나 무르티와 수다 무르티는 부부 (위키데이터)",
+   "wd": [
+    "Q1398708",
+    "Q3520225"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx101",
+   "type": "family",
+   "a": {
+    "entity": "hx_patnaik",
+    "person": "Naveen Patnaik"
+   },
+   "b": {
+    "entity": "hx_patnaik",
+    "person": "故 Biju Patnaik"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Naveen Patnaik의 아버지 Biju Patnaik (위키데이터)",
+   "wd": [
+    "Q1190856",
+    "Q3526595"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx102",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_kapoor",
+    "person": "란비르 카푸르"
+   },
+   "b": {
+    "entity": "hx_kapoor",
+    "person": "알리아 바트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "란비르 카푸르와 알리아 바트는 부부 (위키데이터)",
+   "wd": [
+    "Q1063412",
+    "Q4725343"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx103",
+   "type": "family",
+   "a": {
+    "entity": "hx_bachchan",
+    "person": "Nikhil Nanda"
+   },
+   "b": {
+    "entity": "hx_bachchan",
+    "person": "故 리투 난다"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nikhil Nanda의 어머니 리투 난다 (위키데이터)",
+   "wd": [
+    "Q2763206",
+    "Q7336836"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx104",
+   "type": "family",
+   "a": {
+    "entity": "hx_mulayam",
+    "person": "故 Mulayam Singh Yadav"
+   },
+   "b": {
+    "entity": "hx_mulayam",
+    "person": "Shivpal Singh Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mulayam Singh Yadav와(과) Shivpal Singh Yadav는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q2736550",
+    "Q7499421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx105",
+   "type": "family",
+   "a": {
+    "entity": "hx_badal",
+    "person": "故 Parkash Singh Badal"
+   },
+   "b": {
+    "entity": "hx_badal",
+    "person": "Sukhbir Singh Badal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Parkash Singh Badal의 아들 Sukhbir Singh Badal (위키데이터)",
+   "wd": [
+    "Q1686500",
+    "Q7635786"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx106",
+   "type": "family",
+   "a": {
+    "entity": "hx_scindia",
+    "person": "故 Vijaya Raje Scindia"
+   },
+   "b": {
+    "entity": "hx_scindia",
+    "person": "Yashodhara Raje Scindia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Vijaya Raje Scindia의 딸 Yashodhara Raje Scindia (위키데이터)",
+   "wd": [
+    "Q1452301",
+    "Q8049755"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx107",
+   "type": "family",
+   "a": {
+    "entity": "bajaj",
+    "person": "故 Rahul Bajaj"
+   },
+   "b": {
+    "entity": "bajaj",
+    "person": "Rajiv Bajaj"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahul Bajaj의 아들 Rajiv Bajaj (위키데이터)",
+   "wd": [
+    "Q2724084",
+    "Q16196667"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx108",
+   "type": "family",
+   "a": {
+    "entity": "hx_scindia",
+    "person": "故 Madhavrao Scindia"
+   },
+   "b": {
+    "entity": "hx_scindia",
+    "person": "Jyotiraditya Scindia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Madhavrao Scindia의 아들 Jyotiraditya Scindia (위키데이터)",
+   "wd": [
+    "Q1854649",
+    "Q16213761"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx109",
+   "type": "family",
+   "a": {
+    "entity": "bajaj",
+    "person": "故 Rahul Bajaj"
+   },
+   "b": {
+    "entity": "bajaj",
+    "person": "故 Kamalnayan Bajaj"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahul Bajaj의 아버지 Kamalnayan Bajaj (위키데이터)",
+   "wd": [
+    "Q2724084",
+    "Q19892412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx110",
+   "type": "marriage",
+   "a": {
+    "entity": "nilekani",
+    "person": "난단 닐레카니"
+   },
+   "b": {
+    "entity": "nilekani",
+    "person": "로히니 닐레카니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "난단 닐레카니와 로히니 닐레카니는 부부 (위키데이터)",
+   "wd": [
+    "Q1391255",
+    "Q22997420"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx111",
+   "type": "family",
+   "a": {
+    "entity": "hx_murthy",
+    "person": "나라야나 무르티"
+   },
+   "b": {
+    "entity": "hx_murthy",
+    "person": "Akshata Murty"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나라야나 무르티의 딸 Akshata Murty (위키데이터)",
+   "wd": [
+    "Q1398708",
+    "Q22997426"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx112",
+   "type": "family",
+   "a": {
+    "entity": "mistry",
+    "person": "故 Pallonji Mistry"
+   },
+   "b": {
+    "entity": "mistry",
+    "person": "Aloo Mistry"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Pallonji Mistry의 딸 Aloo Mistry (위키데이터)",
+   "wd": [
+    "Q2377725",
+    "Q66985154"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx113",
+   "type": "family",
+   "a": {
+    "entity": "bajaj",
+    "person": "故 Rahul Bajaj"
+   },
+   "b": {
+    "entity": "bajaj",
+    "person": "Sanjiv Bajaj"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahul Bajaj의 아들 Sanjiv Bajaj (위키데이터)",
+   "wd": [
+    "Q2724084",
+    "Q101530270"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx114",
+   "type": "family",
+   "a": {
+    "entity": "hx_abdullah",
+    "person": "Farooq Abdullah"
+   },
+   "b": {
+    "entity": "hx_abdullah",
+    "person": "故 셰이크 압둘라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Farooq Abdullah의 아버지 셰이크 압둘라 (위키데이터)",
+   "wd": [
+    "Q3517911",
+    "Q983328"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx115",
+   "type": "family",
+   "a": {
+    "entity": "kkbirla",
+    "person": "故 K. K. Birla"
+   },
+   "b": {
+    "entity": "kkbirla",
+    "person": "Shobhana Bhartia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "K. K. Birla의 딸 Shobhana Bhartia (위키데이터)",
+   "wd": [
+    "Q3520181",
+    "Q3482430"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx116",
+   "type": "family",
+   "a": {
+    "entity": "hx_karunanidhi",
+    "person": "故 Murasoli Maran"
+   },
+   "b": {
+    "entity": "hx_karunanidhi",
+    "person": "Kalanithi Maran"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Murasoli Maran의 아들 Kalanithi Maran (위키데이터)",
+   "wd": [
+    "Q3523458",
+    "Q3519776"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx117",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "故 G. D. Birla"
+   },
+   "b": {
+    "entity": "kkbirla",
+    "person": "故 K. K. Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "G. D. Birla의 아들 K. K. Birla (위키데이터)",
+   "wd": [
+    "Q3630453",
+    "Q3520181"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx118",
+   "type": "family",
+   "a": {
+    "entity": "wadia",
+    "person": "Nusli Wadia"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "Ness Wadia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nusli Wadia의 아들 Ness Wadia (위키데이터)",
+   "wd": [
+    "Q3535532",
+    "Q3520187"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx119",
+   "type": "family",
+   "a": {
+    "entity": "hx_karunanidhi",
+    "person": "故 Murasoli Maran"
+   },
+   "b": {
+    "entity": "hx_karunanidhi",
+    "person": "Dayanidhi Maran"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Murasoli Maran의 아들 Dayanidhi Maran (위키데이터)",
+   "wd": [
+    "Q3523458",
+    "Q3523083"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx120",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "故 G. D. Birla"
+   },
+   "b": {
+    "entity": "birla",
+    "person": "故 Basant Kumar Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "G. D. Birla의 아들 Basant Kumar Birla (위키데이터)",
+   "wd": [
+    "Q3630453",
+    "Q4866219"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx121",
+   "type": "family",
+   "a": {
+    "entity": "wadia",
+    "person": "Nusli Wadia"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "故 Dina Wadia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nusli Wadia의 어머니 Dina Wadia (위키데이터)",
+   "wd": [
+    "Q3535532",
+    "Q5277871"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx122",
+   "type": "family",
+   "a": {
+    "entity": "hx_scindia",
+    "person": "바순다라 라제"
+   },
+   "b": {
+    "entity": "hx_scindia",
+    "person": "Dushyant Singh"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바순다라 라제의 아들 Dushyant Singh (위키데이터)",
+   "wd": [
+    "Q2997305",
+    "Q5316897"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx123",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "故 아룬 마닐랄 간디"
+   },
+   "b": {
+    "entity": "hx_mgandhi",
+    "person": "Tushar Gandhi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아룬 마닐랄 간디의 아들 Tushar Gandhi (위키데이터)",
+   "wd": [
+    "Q3426281",
+    "Q5625256"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx124",
+   "type": "family",
+   "a": {
+    "entity": "wadia",
+    "person": "Nusli Wadia"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "Jehangir Wadia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nusli Wadia의 아들 Jehangir Wadia (위키데이터)",
+   "wd": [
+    "Q3535532",
+    "Q6176460"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx125",
+   "type": "family",
+   "a": {
+    "entity": "wadia",
+    "person": "Nusli Wadia"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "故 Neville Wadia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nusli Wadia의 아버지 Neville Wadia (위키데이터)",
+   "wd": [
+    "Q3535532",
+    "Q7004875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx126",
+   "type": "family",
+   "a": {
+    "entity": "hx_lalu",
+    "person": "Rabri Devi"
+   },
+   "b": {
+    "entity": "hx_lalu",
+    "person": "Tejashwi Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rabri Devi의 아들 Tejashwi Yadav (위키데이터)",
+   "wd": [
+    "Q3503625",
+    "Q14317045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx127",
+   "type": "family",
+   "a": {
+    "entity": "hx_lalu",
+    "person": "Rabri Devi"
+   },
+   "b": {
+    "entity": "hx_lalu",
+    "person": "Tej Pratap Yadav"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rabri Devi의 아들 Tej Pratap Yadav (위키데이터)",
+   "wd": [
+    "Q3503625",
+    "Q21516723"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx128",
+   "type": "family",
+   "a": {
+    "entity": "hx_murthy",
+    "person": "수다 무르티"
+   },
+   "b": {
+    "entity": "hx_murthy",
+    "person": "Akshata Murty"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수다 무르티의 딸 Akshata Murty (위키데이터)",
+   "wd": [
+    "Q3520225",
+    "Q22997426"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx129",
+   "type": "family",
+   "a": {
+    "entity": "hx_abdullah",
+    "person": "Farooq Abdullah"
+   },
+   "b": {
+    "entity": "hx_abdullah",
+    "person": "Sara Pilot"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Farooq Abdullah의 딸 Sara Pilot (위키데이터)",
+   "wd": [
+    "Q3517911",
+    "Q62746064"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx130",
+   "type": "family",
+   "a": {
+    "entity": "kkbirla",
+    "person": "故 K. K. Birla"
+   },
+   "b": {
+    "entity": "kkbirla",
+    "person": "Mahadevi Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "K. K. Birla의 어머니 Mahadevi Birla (위키데이터)",
+   "wd": [
+    "Q3520181",
+    "Q66774322"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx131",
+   "type": "marriage",
+   "a": {
+    "entity": "birla",
+    "person": "故 G. D. Birla"
+   },
+   "b": {
+    "entity": "kkbirla",
+    "person": "Mahadevi Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "G. D. Birla와(과) Mahadevi Birla는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q3630453",
+    "Q66774322"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx132",
+   "type": "family",
+   "a": {
+    "entity": "hx_mgandhi",
+    "person": "Gopalkrishna Gandhi"
+   },
+   "b": {
+    "entity": "hx_rajaji",
+    "person": "Lakshmi Rajagopalachari"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gopalkrishna Gandhi의 어머니 Lakshmi Rajagopalachari (위키데이터)",
+   "wd": [
+    "Q3347330",
+    "Q99924218"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx133",
+   "type": "family",
+   "a": {
+    "entity": "piramal",
+    "person": "Anand Piramal"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Ajay Piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anand Piramal의 아버지 Ajay Piramal (위키데이터)",
+   "wd": [
+    "Q56886123",
+    "Q4699651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx134",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "Anant Ambani"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "니타 암바니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anant Ambani의 어머니 니타 암바니 (위키데이터)",
+   "wd": [
+    "Q94524844",
+    "Q7041178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx135",
+   "type": "family",
+   "a": {
+    "entity": "piramal",
+    "person": "Anand Piramal"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Swati Piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anand Piramal의 어머니 Swati Piramal (위키데이터)",
+   "wd": [
+    "Q56886123",
+    "Q7654042"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx136",
+   "type": "marriage",
+   "a": {
+    "entity": "piramal",
+    "person": "Anand Piramal"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "Isha Ambani"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anand Piramal와(과) Isha Ambani는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q56886123",
+    "Q23799828"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx137",
+   "type": "family",
+   "a": {
+    "entity": "piramal",
+    "person": "Anand Piramal"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Krishna Ambani piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anand Piramal의 아들 Krishna Ambani piramal (위키데이터)",
+   "wd": [
+    "Q56886123",
+    "Q124435792"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx138",
+   "type": "family",
+   "a": {
+    "entity": "piramal",
+    "person": "Anand Piramal"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Aadiya Ambani piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Anand Piramal의 딸 Aadiya Ambani piramal (위키데이터)",
+   "wd": [
+    "Q56886123",
+    "Q124435846"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx139",
+   "type": "family",
+   "a": {
+    "entity": "jindal",
+    "person": "Naveen Jindal"
+   },
+   "b": {
+    "entity": "jindal",
+    "person": "故 O. P. Jindal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Naveen Jindal의 아버지 O. P. Jindal (위키데이터)",
+   "wd": [
+    "Q7077154",
+    "Q260004"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx140",
+   "type": "marriage",
+   "a": {
+    "entity": "birla",
+    "person": "Rajashree Birla"
+   },
+   "b": {
+    "entity": "birla",
+    "person": "故 Aditya Vikram Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rajashree Birla와(과) Aditya Vikram Birla는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q17505041",
+    "Q4683095"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx141",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "Isha Ambani"
+   },
+   "b": {
+    "entity": "reliance",
+    "person": "니타 암바니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Isha Ambani의 어머니 니타 암바니 (위키데이터)",
+   "wd": [
+    "Q23799828",
+    "Q7041178"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx142",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "Noel Tata"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "故 Simone Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Noel Tata의 어머니 Simone Tata (위키데이터)",
+   "wd": [
+    "Q12779926",
+    "Q7520422"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx143",
+   "type": "marriage",
+   "a": {
+    "entity": "tata",
+    "person": "故 Naval Tata"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "故 Simone Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Naval Tata와(과) Simone Tata는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q19893611",
+    "Q7520422"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx144",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_badal",
+    "person": "Harsimrat Kaur Badal"
+   },
+   "b": {
+    "entity": "hx_badal",
+    "person": "Sukhbir Singh Badal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Harsimrat Kaur Badal와(과) Sukhbir Singh Badal는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q16154549",
+    "Q7635786"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx145",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "故 Naval Tata"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "Noel Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Naval Tata의 아들 Noel Tata (위키데이터)",
+   "wd": [
+    "Q19893611",
+    "Q12779926"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx146",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_murthy",
+    "person": "Akshata Murty"
+   },
+   "b": {
+    "entity": "hx_murthy",
+    "person": "리시 수낵"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Akshata Murty와(과) 리시 수낵은 부부 (위키데이터)",
+   "wd": [
+    "Q22997426",
+    "Q20055561"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx147",
+   "type": "marriage",
+   "a": {
+    "entity": "tata",
+    "person": "Noel Tata"
+   },
+   "b": {
+    "entity": "mistry",
+    "person": "Aloo Mistry"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Noel Tata와(과) Aloo Mistry는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q12779926",
+    "Q66985154"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx148",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "Isha Ambani"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Krishna Ambani piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Isha Ambani의 아들 Krishna Ambani piramal (위키데이터)",
+   "wd": [
+    "Q23799828",
+    "Q124435792"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx149",
+   "type": "family",
+   "a": {
+    "entity": "reliance",
+    "person": "Isha Ambani"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Aadiya Ambani piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Isha Ambani의 딸 Aadiya Ambani piramal (위키데이터)",
+   "wd": [
+    "Q23799828",
+    "Q124435846"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx150",
+   "type": "family",
+   "a": {
+    "entity": "wadia",
+    "person": "故 Dina Wadia"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "故 Rattanbai Jinnah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Dina Wadia의 어머니 Rattanbai Jinnah (위키데이터)",
+   "wd": [
+    "Q5277871",
+    "Q2556435"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx151",
+   "type": "family",
+   "a": {
+    "entity": "hx_thackeray",
+    "person": "Aaditya Thackeray"
+   },
+   "b": {
+    "entity": "hx_thackeray",
+    "person": "Uddhav Thackeray"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Aaditya Thackeray의 아버지 Uddhav Thackeray (위키데이터)",
+   "wd": [
+    "Q4683091",
+    "Q3634346"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx152",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "故 Basant Kumar Birla"
+   },
+   "b": {
+    "entity": "birla",
+    "person": "故 Aditya Vikram Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Basant Kumar Birla의 아들 Aditya Vikram Birla (위키데이터)",
+   "wd": [
+    "Q4866219",
+    "Q4683095"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx153",
+   "type": "marriage",
+   "a": {
+    "entity": "wadia",
+    "person": "故 Neville Wadia"
+   },
+   "b": {
+    "entity": "wadia",
+    "person": "故 Dina Wadia"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Neville Wadia와(과) Dina Wadia는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q7004875",
+    "Q5277871"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx154",
+   "type": "marriage",
+   "a": {
+    "entity": "piramal",
+    "person": "Ajay Piramal"
+   },
+   "b": {
+    "entity": "piramal",
+    "person": "Swati Piramal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ajay Piramal와(과) Swati Piramal는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q4699651",
+    "Q7654042"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx155",
+   "type": "family",
+   "a": {
+    "entity": "tata",
+    "person": "故 Ratanji Tata"
+   },
+   "b": {
+    "entity": "tata",
+    "person": "故 Naval Tata"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ratanji Tata의 아들 Naval Tata (위키데이터)",
+   "wd": [
+    "Q4664507",
+    "Q19893611"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx156",
+   "type": "family",
+   "a": {
+    "entity": "birla",
+    "person": "故 Basant Kumar Birla"
+   },
+   "b": {
+    "entity": "kkbirla",
+    "person": "Mahadevi Birla"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Basant Kumar Birla의 어머니 Mahadevi Birla (위키데이터)",
+   "wd": [
+    "Q4866219",
+    "Q66774322"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx157",
+   "type": "family",
+   "a": {
+    "entity": "jsw",
+    "person": "Sajjan Jindal"
+   },
+   "b": {
+    "entity": "jindal",
+    "person": "故 O. P. Jindal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Sajjan Jindal의 아버지 O. P. Jindal (위키데이터)",
+   "wd": [
+    "Q7402688",
+    "Q260004"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx158",
+   "type": "family",
+   "a": {
+    "entity": "hx_pawar",
+    "person": "Supriya Sule"
+   },
+   "b": {
+    "entity": "hx_pawar",
+    "person": "Sharad Pawar"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Supriya Sule의 아버지 Sharad Pawar (위키데이터)",
+   "wd": [
+    "Q7645148",
+    "Q982813"
+   ],
+   "hist": 1
   }
  ]
 }

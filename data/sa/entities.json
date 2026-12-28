@@ -43,6 +43,26 @@
    "note": "사우디 국왕과 내각(장관회의)",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "hx_saud",
+   "name": "사우드 왕가",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_khashoggi",
+   "name": "하쇼기 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
   }
  ]
 }

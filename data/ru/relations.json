@@ -1,230 +1,1050 @@
 {
-"_doc": "러시아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "putin",
-"person": "블라디미르 푸틴"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_putin",
-"note": "대통령(2000~2008, 2012~), 총리(2008~2012)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "state",
-"person": "이고르 세친"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_sechin",
-"note": "부총리(2008~2012). 2012년부터 로스네프트 CEO"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "state",
-"person": "게르만 그레프"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_gref",
-"note": "경제개발무역부 장관(2000~2007). 2007년부터 스베르방크 CEO"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "state",
-"person": "알렉세이 밀레르"
-},
-"b": {
-"entity": "putin",
-"person": ""
-},
-"status": "current",
-"source": "w_miller",
-"note": "2001년부터 가스프롬 CEO. 1990년대 상트페테르부르크 시청에서 푸틴과 함께 근무"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "state",
-"person": "세르게이 체메조프"
-},
-"b": {
-"entity": "putin",
-"person": ""
-},
-"status": "current",
-"source": "w_chemezov",
-"note": "로스테크 CEO. 1980년대 동독 드레스덴에서 푸틴과 함께 근무(보도)"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "potanin",
-"person": "블라디미르 포타닌"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_potanin",
-"note": "제1부총리(1996~1997)"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "kerimov",
-"person": "술레이만 케리모프"
-},
-"b": {
-"entity": "fedcouncil",
-"person": ""
-},
-"status": "current",
-"source": "w_kerimov",
-"note": "연방평의회 의원(다게스탄 대표, 2008~)"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "kerimov",
-"person": "술레이만 케리모프"
-},
-"b": {
-"entity": "duma",
-"person": ""
-},
-"status": "past",
-"source": "w_kerimov",
-"note": "국가두마 의원(1999~2007)"
-},
-{
-"id": "o03",
-"type": "org",
-"a": {
-"entity": "timchenko",
-"person": "겐나디 팀첸코"
-},
-"b": {
-"entity": "putin",
-"person": ""
-},
-"status": "current",
-"source": "w_timchenko",
-"note": "2014년 미국 재무부가 푸틴 측근으로 지목해 제재"
-},
-{
-"id": "pr01",
-"type": "partner",
-"a": {
-"entity": "timchenko",
-"person": "겐나디 팀첸코"
-},
-"b": {
-"entity": "mikhelson",
-"person": "레오니트 미헬손"
-},
-"status": "current",
-"source": "w_novatek",
-"note": "노바텍·시부르 공동 대주주"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "alekperov",
-"person": "바기트 알렉페로프"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_alekperov",
-"note": "소련 석유가스산업부 제1차관(1990~1991). 2022년 루코일 대표 사임"
-},
-{
-"id": "m10",
-"type": "marriage",
-"a": {
-"entity": "shamalov",
-"person": "키릴 샤말로프"
-},
-"b": {
-"entity": "putin",
-"person": "카테리나 티호노바"
-},
-"status": "uncertain",
-"source": "w_shamalov",
-"note": "2013년 결혼, 2018년 이혼 보도. 크렘린은 티호노바와 대통령의 관계를 확인하지 않음"
-},
-{
-"id": "pr10",
-"type": "partner",
-"a": {
-"entity": "rotenberg",
-"person": "아르카디 로텐베르크"
-},
-"b": {
-"entity": "putin",
-"person": "블라디미르 푸틴"
-},
-"status": "current",
-"source": "w_rotenberg",
-"note": "어린 시절 유도를 함께 한 친구로 알려짐(보도)"
-},
-{
-"id": "pr11",
-"type": "partner",
-"a": {
-"entity": "kovalchuk",
-"person": "유리 코발추크"
-},
-"b": {
-"entity": "putin",
-"person": "블라디미르 푸틴"
-},
-"status": "current",
-"source": "w_kovalchuk",
-"note": "1990년대 별장 협동조합(오제로) 공동 설립(보도)"
-},
-{
-"id": "o10",
-"type": "org",
-"a": {
-"entity": "rotenberg",
-"person": "아르카디 로텐베르크"
-},
-"b": {
-"entity": "rotenberg",
-"person": ""
-},
-"status": "past",
-"source": "w_mostotrest",
-"note": "모스토트레스트 대주주였음(보도)"
-}
-]
+ "_doc": "러시아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "putin",
+    "person": "블라디미르 푸틴"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_putin",
+   "note": "대통령(2000~2008, 2012~), 총리(2008~2012)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "state",
+    "person": "이고르 세친"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_sechin",
+   "note": "부총리(2008~2012). 2012년부터 로스네프트 CEO"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "state",
+    "person": "게르만 그레프"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_gref",
+   "note": "경제개발무역부 장관(2000~2007). 2007년부터 스베르방크 CEO"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": "알렉세이 밀레르"
+   },
+   "b": {
+    "entity": "putin",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_miller",
+   "note": "2001년부터 가스프롬 CEO. 1990년대 상트페테르부르크 시청에서 푸틴과 함께 근무"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": "세르게이 체메조프"
+   },
+   "b": {
+    "entity": "putin",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_chemezov",
+   "note": "로스테크 CEO. 1980년대 동독 드레스덴에서 푸틴과 함께 근무(보도)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "potanin",
+    "person": "블라디미르 포타닌"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_potanin",
+   "note": "제1부총리(1996~1997)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "kerimov",
+    "person": "술레이만 케리모프"
+   },
+   "b": {
+    "entity": "fedcouncil",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_kerimov",
+   "note": "연방평의회 의원(다게스탄 대표, 2008~)"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "kerimov",
+    "person": "술레이만 케리모프"
+   },
+   "b": {
+    "entity": "duma",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_kerimov",
+   "note": "국가두마 의원(1999~2007)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "timchenko",
+    "person": "겐나디 팀첸코"
+   },
+   "b": {
+    "entity": "putin",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_timchenko",
+   "note": "2014년 미국 재무부가 푸틴 측근으로 지목해 제재"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "timchenko",
+    "person": "겐나디 팀첸코"
+   },
+   "b": {
+    "entity": "mikhelson",
+    "person": "레오니트 미헬손"
+   },
+   "status": "current",
+   "source": "w_novatek",
+   "note": "노바텍·시부르 공동 대주주"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "alekperov",
+    "person": "바기트 알렉페로프"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_alekperov",
+   "note": "소련 석유가스산업부 제1차관(1990~1991). 2022년 루코일 대표 사임"
+  },
+  {
+   "id": "m10",
+   "type": "marriage",
+   "a": {
+    "entity": "shamalov",
+    "person": "키릴 샤말로프"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "카테리나 티호노바"
+   },
+   "status": "uncertain",
+   "source": "w_shamalov",
+   "note": "2013년 결혼, 2018년 이혼 보도. 크렘린은 티호노바와 대통령의 관계를 확인하지 않음"
+  },
+  {
+   "id": "pr10",
+   "type": "partner",
+   "a": {
+    "entity": "rotenberg",
+    "person": "아르카디 로텐베르크"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "블라디미르 푸틴"
+   },
+   "status": "current",
+   "source": "w_rotenberg",
+   "note": "어린 시절 유도를 함께 한 친구로 알려짐(보도)"
+  },
+  {
+   "id": "pr11",
+   "type": "partner",
+   "a": {
+    "entity": "kovalchuk",
+    "person": "유리 코발추크"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "블라디미르 푸틴"
+   },
+   "status": "current",
+   "source": "w_kovalchuk",
+   "note": "1990년대 별장 협동조합(오제로) 공동 설립(보도)"
+  },
+  {
+   "id": "o10",
+   "type": "org",
+   "a": {
+    "entity": "rotenberg",
+    "person": "아르카디 로텐베르크"
+   },
+   "b": {
+    "entity": "rotenberg",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_mostotrest",
+   "note": "모스토트레스트 대주주였음(보도)"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 야코프 주가시빌리"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 이오시프 스탈린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "야코프 주가시빌리의 아버지 이오시프 스탈린 (위키데이터)",
+   "wd": [
+    "Q163816",
+    "Q855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 여대공 올가 니콜라예브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "러시아 여대공 올가 니콜라예브나의 아버지 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q113584",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 3세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드르 3세의 아들 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q120180",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 아나스타시야 니콜라예브나 여대공"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아나스타시야 니콜라예브나 여대공의 아버지 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q151130",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나와 니콜라이 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q152094",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아 표도로브나의 아들 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q153601",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉세이 니콜라예비치 황태자"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 니콜라이 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉세이 니콜라예비치 황태자의 아버지 니콜라이 2세 (위키데이터)",
+   "wd": [
+    "Q154045",
+    "Q40787"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 3세"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드르 3세의 아버지 알렉산드르 2세 (위키데이터)",
+   "wd": [
+    "Q120180",
+    "Q83171"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 러시아 여대공 올가 니콜라예브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나의 딸 러시아 여대공 올가 니콜라예브나 (위키데이터)",
+   "wd": [
+    "Q152094",
+    "Q113584"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 마리아 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드르 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아 표도로브나와 알렉산드르 3세는 부부 (위키데이터)",
+   "wd": [
+    "Q153601",
+    "Q120180"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 아나스타시야 니콜라예브나 여대공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉산드라 표도로브나의 딸 아나스타시야 니콜라예브나 여대공 (위키데이터)",
+   "wd": [
+    "Q152094",
+    "Q151130"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_romanov",
+    "person": "故 알렉세이 니콜라예비치 황태자"
+   },
+   "b": {
+    "entity": "hx_romanov",
+    "person": "故 알렉산드라 표도로브나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉세이 니콜라예비치 황태자의 어머니 알렉산드라 표도로브나 (위키데이터)",
+   "wd": [
+    "Q154045",
+    "Q152094"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "putin",
+    "person": "카테리나 티호노바"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "블라디미르 푸틴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카테리나 티호노바의 아버지 블라디미르 푸틴 (위키데이터)",
+   "wd": [
+    "Q19364345",
+    "Q7747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "putin",
+    "person": "마리야 보론초바"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "블라디미르 푸틴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리야 보론초바의 아버지 블라디미르 푸틴 (위키데이터)",
+   "wd": [
+    "Q19816371",
+    "Q7747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_yeltsin",
+    "person": "나이나 옐치나"
+   },
+   "b": {
+    "entity": "hx_yeltsin",
+    "person": "故 보리스 옐친"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나이나 옐치나와 보리스 옐친은 부부 (위키데이터)",
+   "wd": [
+    "Q2498810",
+    "Q34453"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_khrushchev",
+    "person": "故 세르게이 흐루쇼프"
+   },
+   "b": {
+    "entity": "hx_khrushchev",
+    "person": "故 니키타 흐루쇼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세르게이 흐루쇼프의 아버지 니키타 흐루쇼프 (위키데이터)",
+   "wd": [
+    "Q1374180",
+    "Q35314"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_abramovich",
+    "person": "다샤 주코바"
+   },
+   "b": {
+    "entity": "hx_abramovich",
+    "person": "로만 아브라모비치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다샤 주코바와 로만 아브라모비치는 부부 (위키데이터)",
+   "wd": [
+    "Q4181439",
+    "Q171428"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 Yuri Zhdanov"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 안드레이 즈다노프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Yuri Zhdanov의 아버지 안드레이 즈다노프 (위키데이터)",
+   "wd": [
+    "Q4178491",
+    "Q207879"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 Yuri Zhdanov"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 스베틀라나 알릴루예바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Yuri Zhdanov와(과) 스베틀라나 알릴루예바는 부부 (위키데이터)",
+   "wd": [
+    "Q4178491",
+    "Q228584"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "putin",
+    "person": "카테리나 티호노바"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "류드밀라 푸티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카테리나 티호노바의 어머니 류드밀라 푸티나 (위키데이터)",
+   "wd": [
+    "Q19364345",
+    "Q233282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "putin",
+    "person": "마리야 보론초바"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "류드밀라 푸티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리야 보론초바의 어머니 류드밀라 푸티나 (위키데이터)",
+   "wd": [
+    "Q19816371",
+    "Q233282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_sobchak",
+    "person": "Lyudmila Narusova"
+   },
+   "b": {
+    "entity": "hx_sobchak",
+    "person": "크세니야 솝차크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lyudmila Narusova의 딸 크세니야 솝차크 (위키데이터)",
+   "wd": [
+    "Q2107072",
+    "Q287099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sobchak",
+    "person": "Lyudmila Narusova"
+   },
+   "b": {
+    "entity": "hx_sobchak",
+    "person": "故 아나톨리 솝차크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lyudmila Narusova와(과) 아나톨리 솝차크는 부부 (위키데이터)",
+   "wd": [
+    "Q2107072",
+    "Q334294"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_yeltsin",
+    "person": "Valentin Yumashev"
+   },
+   "b": {
+    "entity": "hx_yeltsin",
+    "person": "타티야나 유마셰바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Valentin Yumashev와(과) 타티야나 유마셰바는 부부 (위키데이터)",
+   "wd": [
+    "Q1975794",
+    "Q453170"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_yeltsin",
+    "person": "나이나 옐치나"
+   },
+   "b": {
+    "entity": "hx_yeltsin",
+    "person": "타티야나 유마셰바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나이나 옐치나의 딸 타티야나 유마셰바 (위키데이터)",
+   "wd": [
+    "Q2498810",
+    "Q453170"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "putin",
+    "person": "Roman Putin"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "Igor Putin"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Roman Putin의 아버지 Igor Putin (위키데이터)",
+   "wd": [
+    "Q15087614",
+    "Q1833348"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "kovalchuk",
+    "person": "Yury Kovalchuk"
+   },
+   "b": {
+    "entity": "kovalchuk",
+    "person": "Boris Kovalchuk"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Yury Kovalchuk의 아들 Boris Kovalchuk (위키데이터)",
+   "wd": [
+    "Q4225547",
+    "Q4225536"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "rotenberg",
+    "person": "이고리 로텐베르크"
+   },
+   "b": {
+    "entity": "rotenberg",
+    "person": "아르카디 로텐베르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이고리 로텐베르크의 아버지 아르카디 로텐베르크 (위키데이터)",
+   "wd": [
+    "Q18399315",
+    "Q4398633"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "shamalov",
+    "person": "키릴 샤말로프"
+   },
+   "b": {
+    "entity": "shamalov",
+    "person": "Nikolai Shamalov"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "키릴 샤말로프의 아버지 Nikolai Shamalov (위키데이터)",
+   "wd": [
+    "Q22682071",
+    "Q21451765"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 스베틀라나 알릴루예바"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 이오시프 스탈린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스베틀라나 알릴루예바의 아버지 이오시프 스탈린 (위키데이터)",
+   "wd": [
+    "Q228584",
+    "Q855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 나데즈다 알릴루예바"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 이오시프 스탈린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나데즈다 알릴루예바와 이오시프 스탈린은 부부 (위키데이터)",
+   "wd": [
+    "Q233999",
+    "Q855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 바실리 스탈린"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 이오시프 스탈린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바실리 스탈린의 아버지 이오시프 스탈린 (위키데이터)",
+   "wd": [
+    "Q459216",
+    "Q855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_lenin",
+    "person": "故 나데즈다 크룹스카야"
+   },
+   "b": {
+    "entity": "hx_lenin",
+    "person": "故 블라디미르 레닌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나데즈다 크룹스카야와 블라디미르 레닌은 부부 (위키데이터)",
+   "wd": [
+    "Q215637",
+    "Q1394"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "marriage",
+   "a": {
+    "entity": "putin",
+    "person": "류드밀라 푸티나"
+   },
+   "b": {
+    "entity": "putin",
+    "person": "블라디미르 푸틴"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "류드밀라 푸티나와 블라디미르 푸틴은 부부 (위키데이터)",
+   "wd": [
+    "Q233282",
+    "Q7747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_gorbachev",
+    "person": "故 라이사 고르바초바"
+   },
+   "b": {
+    "entity": "hx_gorbachev",
+    "person": "故 미하일 고르바초프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "라이사 고르바초바와 미하일 고르바초프는 부부 (위키데이터)",
+   "wd": [
+    "Q229520",
+    "Q30487"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_yeltsin",
+    "person": "타티야나 유마셰바"
+   },
+   "b": {
+    "entity": "hx_yeltsin",
+    "person": "故 보리스 옐친"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "타티야나 유마셰바의 아버지 보리스 옐친 (위키데이터)",
+   "wd": [
+    "Q453170",
+    "Q34453"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 나데즈다 알릴루예바"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 스베틀라나 알릴루예바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나데즈다 알릴루예바의 딸 스베틀라나 알릴루예바 (위키데이터)",
+   "wd": [
+    "Q233999",
+    "Q228584"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_stalin",
+    "person": "故 바실리 스탈린"
+   },
+   "b": {
+    "entity": "hx_stalin",
+    "person": "故 나데즈다 알릴루예바"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바실리 스탈린의 어머니 나데즈다 알릴루예바 (위키데이터)",
+   "wd": [
+    "Q459216",
+    "Q233999"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hx_sobchak",
+    "person": "故 아나톨리 솝차크"
+   },
+   "b": {
+    "entity": "hx_sobchak",
+    "person": "크세니야 솝차크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아나톨리 솝차크의 딸 크세니야 솝차크 (위키데이터)",
+   "wd": [
+    "Q334294",
+    "Q287099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_brezhnev",
+    "person": "故 Galina Brezhneva"
+   },
+   "b": {
+    "entity": "hx_brezhnev",
+    "person": "故 Yuri Churbanov"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Galina Brezhneva와(과) Yuri Churbanov는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q845256",
+    "Q582633"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_brezhnev",
+    "person": "故 Galina Brezhneva"
+   },
+   "b": {
+    "entity": "hx_brezhnev",
+    "person": "故 레오니트 브레즈네프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Galina Brezhneva의 아버지 레오니트 브레즈네프 (위키데이터)",
+   "wd": [
+    "Q845256",
+    "Q765165"
+   ],
+   "hist": 1
+  }
+ ]
 }

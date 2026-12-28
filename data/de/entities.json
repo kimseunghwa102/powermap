@@ -83,6 +83,126 @@
    "note": "독일 최대 경제단체",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "hx_goebbels",
+   "name": "괴벨스 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_krupp",
+   "name": "크루프 가문",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_thyssen",
+   "name": "티센 가문",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_habsburg",
+   "name": "합스부르크 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_hohenzollern",
+   "name": "호엔촐레른 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_daimler",
+   "name": "다임러·벤츠 가문",
+   "kind": "family",
+   "sector": "자동차·기계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_bismarck",
+   "name": "비스마르크 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_weizsacker",
+   "name": "바이츠제커 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_kohl",
+   "name": "콜 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_merkel",
+   "name": "메르켈 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_vdl",
+   "name": "폰데어라이엔·알브레히트 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_brandt",
+   "name": "브란트 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
   }
  ]
 }

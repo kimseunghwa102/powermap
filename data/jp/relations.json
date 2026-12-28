@@ -585,6 +585,1386 @@
    "status": "past",
    "source": "kobe2022",
    "note": "2022년 아베 전 총리 피격 사건 뒤 자민당 자체 점검에서 소속 국회의원 379명 중 179명이 교단 측과 접점. 2026년 6월 최고재판소가 교단 해산명령 확정"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "상황 아키히토"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 쇼와 천황"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "상황 아키히토의 아버지 쇼와 천황 (위키데이터)",
+   "wd": [
+    "Q37979",
+    "Q34479"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "故 다이쇼 천황"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 쇼와 천황"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다이쇼 천황의 아들 쇼와 천황 (위키데이터)",
+   "wd": [
+    "Q157052",
+    "Q34479"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "marriage",
+   "a": {
+    "entity": "imperial",
+    "person": "상황후 미치코"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "상황 아키히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "상황후 미치코와 상황 아키히토는 부부 (위키데이터)",
+   "wd": [
+    "Q87610",
+    "Q37979"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "abe",
+    "person": "아베 신조"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "아베 아키에"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아베 신조와 아베 아키에는 부부 (위키데이터)",
+   "wd": [
+    "Q132345",
+    "Q73358"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "故 메이지 천황"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 다이쇼 천황"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메이지 천황의 아들 다이쇼 천황 (위키데이터)",
+   "wd": [
+    "Q174231",
+    "Q157052"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "상황 아키히토"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "나루히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "상황 아키히토의 아들 나루히토 (위키데이터)",
+   "wd": [
+    "Q37979",
+    "Q217096"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "상황후 미치코"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "나루히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "상황후 미치코의 아들 나루히토 (위키데이터)",
+   "wd": [
+    "Q87610",
+    "Q217096"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "故 다이쇼 천황"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 미카사노미야 다카히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다이쇼 천황의 아들 미카사노미야 다카히토 (위키데이터)",
+   "wd": [
+    "Q157052",
+    "Q280229"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "fukuda",
+    "person": "故 후쿠다 야스오"
+   },
+   "b": {
+    "entity": "fukuda",
+    "person": "故 후쿠다 다케오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후쿠다 야스오의 아버지 후쿠다 다케오 (위키데이터)",
+   "wd": [
+    "Q101137",
+    "Q315584"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "abe",
+    "person": "아베 신조"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "아베 신타로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아베 신조의 아버지 아베 신타로 (위키데이터)",
+   "wd": [
+    "Q132345",
+    "Q318209"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "toyoda",
+    "person": "故 도요다 사키치"
+   },
+   "b": {
+    "entity": "toyoda",
+    "person": "故 기이치로 토요다"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도요다 사키치의 아들 기이치로 토요다 (위키데이터)",
+   "wd": [
+    "Q137727",
+    "Q358556"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_koizumi",
+    "person": "고이즈미 준이치로"
+   },
+   "b": {
+    "entity": "hx_koizumi",
+    "person": "고이즈미 신지로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고이즈미 준이치로의 아들 고이즈미 신지로 (위키데이터)",
+   "wd": [
+    "Q130852",
+    "Q661410"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "marriage",
+   "a": {
+    "entity": "hatoyama",
+    "person": "하토야마 유키오"
+   },
+   "b": {
+    "entity": "hatoyama",
+    "person": "하토야마 미유키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 유키오와 하토야마 미유키는 부부 (위키데이터)",
+   "wd": [
+    "Q131077",
+    "Q1078529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hatoyama",
+    "person": "하토야마 유키오"
+   },
+   "b": {
+    "entity": "hatoyama",
+    "person": "하토야마 이이치로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 유키오의 아버지 하토야마 이이치로 (위키데이터)",
+   "wd": [
+    "Q131077",
+    "Q1155062"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "fukuda",
+    "person": "故 후쿠다 야스오"
+   },
+   "b": {
+    "entity": "fukuda",
+    "person": "후쿠다 다쓰오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후쿠다 야스오의 아들 후쿠다 다쓰오 (위키데이터)",
+   "wd": [
+    "Q101137",
+    "Q2506910"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hatoyama",
+    "person": "하토야마 유키오"
+   },
+   "b": {
+    "entity": "ishibashi",
+    "person": "하토야마 야스코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 유키오의 어머니 하토야마 야스코 (위키데이터)",
+   "wd": [
+    "Q131077",
+    "Q4476614"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "aso",
+    "person": "아소 다로"
+   },
+   "b": {
+    "entity": "aso",
+    "person": "故 아소 가즈코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아소 다로의 어머니 아소 가즈코 (위키데이터)",
+   "wd": [
+    "Q132596",
+    "Q4479380"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "상황후 미치코"
+   },
+   "b": {
+    "entity": "hx_shoda",
+    "person": "故 Hidesaburō Shōda"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "상황후 미치코의 아버지 Hidesaburō Shōda (위키데이터)",
+   "wd": [
+    "Q87610",
+    "Q11545577"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "abe",
+    "person": "아베 신조"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "故 아베 요코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아베 신조의 어머니 아베 요코 (위키데이터)",
+   "wd": [
+    "Q132345",
+    "Q17277932"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "상황후 미치코"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 Fumiko Shōda"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "상황후 미치코의 어머니 Fumiko Shōda (위키데이터)",
+   "wd": [
+    "Q87610",
+    "Q54779334"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "marriage",
+   "a": {
+    "entity": "imperial",
+    "person": "마사코 황후"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "나루히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마사코 황후와 나루히토는 부부 (위키데이터)",
+   "wd": [
+    "Q230433",
+    "Q217096"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hatoyama",
+    "person": "故 하토야마 가즈오"
+   },
+   "b": {
+    "entity": "hatoyama",
+    "person": "故 하토야마 이치로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 가즈오의 아들 하토야마 이치로 (위키데이터)",
+   "wd": [
+    "Q289116",
+    "Q333589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_obuchi",
+    "person": "故 오부치 게이조"
+   },
+   "b": {
+    "entity": "hx_obuchi",
+    "person": "오부치 유코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오부치 게이조의 딸 오부치 유코 (위키데이터)",
+   "wd": [
+    "Q313339",
+    "Q455848"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "tanaka",
+    "person": "故 다나카 가쿠에이"
+   },
+   "b": {
+    "entity": "tanaka",
+    "person": "다나카 마키코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다나카 가쿠에이의 딸 다나카 마키코 (위키데이터)",
+   "wd": [
+    "Q297644",
+    "Q465217"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "마사코 황후"
+   },
+   "b": {
+    "entity": "hx_owada",
+    "person": "오와다 히사시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마사코 황후의 아버지 오와다 히사시 (위키데이터)",
+   "wd": [
+    "Q230433",
+    "Q701990"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "nakasone",
+    "person": "故 나카소네 야스히로"
+   },
+   "b": {
+    "entity": "nakasone",
+    "person": "나카소네 히로후미"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나카소네 야스히로의 아들 나카소네 히로후미 (위키데이터)",
+   "wd": [
+    "Q250828",
+    "Q937682"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_kono",
+    "person": "故 고노 요헤이"
+   },
+   "b": {
+    "entity": "hx_kono",
+    "person": "고노 다로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고노 요헤이의 아들 고노 다로 (위키데이터)",
+   "wd": [
+    "Q186146",
+    "Q1161024"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "sato",
+    "person": "사토 에이사쿠"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "故 사토 이치로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사토 에이사쿠와 사토 이치로는 형제자매 (위키데이터)",
+   "wd": [
+    "Q179871",
+    "Q4478732"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부스케"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "故 사토 이치로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부스케와 사토 이치로는 형제자매 (위키데이터)",
+   "wd": [
+    "Q315572",
+    "Q4478732"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "yoshida",
+    "person": "요시다 시게루"
+   },
+   "b": {
+    "entity": "aso",
+    "person": "故 아소 가즈코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요시다 시게루의 딸 아소 가즈코 (위키데이터)",
+   "wd": [
+    "Q301804",
+    "Q4479380"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_kono",
+    "person": "故 고노 요헤이"
+   },
+   "b": {
+    "entity": "hx_kono",
+    "person": "故 고노 이치로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고노 요헤이의 아버지 고노 이치로 (위키데이터)",
+   "wd": [
+    "Q186146",
+    "Q5363958"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_hashimoto",
+    "person": "故 하시모토 류타로"
+   },
+   "b": {
+    "entity": "hx_hashimoto",
+    "person": "하시모토 가쿠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하시모토 류타로의 아들 하시모토 가쿠 (위키데이터)",
+   "wd": [
+    "Q309374",
+    "Q5517695"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hosokawa",
+    "person": "호소카와 모리히로"
+   },
+   "b": {
+    "entity": "hosokawa",
+    "person": "故 Yoshiko Hosokawa"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호소카와 모리히로의 어머니 Yoshiko Hosokawa (위키데이터)",
+   "wd": [
+    "Q315555",
+    "Q13024845"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "imperial",
+    "person": "마사코 황후"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "Yumiko Owada"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마사코 황후의 어머니 Yumiko Owada (위키데이터)",
+   "wd": [
+    "Q230433",
+    "Q15059261"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부스케"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "故 아베 요코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부스케의 딸 아베 요코 (위키데이터)",
+   "wd": [
+    "Q315572",
+    "Q17277932"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "sato",
+    "person": "사토 에이사쿠"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "사토 히데스케"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사토 에이사쿠의 아버지 사토 히데스케 (위키데이터)",
+   "wd": [
+    "Q179871",
+    "Q19947211"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부스케"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "사토 히데스케"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부스케의 아버지 사토 히데스케 (위키데이터)",
+   "wd": [
+    "Q315572",
+    "Q19947211"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "marriage",
+   "a": {
+    "entity": "kato",
+    "person": "가토 다카아키"
+   },
+   "b": {
+    "entity": "iwasaki",
+    "person": "故 Katō Haruji"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "가토 다카아키와 Katō Haruji는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q315563",
+    "Q108780321"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "sato",
+    "person": "사토 에이사쿠"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "사토 시게요"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사토 에이사쿠의 어머니 사토 시게요 (위키데이터)",
+   "wd": [
+    "Q179871",
+    "Q113019197"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부스케"
+   },
+   "b": {
+    "entity": "sato",
+    "person": "사토 시게요"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부스케의 어머니 사토 시게요 (위키데이터)",
+   "wd": [
+    "Q315572",
+    "Q113019197"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "konoe",
+    "person": "故 고노에 아쓰마로"
+   },
+   "b": {
+    "entity": "konoe",
+    "person": "故 고노에 후미마로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고노에 아쓰마로의 아들 고노에 후미마로 (위키데이터)",
+   "wd": [
+    "Q923564",
+    "Q315594"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부오"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "아베 신타로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부오의 아버지 아베 신타로 (위키데이터)",
+   "wd": [
+    "Q1995125",
+    "Q318209"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_ishiba",
+    "person": "이시바 시게루"
+   },
+   "b": {
+    "entity": "hx_ishiba",
+    "person": "故 이시바 지로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이시바 시게루의 아버지 이시바 지로 (위키데이터)",
+   "wd": [
+    "Q1335527",
+    "Q321892"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hatoyama",
+    "person": "하토야마 이이치로"
+   },
+   "b": {
+    "entity": "hatoyama",
+    "person": "故 하토야마 이치로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 이이치로의 아버지 하토야마 이치로 (위키데이터)",
+   "wd": [
+    "Q1155062",
+    "Q333589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "makino",
+    "person": "故 마키노 노부아키"
+   },
+   "b": {
+    "entity": "makino",
+    "person": "故 오쿠보 도시미치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마키노 노부아키의 아버지 오쿠보 도시미치 (위키데이터)",
+   "wd": [
+    "Q920993",
+    "Q356118"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "aso",
+    "person": "미카사노미야 아키코 여왕"
+   },
+   "b": {
+    "entity": "aso",
+    "person": "故 미카사노미야 도모히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미카사노미야 아키코 여왕의 아버지 미카사노미야 도모히토 (위키데이터)",
+   "wd": [
+    "Q2379961",
+    "Q486381"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_koizumi",
+    "person": "다키가와 크리스텔"
+   },
+   "b": {
+    "entity": "hx_koizumi",
+    "person": "고이즈미 신지로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다키가와 크리스텔과 고이즈미 신지로는 부부 (위키데이터)",
+   "wd": [
+    "Q909492",
+    "Q661410"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hatoyama",
+    "person": "하토야마 이이치로"
+   },
+   "b": {
+    "entity": "hatoyama",
+    "person": "故 하토야마 구니오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 이이치로의 아들 하토야마 구니오 (위키데이터)",
+   "wd": [
+    "Q1155062",
+    "Q777936"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "miyazawa",
+    "person": "미야자와 요이치"
+   },
+   "b": {
+    "entity": "miyazawa",
+    "person": "故 미야자와 히로시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미야자와 요이치의 아버지 미야자와 히로시 (위키데이터)",
+   "wd": [
+    "Q1313628",
+    "Q1247829"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hatoyama",
+    "person": "故 하토야마 구니오"
+   },
+   "b": {
+    "entity": "ishibashi",
+    "person": "하토야마 야스코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하토야마 구니오의 어머니 하토야마 야스코 (위키데이터)",
+   "wd": [
+    "Q777936",
+    "Q4476614"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부오"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "故 아베 요코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부오의 어머니 아베 요코 (위키데이터)",
+   "wd": [
+    "Q1995125",
+    "Q17277932"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "makino",
+    "person": "故 마키노 노부아키"
+   },
+   "b": {
+    "entity": "makino",
+    "person": "요시다 유키코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마키노 노부아키의 딸 요시다 유키코 (위키데이터)",
+   "wd": [
+    "Q920993",
+    "Q101228962"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "shibusawa",
+    "person": "시부사와 에이이치"
+   },
+   "b": {
+    "entity": "shibusawa",
+    "person": "故 Hozumi Utako"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시부사와 에이이치의 딸 Hozumi Utako (위키데이터)",
+   "wd": [
+    "Q704995",
+    "Q108111414"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "hozumi",
+    "person": "호즈미 노부시게"
+   },
+   "b": {
+    "entity": "shibusawa",
+    "person": "故 Hozumi Utako"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호즈미 노부시게와 Hozumi Utako는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q799787",
+    "Q108111414"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "kishi",
+    "person": "기시 노부오"
+   },
+   "b": {
+    "entity": "kishi",
+    "person": "키시 노부치요"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기시 노부오의 아들 키시 노부치요 (위키데이터)",
+   "wd": [
+    "Q1995125",
+    "Q116947344"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "aso",
+    "person": "故 미카사노미야 도모히토"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 미카사노미야 다카히토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미카사노미야 도모히토의 아버지 미카사노미야 다카히토 (위키데이터)",
+   "wd": [
+    "Q486381",
+    "Q280229"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "toyoda",
+    "person": "도요다 쇼이치로"
+   },
+   "b": {
+    "entity": "toyoda",
+    "person": "故 기이치로 토요다"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도요다 쇼이치로의 아버지 기이치로 토요다 (위키데이터)",
+   "wd": [
+    "Q478765",
+    "Q358556"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "family",
+   "a": {
+    "entity": "toyoda",
+    "person": "도요다 쇼이치로"
+   },
+   "b": {
+    "entity": "toyoda",
+    "person": "도요다 아키오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도요다 쇼이치로의 아들 도요다 아키오 (위키데이터)",
+   "wd": [
+    "Q478765",
+    "Q418622"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "abe",
+    "person": "아베 신타로"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "故 아베 간"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아베 신타로의 아버지 아베 간 (위키데이터)",
+   "wd": [
+    "Q318209",
+    "Q4166304"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "toyoda",
+    "person": "故 기이치로 토요다"
+   },
+   "b": {
+    "entity": "toyoda",
+    "person": "故 도요다 다쓰로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "기이치로 토요다의 아들 도요다 다쓰로 (위키데이터)",
+   "wd": [
+    "Q358556",
+    "Q11634158"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "konoe",
+    "person": "故 고노에 후미마로"
+   },
+   "b": {
+    "entity": "hosokawa",
+    "person": "故 Yoshiko Hosokawa"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고노에 후미마로의 딸 Yoshiko Hosokawa (위키데이터)",
+   "wd": [
+    "Q315594",
+    "Q13024845"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_owada",
+    "person": "오와다 히사시"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "Yumiko Owada"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오와다 히사시와 Yumiko Owada는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q701990",
+    "Q15059261"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "marriage",
+   "a": {
+    "entity": "abe",
+    "person": "아베 신타로"
+   },
+   "b": {
+    "entity": "abe",
+    "person": "故 아베 요코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아베 신타로와 아베 요코는 부부 (위키데이터)",
+   "wd": [
+    "Q318209",
+    "Q17277932"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "marriage",
+   "a": {
+    "entity": "shidehara",
+    "person": "시데하라 기주로"
+   },
+   "b": {
+    "entity": "iwasaki",
+    "person": "故 Masako Shidehara"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시데하라 기주로와 Masako Shidehara는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q335191",
+    "Q106995156"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "family",
+   "a": {
+    "entity": "iwasaki",
+    "person": "이와사키 야타로"
+   },
+   "b": {
+    "entity": "iwasaki",
+    "person": "故 Masako Shidehara"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이와사키 야타로의 딸 Masako Shidehara (위키데이터)",
+   "wd": [
+    "Q380105",
+    "Q106995156"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "family",
+   "a": {
+    "entity": "iwasaki",
+    "person": "이와사키 야타로"
+   },
+   "b": {
+    "entity": "iwasaki",
+    "person": "故 Katō Haruji"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이와사키 야타로의 딸 Katō Haruji (위키데이터)",
+   "wd": [
+    "Q380105",
+    "Q108780321"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "family",
+   "a": {
+    "entity": "ishibashi",
+    "person": "故 이시바시 쇼지로"
+   },
+   "b": {
+    "entity": "ishibashi",
+    "person": "하토야마 야스코"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이시바시 쇼지로의 딸 하토야마 야스코 (위키데이터)",
+   "wd": [
+    "Q4476873",
+    "Q4476614"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "suntory",
+    "person": "故 사지 케이조"
+   },
+   "b": {
+    "entity": "suntory",
+    "person": "사지 노부타다"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사지 케이조의 아들 사지 노부타다 (위키데이터)",
+   "wd": [
+    "Q11383243",
+    "Q10532880"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_shoda",
+    "person": "故 Hidesaburō Shōda"
+   },
+   "b": {
+    "entity": "imperial",
+    "person": "故 Fumiko Shōda"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Hidesaburō Shōda와(과) Fumiko Shōda는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q11545577",
+    "Q54779334"
+   ],
+   "hist": 1
   }
  ]
 }

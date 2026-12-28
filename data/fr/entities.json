@@ -93,6 +93,126 @@
    "note": "마크롱이 세운 중도 정당(옛 앙마르슈)",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "hx_michelin",
+   "name": "미슐랭 가문",
+   "kind": "family",
+   "sector": "자동차·기계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_lagardere",
+   "name": "라가르데르 가문",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_schneider",
+   "name": "슈네데르 가문",
+   "kind": "family",
+   "sector": "철강·소재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_bonaparte",
+   "name": "보나파르트 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_degaulle",
+   "name": "드골 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_mitterrand",
+   "name": "미테랑 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_chirac",
+   "name": "시라크 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_lepen",
+   "name": "르펜 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_hollande",
+   "name": "올랑드 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_giscard",
+   "name": "지스카르 데스탱 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_pompidou",
+   "name": "퐁피두 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_debre",
+   "name": "드브레 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
   }
  ]
 }

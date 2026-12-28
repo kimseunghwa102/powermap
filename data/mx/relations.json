@@ -1,260 +1,580 @@
 {
-"_doc": "멕시코 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "sheinbaum",
-"person": "클라우디아 셰인바움"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_sheinbaum",
-"note": "대통령(2024~)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "sheinbaum",
-"person": "클라우디아 셰인바움"
-},
-"b": {
-"entity": "morena",
-"person": ""
-},
-"status": "current",
-"source": "w_sheinbaum",
-"note": "모레나 소속"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "amlo",
-"person": "로페스 오브라도르"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_amlo",
-"note": "대통령(2018~2024)"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "amlo",
-"person": "로페스 오브라도르"
-},
-"b": {
-"entity": "morena",
-"person": ""
-},
-"status": "current",
-"source": "w_amlo",
-"note": "모레나 창당"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "salinasg",
-"person": "카를로스 살리나스 데고르타리"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_salinasg",
-"note": "대통령(1988~1994)"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "salinasg",
-"person": "카를로스 살리나스 데고르타리"
-},
-"b": {
-"entity": "pri",
-"person": ""
-},
-"status": "past",
-"source": "w_salinasg",
-"note": "제도혁명당 소속"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "slim",
-"person": "카를로스 슬림"
-},
-"b": {
-"entity": "salinasg",
-"person": ""
-},
-"status": "current",
-"source": "w_telmex",
-"note": "1990년 살리나스 정부가 국영 통신사 텔멕스를 슬림 컨소시엄에 민영화"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "slim",
-"person": "카를로스 슬림"
-},
-"b": {
-"entity": "slim",
-"person": "카를로스 슬림 도미트"
-},
-"status": "current",
-"source": "w_slim",
-"note": "부자. 아들이 아메리카 모빌·카르소 회장"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "hank",
-"person": "카를로스 앙크 곤살레스(1927~2001)"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_hank",
-"note": "멕시코주 지사(1969~1975), 멕시코시티 시장(1976~1982), 장관"
-},
-{
-"id": "pt08",
-"type": "party",
-"a": {
-"entity": "hank",
-"person": "카를로스 앙크 곤살레스(1927~2001)"
-},
-"b": {
-"entity": "pri",
-"person": ""
-},
-"status": "past",
-"source": "w_hank",
-"note": "제도혁명당 핵심 정치인"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "hank",
-"person": "카를로스 앙크 곤살레스(1927~2001)"
-},
-"b": {
-"entity": "hank",
-"person": "카를로스 앙크 론"
-},
-"status": "current",
-"source": "w_hankrhon",
-"note": "부자"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "hank",
-"person": "카를로스 앙크 론"
-},
-"b": {
-"entity": "hank",
-"person": "카를로스 앙크 곤살레스(바노르테 회장)"
-},
-"status": "current",
-"source": "w_hankrhon",
-"note": "부자. 할아버지와 같은 이름"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "femsa",
-"person": "호세 안토니오 페르난데스 카르바할"
-},
-"b": {
-"entity": "femsa",
-"person": "에바 가르사 라게라"
-},
-"status": "current",
-"source": "w_fernandez",
-"note": "결혼. 장인 에우헤니오 가르사 라게라가 펨사를 이끎"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "azcarraga",
-"person": "에밀리오 아스카라가 밀모"
-},
-"b": {
-"entity": "azcarraga",
-"person": "에밀리오 아스카라가 진"
-},
-"status": "current",
-"source": "w_azcarraga",
-"note": "부자"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "azcarraga",
-"person": "에밀리오 아스카라가 밀모"
-},
-"b": {
-"entity": "pri",
-"person": ""
-},
-"status": "past",
-"source": "w_azcarraga",
-"note": "\"나는 PRI의 병사\"라고 말한 일로 유명(보도)"
-},
-{
-"id": "f05",
-"type": "family",
-"a": {
-"entity": "bailleres",
-"person": "알베르토 바예레스"
-},
-"b": {
-"entity": "bailleres",
-"person": "알레한드로 바예레스"
-},
-"status": "current",
-"source": "w_bailleres",
-"note": "부자. 알베르토는 2022년 별세"
-},
-{
-"id": "f06",
-"type": "family",
-"a": {
-"entity": "servitje",
-"person": "로렌소 세르비체"
-},
-"b": {
-"entity": "servitje",
-"person": "다니엘 세르비체"
-},
-"status": "current",
-"source": "w_bimbo",
-"note": "부자. 로렌소가 빔보 공동 창업"
-}
-]
+ "_doc": "멕시코 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "sheinbaum",
+    "person": "클라우디아 셰인바움"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sheinbaum",
+   "note": "대통령(2024~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "sheinbaum",
+    "person": "클라우디아 셰인바움"
+   },
+   "b": {
+    "entity": "morena",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sheinbaum",
+   "note": "모레나 소속"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "amlo",
+    "person": "로페스 오브라도르"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_amlo",
+   "note": "대통령(2018~2024)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "amlo",
+    "person": "로페스 오브라도르"
+   },
+   "b": {
+    "entity": "morena",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_amlo",
+   "note": "모레나 창당"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "salinasg",
+    "person": "카를로스 살리나스 데고르타리"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_salinasg",
+   "note": "대통령(1988~1994)"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "salinasg",
+    "person": "카를로스 살리나스 데고르타리"
+   },
+   "b": {
+    "entity": "pri",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_salinasg",
+   "note": "제도혁명당 소속"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "slim",
+    "person": "카를로스 슬림"
+   },
+   "b": {
+    "entity": "salinasg",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_telmex",
+   "note": "1990년 살리나스 정부가 국영 통신사 텔멕스를 슬림 컨소시엄에 민영화"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "slim",
+    "person": "카를로스 슬림"
+   },
+   "b": {
+    "entity": "slim",
+    "person": "카를로스 슬림 도미트"
+   },
+   "status": "current",
+   "source": "w_slim",
+   "note": "부자. 아들이 아메리카 모빌·카르소 회장"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "hank",
+    "person": "카를로스 앙크 곤살레스(1927~2001)"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_hank",
+   "note": "멕시코주 지사(1969~1975), 멕시코시티 시장(1976~1982), 장관"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "hank",
+    "person": "카를로스 앙크 곤살레스(1927~2001)"
+   },
+   "b": {
+    "entity": "pri",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_hank",
+   "note": "제도혁명당 핵심 정치인"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "hank",
+    "person": "카를로스 앙크 곤살레스(1927~2001)"
+   },
+   "b": {
+    "entity": "hank",
+    "person": "카를로스 앙크 론"
+   },
+   "status": "current",
+   "source": "w_hankrhon",
+   "note": "부자"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "hank",
+    "person": "카를로스 앙크 론"
+   },
+   "b": {
+    "entity": "hank",
+    "person": "카를로스 앙크 곤살레스(바노르테 회장)"
+   },
+   "status": "current",
+   "source": "w_hankrhon",
+   "note": "부자. 할아버지와 같은 이름"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "femsa",
+    "person": "호세 안토니오 페르난데스 카르바할"
+   },
+   "b": {
+    "entity": "femsa",
+    "person": "에바 가르사 라게라"
+   },
+   "status": "current",
+   "source": "w_fernandez",
+   "note": "결혼. 장인 에우헤니오 가르사 라게라가 펨사를 이끎"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "azcarraga",
+    "person": "에밀리오 아스카라가 밀모"
+   },
+   "b": {
+    "entity": "azcarraga",
+    "person": "에밀리오 아스카라가 진"
+   },
+   "status": "current",
+   "source": "w_azcarraga",
+   "note": "부자"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "azcarraga",
+    "person": "에밀리오 아스카라가 밀모"
+   },
+   "b": {
+    "entity": "pri",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_azcarraga",
+   "note": "\"나는 PRI의 병사\"라고 말한 일로 유명(보도)"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "bailleres",
+    "person": "알베르토 바예레스"
+   },
+   "b": {
+    "entity": "bailleres",
+    "person": "알레한드로 바예레스"
+   },
+   "status": "current",
+   "source": "w_bailleres",
+   "note": "부자. 알베르토는 2022년 별세"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "servitje",
+    "person": "로렌소 세르비체"
+   },
+   "b": {
+    "entity": "servitje",
+    "person": "다니엘 세르비체"
+   },
+   "status": "current",
+   "source": "w_bimbo",
+   "note": "부자. 로렌소가 빔보 공동 창업"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_calderon",
+    "person": "故 루이스 칼데론 베가"
+   },
+   "b": {
+    "entity": "hx_calderon",
+    "person": "펠리페 칼데론"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이스 칼데론 베가의 아들 펠리페 칼데론 (위키데이터)",
+   "wd": [
+    "Q356264",
+    "Q57269"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_calderon",
+    "person": "Margarita Zavala"
+   },
+   "b": {
+    "entity": "hx_calderon",
+    "person": "펠리페 칼데론"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Margarita Zavala와(과) 펠리페 칼데론은 부부 (위키데이터)",
+   "wd": [
+    "Q2370402",
+    "Q57269"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "slim",
+    "person": "Carlos Slim Domit"
+   },
+   "b": {
+    "entity": "slim",
+    "person": "카를로스 슬림 엘루"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Carlos Slim Domit의 아버지 카를로스 슬림 엘루 (위키데이터)",
+   "wd": [
+    "Q5042663",
+    "Q170419"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_fox",
+    "person": "Marta Sahagún"
+   },
+   "b": {
+    "entity": "hx_fox",
+    "person": "비센테 폭스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Marta Sahagún와(과) 비센테 폭스는 부부 (위키데이터)",
+   "wd": [
+    "Q2410548",
+    "Q190572"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_cardenas",
+    "person": "故 쿠아우테목 카르데나스"
+   },
+   "b": {
+    "entity": "hx_cardenas",
+    "person": "故 라사로 카르데나스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쿠아우테목 카르데나스의 아버지 라사로 카르데나스 (위키데이터)",
+   "wd": [
+    "Q922837",
+    "Q296718"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_pena",
+    "person": "앙헬리카 리베라"
+   },
+   "b": {
+    "entity": "hx_pena",
+    "person": "엔리케 페냐 니에토"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "앙헬리카 리베라와 엔리케 페냐 니에토는 부부 (위키데이터)",
+   "wd": [
+    "Q796479",
+    "Q296741"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_aleman",
+    "person": "Miguel Alemán Velasco"
+   },
+   "b": {
+    "entity": "hx_aleman",
+    "person": "故 미겔 알레만 발데스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Miguel Alemán Velasco의 아버지 미겔 알레만 발데스 (위키데이터)",
+   "wd": [
+    "Q4473550",
+    "Q315615"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "salinasg",
+    "person": "故 Raúl Salinas Lozano"
+   },
+   "b": {
+    "entity": "salinasg",
+    "person": "카를로스 살리나스 데 고르타리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Raúl Salinas Lozano의 아들 카를로스 살리나스 데 고르타리 (위키데이터)",
+   "wd": [
+    "Q2190200",
+    "Q315633"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "marriage",
+   "a": {
+    "entity": "amlo",
+    "person": "Beatriz Gutiérrez Müller"
+   },
+   "b": {
+    "entity": "amlo",
+    "person": "안드레스 마누엘 로페스 오브라도르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Beatriz Gutiérrez Müller와(과) 안드레스 마누엘 로페스 오브라도르는 부부 (위키데이터)",
+   "wd": [
+    "Q47217028",
+    "Q318508"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "bailleres",
+    "person": "故 Raúl Baillères"
+   },
+   "b": {
+    "entity": "bailleres",
+    "person": "故 Alberto Baillères"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Raúl Baillères의 아들 Alberto Baillères (위키데이터)",
+   "wd": [
+    "Q28933322",
+    "Q554510"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "salinas",
+    "person": "Hugo Salinas Price"
+   },
+   "b": {
+    "entity": "salinas",
+    "person": "Ricardo Salinas Pliego"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Hugo Salinas Price의 아들 Ricardo Salinas Pliego (위키데이터)",
+   "wd": [
+    "Q16095872",
+    "Q664097"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "azcarraga",
+    "person": "故 Emilio Azcárraga Milmo"
+   },
+   "b": {
+    "entity": "azcarraga",
+    "person": "Emilio Azcárraga Jean"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Emilio Azcárraga Milmo의 아들 Emilio Azcárraga Jean (위키데이터)",
+   "wd": [
+    "Q2767535",
+    "Q716466"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "azcarraga",
+    "person": "故 Emilio Azcárraga Milmo"
+   },
+   "b": {
+    "entity": "azcarraga",
+    "person": "故 Emilio Azcárraga Vidaurreta"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Emilio Azcárraga Milmo의 아버지 Emilio Azcárraga Vidaurreta (위키데이터)",
+   "wd": [
+    "Q2767535",
+    "Q952858"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "femsa",
+    "person": "故 Eugenio Garza Lagüera"
+   },
+   "b": {
+    "entity": "alfa",
+    "person": "故 Eugenio Garza Sada"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Eugenio Garza Lagüera의 아버지 Eugenio Garza Sada (위키데이터)",
+   "wd": [
+    "Q5408287",
+    "Q1858474"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "salinasg",
+    "person": "Raúl Salinas de Gortari"
+   },
+   "b": {
+    "entity": "salinasg",
+    "person": "故 Raúl Salinas Lozano"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Raúl Salinas de Gortari의 아버지 Raúl Salinas Lozano (위키데이터)",
+   "wd": [
+    "Q3355170",
+    "Q2190200"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "servitje",
+    "person": "Daniel Servitje"
+   },
+   "b": {
+    "entity": "servitje",
+    "person": "故 Lorenzo Servitje"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Daniel Servitje의 아버지 Lorenzo Servitje (위키데이터)",
+   "wd": [
+    "Q64494491",
+    "Q5979100"
+   ],
+   "hist": 1
+  }
+ ]
 }

@@ -64,6 +64,86 @@
    "note": "멜로니의 우파 정당. 2022년부터 집권",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "hx_pirelli",
+   "name": "피렐리 가문",
+   "kind": "family",
+   "sector": "자동차·기계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_olivetti",
+   "name": "올리베티 가문",
+   "kind": "family",
+   "sector": "전자",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_savoy",
+   "name": "사보이아 왕가",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_mussolini",
+   "name": "무솔리니 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_lollobrigida",
+   "name": "롤로브리지다 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_mattarella",
+   "name": "마타렐라 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_gucci",
+   "name": "구찌 가문",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_medici",
+   "name": "메디치 가문",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
   }
  ]
 }

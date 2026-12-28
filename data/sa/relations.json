@@ -1,140 +1,660 @@
 {
-"_doc": "사우디아라비아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "mbs",
-"person": "무함마드 빈살만"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_mbs",
-"note": "왕세자(2017~), 총리(2022~)"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "mbs",
-"person": "무함마드 빈살만"
-},
-"b": {
-"entity": "state",
-"person": ""
-},
-"status": "current",
-"source": "w_pif",
-"note": "공공투자기금 이사회 의장"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "salman",
-"person": "살만 국왕"
-},
-"b": {
-"entity": "mbs",
-"person": "무함마드 빈살만"
-},
-"status": "current",
-"source": "w_mbs",
-"note": "부자"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "salman",
-"person": "살만 국왕"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_salman",
-"note": "국왕(2015~)"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "alwaleed",
-"person": "알왈리드 빈탈랄"
-},
-"b": {
-"entity": "salman",
-"person": "살만 국왕"
-},
-"status": "current",
-"source": "w_alwaleed",
-"note": "조카–삼촌. 둘 다 초대 국왕 압둘아지즈의 후손"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "alwaleed",
-"person": "알왈리드 빈탈랄"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_purge",
-"note": "2017년 반부패 조사로 리야드 리츠칼턴 호텔에 구금됐다 합의 후 풀려남(보도)"
-},
-{
-"id": "o03",
-"type": "org",
-"a": {
-"entity": "alwaleed",
-"person": "알왈리드 빈탈랄"
-},
-"b": {
-"entity": "state",
-"person": ""
-},
-"status": "current",
-"source": "w_kingdom",
-"note": "2022년 PIF가 킹덤 홀딩 지분 약 17% 인수"
-},
-{
-"id": "o04",
-"type": "org",
-"a": {
-"entity": "binladin",
-"person": "바크르 빈라덴"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_binladin",
-"note": "2017년 반부패 조사로 구금, 이후 그룹 지분 일부가 국가로 이전(보도)"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "olayan",
-"person": "술라이만 올라얀"
-},
-"b": {
-"entity": "olayan",
-"person": "루브나 올라얀"
-},
-"status": "current",
-"source": "w_olayan",
-"note": "부녀. 아버지가 올라얀 그룹 창업"
-}
-]
+ "_doc": "사우디아라비아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "mbs",
+    "person": "무함마드 빈살만"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mbs",
+   "note": "왕세자(2017~), 총리(2022~)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "mbs",
+    "person": "무함마드 빈살만"
+   },
+   "b": {
+    "entity": "state",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pif",
+   "note": "공공투자기금 이사회 의장"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "salman",
+    "person": "살만 국왕"
+   },
+   "b": {
+    "entity": "mbs",
+    "person": "무함마드 빈살만"
+   },
+   "status": "current",
+   "source": "w_mbs",
+   "note": "부자"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "salman",
+    "person": "살만 국왕"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_salman",
+   "note": "국왕(2015~)"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "alwaleed",
+    "person": "알왈리드 빈탈랄"
+   },
+   "b": {
+    "entity": "salman",
+    "person": "살만 국왕"
+   },
+   "status": "current",
+   "source": "w_alwaleed",
+   "note": "조카–삼촌. 둘 다 초대 국왕 압둘아지즈의 후손"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "alwaleed",
+    "person": "알왈리드 빈탈랄"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_purge",
+   "note": "2017년 반부패 조사로 리야드 리츠칼턴 호텔에 구금됐다 합의 후 풀려남(보도)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "alwaleed",
+    "person": "알왈리드 빈탈랄"
+   },
+   "b": {
+    "entity": "state",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_kingdom",
+   "note": "2022년 PIF가 킹덤 홀딩 지분 약 17% 인수"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "binladin",
+    "person": "바크르 빈라덴"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_binladin",
+   "note": "2017년 반부패 조사로 구금, 이후 그룹 지분 일부가 국가로 이전(보도)"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "olayan",
+    "person": "술라이만 올라얀"
+   },
+   "b": {
+    "entity": "olayan",
+    "person": "루브나 올라얀"
+   },
+   "status": "current",
+   "source": "w_olayan",
+   "note": "부녀. 아버지가 올라얀 그룹 창업"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 파이살"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파이살의 아버지 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q217167",
+    "Q151509"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 사우드 빈 압둘 아지즈"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사우드 빈 압둘 아지즈의 아버지 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q244206",
+    "Q151509"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 Nayef bin Abdulaziz"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nayef bin Abdulaziz의 아버지 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q317832",
+    "Q151509"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 Nayef bin Abdulaziz"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 Hassa bint Ahmed Al Sudairi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nayef bin Abdulaziz의 어머니 Hassa bint Ahmed Al Sudairi (위키데이터)",
+   "wd": [
+    "Q317832",
+    "Q205051"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_khashoggi",
+    "person": "故 도디 알파예드"
+   },
+   "b": {
+    "entity": "hx_khashoggi",
+    "person": "故 모하메드 알파예드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도디 알파예드의 아버지 모하메드 알파예드 (위키데이터)",
+   "wd": [
+    "Q328744",
+    "Q365913"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 압둘라 빈 압둘 아지즈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드의 아들 압둘라 빈 압둘 아지즈 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q57298"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 파흐드 빈 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드의 아들 파흐드 빈 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q183187"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 Hassa bint Ahmed Al Sudairi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드와 Hassa bint Ahmed Al Sudairi는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q205051"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 칼리드 빈 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드의 아들 칼리드 빈 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q208301"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 술탄 이븐 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드의 아들 술탄 이븐 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q315587"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "salman",
+    "person": "살만 빈 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드의 아들 살만 빈 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q367825"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 탈랄 빈 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘아지즈 알사우드의 아들 탈랄 빈 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q151509",
+    "Q712690"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 파흐드 빈 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 Hassa bint Ahmed Al Sudairi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파흐드 빈 압둘아지즈 알사우드의 어머니 Hassa bint Ahmed Al Sudairi (위키데이터)",
+   "wd": [
+    "Q183187",
+    "Q205051"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 파흐드 빈 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "Abdullah bin Mohammad"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파흐드 빈 압둘아지즈 알사우드와 Abdullah bin Mohammad는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q183187",
+    "Q25336702"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 술탄 이븐 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 Hassa bint Ahmed Al Sudairi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "술탄 이븐 압둘아지즈 알사우드의 어머니 Hassa bint Ahmed Al Sudairi (위키데이터)",
+   "wd": [
+    "Q315587",
+    "Q205051"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "故 술탄 이븐 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "반다르 빈 술탄"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "술탄 이븐 압둘아지즈 알사우드의 아들 반다르 빈 술탄 (위키데이터)",
+   "wd": [
+    "Q315587",
+    "Q556137"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_khashoggi",
+    "person": "故 Samira Khashoggi"
+   },
+   "b": {
+    "entity": "hx_khashoggi",
+    "person": "故 도디 알파예드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Samira Khashoggi의 아들 도디 알파예드 (위키데이터)",
+   "wd": [
+    "Q4164708",
+    "Q328744"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_khashoggi",
+    "person": "故 Muhammad Khashoggi"
+   },
+   "b": {
+    "entity": "hx_khashoggi",
+    "person": "故 아드난 카쇼기"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Muhammad Khashoggi의 아들 아드난 카쇼기 (위키데이터)",
+   "wd": [
+    "Q27972832",
+    "Q359381"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_khashoggi",
+    "person": "故 Samira Khashoggi"
+   },
+   "b": {
+    "entity": "hx_khashoggi",
+    "person": "故 모하메드 알파예드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Samira Khashoggi와(과) 모하메드 알파예드는 부부 (위키데이터)",
+   "wd": [
+    "Q4164708",
+    "Q365913"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "mbs",
+    "person": "무하마드 빈 살만 알 사우드"
+   },
+   "b": {
+    "entity": "salman",
+    "person": "살만 빈 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무하마드 빈 살만 알 사우드의 아버지 살만 빈 압둘아지즈 알사우드 (위키데이터)",
+   "wd": [
+    "Q6892571",
+    "Q367825"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "marriage",
+   "a": {
+    "entity": "salman",
+    "person": "Fahda bint Falah Al Hithlain"
+   },
+   "b": {
+    "entity": "salman",
+    "person": "살만 빈 압둘아지즈 알사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Fahda bint Falah Al Hithlain와(과) 살만 빈 압둘아지즈 알사우드는 부부 (위키데이터)",
+   "wd": [
+    "Q30512408",
+    "Q367825"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_saud",
+    "person": "Reema bint Bandar Al Saud"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "반다르 빈 술탄"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Reema bint Bandar Al Saud의 아버지 반다르 빈 술탄 (위키데이터)",
+   "wd": [
+    "Q7306919",
+    "Q556137"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_khashoggi",
+    "person": "故 Muhammad Khashoggi"
+   },
+   "b": {
+    "entity": "hx_khashoggi",
+    "person": "故 Samira Khashoggi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Muhammad Khashoggi의 딸 Samira Khashoggi (위키데이터)",
+   "wd": [
+    "Q27972832",
+    "Q4164708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "salman",
+    "person": "Fahda bint Falah Al Hithlain"
+   },
+   "b": {
+    "entity": "mbs",
+    "person": "무하마드 빈 살만 알 사우드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Fahda bint Falah Al Hithlain의 아들 무하마드 빈 살만 알 사우드 (위키데이터)",
+   "wd": [
+    "Q30512408",
+    "Q6892571"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "salman",
+    "person": "살만 빈 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "故 Hassa bint Ahmed Al Sudairi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "살만 빈 압둘아지즈 알사우드의 어머니 Hassa bint Ahmed Al Sudairi (위키데이터)",
+   "wd": [
+    "Q367825",
+    "Q205051"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "salman",
+    "person": "살만 빈 압둘아지즈 알사우드"
+   },
+   "b": {
+    "entity": "hx_saud",
+    "person": "Abdullah bin Mohammad"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "살만 빈 압둘아지즈 알사우드와 Abdullah bin Mohammad는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q367825",
+    "Q25336702"
+   ],
+   "hist": 1
+  }
+ ]
 }

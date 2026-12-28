@@ -1,200 +1,520 @@
 {
-"_doc": "아르헨티나 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "milei",
-"person": "하비에르 밀레이"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_milei",
-"note": "대통령(2023~)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "milei",
-"person": "하비에르 밀레이"
-},
-"b": {
-"entity": "lla",
-"person": ""
-},
-"status": "current",
-"source": "w_milei",
-"note": "자유전진당 대표"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "milei",
-"person": "하비에르 밀레이"
-},
-"b": {
-"entity": "eurnekian",
-"person": ""
-},
-"status": "past",
-"source": "w_milei",
-"note": "정치 입문 전 코르포라시온 아메리카 수석 이코노미스트"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "macripol",
-"person": "마우리시오 마크리"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_macri",
-"note": "대통령(2015~2019)"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "macripol",
-"person": "마우리시오 마크리"
-},
-"b": {
-"entity": "pro",
-"person": ""
-},
-"status": "current",
-"source": "w_macri",
-"note": "공화국제안당 창당"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "macri",
-"person": "프랑코 마크리"
-},
-"b": {
-"entity": "macripol",
-"person": "마우리시오 마크리"
-},
-"status": "current",
-"source": "w_franco",
-"note": "부자. 아버지가 소크마 그룹 창업(2019년 별세)"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "kirchner",
-"person": "크리스티나 페르난데스 데키르치네르"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_cfk",
-"note": "대통령(2007~2015), 부통령(2019~2023)"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "kirchner",
-"person": "크리스티나 페르난데스 데키르치네르"
-},
-"b": {
-"entity": "pj",
-"person": ""
-},
-"status": "current",
-"source": "w_cfk",
-"note": "정의당 대표"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "kirchner",
-"person": "크리스티나 페르난데스 데키르치네르"
-},
-"b": {
-"entity": "state",
-"person": ""
-},
-"status": "past",
-"source": "w_ypf",
-"note": "2012년 정부가 렙솔 소유 YPF 지분 51%를 국유화"
-},
-{
-"id": "o03",
-"type": "org",
-"a": {
-"entity": "clarin",
-"person": "엑토르 마그네토"
-},
-"b": {
-"entity": "kirchner",
-"person": ""
-},
-"status": "past",
-"source": "w_medialaw",
-"note": "2009년 방송법을 둘러싸고 키르치네르 정부와 장기 분쟁"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "rocca",
-"person": "로베르토 로카"
-},
-"b": {
-"entity": "rocca",
-"person": "파올로 로카"
-},
-"status": "current",
-"source": "w_techint",
-"note": "부자. 할아버지 아고스티노 로카가 1945년 테친트 창업"
-},
-{
-"id": "f20",
-"type": "family",
-"a": {
-"entity": "perezc",
-"person": "그레고리오 페레스 콤판크"
-},
-"b": {
-"entity": "perezcompanc",
-"person": "루이스 페레스 콤판크"
-},
-"status": "current",
-"source": "w_perezcompanc",
-"note": "부자. 아들 루이스가 몰리노스 회장"
-},
-{
-"id": "o20",
-"type": "org",
-"a": {
-"entity": "elsztain",
-"person": "에두아르도 엘스타인"
-},
-"b": {
-"entity": "elsztain",
-"person": ""
-},
-"status": "current",
-"source": "w_cresud",
-"note": "크레수드가 IRSA의 지배주주"
-}
-]
+ "_doc": "아르헨티나 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "milei",
+    "person": "하비에르 밀레이"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_milei",
+   "note": "대통령(2023~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "milei",
+    "person": "하비에르 밀레이"
+   },
+   "b": {
+    "entity": "lla",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_milei",
+   "note": "자유전진당 대표"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "milei",
+    "person": "하비에르 밀레이"
+   },
+   "b": {
+    "entity": "eurnekian",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_milei",
+   "note": "정치 입문 전 코르포라시온 아메리카 수석 이코노미스트"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "macripol",
+    "person": "마우리시오 마크리"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_macri",
+   "note": "대통령(2015~2019)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "macripol",
+    "person": "마우리시오 마크리"
+   },
+   "b": {
+    "entity": "pro",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_macri",
+   "note": "공화국제안당 창당"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "macri",
+    "person": "프랑코 마크리"
+   },
+   "b": {
+    "entity": "macripol",
+    "person": "마우리시오 마크리"
+   },
+   "status": "current",
+   "source": "w_franco",
+   "note": "부자. 아버지가 소크마 그룹 창업(2019년 별세)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "kirchner",
+    "person": "크리스티나 페르난데스 데키르치네르"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_cfk",
+   "note": "대통령(2007~2015), 부통령(2019~2023)"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "kirchner",
+    "person": "크리스티나 페르난데스 데키르치네르"
+   },
+   "b": {
+    "entity": "pj",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_cfk",
+   "note": "정의당 대표"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "kirchner",
+    "person": "크리스티나 페르난데스 데키르치네르"
+   },
+   "b": {
+    "entity": "state",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_ypf",
+   "note": "2012년 정부가 렙솔 소유 YPF 지분 51%를 국유화"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "clarin",
+    "person": "엑토르 마그네토"
+   },
+   "b": {
+    "entity": "kirchner",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_medialaw",
+   "note": "2009년 방송법을 둘러싸고 키르치네르 정부와 장기 분쟁"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "rocca",
+    "person": "로베르토 로카"
+   },
+   "b": {
+    "entity": "rocca",
+    "person": "파올로 로카"
+   },
+   "status": "current",
+   "source": "w_techint",
+   "note": "부자. 할아버지 아고스티노 로카가 1945년 테친트 창업"
+  },
+  {
+   "id": "f20",
+   "type": "family",
+   "a": {
+    "entity": "perezc",
+    "person": "그레고리오 페레스 콤판크"
+   },
+   "b": {
+    "entity": "perezcompanc",
+    "person": "루이스 페레스 콤판크"
+   },
+   "status": "current",
+   "source": "w_perezcompanc",
+   "note": "부자. 아들 루이스가 몰리노스 회장"
+  },
+  {
+   "id": "o20",
+   "type": "org",
+   "a": {
+    "entity": "elsztain",
+    "person": "에두아르도 엘스타인"
+   },
+   "b": {
+    "entity": "elsztain",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_cresud",
+   "note": "크레수드가 IRSA의 지배주주"
+  },
+  {
+   "id": "hx001",
+   "type": "marriage",
+   "a": {
+    "entity": "clarin",
+    "person": "故 Ernestina Herrera de Noble"
+   },
+   "b": {
+    "entity": "clarin",
+    "person": "故 Roberto Noble"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ernestina Herrera de Noble와(과) Roberto Noble는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q3057247",
+    "Q12341"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "kirchner",
+    "person": "故 네스토르 키르치네르"
+   },
+   "b": {
+    "entity": "kirchner",
+    "person": "크리스티나 페르난데스 데 키르치네르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "네스토르 키르치네르와 크리스티나 페르난데스 데 키르치네르는 부부 (위키데이터)",
+   "wd": [
+    "Q170899",
+    "Q40649"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "kirchner",
+    "person": "Máximo Kirchner"
+   },
+   "b": {
+    "entity": "kirchner",
+    "person": "크리스티나 페르난데스 데 키르치네르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Máximo Kirchner의 어머니 크리스티나 페르난데스 데 키르치네르 (위키데이터)",
+   "wd": [
+    "Q15719117",
+    "Q40649"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_peron",
+    "person": "故 후안 페론"
+   },
+   "b": {
+    "entity": "hx_peron",
+    "person": "故 에바 페론"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후안 페론과 에바 페론은 부부 (위키데이터)",
+   "wd": [
+    "Q93330",
+    "Q40933"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_peron",
+    "person": "이사벨 마르티네스 데 페론"
+   },
+   "b": {
+    "entity": "hx_peron",
+    "person": "故 후안 페론"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이사벨 마르티네스 데 페론과 후안 페론은 부부 (위키데이터)",
+   "wd": [
+    "Q191014",
+    "Q93330"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "kirchner",
+    "person": "Alicia Kirchner"
+   },
+   "b": {
+    "entity": "kirchner",
+    "person": "故 네스토르 키르치네르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alicia Kirchner와(과) 네스토르 키르치네르는 형제자매 (위키데이터)",
+   "wd": [
+    "Q440580",
+    "Q170899"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "kirchner",
+    "person": "Máximo Kirchner"
+   },
+   "b": {
+    "entity": "kirchner",
+    "person": "故 네스토르 키르치네르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Máximo Kirchner의 아버지 네스토르 키르치네르 (위키데이터)",
+   "wd": [
+    "Q15719117",
+    "Q170899"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_menem",
+    "person": "Eduardo Menem"
+   },
+   "b": {
+    "entity": "hx_menem",
+    "person": "故 카를로스 메넴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Eduardo Menem와(과) 카를로스 메넴은 형제자매 (위키데이터)",
+   "wd": [
+    "Q5340693",
+    "Q185107"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_menem",
+    "person": "故 Carlos Menem Jr."
+   },
+   "b": {
+    "entity": "hx_menem",
+    "person": "故 카를로스 메넴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Carlos Menem Jr.의 아버지 카를로스 메넴 (위키데이터)",
+   "wd": [
+    "Q5391028",
+    "Q185107"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_menem",
+    "person": "Zulema Yoma"
+   },
+   "b": {
+    "entity": "hx_menem",
+    "person": "故 카를로스 메넴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Zulema Yoma와(과) 카를로스 메넴은 부부 (위키데이터)",
+   "wd": [
+    "Q5551980",
+    "Q185107"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_alfonsin",
+    "person": "Ricardo Alfonsín"
+   },
+   "b": {
+    "entity": "hx_alfonsin",
+    "person": "故 라울 알폰신"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ricardo Alfonsín의 아버지 라울 알폰신 (위키데이터)",
+   "wd": [
+    "Q1261399",
+    "Q193062"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_duhalde",
+    "person": "Hilda González de Duhalde"
+   },
+   "b": {
+    "entity": "hx_duhalde",
+    "person": "에두아르도 두알데"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Hilda González de Duhalde와(과) 에두아르도 두알데는 부부 (위키데이터)",
+   "wd": [
+    "Q535094",
+    "Q294578"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "macri",
+    "person": "故 Franco Macri"
+   },
+   "b": {
+    "entity": "macripol",
+    "person": "마우리시오 마크리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Franco Macri의 아들 마우리시오 마크리 (위키데이터)",
+   "wd": [
+    "Q5483633",
+    "Q561837"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "marriage",
+   "a": {
+    "entity": "macri",
+    "person": "Juliana Awada"
+   },
+   "b": {
+    "entity": "macripol",
+    "person": "마우리시오 마크리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Juliana Awada와(과) 마우리시오 마크리는 부부 (위키데이터)",
+   "wd": [
+    "Q20645466",
+    "Q561837"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_menem",
+    "person": "Zulema Yoma"
+   },
+   "b": {
+    "entity": "hx_menem",
+    "person": "故 Carlos Menem Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Zulema Yoma의 아들 Carlos Menem Jr. (위키데이터)",
+   "wd": [
+    "Q5551980",
+    "Q5391028"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "milei",
+    "person": "카리나 밀레이"
+   },
+   "b": {
+    "entity": "milei",
+    "person": "하비에르 밀레이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카리나 밀레이와 하비에르 밀레이는 형제자매 (위키데이터)",
+   "wd": [
+    "Q122781887",
+    "Q52395487"
+   ],
+   "hist": 1
+  }
+ ]
 }

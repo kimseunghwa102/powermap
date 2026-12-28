@@ -1,185 +1,785 @@
 {
-"_doc": "남아공 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "ramaphosa",
-"person": "시릴 라마포사"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_ramaphosa",
-"note": "대통령(2018~)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "ramaphosa",
-"person": "시릴 라마포사"
-},
-"b": {
-"entity": "anc",
-"person": ""
-},
-"status": "current",
-"source": "w_ramaphosa",
-"note": "아프리카민족회의 대표(2017~)"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "ramaphosa",
-"person": "시릴 라마포사"
-},
-"b": {
-"entity": "motsepe",
-"person": "촐로포 모체페"
-},
-"status": "current",
-"source": "w_ramaphosa",
-"note": "1996년 결혼. 촐로포는 패트리스 모체페의 누나"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "motsepe",
-"person": "패트리스 모체페"
-},
-"b": {
-"entity": "motsepe",
-"person": "촐로포 모체페"
-},
-"status": "current",
-"source": "w_motsepe",
-"note": "남매"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "rupert",
-"person": "안톤 루퍼트"
-},
-"b": {
-"entity": "rupert",
-"person": "요한 루퍼트"
-},
-"status": "current",
-"source": "w_rupert",
-"note": "부자. 안톤 루퍼트가 렘브란트 그룹 창업"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "oppenheimer",
-"person": "해리 오펜하이머"
-},
-"b": {
-"entity": "oppenheimer",
-"person": "니키 오펜하이머"
-},
-"status": "current",
-"source": "w_opp",
-"note": "부자. 앵글로아메리칸·드비어스를 3대째 경영"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "ackerman",
-"person": "레이먼드 애커먼"
-},
-"b": {
-"entity": "ackerman",
-"person": "개러스 애커먼"
-},
-"status": "current",
-"source": "w_pnp",
-"note": "부자. 레이먼드가 픽앤페이 창업"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "state",
-"person": ""
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_pic",
-"note": "PIC는 정부 공무원연금을 운용하는 국영 투자사"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "jonas",
-"person": "음체비시 요나스"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_jonas",
-"note": "재무부 차관(2014~2016). MTN 그룹 회장(2022~)"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "manuel",
-"person": "트레버 마누엘"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_manuel",
-"note": "재무장관(1996~2009). 올드뮤추얼 회장(2016~)"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "copelyn",
-"person": "조니 코펠린"
-},
-"b": {
-"entity": "anc",
-"person": ""
-},
-"status": "past",
-"source": "w_copelyn",
-"note": "아프리카민족회의 국회의원(1994~1997)"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "copelyn",
-"person": "조니 코펠린"
-},
-"b": {
-"entity": "hci",
-"person": ""
-},
-"status": "current",
-"source": "w_copelyn",
-"note": "HCI 최고경영자. HCI는 의류노조(SACTWU) 투자회사에서 출발"
-}
-]
+ "_doc": "남아공 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "ramaphosa",
+    "person": "시릴 라마포사"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ramaphosa",
+   "note": "대통령(2018~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "ramaphosa",
+    "person": "시릴 라마포사"
+   },
+   "b": {
+    "entity": "anc",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ramaphosa",
+   "note": "아프리카민족회의 대표(2017~)"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "ramaphosa",
+    "person": "시릴 라마포사"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "촐로포 모체페"
+   },
+   "status": "current",
+   "source": "w_ramaphosa",
+   "note": "1996년 결혼. 촐로포는 패트리스 모체페의 누나"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "motsepe",
+    "person": "패트리스 모체페"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "촐로포 모체페"
+   },
+   "status": "current",
+   "source": "w_motsepe",
+   "note": "남매"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "rupert",
+    "person": "안톤 루퍼트"
+   },
+   "b": {
+    "entity": "rupert",
+    "person": "요한 루퍼트"
+   },
+   "status": "current",
+   "source": "w_rupert",
+   "note": "부자. 안톤 루퍼트가 렘브란트 그룹 창업"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "oppenheimer",
+    "person": "해리 오펜하이머"
+   },
+   "b": {
+    "entity": "oppenheimer",
+    "person": "니키 오펜하이머"
+   },
+   "status": "current",
+   "source": "w_opp",
+   "note": "부자. 앵글로아메리칸·드비어스를 3대째 경영"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "ackerman",
+    "person": "레이먼드 애커먼"
+   },
+   "b": {
+    "entity": "ackerman",
+    "person": "개러스 애커먼"
+   },
+   "status": "current",
+   "source": "w_pnp",
+   "note": "부자. 레이먼드가 픽앤페이 창업"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pic",
+   "note": "PIC는 정부 공무원연금을 운용하는 국영 투자사"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "jonas",
+    "person": "음체비시 요나스"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_jonas",
+   "note": "재무부 차관(2014~2016). MTN 그룹 회장(2022~)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "manuel",
+    "person": "트레버 마누엘"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_manuel",
+   "note": "재무장관(1996~2009). 올드뮤추얼 회장(2016~)"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "copelyn",
+    "person": "조니 코펠린"
+   },
+   "b": {
+    "entity": "anc",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_copelyn",
+   "note": "아프리카민족회의 국회의원(1994~1997)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "copelyn",
+    "person": "조니 코펠린"
+   },
+   "b": {
+    "entity": "hci",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_copelyn",
+   "note": "HCI 최고경영자. HCI는 의류노조(SACTWU) 투자회사에서 출발"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "故 마카토 만델라"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 넬슨 만델라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마카토 만델라의 아버지 넬슨 만델라 (위키데이터)",
+   "wd": [
+    "Q2104774",
+    "Q8023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "故 Evelyn Mase"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 넬슨 만델라"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "Evelyn Mase와(과) 넬슨 만델라는 부부 (위키데이터)",
+   "wd": [
+    "Q10492742",
+    "Q8023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "제나니 들라미니"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 넬슨 만델라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제나니 들라미니의 아버지 넬슨 만델라 (위키데이터)",
+   "wd": [
+    "Q16103937",
+    "Q8023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_zuma",
+    "person": "두두자네 주마"
+   },
+   "b": {
+    "entity": "hx_zuma",
+    "person": "제이컵 주마"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "두두자네 주마의 아버지 제이컵 주마 (위키데이터)",
+   "wd": [
+    "Q24234137",
+    "Q57282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "故 마카토 만델라"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "만들라 만델라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마카토 만델라의 아들 만들라 만델라 (위키데이터)",
+   "wd": [
+    "Q2104774",
+    "Q437046"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "린디웨 시술루"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 월터 시술루"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "린디웨 시술루의 아버지 월터 시술루 (위키데이터)",
+   "wd": [
+    "Q3241428",
+    "Q440490"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "맥스 시술루"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 월터 시술루"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "맥스 시술루의 아버지 월터 시술루 (위키데이터)",
+   "wd": [
+    "Q6795248",
+    "Q440490"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "故 Zwelakhe Sisulu"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 월터 시술루"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Zwelakhe Sisulu의 아버지 월터 시술루 (위키데이터)",
+   "wd": [
+    "Q8075652",
+    "Q440490"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "린디웨 시술루"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 Albertina Sisulu"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "린디웨 시술루의 어머니 Albertina Sisulu (위키데이터)",
+   "wd": [
+    "Q3241428",
+    "Q467744"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "맥스 시술루"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 Albertina Sisulu"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "맥스 시술루의 어머니 Albertina Sisulu (위키데이터)",
+   "wd": [
+    "Q6795248",
+    "Q467744"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "故 Zwelakhe Sisulu"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 Albertina Sisulu"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Zwelakhe Sisulu의 어머니 Albertina Sisulu (위키데이터)",
+   "wd": [
+    "Q8075652",
+    "Q467744"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "rupert",
+    "person": "Johann Rupert"
+   },
+   "b": {
+    "entity": "rupert",
+    "person": "故 Anton Rupert"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Johann Rupert의 아버지 Anton Rupert (위키데이터)",
+   "wd": [
+    "Q6216224",
+    "Q593618"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "marriage",
+   "a": {
+    "entity": "ramaphosa",
+    "person": "체포 모체페"
+   },
+   "b": {
+    "entity": "ramaphosa",
+    "person": "시릴 라마포사"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "체포 모체페와 시릴 라마포사는 부부 (위키데이터)",
+   "wd": [
+    "Q24234163",
+    "Q1148669"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "oppenheimer",
+    "person": "Jonathan Oppenheimer"
+   },
+   "b": {
+    "entity": "oppenheimer",
+    "person": "니키 오펜하이머"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Jonathan Oppenheimer의 아버지 니키 오펜하이머 (위키데이터)",
+   "wd": [
+    "Q18581764",
+    "Q1340936"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_mbeki",
+    "person": "Moeletsi Mbeki"
+   },
+   "b": {
+    "entity": "hx_mbeki",
+    "person": "故 고반 음베키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Moeletsi Mbeki의 아버지 고반 음베키 (위키데이터)",
+   "wd": [
+    "Q1942360",
+    "Q1396109"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "故 Evelyn Mase"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 마카토 만델라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Evelyn Mase의 아들 마카토 만델라 (위키데이터)",
+   "wd": [
+    "Q10492742",
+    "Q2104774"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "motsepe",
+    "person": "Bridgette Radebe"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "Augustine Butana Chaane Motsepe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bridgette Radebe의 아버지 Augustine Butana Chaane Motsepe (위키데이터)",
+   "wd": [
+    "Q4966808",
+    "Q107184353"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "ramaphosa",
+    "person": "체포 모체페"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "Augustine Butana Chaane Motsepe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "체포 모체페의 아버지 Augustine Butana Chaane Motsepe (위키데이터)",
+   "wd": [
+    "Q24234163",
+    "Q107184353"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "motsepe",
+    "person": "Bridgette Radebe"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "Margaret Martha Keneilwe \"Kay\" Motsepe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bridgette Radebe의 어머니 Margaret Martha Keneilwe \"Kay\" Motsepe (위키데이터)",
+   "wd": [
+    "Q4966808",
+    "Q107184355"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "ramaphosa",
+    "person": "체포 모체페"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "Margaret Martha Keneilwe \"Kay\" Motsepe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "체포 모체페의 어머니 Margaret Martha Keneilwe \"Kay\" Motsepe (위키데이터)",
+   "wd": [
+    "Q24234163",
+    "Q107184355"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "故 진지 만델라"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 넬슨 만델라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "진지 만델라의 아버지 넬슨 만델라 (위키데이터)",
+   "wd": [
+    "Q204369",
+    "Q8023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "Graça Machel"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 넬슨 만델라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Graça Machel와(과) 넬슨 만델라는 부부 (위키데이터)",
+   "wd": [
+    "Q239105",
+    "Q8023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_zuma",
+    "person": "은코사자나 들라미니주마"
+   },
+   "b": {
+    "entity": "hx_zuma",
+    "person": "제이컵 주마"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "은코사자나 들라미니주마와 제이컵 주마는 부부 (위키데이터)",
+   "wd": [
+    "Q150276",
+    "Q57282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_mbeki",
+    "person": "故 고반 음베키"
+   },
+   "b": {
+    "entity": "hx_mbeki",
+    "person": "타보 음베키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고반 음베키의 아들 타보 음베키 (위키데이터)",
+   "wd": [
+    "Q1396109",
+    "Q101547"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_deklerk",
+    "person": "故 요한 데 클레르크"
+   },
+   "b": {
+    "entity": "hx_deklerk",
+    "person": "故 프레데리크 빌렘 데 클레르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한 데 클레르크의 아들 프레데리크 빌렘 데 클레르크 (위키데이터)",
+   "wd": [
+    "Q726202",
+    "Q151813"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mandela",
+    "person": "Graça Machel"
+   },
+   "b": {
+    "entity": "hx_mandela",
+    "person": "故 사모라 마셸"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Graça Machel와(과) 사모라 마셸은 부부 (위키데이터)",
+   "wd": [
+    "Q239105",
+    "Q219918"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sisulu",
+    "person": "故 Albertina Sisulu"
+   },
+   "b": {
+    "entity": "hx_sisulu",
+    "person": "故 월터 시술루"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Albertina Sisulu와(과) 월터 시술루는 부부 (위키데이터)",
+   "wd": [
+    "Q467744",
+    "Q440490"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "oppenheimer",
+    "person": "해리 오펜하이머"
+   },
+   "b": {
+    "entity": "oppenheimer",
+    "person": "故 어니스트 오펜하이머"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "해리 오펜하이머의 아버지 어니스트 오펜하이머 (위키데이터)",
+   "wd": [
+    "Q1586536",
+    "Q819374"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "motsepe",
+    "person": "퍼트리스 모체페"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "Augustine Butana Chaane Motsepe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "퍼트리스 모체페의 아버지 Augustine Butana Chaane Motsepe (위키데이터)",
+   "wd": [
+    "Q180639",
+    "Q107184353"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "motsepe",
+    "person": "퍼트리스 모체페"
+   },
+   "b": {
+    "entity": "motsepe",
+    "person": "Margaret Martha Keneilwe \"Kay\" Motsepe"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "퍼트리스 모체페의 어머니 Margaret Martha Keneilwe \"Kay\" Motsepe (위키데이터)",
+   "wd": [
+    "Q180639",
+    "Q107184355"
+   ],
+   "hist": 1
+  }
+ ]
 }

@@ -1,283 +1,2103 @@
 {
-"_doc": "독일 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "porsche",
-"person": "페르디난트 포르쉐"
-},
-"b": {
-"entity": "porsche",
-"person": "페리 포르쉐"
-},
-"status": "current",
-"source": "w_porsche",
-"note": "부자. 페르디난트 포르쉐가 폭스바겐 비틀 설계"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "porsche",
-"person": "페르디난트 포르쉐"
-},
-"b": {
-"entity": "porsche",
-"person": "루이제 피에히"
-},
-"status": "current",
-"source": "w_piech",
-"note": "부녀. 루이제가 피에히 가문으로 출가(안톤 피에히와 결혼)"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "porsche",
-"person": "루이제 포르쉐"
-},
-"b": {
-"entity": "porsche",
-"person": "안톤 피에히"
-},
-"status": "current",
-"source": "w_piech",
-"note": "1928년 결혼. 포르쉐·피에히 두 가문의 뿌리"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "porsche",
-"person": "루이제 피에히"
-},
-"b": {
-"entity": "porsche",
-"person": "페르디난트 피에히"
-},
-"status": "current",
-"source": "w_piech",
-"note": "모자. 페르디난트 피에히는 폭스바겐 회장(1993~2002)"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "porsche",
-"person": "페리 포르쉐"
-},
-"b": {
-"entity": "porsche",
-"person": "볼프강 포르쉐"
-},
-"status": "current",
-"source": "w_wporsche",
-"note": "부자. 볼프강은 포르쉐 SE 감독이사회 의장"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "niedersachsen",
-"person": "니더작센 주총리"
-},
-"b": {
-"entity": "porsche",
-"person": "폭스바겐 감독이사회 이사(주정부 몫)"
-},
-"status": "current",
-"source": "w_vw",
-"note": "폭스바겐법으로 주정부가 주요 결정 거부권"
-},
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "quandt",
-"person": "슈테판 콴트"
-},
-"b": {
-"entity": "cdu",
-"person": "콴트 가문, 기민당에 69만 유로 기부(2013, 보도)"
-},
-"status": "current",
-"source": "w_cdudon"
-},
-{
-"id": "f05",
-"type": "family",
-"a": {
-"entity": "quandt",
-"person": "슈테판 콴트"
-},
-"b": {
-"entity": "quandt",
-"person": "수잔네 클라텐"
-},
-"status": "current",
-"source": "w_klatten",
-"note": "남매. 아버지 헤르베르트 콴트가 1959년 BMW를 살림"
-},
-{
-"id": "m02",
-"type": "marriage",
-"a": {
-"entity": "schaeffler",
-"person": "마리아엘리자베트 셰플러"
-},
-"b": {
-"entity": "schaeffler",
-"person": "위르겐 투만"
-},
-"status": "current",
-"source": "w_thumann",
-"note": "2014년 결혼. 투만은 독일산업연맹(BDI) 회장(2005~2008)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "schaeffler",
-"person": "위르겐 투만"
-},
-"b": {
-"entity": "bdi",
-"person": "회장(2005~2008)"
-},
-"status": "current",
-"source": "w_thumann"
-},
-{
-"id": "f06",
-"type": "family",
-"a": {
-"entity": "schaeffler",
-"person": "마리아엘리자베트 셰플러"
-},
-"b": {
-"entity": "schaeffler",
-"person": "게오르크 셰플러"
-},
-"status": "current",
-"source": "w_schaeffler",
-"note": "모자. 셰플러 가문 공동 대주주"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "merz",
-"person": "프리드리히 메르츠"
-},
-"b": {
-"entity": "kanzleramt",
-"person": "연방총리(2025.5~)"
-},
-"status": "current",
-"source": "w_merz"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "merz",
-"person": "프리드리히 메르츠"
-},
-"b": {
-"entity": "cdu",
-"person": "기민당 대표(2022~)"
-},
-"status": "current",
-"source": "w_merz"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "schroeder",
-"person": "게르하르트 슈뢰더"
-},
-"b": {
-"entity": "kanzleramt",
-"person": "연방총리(1998~2005)"
-},
-"status": "current",
-"source": "w_schroeder"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "schroeder",
-"person": "게르하르트 슈뢰더"
-},
-"b": {
-"entity": "spd",
-"person": "사민당 대표(1999~2004)"
-},
-"status": "current",
-"source": "w_schroeder"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "schroeder",
-"person": "게르하르트 슈뢰더"
-},
-"b": {
-"entity": "niedersachsen",
-"person": "니더작센 주총리(1990~1998), 폭스바겐 감독이사"
-},
-"status": "current",
-"source": "w_schroeder"
-},
-{
-"id": "f07",
-"type": "family",
-"a": {
-"entity": "albrecht",
-"person": "카를 알브레히트"
-},
-"b": {
-"entity": "albrecht",
-"person": "테오 알브레히트"
-},
-"status": "current",
-"source": "w_aldi",
-"note": "형제. 1961년 알디 북(테오)·남(카를)으로 나눔"
-},
-{
-"id": "m03",
-"type": "marriage",
-"a": {
-"entity": "springer",
-"person": "악셀 슈프링어"
-},
-"b": {
-"entity": "springer",
-"person": "프리데 슈프링어"
-},
-"status": "current",
-"source": "w_springer",
-"note": "1978년 결혼. 악셀 슈프링어 사후 프리데가 회사를 이끎"
-},
-{
-"id": "f08",
-"type": "family",
-"a": {
-"entity": "mohn",
-"person": "라인하르트 몬"
-},
-"b": {
-"entity": "mohn",
-"person": "리즈 몬"
-},
-"status": "current",
-"source": "w_mohn",
-"note": "부부(1982년 결혼). 리즈 몬은 베텔스만 재단 부회장"
-}
-]
+ "_doc": "독일 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "페르디난트 포르쉐"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "페리 포르쉐"
+   },
+   "status": "current",
+   "source": "w_porsche",
+   "note": "부자. 페르디난트 포르쉐가 폭스바겐 비틀 설계"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "페르디난트 포르쉐"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "루이제 피에히"
+   },
+   "status": "current",
+   "source": "w_piech",
+   "note": "부녀. 루이제가 피에히 가문으로 출가(안톤 피에히와 결혼)"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "porsche",
+    "person": "루이제 포르쉐"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "안톤 피에히"
+   },
+   "status": "current",
+   "source": "w_piech",
+   "note": "1928년 결혼. 포르쉐·피에히 두 가문의 뿌리"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "루이제 피에히"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "페르디난트 피에히"
+   },
+   "status": "current",
+   "source": "w_piech",
+   "note": "모자. 페르디난트 피에히는 폭스바겐 회장(1993~2002)"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "페리 포르쉐"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "볼프강 포르쉐"
+   },
+   "status": "current",
+   "source": "w_wporsche",
+   "note": "부자. 볼프강은 포르쉐 SE 감독이사회 의장"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "niedersachsen",
+    "person": "니더작센 주총리"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "폭스바겐 감독이사회 이사(주정부 몫)"
+   },
+   "status": "current",
+   "source": "w_vw",
+   "note": "폭스바겐법으로 주정부가 주요 결정 거부권"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "quandt",
+    "person": "슈테판 콴트"
+   },
+   "b": {
+    "entity": "cdu",
+    "person": "콴트 가문, 기민당에 69만 유로 기부(2013, 보도)"
+   },
+   "status": "current",
+   "source": "w_cdudon"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "슈테판 콴트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "수잔네 클라텐"
+   },
+   "status": "current",
+   "source": "w_klatten",
+   "note": "남매. 아버지 헤르베르트 콴트가 1959년 BMW를 살림"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "schaeffler",
+    "person": "마리아엘리자베트 셰플러"
+   },
+   "b": {
+    "entity": "schaeffler",
+    "person": "위르겐 투만"
+   },
+   "status": "current",
+   "source": "w_thumann",
+   "note": "2014년 결혼. 투만은 독일산업연맹(BDI) 회장(2005~2008)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "schaeffler",
+    "person": "위르겐 투만"
+   },
+   "b": {
+    "entity": "bdi",
+    "person": "회장(2005~2008)"
+   },
+   "status": "current",
+   "source": "w_thumann"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "schaeffler",
+    "person": "마리아엘리자베트 셰플러"
+   },
+   "b": {
+    "entity": "schaeffler",
+    "person": "게오르크 셰플러"
+   },
+   "status": "current",
+   "source": "w_schaeffler",
+   "note": "모자. 셰플러 가문 공동 대주주"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "merz",
+    "person": "프리드리히 메르츠"
+   },
+   "b": {
+    "entity": "kanzleramt",
+    "person": "연방총리(2025.5~)"
+   },
+   "status": "current",
+   "source": "w_merz"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "merz",
+    "person": "프리드리히 메르츠"
+   },
+   "b": {
+    "entity": "cdu",
+    "person": "기민당 대표(2022~)"
+   },
+   "status": "current",
+   "source": "w_merz"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "schroeder",
+    "person": "게르하르트 슈뢰더"
+   },
+   "b": {
+    "entity": "kanzleramt",
+    "person": "연방총리(1998~2005)"
+   },
+   "status": "current",
+   "source": "w_schroeder"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "schroeder",
+    "person": "게르하르트 슈뢰더"
+   },
+   "b": {
+    "entity": "spd",
+    "person": "사민당 대표(1999~2004)"
+   },
+   "status": "current",
+   "source": "w_schroeder"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "schroeder",
+    "person": "게르하르트 슈뢰더"
+   },
+   "b": {
+    "entity": "niedersachsen",
+    "person": "니더작센 주총리(1990~1998), 폭스바겐 감독이사"
+   },
+   "status": "current",
+   "source": "w_schroeder"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "albrecht",
+    "person": "카를 알브레히트"
+   },
+   "b": {
+    "entity": "albrecht",
+    "person": "테오 알브레히트"
+   },
+   "status": "current",
+   "source": "w_aldi",
+   "note": "형제. 1961년 알디 북(테오)·남(카를)으로 나눔"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "springer",
+    "person": "악셀 슈프링어"
+   },
+   "b": {
+    "entity": "springer",
+    "person": "프리데 슈프링어"
+   },
+   "status": "current",
+   "source": "w_springer",
+   "note": "1978년 결혼. 악셀 슈프링어 사후 프리데가 회사를 이끎"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "mohn",
+    "person": "라인하르트 몬"
+   },
+   "b": {
+    "entity": "mohn",
+    "person": "리즈 몬"
+   },
+   "status": "current",
+   "source": "w_mohn",
+   "note": "부부(1982년 결혼). 리즈 몬은 베텔스만 재단 부회장"
+  },
+  {
+   "id": "hx001",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_merkel",
+    "person": "요하임 자우어"
+   },
+   "b": {
+    "entity": "hx_merkel",
+    "person": "앙겔라 메르켈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요하임 자우어와 앙겔라 메르켈은 부부 (위키데이터)",
+   "wd": [
+    "Q62085",
+    "Q567"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_weizsacker",
+    "person": "故 Ernst von Weizsäcker"
+   },
+   "b": {
+    "entity": "hx_weizsacker",
+    "person": "故 리하르트 폰 바이츠제커"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ernst von Weizsäcker의 아들 리하르트 폰 바이츠제커 (위키데이터)",
+   "wd": [
+    "Q60650",
+    "Q2567"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_bismarck",
+    "person": "故 헤르베르트 폰 비스마르크 후작"
+   },
+   "b": {
+    "entity": "hx_bismarck",
+    "person": "故 오토 폰 비스마르크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤르베르트 폰 비스마르크 후작의 아버지 오토 폰 비스마르크 (위키데이터)",
+   "wd": [
+    "Q59904",
+    "Q8442"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 하랄트 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하랄트 크반트의 어머니 마그다 괴벨스 (위키데이터)",
+   "wd": [
+    "Q62496",
+    "Q57202"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "quandt",
+    "person": "故 귄터 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "귄터 크반트와 마그다 괴벨스는 부부 (위키데이터)",
+   "wd": [
+    "Q63043",
+    "Q57202"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 귄터 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 하랄트 크반트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "귄터 크반트의 아들 하랄트 크반트 (위키데이터)",
+   "wd": [
+    "Q63043",
+    "Q62496"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "故 프리츠 티센"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "故 August Thyssen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리츠 티센의 아버지 August Thyssen (위키데이터)",
+   "wd": [
+    "Q62696",
+    "Q64349"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_weizsacker",
+    "person": "故 Ernst von Weizsäcker"
+   },
+   "b": {
+    "entity": "hx_weizsacker",
+    "person": "故 카를 프리드리히 폰 바이츠제커"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ernst von Weizsäcker의 아들 카를 프리드리히 폰 바이츠제커 (위키데이터)",
+   "wd": [
+    "Q60650",
+    "Q65350"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 Alfried Krupp von Bohlen und Halbach"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 Bertha Krupp"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alfried Krupp von Bohlen und Halbach의 어머니 Bertha Krupp (위키데이터)",
+   "wd": [
+    "Q61430",
+    "Q66505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 Friedrich Alfred Krupp"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 Bertha Krupp"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Friedrich Alfred Krupp의 딸 Bertha Krupp (위키데이터)",
+   "wd": [
+    "Q61543",
+    "Q66505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 Alfried Krupp von Bohlen und Halbach"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 Arndt von Bohlen und Halbach"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alfried Krupp von Bohlen und Halbach의 아들 Arndt von Bohlen und Halbach (위키데이터)",
+   "wd": [
+    "Q61430",
+    "Q74398"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "故 페르디난트 알렉산더 포르셰"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "故 페리 포르셰"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 알렉산더 포르셰의 아버지 페리 포르셰 (위키데이터)",
+   "wd": [
+    "Q60716",
+    "Q78769"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_vdl",
+    "person": "우르줄라 폰데어라이엔"
+   },
+   "b": {
+    "entity": "hx_vdl",
+    "person": "Heiko von der Leyen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "우르줄라 폰데어라이엔과 Heiko von der Leyen는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q60772",
+    "Q108594"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "marriage",
+   "a": {
+    "entity": "mohn",
+    "person": "故 Reinhard Mohn"
+   },
+   "b": {
+    "entity": "mohn",
+    "person": "Liz Mohn"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Reinhard Mohn와(과) Liz Mohn는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q62631",
+    "Q108859"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 Alfried Krupp von Bohlen und Halbach"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 구스타프 크루프 폰 보흘렌 운트 할바흐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alfried Krupp von Bohlen und Halbach의 아버지 구스타프 크루프 폰 보흘렌 운트 할바흐 (위키데이터)",
+   "wd": [
+    "Q61430",
+    "Q155871"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 Friedrich Alfred Krupp"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 알프레드 크루프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Friedrich Alfred Krupp의 아버지 알프레드 크루프 (위키데이터)",
+   "wd": [
+    "Q61543",
+    "Q455937"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 프리드리히 크루프"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 알프레드 크루프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 크루프의 아들 알프레드 크루프 (위키데이터)",
+   "wd": [
+    "Q63030",
+    "Q455937"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "mohn",
+    "person": "故 Reinhard Mohn"
+   },
+   "b": {
+    "entity": "mohn",
+    "person": "Brigitte Mohn"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Reinhard Mohn의 딸 Brigitte Mohn (위키데이터)",
+   "wd": [
+    "Q62631",
+    "Q916529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 부르봉파르마의 치타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부르봉파르마의 치타와 카를 1세는 부부 (위키데이터)",
+   "wd": [
+    "Q50926",
+    "Q51068"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스와 마그다 괴벨스는 부부 (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q57202"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 2세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 독일 황태자 빌헬름"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌헬름 2세의 아들 독일 황태자 빌헬름 (위키데이터)",
+   "wd": [
+    "Q2677",
+    "Q57621"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 2세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌헬름 2세의 아버지 프리드리히 3세 (위키데이터)",
+   "wd": [
+    "Q2677",
+    "Q58600"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_bismarck",
+    "person": "故 오토 폰 비스마르크"
+   },
+   "b": {
+    "entity": "hx_bismarck",
+    "person": "故 Wilhelm von Bismarck"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오토 폰 비스마르크의 아들 Wilhelm von Bismarck (위키데이터)",
+   "wd": [
+    "Q8442",
+    "Q66748"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_kohl",
+    "person": "故 헬무트 콜"
+   },
+   "b": {
+    "entity": "hx_kohl",
+    "person": "故 하넬로레 콜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헬무트 콜과 하넬로레 콜은 부부 (위키데이터)",
+   "wd": [
+    "Q2518",
+    "Q68743"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_merkel",
+    "person": "앙겔라 메르켈"
+   },
+   "b": {
+    "entity": "hx_merkel",
+    "person": "故 호르스트 카스너"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙겔라 메르켈의 아버지 호르스트 카스너 (위키데이터)",
+   "wd": [
+    "Q567",
+    "Q70045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "marriage",
+   "a": {
+    "entity": "schroeder",
+    "person": "게르하르트 슈뢰더"
+   },
+   "b": {
+    "entity": "schroeder",
+    "person": "도리스 슈뢰더쾨프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게르하르트 슈뢰더와 도리스 슈뢰더쾨프는 부부 (위키데이터)",
+   "wd": [
+    "Q2530",
+    "Q72617"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 부르봉파르마의 치타"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "부르봉파르마의 치타의 아들 오스트리아 황태자 오토 (위키데이터)",
+   "wd": [
+    "Q50926",
+    "Q76343"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_daimler",
+    "person": "故 카를 벤츠"
+   },
+   "b": {
+    "entity": "hx_daimler",
+    "person": "故 베르타 벤츠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 벤츠와 베르타 벤츠는 부부 (위키데이터)",
+   "wd": [
+    "Q40224",
+    "Q77117"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_kohl",
+    "person": "故 헬무트 콜"
+   },
+   "b": {
+    "entity": "hx_kohl",
+    "person": "마이케 콜리히터"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헬무트 콜과 마이케 콜리히터는 부부 (위키데이터)",
+   "wd": [
+    "Q2518",
+    "Q98885"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "hx_kohl",
+    "person": "故 헬무트 콜"
+   },
+   "b": {
+    "entity": "hx_kohl",
+    "person": "발터 콜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헬무트 콜의 아들 발터 콜 (위키데이터)",
+   "wd": [
+    "Q2518",
+    "Q112607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 2세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프린세스 로열 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌헬름 2세의 어머니 프린세스 로열 빅토리아 (위키데이터)",
+   "wd": [
+    "Q2677",
+    "Q116728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_brandt",
+    "person": "故 빌리 브란트"
+   },
+   "b": {
+    "entity": "hx_brandt",
+    "person": "마티아스 브란트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌리 브란트의 아들 마티아스 브란트 (위키데이터)",
+   "wd": [
+    "Q2514",
+    "Q123309"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 2세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌헬름 2세와 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아는 부부 (위키데이터)",
+   "wd": [
+    "Q2677",
+    "Q161247"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_brandt",
+    "person": "故 빌리 브란트"
+   },
+   "b": {
+    "entity": "hx_brandt",
+    "person": "故 루트 브란트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌리 브란트와 루트 브란트는 부부 (위키데이터)",
+   "wd": [
+    "Q2514",
+    "Q462355"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Helga Susanne Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스의 딸 Helga Susanne Goebbels (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q18566023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Hildegard Traudel Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스의 딸 Hildegard Traudel Goebbels (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q18566050"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Helmut Christian Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스의 아들 Helmut Christian Goebbels (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q21459886"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Holdine Kathrin Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스의 딸 Holdine Kathrin Goebbels (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q21460156"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "marriage",
+   "a": {
+    "entity": "schroeder",
+    "person": "게르하르트 슈뢰더"
+   },
+   "b": {
+    "entity": "schroeder",
+    "person": "김소연"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "게르하르트 슈뢰더와 김소연은 부부 (위키데이터)",
+   "wd": [
+    "Q2530",
+    "Q40531172"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Heidrun Elisabeth Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스의 딸 Heidrun Elisabeth Goebbels (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q48926402"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_goebbels",
+    "person": "故 요제프 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Hedwig Johanna Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요제프 괴벨스의 딸 Hedwig Johanna Goebbels (위키데이터)",
+   "wd": [
+    "Q41749",
+    "Q48926409"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "siemens",
+    "person": "故 에른스트 베르너 폰 지멘스"
+   },
+   "b": {
+    "entity": "siemens",
+    "person": "故 카를 프리드리히 폰 지멘스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에른스트 베르너 폰 지멘스의 아들 카를 프리드리히 폰 지멘스 (위키데이터)",
+   "wd": [
+    "Q58577",
+    "Q69181"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_daimler",
+    "person": "故 고틀리프 다임러"
+   },
+   "b": {
+    "entity": "hx_daimler",
+    "person": "故 파울 다임러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고틀리프 다임러의 아들 파울 다임러 (위키데이터)",
+   "wd": [
+    "Q57098",
+    "Q70788"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 카를 1세"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 1세의 아들 오스트리아 황태자 오토 (위키데이터)",
+   "wd": [
+    "Q51068",
+    "Q76343"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "故 페르디난트 포르셰"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "故 페리 포르셰"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 포르셰의 아들 페리 포르셰 (위키데이터)",
+   "wd": [
+    "Q57249",
+    "Q78769"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "故 페르디난트 포르셰"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "故 Louise Piëch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 포르셰의 딸 Louise Piëch (위키데이터)",
+   "wd": [
+    "Q57249",
+    "Q85636"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 3세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프린세스 로열 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 3세와 프린세스 로열 빅토리아는 부부 (위키데이터)",
+   "wd": [
+    "Q58600",
+    "Q116728"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 프리드리히 3세"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 빌헬름 1세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리드리히 3세의 아버지 빌헬름 1세 (위키데이터)",
+   "wd": [
+    "Q58600",
+    "Q150652"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 독일 황태자 빌헬름"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "독일 황태자 빌헬름의 어머니 슐레스비히홀슈타인존더부르크아우구스텐부르크의 아우구스테 빅토리아 (위키데이터)",
+   "wd": [
+    "Q57621",
+    "Q161247"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_hohenzollern",
+    "person": "故 독일 황태자 빌헬름"
+   },
+   "b": {
+    "entity": "hx_hohenzollern",
+    "person": "故 루이 페르디난트 폰 프로이센"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "독일 황태자 빌헬름의 아들 루이 페르디난트 폰 프로이센 (위키데이터)",
+   "wd": [
+    "Q57621",
+    "Q311442"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "albrecht",
+    "person": "테오 알브레히트"
+   },
+   "b": {
+    "entity": "albrecht",
+    "person": "故 Berthold Albrecht"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "테오 알브레히트의 아들 Berthold Albrecht (위키데이터)",
+   "wd": [
+    "Q57771",
+    "Q655637"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Helga Susanne Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마그다 괴벨스의 딸 Helga Susanne Goebbels (위키데이터)",
+   "wd": [
+    "Q57202",
+    "Q18566023"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Hildegard Traudel Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마그다 괴벨스의 딸 Hildegard Traudel Goebbels (위키데이터)",
+   "wd": [
+    "Q57202",
+    "Q18566050"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "family",
+   "a": {
+    "entity": "albrecht",
+    "person": "테오 알브레히트"
+   },
+   "b": {
+    "entity": "albrecht",
+    "person": "Theo Albrecht Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "테오 알브레히트의 아들 Theo Albrecht Jr. (위키데이터)",
+   "wd": [
+    "Q57771",
+    "Q18704846"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Helmut Christian Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마그다 괴벨스의 아들 Helmut Christian Goebbels (위키데이터)",
+   "wd": [
+    "Q57202",
+    "Q21459886"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Holdine Kathrin Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마그다 괴벨스의 딸 Holdine Kathrin Goebbels (위키데이터)",
+   "wd": [
+    "Q57202",
+    "Q21460156"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Heidrun Elisabeth Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마그다 괴벨스의 딸 Heidrun Elisabeth Goebbels (위키데이터)",
+   "wd": [
+    "Q57202",
+    "Q48926402"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 마그다 괴벨스"
+   },
+   "b": {
+    "entity": "hx_goebbels",
+    "person": "故 Hedwig Johanna Goebbels"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마그다 괴벨스의 딸 Hedwig Johanna Goebbels (위키데이터)",
+   "wd": [
+    "Q57202",
+    "Q48926409"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "故 Heinrich Thyssen"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "故 August Thyssen"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Heinrich Thyssen의 아버지 August Thyssen (위키데이터)",
+   "wd": [
+    "Q65299",
+    "Q64349"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "hx_weizsacker",
+    "person": "Ernst Ulrich von Weizsäcker"
+   },
+   "b": {
+    "entity": "hx_weizsacker",
+    "person": "故 카를 프리드리히 폰 바이츠제커"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ernst Ulrich von Weizsäcker의 아버지 카를 프리드리히 폰 바이츠제커 (위키데이터)",
+   "wd": [
+    "Q67039",
+    "Q65350"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 귄터 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 헤르베르트 크반트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "귄터 크반트의 아들 헤르베르트 크반트 (위키데이터)",
+   "wd": [
+    "Q63043",
+    "Q72524"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "siemens",
+    "person": "故 카를 프리드리히 폰 지멘스"
+   },
+   "b": {
+    "entity": "siemens",
+    "person": "故 Ernst von Siemens"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 프리드리히 폰 지멘스의 아들 Ernst von Siemens (위키데이터)",
+   "wd": [
+    "Q69181",
+    "Q78339"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "family",
+   "a": {
+    "entity": "hx_kohl",
+    "person": "故 하넬로레 콜"
+   },
+   "b": {
+    "entity": "hx_kohl",
+    "person": "발터 콜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하넬로레 콜의 아들 발터 콜 (위키데이터)",
+   "wd": [
+    "Q68743",
+    "Q112607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_krupp",
+    "person": "故 Bertha Krupp"
+   },
+   "b": {
+    "entity": "hx_krupp",
+    "person": "故 구스타프 크루프 폰 보흘렌 운트 할바흐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bertha Krupp와(과) 구스타프 크루프 폰 보흘렌 운트 할바흐는 부부 (위키데이터)",
+   "wd": [
+    "Q66505",
+    "Q155871"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "故 Heinrich Thyssen"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "故 한스 하인리히 티센보르네미차"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Heinrich Thyssen의 아들 한스 하인리히 티센보르네미차 (위키데이터)",
+   "wd": [
+    "Q65299",
+    "Q670075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "marriage",
+   "a": {
+    "entity": "quandt",
+    "person": "故 요한나 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 헤르베르트 크반트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한나 크반트와 헤르베르트 크반트는 부부 (위키데이터)",
+   "wd": [
+    "Q75882",
+    "Q72524"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "슈테판 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 헤르베르트 크반트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "슈테판 크반트의 아버지 헤르베르트 크반트 (위키데이터)",
+   "wd": [
+    "Q75900",
+    "Q72524"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "슈테판 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "故 요한나 크반트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "슈테판 크반트의 어머니 요한나 크반트 (위키데이터)",
+   "wd": [
+    "Q75900",
+    "Q75882"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 오토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐의 아버지 오스트리아 황태자 오토 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q76343"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "marriage",
+   "a": {
+    "entity": "porsche",
+    "person": "페르디난트 피에히"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "故 Louise Piëch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 피에히와 Louise Piëch는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q78713",
+    "Q85636"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "故 페리 포르셰"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "볼프강 포르셰"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페리 포르셰의 아들 볼프강 포르셰 (위키데이터)",
+   "wd": [
+    "Q78769",
+    "Q97002"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "marriage",
+   "a": {
+    "entity": "springer",
+    "person": "프리데 슈프링거"
+   },
+   "b": {
+    "entity": "springer",
+    "person": "故 악셀 스프링거"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프리데 슈프링거와 악셀 스프링거는 부부 (위키데이터)",
+   "wd": [
+    "Q84823",
+    "Q216183"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 헤르베르트 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "주자네 클라텐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헤르베르트 크반트의 딸 주자네 클라텐 (위키데이터)",
+   "wd": [
+    "Q72524",
+    "Q289590"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "family",
+   "a": {
+    "entity": "quandt",
+    "person": "故 요한나 크반트"
+   },
+   "b": {
+    "entity": "quandt",
+    "person": "주자네 클라텐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "요한나 크반트의 딸 주자네 클라텐 (위키데이터)",
+   "wd": [
+    "Q75882",
+    "Q289590"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "family",
+   "a": {
+    "entity": "porsche",
+    "person": "페르디난트 피에히"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "故 Anton Piëch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "페르디난트 피에히의 아버지 Anton Piëch (위키데이터)",
+   "wd": [
+    "Q78713",
+    "Q592879"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "페르디난트 즈보니미르 합스부르크로트링겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐의 아들 페르디난트 즈보니미르 합스부르크로트링겐 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q1032270"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "프란체스카 티센보르네미차"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐과 프란체스카 티센보르네미차는 부부 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q1276954"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "엘레오노레 폰 합스부르크로트링겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐의 딸 엘레오노레 폰 합스부르크로트링겐 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q8951675"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "카를 합스부르크로트링겐"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "글로리아 폰 합스부르크로트링겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를 합스부르크로트링겐의 딸 글로리아 폰 합스부르크로트링겐 (위키데이터)",
+   "wd": [
+    "Q78515",
+    "Q75767925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "family",
+   "a": {
+    "entity": "schaeffler",
+    "person": "Georg F. W. Schaeffler"
+   },
+   "b": {
+    "entity": "schaeffler",
+    "person": "Maria-Elisabeth Schaeffler"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Georg F. W. Schaeffler의 어머니 Maria-Elisabeth Schaeffler (위키데이터)",
+   "wd": [
+    "Q17574882",
+    "Q86208"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "marriage",
+   "a": {
+    "entity": "merz",
+    "person": "샤를로테 메르츠"
+   },
+   "b": {
+    "entity": "merz",
+    "person": "프리드리히 메르츠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를로테 메르츠와 프리드리히 메르츠는 부부 (위키데이터)",
+   "wd": [
+    "Q132801694",
+    "Q566257"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "故 Georg Heinrich Thyssen-Bornemisza"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "故 한스 하인리히 티센보르네미차"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Georg Heinrich Thyssen-Bornemisza의 아버지 한스 하인리히 티센보르네미차 (위키데이터)",
+   "wd": [
+    "Q61744458",
+    "Q670075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx083",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "프란체스카 티센보르네미차"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "페르디난트 즈보니미르 합스부르크로트링겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란체스카 티센보르네미차의 아들 페르디난트 즈보니미르 합스부르크로트링겐 (위키데이터)",
+   "wd": [
+    "Q1276954",
+    "Q1032270"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx084",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "프란체스카 티센보르네미차"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "엘레오노레 폰 합스부르크로트링겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란체스카 티센보르네미차의 딸 엘레오노레 폰 합스부르크로트링겐 (위키데이터)",
+   "wd": [
+    "Q1276954",
+    "Q8951675"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx085",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "프란체스카 티센보르네미차"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "글로리아 폰 합스부르크로트링겐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란체스카 티센보르네미차의 딸 글로리아 폰 합스부르크로트링겐 (위키데이터)",
+   "wd": [
+    "Q1276954",
+    "Q75767925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx086",
+   "type": "family",
+   "a": {
+    "entity": "hx_habsburg",
+    "person": "故 오스트리아 황태자 루돌프"
+   },
+   "b": {
+    "entity": "hx_habsburg",
+    "person": "故 바이에른의 엘리자베트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오스트리아 황태자 루돌프의 어머니 바이에른의 엘리자베트 (위키데이터)",
+   "wd": [
+    "Q152923",
+    "Q150782"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx087",
+   "type": "family",
+   "a": {
+    "entity": "hx_brandt",
+    "person": "마티아스 브란트"
+   },
+   "b": {
+    "entity": "hx_brandt",
+    "person": "故 루트 브란트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마티아스 브란트의 어머니 루트 브란트 (위키데이터)",
+   "wd": [
+    "Q123309",
+    "Q462355"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx088",
+   "type": "marriage",
+   "a": {
+    "entity": "porsche",
+    "person": "故 Louise Piëch"
+   },
+   "b": {
+    "entity": "porsche",
+    "person": "故 Anton Piëch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Louise Piëch와(과) Anton Piëch는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q85636",
+    "Q592879"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx089",
+   "type": "family",
+   "a": {
+    "entity": "mohn",
+    "person": "Liz Mohn"
+   },
+   "b": {
+    "entity": "mohn",
+    "person": "Brigitte Mohn"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Liz Mohn의 딸 Brigitte Mohn (위키데이터)",
+   "wd": [
+    "Q108859",
+    "Q916529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx090",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "故 한스 하인리히 티센보르네미차"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "카르멘 세르베라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "한스 하인리히 티센보르네미차와 카르멘 세르베라는 부부 (위키데이터)",
+   "wd": [
+    "Q670075",
+    "Q433144"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx091",
+   "type": "family",
+   "a": {
+    "entity": "hx_thyssen",
+    "person": "프란체스카 티센보르네미차"
+   },
+   "b": {
+    "entity": "hx_thyssen",
+    "person": "故 한스 하인리히 티센보르네미차"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프란체스카 티센보르네미차의 아버지 한스 하인리히 티센보르네미차 (위키데이터)",
+   "wd": [
+    "Q1276954",
+    "Q670075"
+   ],
+   "hist": 1
+  }
+ ]
 }

@@ -990,6 +990,5546 @@
    "status": "current",
    "source": "wiki_intel",
    "note": "CHIPS법 보조금을 지분으로 바꿈"
+  },
+  {
+   "id": "hx001",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_clinton",
+    "person": "힐러리 클린턴"
+   },
+   "b": {
+    "entity": "hx_clinton",
+    "person": "빌 클린턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "힐러리 클린턴과 빌 클린턴은 부부 (위키데이터)",
+   "wd": [
+    "Q6294",
+    "Q1124"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_obama",
+    "person": "버락 오바마"
+   },
+   "b": {
+    "entity": "hx_obama",
+    "person": "미셸 오바마"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "버락 오바마와 미셸 오바마는 부부 (위키데이터)",
+   "wd": [
+    "Q76",
+    "Q13133"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "조지 W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 W. 부시의 아버지 조지 H. W. 부시 (위키데이터)",
+   "wd": [
+    "Q207",
+    "Q23505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 프랭클린 D. 루스벨트"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 엘리너 루스벨트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랭클린 D. 루스벨트와 엘리너 루스벨트는 부부 (위키데이터)",
+   "wd": [
+    "Q8007",
+    "Q83396"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bush",
+    "person": "조지 W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "로라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 W. 부시와 로라는 부부 (위키데이터)",
+   "wd": [
+    "Q207",
+    "Q152019"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "조지 W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "제나 부시 헤이거"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 W. 부시의 딸 제나 부시 헤이거 (위키데이터)",
+   "wd": [
+    "Q207",
+    "Q153481"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "조지 W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 바버라 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 W. 부시의 어머니 바버라 부시 (위키데이터)",
+   "wd": [
+    "Q207",
+    "Q190628"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_clinton",
+    "person": "빌 클린턴"
+   },
+   "b": {
+    "entity": "hx_clinton",
+    "person": "첼시 클린턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 클린턴의 딸 첼시 클린턴 (위키데이터)",
+   "wd": [
+    "Q1124",
+    "Q229671"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_clinton",
+    "person": "힐러리 클린턴"
+   },
+   "b": {
+    "entity": "hx_clinton",
+    "person": "첼시 클린턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "힐러리 클린턴의 딸 첼시 클린턴 (위키데이터)",
+   "wd": [
+    "Q6294",
+    "Q229671"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "아널드 슈워제네거"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "마리아 슈라이버"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "아널드 슈워제네거와 마리아 슈라이버는 부부 (위키데이터)",
+   "wd": [
+    "Q2685",
+    "Q230654"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_biden",
+    "person": "조 바이든"
+   },
+   "b": {
+    "entity": "hx_biden",
+    "person": "질 바이든"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조 바이든과 질 바이든은 부부 (위키데이터)",
+   "wd": [
+    "Q6279",
+    "Q235349"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "이방카 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프의 딸 이방카 트럼프 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q239411"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 프랭클린 D. 루스벨트"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 프랭클린 D. 루스벨트 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랭클린 D. 루스벨트의 아들 프랭클린 D. 루스벨트 주니어 (위키데이터)",
+   "wd": [
+    "Q8007",
+    "Q275876"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 데이비드 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데이비드 록펠러의 어머니 애비 올드리치 록펠러 (위키데이터)",
+   "wd": [
+    "Q11239",
+    "Q306870"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 프랭클린 D. 루스벨트"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 제임스 루스벨트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랭클린 D. 루스벨트의 아들 제임스 루스벨트 (위키데이터)",
+   "wd": [
+    "Q8007",
+    "Q359797"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 데이비드 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데이비드 록펠러의 아버지 존 D. 록펠러 주니어 (위키데이터)",
+   "wd": [
+    "Q11239",
+    "Q363984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "멜라니아 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프와 멜라니아 트럼프는 부부 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q432473"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "故 메리 맥스웰 게이츠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 게이츠의 어머니 메리 맥스웰 게이츠 (위키데이터)",
+   "wd": [
+    "Q5284",
+    "Q454928"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "marriage",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "frenchgates",
+    "person": "멀린다 게이츠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 게이츠와 멀린다 게이츠는 부부 (위키데이터)",
+   "wd": [
+    "Q5284",
+    "Q463877"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "헨리 포드"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 Edsel Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헨리 포드의 아들 Edsel Ford (위키데이터)",
+   "wd": [
+    "Q8768",
+    "Q552844"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_obama",
+    "person": "버락 오바마"
+   },
+   "b": {
+    "entity": "hx_obama",
+    "person": "故 버락 오바마 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "버락 오바마의 아버지 버락 오바마 시니어 (위키데이터)",
+   "wd": [
+    "Q76",
+    "Q649593"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "故 빌 게이츠 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 게이츠의 아버지 빌 게이츠 시니어 (위키데이터)",
+   "wd": [
+    "Q5284",
+    "Q684014"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_obama",
+    "person": "버락 오바마"
+   },
+   "b": {
+    "entity": "hx_obama",
+    "person": "故 스탠리 앤 던햄"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "버락 오바마의 어머니 스탠리 앤 던햄 (위키데이터)",
+   "wd": [
+    "Q76",
+    "Q766106"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_biden",
+    "person": "조 바이든"
+   },
+   "b": {
+    "entity": "hx_biden",
+    "person": "故 보 바이든"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조 바이든의 아들 보 바이든 (위키데이터)",
+   "wd": [
+    "Q6279",
+    "Q813332"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "아널드 슈워제네거"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "패트릭 슈워제네거"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아널드 슈워제네거의 아들 패트릭 슈워제네거 (위키데이터)",
+   "wd": [
+    "Q2685",
+    "Q901541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프의 아버지 프레드 트럼프 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q3752663"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_biden",
+    "person": "조 바이든"
+   },
+   "b": {
+    "entity": "hx_biden",
+    "person": "헌터 바이든"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조 바이든의 아들 헌터 바이든 (위키데이터)",
+   "wd": [
+    "Q6279",
+    "Q5944264"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "marriage",
+   "a": {
+    "entity": "ford",
+    "person": "헨리 포드"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 Clara Bryant Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "헨리 포드와 Clara Bryant Ford는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q8768",
+    "Q22285470"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 메리 앤 매클라우드 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프의 어머니 메리 앤 매클라우드 트럼프 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q22952511"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "Jennifer Katherine Gates"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 게이츠의 딸 Jennifer Katherine Gates (위키데이터)",
+   "wd": [
+    "Q5284",
+    "Q23011254"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "Phoebe Adele Gates"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 게이츠의 딸 Phoebe Adele Gates (위키데이터)",
+   "wd": [
+    "Q5284",
+    "Q23011256"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "gates",
+    "person": "빌 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "Rory John Gates"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 게이츠의 아들 Rory John Gates (위키데이터)",
+   "wd": [
+    "Q5284",
+    "Q23011257"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_biden",
+    "person": "조 바이든"
+   },
+   "b": {
+    "entity": "hx_biden",
+    "person": "애슐리 바이든"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조 바이든의 딸 애슐리 바이든 (위키데이터)",
+   "wd": [
+    "Q6279",
+    "Q97588420"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "캐럴라인 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐럴라인 케네디의 아버지 존 F. 케네디 (위키데이터)",
+   "wd": [
+    "Q230303",
+    "Q9696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_adams",
+    "person": "故 애비게일 애덤스"
+   },
+   "b": {
+    "entity": "hx_adams",
+    "person": "故 존 애덤스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비게일 애덤스와 존 애덤스는 부부 (위키데이터)",
+   "wd": [
+    "Q206191",
+    "Q11806"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_adams",
+    "person": "故 애비게일 애덤스"
+   },
+   "b": {
+    "entity": "hx_adams",
+    "person": "故 존 퀸시 애덤스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비게일 애덤스의 아들 존 퀸시 애덤스 (위키데이터)",
+   "wd": [
+    "Q206191",
+    "Q11816"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "故 이바나 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "이바나 트럼프와 도널드 트럼프는 부부 (위키데이터)",
+   "wd": [
+    "Q242351",
+    "Q22686"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 바버라 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바버라 부시와 조지 H. W. 부시는 부부 (위키데이터)",
+   "wd": [
+    "Q190628",
+    "Q23505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "marriage",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 에델 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로버트 F. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에델 케네디와 로버트 F. 케네디는 부부 (위키데이터)",
+   "wd": [
+    "Q258661",
+    "Q25310"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_onassis",
+    "person": "故 Christina Onassis"
+   },
+   "b": {
+    "entity": "hx_onassis",
+    "person": "Athina Onassis"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Christina Onassis의 딸 Athina Onassis (위키데이터)",
+   "wd": [
+    "Q241812",
+    "Q154294"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_onassis",
+    "person": "故 애리스토틀 오나시스"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애리스토틀 오나시스와 재클린 케네디 오나시스는 부부 (위키데이터)",
+   "wd": [
+    "Q180455",
+    "Q165421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "캐럴라인 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐럴라인 케네디의 어머니 재클린 케네디 오나시스 (위키데이터)",
+   "wd": [
+    "Q230303",
+    "Q165421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_onassis",
+    "person": "故 Christina Onassis"
+   },
+   "b": {
+    "entity": "hx_onassis",
+    "person": "故 애리스토틀 오나시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Christina Onassis의 아버지 애리스토틀 오나시스 (위키데이터)",
+   "wd": [
+    "Q241812",
+    "Q180455"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 바버라 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "젭 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바버라 부시의 아들 젭 부시 (위키데이터)",
+   "wd": [
+    "Q190628",
+    "Q221997"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 이바나 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "이방카 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이바나 트럼프의 딸 이방카 트럼프 (위키데이터)",
+   "wd": [
+    "Q242351",
+    "Q239411"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 글로리아 밴더빌트"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "앤더슨 쿠퍼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "글로리아 밴더빌트의 아들 앤더슨 쿠퍼 (위키데이터)",
+   "wd": [
+    "Q264730",
+    "Q316997"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 바버라 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "닐 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바버라 부시의 아들 닐 부시 (위키데이터)",
+   "wd": [
+    "Q190628",
+    "Q320829"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 에델 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "로버트 F. 케네디 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에델 케네디의 아들 로버트 F. 케네디 주니어 (위키데이터)",
+   "wd": [
+    "Q258661",
+    "Q1352872"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 바버라 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "마빈 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바버라 부시의 아들 마빈 부시 (위키데이터)",
+   "wd": [
+    "Q190628",
+    "Q1375345"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 Consuelo Vanderbilt"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 윌리엄 키섬 밴더빌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Consuelo Vanderbilt의 아버지 윌리엄 키섬 밴더빌트 (위키데이터)",
+   "wd": [
+    "Q265898",
+    "Q1812538"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 글로리아 밴더빌트"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 Reginald Claypoole Vanderbilt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "글로리아 밴더빌트의 아버지 Reginald Claypoole Vanderbilt (위키데이터)",
+   "wd": [
+    "Q264730",
+    "Q2010288"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 이바나 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "도널드 트럼프 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이바나 트럼프의 아들 도널드 트럼프 주니어 (위키데이터)",
+   "wd": [
+    "Q242351",
+    "Q3713655"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 이바나 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "에릭 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이바나 트럼프의 아들 에릭 트럼프 (위키데이터)",
+   "wd": [
+    "Q242351",
+    "Q3731533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_clinton",
+    "person": "첼시 클린턴"
+   },
+   "b": {
+    "entity": "hx_clinton",
+    "person": "마크 메즈빈스키"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "첼시 클린턴과 마크 메즈빈스키는 부부 (위키데이터)",
+   "wd": [
+    "Q229671",
+    "Q15142858"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "이방카 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "Arabella Rose Kushner"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이방카 트럼프의 딸 Arabella Rose Kushner (위키데이터)",
+   "wd": [
+    "Q239411",
+    "Q23000820"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "이방카 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "Joseph Frederick Kushner"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이방카 트럼프의 아들 Joseph Frederick Kushner (위키데이터)",
+   "wd": [
+    "Q239411",
+    "Q23000821"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "이방카 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "Theodore James Kushner"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이방카 트럼프의 아들 Theodore James Kushner (위키데이터)",
+   "wd": [
+    "Q239411",
+    "Q23647575"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디 주니어"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디 주니어의 아버지 존 F. 케네디 (위키데이터)",
+   "wd": [
+    "Q316064",
+    "Q9696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "넬슨 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러의 아들 넬슨 록펠러 (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q11237"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 프랭클린 D. 루스벨트 주니어"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 엘리너 루스벨트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랭클린 D. 루스벨트 주니어의 어머니 엘리너 루스벨트 (위키데이터)",
+   "wd": [
+    "Q275876",
+    "Q83396"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디 주니어"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디 주니어의 어머니 재클린 케네디 오나시스 (위키데이터)",
+   "wd": [
+    "Q316064",
+    "Q165421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "마리아 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 딸 마리아 슈라이버 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q230654"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "marriage",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "故 사전트 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버와 사전트 슈라이버는 부부 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q317248"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "marriage",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러와 존 D. 록펠러 주니어는 부부 (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q363984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "marriage",
+   "a": {
+    "entity": "walton",
+    "person": "크리스티 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "故 존 T. 월턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티 월턴과 존 T. 월턴은 부부 (위키데이터)",
+   "wd": [
+    "Q297765",
+    "Q484669"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "앨리스 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "故 샘 월턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앨리스 월턴의 아버지 샘 월턴 (위키데이터)",
+   "wd": [
+    "Q289571",
+    "Q497827"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 코넬리어스 밴더빌트"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 윌리엄 헨리 밴더빌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코넬리어스 밴더빌트의 아들 윌리엄 헨리 밴더빌트 (위키데이터)",
+   "wd": [
+    "Q313721",
+    "Q578647"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 윈스럽 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러의 아들 윈스럽 록펠러 (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q878708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "hx_aldrich",
+    "person": "故 넬슨 W. 앨드리치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러의 아버지 넬슨 W. 앨드리치 (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q927573"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 로런스 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러의 아들 로런스 록펠러 (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q932272"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 Gertrude Vanderbilt Whitney"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Cornelius Vanderbilt Whitney"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gertrude Vanderbilt Whitney의 아들 Cornelius Vanderbilt Whitney (위키데이터)",
+   "wd": [
+    "Q271910",
+    "Q973000"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러의 아들 존 D. 록펠러 3세 (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q1699735"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 Gertrude Vanderbilt Whitney"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 코닐리어스 밴더빌트 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gertrude Vanderbilt Whitney의 아버지 코닐리어스 밴더빌트 2세 (위키데이터)",
+   "wd": [
+    "Q271910",
+    "Q2708289"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 Gertrude Vanderbilt Whitney"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Harry Payne Whitney"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gertrude Vanderbilt Whitney와(과) Harry Payne Whitney는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q271910",
+    "Q3127887"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "보비 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 아들 보비 슈라이버 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q3436301"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "티머시 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 아들 티머시 슈라이버 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q3529079"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 Gertrude Vanderbilt Whitney"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Alice Claypoole Gwynne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gertrude Vanderbilt Whitney의 어머니 Alice Claypoole Gwynne (위키데이터)",
+   "wd": [
+    "Q271910",
+    "Q4725780"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "앤서니 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 아들 앤서니 슈라이버 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q4773467"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 유니스 케네디 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "마크 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니스 케네디 슈라이버의 아들 마크 슈라이버 (위키데이터)",
+   "wd": [
+    "Q272908",
+    "Q6769708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "크리스티 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "Lukas Walton"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스티 월턴의 아들 Lukas Walton (위키데이터)",
+   "wd": [
+    "Q297765",
+    "Q21872814"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx083",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 애비 올드리치 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 Abigail Pearce Truman Chapman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애비 올드리치 록펠러의 어머니 Abigail Pearce Truman Chapman (위키데이터)",
+   "wd": [
+    "Q306870",
+    "Q96217122"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx084",
+   "type": "family",
+   "a": {
+    "entity": "hx_adams",
+    "person": "故 찰스 프랜시스 애덤스 시니어"
+   },
+   "b": {
+    "entity": "hx_adams",
+    "person": "故 존 퀸시 애덤스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰스 프랜시스 애덤스 시니어의 아버지 존 퀸시 애덤스 (위키데이터)",
+   "wd": [
+    "Q75174",
+    "Q11816"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx085",
+   "type": "family",
+   "a": {
+    "entity": "hx_morgan",
+    "person": "故 존 피어폰 모건"
+   },
+   "b": {
+    "entity": "hx_morgan",
+    "person": "故 J. P. Morgan Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 피어폰 모건의 아들 J. P. Morgan Jr. (위키데이터)",
+   "wd": [
+    "Q54168",
+    "Q174774"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx086",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "젭 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 H. W. 부시의 아들 젭 부시 (위키데이터)",
+   "wd": [
+    "Q23505",
+    "Q221997"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx087",
+   "type": "marriage",
+   "a": {
+    "entity": "cheney",
+    "person": "딕 체니"
+   },
+   "b": {
+    "entity": "cheney",
+    "person": "린 체니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "딕 체니와 린 체니는 부부 (위키데이터)",
+   "wd": [
+    "Q48259",
+    "Q234992"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx088",
+   "type": "marriage",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "제리 홀"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "루퍼트 머독과 제리 홀은 부부 (위키데이터)",
+   "wd": [
+    "Q53944",
+    "Q239476"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx089",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "닐 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 H. W. 부시의 아들 닐 부시 (위키데이터)",
+   "wd": [
+    "Q23505",
+    "Q320829"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx090",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 프레스콧 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 H. W. 부시의 아버지 프레스콧 부시 (위키데이터)",
+   "wd": [
+    "Q23505",
+    "Q324742"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx091",
+   "type": "family",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 엘리너 루스벨트"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 제임스 루스벨트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리너 루스벨트의 아들 제임스 루스벨트 (위키데이터)",
+   "wd": [
+    "Q83396",
+    "Q359797"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx092",
+   "type": "family",
+   "a": {
+    "entity": "hx_adams",
+    "person": "故 찰스 프랜시스 애덤스 시니어"
+   },
+   "b": {
+    "entity": "hx_adams",
+    "person": "故 헨리 애덤스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰스 프랜시스 애덤스 시니어의 아들 헨리 애덤스 (위키데이터)",
+   "wd": [
+    "Q75174",
+    "Q458390"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx093",
+   "type": "family",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "James Murdoch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루퍼트 머독의 아들 James Murdoch (위키데이터)",
+   "wd": [
+    "Q53944",
+    "Q471851"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx094",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "故 엘리자베스 테일러"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "故 Conrad Hilton Jr."
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 테일러와 Conrad Hilton Jr.는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q34851",
+    "Q1126952"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx095",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "마빈 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 H. W. 부시의 아들 마빈 부시 (위키데이터)",
+   "wd": [
+    "Q23505",
+    "Q1375345"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx096",
+   "type": "family",
+   "a": {
+    "entity": "hx_harrison",
+    "person": "故 벤저민 해리슨"
+   },
+   "b": {
+    "entity": "hx_harrison",
+    "person": "故 존 스콧 해리슨"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벤저민 해리슨의 아버지 존 스콧 해리슨 (위키데이터)",
+   "wd": [
+    "Q35678",
+    "Q1701703"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx097",
+   "type": "marriage",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "웬디 덩"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "루퍼트 머독과 웬디 덩은 부부 (위키데이터)",
+   "wd": [
+    "Q53944",
+    "Q2213516"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx098",
+   "type": "family",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "Elisabeth Murdoch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루퍼트 머독의 딸 Elisabeth Murdoch (위키데이터)",
+   "wd": [
+    "Q53944",
+    "Q3051101"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx099",
+   "type": "family",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "故 Keith Murdoch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루퍼트 머독의 아버지 Keith Murdoch (위키데이터)",
+   "wd": [
+    "Q53944",
+    "Q3132687"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx100",
+   "type": "family",
+   "a": {
+    "entity": "murdoch",
+    "person": "루퍼트 머독"
+   },
+   "b": {
+    "entity": "murdoch",
+    "person": "래클런 머독"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루퍼트 머독의 아들 래클런 머독 (위키데이터)",
+   "wd": [
+    "Q53944",
+    "Q3215817"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx101",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "에릭 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프의 아들 에릭 트럼프 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q3731533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx102",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 조지 H. W. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 도러시 워커 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 H. W. 부시의 어머니 도러시 워커 부시 (위키데이터)",
+   "wd": [
+    "Q23505",
+    "Q4100648"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx103",
+   "type": "family",
+   "a": {
+    "entity": "hx_morgan",
+    "person": "故 존 피어폰 모건"
+   },
+   "b": {
+    "entity": "hx_morgan",
+    "person": "故 Junius Spencer Morgan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 피어폰 모건의 아버지 Junius Spencer Morgan (위키데이터)",
+   "wd": [
+    "Q54168",
+    "Q4118236"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx104",
+   "type": "family",
+   "a": {
+    "entity": "cheney",
+    "person": "딕 체니"
+   },
+   "b": {
+    "entity": "liz_cheney",
+    "person": "엘리자베스 체니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "딕 체니의 딸 엘리자베스 체니 (위키데이터)",
+   "wd": [
+    "Q48259",
+    "Q5362573"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx105",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "티파니 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프의 딸 티파니 트럼프 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q12071552"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx106",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "배런 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도널드 트럼프의 아들 배런 트럼프 (위키데이터)",
+   "wd": [
+    "Q22686",
+    "Q23000814"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx107",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "故 사전트 슈라이버"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "마리아 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사전트 슈라이버의 딸 마리아 슈라이버 (위키데이터)",
+   "wd": [
+    "Q317248",
+    "Q230654"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx108",
+   "type": "marriage",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "털룰라 라일리"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "일론 머스크와 털룰라 라일리는 부부 (위키데이터)",
+   "wd": [
+    "Q317521",
+    "Q269309"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx109",
+   "type": "family",
+   "a": {
+    "entity": "hx_getty",
+    "person": "故 존 폴 게티 주니어"
+   },
+   "b": {
+    "entity": "hx_getty",
+    "person": "故 진 폴 게티"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 폴 게티 주니어의 아버지 진 폴 게티 (위키데이터)",
+   "wd": [
+    "Q328424",
+    "Q318591"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx110",
+   "type": "family",
+   "a": {
+    "entity": "hx_sulzberger",
+    "person": "故 Arthur Hays Sulzberger"
+   },
+   "b": {
+    "entity": "hx_sulzberger",
+    "person": "故 Arthur Ochs Sulzberger"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Arthur Hays Sulzberger의 아들 Arthur Ochs Sulzberger (위키데이터)",
+   "wd": [
+    "Q324527",
+    "Q323342"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx111",
+   "type": "family",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "故 콘래드 힐턴"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "故 배런 힐턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘래드 힐턴의 아들 배런 힐턴 (위키데이터)",
+   "wd": [
+    "Q324956",
+    "Q808971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx112",
+   "type": "family",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "故 콘래드 힐턴"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "故 Conrad Hilton Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "콘래드 힐턴의 아들 Conrad Hilton Jr. (위키데이터)",
+   "wd": [
+    "Q324956",
+    "Q1126952"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx113",
+   "type": "family",
+   "a": {
+    "entity": "hx_getty",
+    "person": "故 존 폴 게티 주니어"
+   },
+   "b": {
+    "entity": "hx_getty",
+    "person": "故 존 폴 게티 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 폴 게티 주니어의 아들 존 폴 게티 3세 (위키데이터)",
+   "wd": [
+    "Q328424",
+    "Q1361260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx114",
+   "type": "family",
+   "a": {
+    "entity": "hx_getty",
+    "person": "故 존 폴 게티 주니어"
+   },
+   "b": {
+    "entity": "hx_getty",
+    "person": "Mark Getty"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 폴 게티 주니어의 아들 Mark Getty (위키데이터)",
+   "wd": [
+    "Q328424",
+    "Q1474270"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx115",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 Alfred Gwynne Vanderbilt"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 코닐리어스 밴더빌트 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alfred Gwynne Vanderbilt의 아버지 코닐리어스 밴더빌트 2세 (위키데이터)",
+   "wd": [
+    "Q321781",
+    "Q2708289"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx116",
+   "type": "family",
+   "a": {
+    "entity": "hx_sulzberger",
+    "person": "故 Arthur Ochs Sulzberger"
+   },
+   "b": {
+    "entity": "hx_sulzberger",
+    "person": "Arthur Ochs Sulzberger Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Arthur Ochs Sulzberger의 아들 Arthur Ochs Sulzberger Jr. (위키데이터)",
+   "wd": [
+    "Q323342",
+    "Q2865275"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx117",
+   "type": "family",
+   "a": {
+    "entity": "hx_getty",
+    "person": "故 진 폴 게티"
+   },
+   "b": {
+    "entity": "hx_getty",
+    "person": "Gordon Getty"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "진 폴 게티의 아들 Gordon Getty (위키데이터)",
+   "wd": [
+    "Q318591",
+    "Q3110901"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx118",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "故 사전트 슈라이버"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "보비 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사전트 슈라이버의 아들 보비 슈라이버 (위키데이터)",
+   "wd": [
+    "Q317248",
+    "Q3436301"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx119",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "故 사전트 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "티머시 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사전트 슈라이버의 아들 티머시 슈라이버 (위키데이터)",
+   "wd": [
+    "Q317248",
+    "Q3529079"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx120",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 Alfred Gwynne Vanderbilt"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Alice Claypoole Gwynne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alfred Gwynne Vanderbilt의 어머니 Alice Claypoole Gwynne (위키데이터)",
+   "wd": [
+    "Q321781",
+    "Q4725780"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx121",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "故 사전트 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "앤서니 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사전트 슈라이버의 아들 앤서니 슈라이버 (위키데이터)",
+   "wd": [
+    "Q317248",
+    "Q4773467"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx122",
+   "type": "marriage",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "저스틴 머스크"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "일론 머스크와 저스틴 머스크는 부부 (위키데이터)",
+   "wd": [
+    "Q317521",
+    "Q6318376"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx123",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "故 사전트 슈라이버"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "마크 슈라이버"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사전트 슈라이버의 아들 마크 슈라이버 (위키데이터)",
+   "wd": [
+    "Q317248",
+    "Q6769708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx124",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "메이 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "일론 머스크의 어머니 메이 머스크 (위키데이터)",
+   "wd": [
+    "Q317521",
+    "Q24007468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx125",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "일론 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "에롤 그레이엄 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "일론 머스크의 아버지 에롤 그레이엄 머스크 (위키데이터)",
+   "wd": [
+    "Q317521",
+    "Q35723119"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx126",
+   "type": "family",
+   "a": {
+    "entity": "hx_sulzberger",
+    "person": "故 Arthur Ochs Sulzberger"
+   },
+   "b": {
+    "entity": "hx_sulzberger",
+    "person": "故 Iphigene Ochs Sulzberger"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Arthur Ochs Sulzberger의 어머니 Iphigene Ochs Sulzberger (위키데이터)",
+   "wd": [
+    "Q323342",
+    "Q79630052"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx127",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sulzberger",
+    "person": "故 Arthur Hays Sulzberger"
+   },
+   "b": {
+    "entity": "hx_sulzberger",
+    "person": "故 Iphigene Ochs Sulzberger"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Arthur Hays Sulzberger와(과) Iphigene Ochs Sulzberger는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q324527",
+    "Q79630052"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx128",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "넬슨 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 D. 록펠러 주니어의 아들 넬슨 록펠러 (위키데이터)",
+   "wd": [
+    "Q363984",
+    "Q11237"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx129",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "존 D. 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 D. 록펠러 주니어의 아버지 존 D. 록펠러 (위키데이터)",
+   "wd": [
+    "Q363984",
+    "Q160278"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx130",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 패트리샤 케네디 로퍼드"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "패트리샤 케네디 로퍼드의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q432694",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx131",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 패트리샤 케네디 로퍼드"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "패트리샤 케네디 로퍼드의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q432694",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx132",
+   "type": "marriage",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 패트리샤 케네디 로퍼드"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 피터 로퍼드"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "패트리샤 케네디 로퍼드와 피터 로퍼드는 부부 (위키데이터)",
+   "wd": [
+    "Q432694",
+    "Q345517"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx133",
+   "type": "family",
+   "a": {
+    "entity": "hx_astor",
+    "person": "故 존 제이콥 애스터 4세"
+   },
+   "b": {
+    "entity": "hx_astor",
+    "person": "故 Vincent Astor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 제이콥 애스터 4세의 아들 Vincent Astor (위키데이터)",
+   "wd": [
+    "Q430672",
+    "Q632812"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx134",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_astor",
+    "person": "故 Brooke Astor"
+   },
+   "b": {
+    "entity": "hx_astor",
+    "person": "故 Vincent Astor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Brooke Astor와(과) Vincent Astor는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q437088",
+    "Q632812"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx135",
+   "type": "marriage",
+   "a": {
+    "entity": "gates",
+    "person": "故 메리 맥스웰 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "故 빌 게이츠 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메리 맥스웰 게이츠와 빌 게이츠 시니어는 부부 (위키데이터)",
+   "wd": [
+    "Q454928",
+    "Q684014"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx136",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 윈스럽 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 D. 록펠러 주니어의 아들 윈스럽 록펠러 (위키데이터)",
+   "wd": [
+    "Q363984",
+    "Q878708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx137",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 로런스 록펠러"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 D. 록펠러 주니어의 아들 로런스 록펠러 (위키데이터)",
+   "wd": [
+    "Q363984",
+    "Q932272"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx138",
+   "type": "family",
+   "a": {
+    "entity": "hx_astor",
+    "person": "故 존 제이콥 애스터 4세"
+   },
+   "b": {
+    "entity": "hx_astor",
+    "person": "故 Caroline Schermerhorn Astor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 제이콥 애스터 4세의 어머니 Caroline Schermerhorn Astor (위키데이터)",
+   "wd": [
+    "Q430672",
+    "Q1044554"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx139",
+   "type": "family",
+   "a": {
+    "entity": "hx_kochfam",
+    "person": "故 Fred C. Koch"
+   },
+   "b": {
+    "entity": "koch",
+    "person": "찰스 코크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Fred C. Koch의 아들 찰스 코크 (위키데이터)",
+   "wd": [
+    "Q338986",
+    "Q1066551"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx140",
+   "type": "family",
+   "a": {
+    "entity": "hx_kochfam",
+    "person": "故 Fred C. Koch"
+   },
+   "b": {
+    "entity": "hx_kochfam",
+    "person": "故 데이비드 코크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Fred C. Koch의 아들 데이비드 코크 (위키데이터)",
+   "wd": [
+    "Q338986",
+    "Q1174641"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx141",
+   "type": "family",
+   "a": {
+    "entity": "hx_mellon",
+    "person": "故 앤드루 멜런"
+   },
+   "b": {
+    "entity": "hx_mellon",
+    "person": "故 폴 멜런"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앤드루 멜런의 아들 폴 멜런 (위키데이터)",
+   "wd": [
+    "Q446858",
+    "Q1542805"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx142",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 주니어"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 D. 록펠러 주니어의 아들 존 D. 록펠러 3세 (위키데이터)",
+   "wd": [
+    "Q363984",
+    "Q1699735"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx143",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mccormick",
+    "person": "故 Medill McCormick"
+   },
+   "b": {
+    "entity": "hx_mccormick",
+    "person": "故 루스 해나 매코믹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Medill McCormick와(과) 루스 해나 매코믹은 부부 (위키데이터)",
+   "wd": [
+    "Q436272",
+    "Q2177707"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx144",
+   "type": "family",
+   "a": {
+    "entity": "hx_graham",
+    "person": "故 캐서린 그레이엄"
+   },
+   "b": {
+    "entity": "hx_graham",
+    "person": "Donald E. Graham"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐서린 그레이엄의 아들 Donald E. Graham (위키데이터)",
+   "wd": [
+    "Q435203",
+    "Q5294282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx145",
+   "type": "family",
+   "a": {
+    "entity": "hx_kochfam",
+    "person": "故 Fred C. Koch"
+   },
+   "b": {
+    "entity": "hx_kochfam",
+    "person": "故 Frederick R. Koch"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Fred C. Koch의 아들 Frederick R. Koch (위키데이터)",
+   "wd": [
+    "Q338986",
+    "Q5498590"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx146",
+   "type": "family",
+   "a": {
+    "entity": "hx_mellon",
+    "person": "故 앤드루 멜런"
+   },
+   "b": {
+    "entity": "hx_mellon",
+    "person": "故 Thomas Mellon"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앤드루 멜런의 아버지 Thomas Mellon (위키데이터)",
+   "wd": [
+    "Q446858",
+    "Q7792376"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx147",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "멜라니아 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "배런 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "멜라니아 트럼프의 아들 배런 트럼프 (위키데이터)",
+   "wd": [
+    "Q432473",
+    "Q23000814"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx148",
+   "type": "family",
+   "a": {
+    "entity": "hx_sulzberger",
+    "person": "故 아돌프 옥스"
+   },
+   "b": {
+    "entity": "hx_sulzberger",
+    "person": "故 Iphigene Ochs Sulzberger"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아돌프 옥스의 딸 Iphigene Ochs Sulzberger (위키데이터)",
+   "wd": [
+    "Q365489",
+    "Q79630052"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx149",
+   "type": "family",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 앨리스 루스벨트 롱워스"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 시어도어 루스벨트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앨리스 루스벨트 롱워스의 아버지 시어도어 루스벨트 (위키데이터)",
+   "wd": [
+    "Q2836665",
+    "Q33866"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx150",
+   "type": "family",
+   "a": {
+    "entity": "hx_hunt",
+    "person": "클라크 헌트"
+   },
+   "b": {
+    "entity": "hx_hunt",
+    "person": "故 러마 헌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클라크 헌트의 아버지 러마 헌트 (위키데이터)",
+   "wd": [
+    "Q2224610",
+    "Q187912"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx151",
+   "type": "family",
+   "a": {
+    "entity": "hx_mars",
+    "person": "故 Forrest Mars Sr."
+   },
+   "b": {
+    "entity": "hx_mars",
+    "person": "Jacqueline Mars"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Forrest Mars Sr.의 딸 Jacqueline Mars (위키데이터)",
+   "wd": [
+    "Q2578399",
+    "Q463398"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx152",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 앨리스 루스벨트 롱워스"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 니컬러스 롱워스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앨리스 루스벨트 롱워스와 니컬러스 롱워스는 부부 (위키데이터)",
+   "wd": [
+    "Q2836665",
+    "Q465874"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx153",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 조지 워싱턴 밴더빌트 2세"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 윌리엄 헨리 밴더빌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 워싱턴 밴더빌트 2세의 아버지 윌리엄 헨리 밴더빌트 (위키데이터)",
+   "wd": [
+    "Q2056147",
+    "Q578647"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx154",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 코닐리어스 밴더빌트 2세"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 윌리엄 헨리 밴더빌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코닐리어스 밴더빌트 2세의 아버지 윌리엄 헨리 밴더빌트 (위키데이터)",
+   "wd": [
+    "Q2708289",
+    "Q578647"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx155",
+   "type": "family",
+   "a": {
+    "entity": "hx_taft",
+    "person": "故 찰스 펠프스 태프트"
+   },
+   "b": {
+    "entity": "hx_taft",
+    "person": "故 앨폰소 태프트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰스 펠프스 태프트의 아버지 앨폰소 태프트 (위키데이터)",
+   "wd": [
+    "Q1065770",
+    "Q637949"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx156",
+   "type": "family",
+   "a": {
+    "entity": "hx_mars",
+    "person": "故 Forrest Mars Sr."
+   },
+   "b": {
+    "entity": "hx_mars",
+    "person": "John Franklyn Mars"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Forrest Mars Sr.의 아들 John Franklyn Mars (위키데이터)",
+   "wd": [
+    "Q2578399",
+    "Q1278705"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx157",
+   "type": "family",
+   "a": {
+    "entity": "hx_mars",
+    "person": "故 Forrest Mars Sr."
+   },
+   "b": {
+    "entity": "hx_mars",
+    "person": "故 Forrest Mars Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Forrest Mars Sr.의 아들 Forrest Mars Jr. (위키데이터)",
+   "wd": [
+    "Q2578399",
+    "Q1395404"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx158",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 코닐리어스 밴더빌트 2세"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 Reginald Claypoole Vanderbilt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코닐리어스 밴더빌트 2세의 아들 Reginald Claypoole Vanderbilt (위키데이터)",
+   "wd": [
+    "Q2708289",
+    "Q2010288"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx159",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 코닐리어스 밴더빌트 2세"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Alice Claypoole Gwynne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "코닐리어스 밴더빌트 2세와 Alice Claypoole Gwynne는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q2708289",
+    "Q4725780"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx160",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 존 헤이 휘트니"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Betsey Cushing Roosevelt Whitney"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 헤이 휘트니와 Betsey Cushing Roosevelt Whitney는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q2918336",
+    "Q4898231"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx161",
+   "type": "family",
+   "a": {
+    "entity": "hx_sulzberger",
+    "person": "Arthur Ochs Sulzberger Jr."
+   },
+   "b": {
+    "entity": "hx_sulzberger",
+    "person": "A. G. Sulzberger"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Arthur Ochs Sulzberger Jr.의 아들 A. G. Sulzberger (위키데이터)",
+   "wd": [
+    "Q2865275",
+    "Q24743245"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx162",
+   "type": "family",
+   "a": {
+    "entity": "hx_taft",
+    "person": "故 로버트 태프트"
+   },
+   "b": {
+    "entity": "hx_taft",
+    "person": "故 윌리엄 하워드 태프트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로버트 태프트의 아버지 윌리엄 하워드 태프트 (위키데이터)",
+   "wd": [
+    "Q519730",
+    "Q35648"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx163",
+   "type": "family",
+   "a": {
+    "entity": "hx_taft",
+    "person": "故 앨폰소 태프트"
+   },
+   "b": {
+    "entity": "hx_taft",
+    "person": "故 윌리엄 하워드 태프트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앨폰소 태프트의 아들 윌리엄 하워드 태프트 (위키데이터)",
+   "wd": [
+    "Q637949",
+    "Q35648"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx164",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디 주니어"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지프 P. 케네디 주니어의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q505178",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx165",
+   "type": "family",
+   "a": {
+    "entity": "hx_hearst",
+    "person": "故 조지 허스트"
+   },
+   "b": {
+    "entity": "hx_hearst",
+    "person": "故 윌리엄 랜돌프 허스트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 허스트의 아들 윌리엄 랜돌프 허스트 (위키데이터)",
+   "wd": [
+    "Q561826",
+    "Q294931"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx166",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디 주니어"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지프 P. 케네디 주니어의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q505178",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx167",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "故 존 T. 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "故 샘 월턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 T. 월턴의 아버지 샘 월턴 (위키데이터)",
+   "wd": [
+    "Q484669",
+    "Q497827"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx168",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 Edsel Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 Henry Ford II"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edsel Ford의 아들 Henry Ford II (위키데이터)",
+   "wd": [
+    "Q552844",
+    "Q516858"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx169",
+   "type": "family",
+   "a": {
+    "entity": "hx_hunt",
+    "person": "故 넬슨 벙커 헌트"
+   },
+   "b": {
+    "entity": "hx_hunt",
+    "person": "故 H. L. 헌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "넬슨 벙커 헌트의 아버지 H. L. 헌트 (위키데이터)",
+   "wd": [
+    "Q711333",
+    "Q719679"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx170",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_obama",
+    "person": "故 버락 오바마 시니어"
+   },
+   "b": {
+    "entity": "hx_obama",
+    "person": "故 스탠리 앤 던햄"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "버락 오바마 시니어와 스탠리 앤 던햄은 부부 (위키데이터)",
+   "wd": [
+    "Q649593",
+    "Q766106"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx171",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 Edsel Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 William Clay Ford Sr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edsel Ford의 아들 William Clay Ford Sr. (위키데이터)",
+   "wd": [
+    "Q552844",
+    "Q1679715"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx172",
+   "type": "family",
+   "a": {
+    "entity": "lauder",
+    "person": "로널드 로더"
+   },
+   "b": {
+    "entity": "lauder",
+    "person": "Aerin Lauder"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로널드 로더의 딸 Aerin Lauder (위키데이터)",
+   "wd": [
+    "Q699565",
+    "Q16211813"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx173",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "故 존 T. 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "Lukas Walton"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 T. 월턴의 아들 Lukas Walton (위키데이터)",
+   "wd": [
+    "Q484669",
+    "Q21872814"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx174",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 Edsel Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 Clara Bryant Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edsel Ford의 어머니 Clara Bryant Ford (위키데이터)",
+   "wd": [
+    "Q552844",
+    "Q22285470"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx175",
+   "type": "family",
+   "a": {
+    "entity": "frenchgates",
+    "person": "멀린다 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "Jennifer Katherine Gates"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "멀린다 게이츠의 딸 Jennifer Katherine Gates (위키데이터)",
+   "wd": [
+    "Q463877",
+    "Q23011254"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx176",
+   "type": "family",
+   "a": {
+    "entity": "frenchgates",
+    "person": "멀린다 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "Phoebe Adele Gates"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "멀린다 게이츠의 딸 Phoebe Adele Gates (위키데이터)",
+   "wd": [
+    "Q463877",
+    "Q23011256"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx177",
+   "type": "family",
+   "a": {
+    "entity": "frenchgates",
+    "person": "멀린다 게이츠"
+   },
+   "b": {
+    "entity": "gates",
+    "person": "Rory John Gates"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "멀린다 게이츠의 아들 Rory John Gates (위키데이터)",
+   "wd": [
+    "Q463877",
+    "Q23011257"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx178",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 Edsel Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 Benson Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edsel Ford의 아들 Benson Ford (위키데이터)",
+   "wd": [
+    "Q552844",
+    "Q75787646"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx179",
+   "type": "family",
+   "a": {
+    "entity": "berkshire",
+    "person": "하워드 그레이엄 버핏"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "워런 버핏"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하워드 그레이엄 버핏의 아버지 워런 버핏 (위키데이터)",
+   "wd": [
+    "Q4079744",
+    "Q47213"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx180",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "조지 P. 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "젭 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 P. 부시의 아버지 젭 부시 (위키데이터)",
+   "wd": [
+    "Q3101841",
+    "Q221997"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx181",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 도러시 워커 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 프레스콧 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "도러시 워커 부시와 프레스콧 부시는 부부 (위키데이터)",
+   "wd": [
+    "Q4100648",
+    "Q324742"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx182",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 메리앤 트럼프 배리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레드 트럼프의 딸 메리앤 트럼프 배리 (위키데이터)",
+   "wd": [
+    "Q3752663",
+    "Q736223"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx183",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 Harry Payne Whitney"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Cornelius Vanderbilt Whitney"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Harry Payne Whitney의 아들 Cornelius Vanderbilt Whitney (위키데이터)",
+   "wd": [
+    "Q3127887",
+    "Q973000"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx184",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildus",
+    "person": "故 Harry Payne Whitney"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 윌리엄 콜린스 휘트니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Harry Payne Whitney의 아버지 윌리엄 콜린스 휘트니 (위키데이터)",
+   "wd": [
+    "Q3127887",
+    "Q1352222"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx185",
+   "type": "family",
+   "a": {
+    "entity": "berkshire",
+    "person": "하워드 그레이엄 버핏"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "故 수전 버핏"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하워드 그레이엄 버핏의 어머니 수전 버핏 (위키데이터)",
+   "wd": [
+    "Q4079744",
+    "Q7647630"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx186",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 프레더릭 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레드 트럼프의 아버지 프레더릭 트럼프 (위키데이터)",
+   "wd": [
+    "Q3752663",
+    "Q21070387"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx187",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 메리 앤 매클라우드 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레드 트럼프와 메리 앤 매클라우드 트럼프는 부부 (위키데이터)",
+   "wd": [
+    "Q3752663",
+    "Q22952511"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx188",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레드 트럼프의 아들 프레드 트럼프 주니어 (위키데이터)",
+   "wd": [
+    "Q3752663",
+    "Q42682724"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx189",
+   "type": "family",
+   "a": {
+    "entity": "hx_edison",
+    "person": "故 찰스 에디슨"
+   },
+   "b": {
+    "entity": "hx_edison",
+    "person": "故 토머스 에디슨"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰스 에디슨의 아버지 토머스 에디슨 (위키데이터)",
+   "wd": [
+    "Q881295",
+    "Q8743"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx190",
+   "type": "family",
+   "a": {
+    "entity": "berkshire",
+    "person": "故 Howard Buffett"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "워런 버핏"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Howard Buffett의 아들 워런 버핏 (위키데이터)",
+   "wd": [
+    "Q723488",
+    "Q47213"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx191",
+   "type": "family",
+   "a": {
+    "entity": "hx_hunt",
+    "person": "故 H. L. 헌트"
+   },
+   "b": {
+    "entity": "hx_hunt",
+    "person": "故 러마 헌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "H. L. 헌트의 아들 러마 헌트 (위키데이터)",
+   "wd": [
+    "Q719679",
+    "Q187912"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx192",
+   "type": "family",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "故 배런 힐턴"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "리처드 힐턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "배런 힐턴의 아들 리처드 힐턴 (위키데이터)",
+   "wd": [
+    "Q808971",
+    "Q948705"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx193",
+   "type": "family",
+   "a": {
+    "entity": "hx_obama",
+    "person": "故 스탠리 앤 던햄"
+   },
+   "b": {
+    "entity": "hx_obama",
+    "person": "마야 수토로응"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스탠리 앤 던햄의 딸 마야 수토로응 (위키데이터)",
+   "wd": [
+    "Q766106",
+    "Q4382677"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx194",
+   "type": "family",
+   "a": {
+    "entity": "hx_hunt",
+    "person": "故 H. L. 헌트"
+   },
+   "b": {
+    "entity": "hx_hunt",
+    "person": "레이 리 헌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "H. L. 헌트의 아들 레이 리 헌트 (위키데이터)",
+   "wd": [
+    "Q719679",
+    "Q7297744"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx195",
+   "type": "family",
+   "a": {
+    "entity": "devos",
+    "person": "Erik Prince"
+   },
+   "b": {
+    "entity": "devos",
+    "person": "故 Edgar Prince"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Erik Prince의 아버지 Edgar Prince (위키데이터)",
+   "wd": [
+    "Q749887",
+    "Q20685182"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx196",
+   "type": "family",
+   "a": {
+    "entity": "hx_biden",
+    "person": "애슐리 바이든"
+   },
+   "b": {
+    "entity": "hx_biden",
+    "person": "질 바이든"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "애슐리 바이든의 어머니 질 바이든 (위키데이터)",
+   "wd": [
+    "Q97588420",
+    "Q235349"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx197",
+   "type": "family",
+   "a": {
+    "entity": "devos",
+    "person": "故 Edgar Prince"
+   },
+   "b": {
+    "entity": "devos",
+    "person": "베치 디보스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edgar Prince의 딸 베치 디보스 (위키데이터)",
+   "wd": [
+    "Q20685182",
+    "Q4898286"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx198",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "에롤 그레이엄 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "킴발 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에롤 그레이엄 머스크의 아들 킴발 머스크 (위키데이터)",
+   "wd": [
+    "Q35723119",
+    "Q6409751"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx199",
+   "type": "family",
+   "a": {
+    "entity": "berkshire",
+    "person": "피터 버핏"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "故 수전 버핏"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피터 버핏의 어머니 수전 버핏 (위키데이터)",
+   "wd": [
+    "Q7173047",
+    "Q7647630"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx200",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "에롤 그레이엄 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "토스카 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에롤 그레이엄 머스크의 딸 토스카 머스크 (위키데이터)",
+   "wd": [
+    "Q35723119",
+    "Q7827568"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx201",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프 주니어"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 메리 앤 매클라우드 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레드 트럼프 주니어의 어머니 메리 앤 매클라우드 트럼프 (위키데이터)",
+   "wd": [
+    "Q42682724",
+    "Q22952511"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx202",
+   "type": "marriage",
+   "a": {
+    "entity": "musk",
+    "person": "에롤 그레이엄 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "메이 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에롤 그레이엄 머스크와 메이 머스크는 부부 (위키데이터)",
+   "wd": [
+    "Q35723119",
+    "Q24007468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx203",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 프레드 트럼프 주니어"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "메리 L. 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레드 트럼프 주니어의 딸 메리 L. 트럼프 (위키데이터)",
+   "wd": [
+    "Q42682724",
+    "Q96475328"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx204",
+   "type": "family",
+   "a": {
+    "entity": "berkshire",
+    "person": "피터 버핏"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "워런 버핏"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피터 버핏의 아버지 워런 버핏 (위키데이터)",
+   "wd": [
+    "Q7173047",
+    "Q47213"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx205",
+   "type": "family",
+   "a": {
+    "entity": "liz_cheney",
+    "person": "엘리자베스 체니"
+   },
+   "b": {
+    "entity": "cheney",
+    "person": "린 체니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 체니의 어머니 린 체니 (위키데이터)",
+   "wd": [
+    "Q5362573",
+    "Q234992"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx206",
+   "type": "family",
+   "a": {
+    "entity": "pritzker",
+    "person": "故 Abram Nicholas Pritzker"
+   },
+   "b": {
+    "entity": "pritzker",
+    "person": "故 제이 프리츠커"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Abram Nicholas Pritzker의 아들 제이 프리츠커 (위키데이터)",
+   "wd": [
+    "Q4669377",
+    "Q1378735"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx207",
+   "type": "family",
+   "a": {
+    "entity": "devos",
+    "person": "딕 디보스"
+   },
+   "b": {
+    "entity": "devos",
+    "person": "故 리치 디보스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "딕 디보스의 아버지 리치 디보스 (위키데이터)",
+   "wd": [
+    "Q5272818",
+    "Q1395520"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx208",
+   "type": "marriage",
+   "a": {
+    "entity": "devos",
+    "person": "딕 디보스"
+   },
+   "b": {
+    "entity": "devos",
+    "person": "베치 디보스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "딕 디보스와 베치 디보스는 부부 (위키데이터)",
+   "wd": [
+    "Q5272818",
+    "Q4898286"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx209",
+   "type": "family",
+   "a": {
+    "entity": "pritzker",
+    "person": "故 Abram Nicholas Pritzker"
+   },
+   "b": {
+    "entity": "pritzker",
+    "person": "故 Robert Pritzker"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Abram Nicholas Pritzker의 아들 Robert Pritzker (위키데이터)",
+   "wd": [
+    "Q4669377",
+    "Q7349046"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx210",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "킴발 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "메이 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "킴발 머스크의 어머니 메이 머스크 (위키데이터)",
+   "wd": [
+    "Q6409751",
+    "Q24007468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx211",
+   "type": "family",
+   "a": {
+    "entity": "hx_adams",
+    "person": "故 존 퀸시 애덤스"
+   },
+   "b": {
+    "entity": "hx_adams",
+    "person": "故 존 애덤스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 퀸시 애덤스의 아버지 존 애덤스 (위키데이터)",
+   "wd": [
+    "Q11816",
+    "Q11806"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx212",
+   "type": "marriage",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디와 재클린 케네디 오나시스는 부부 (위키데이터)",
+   "wd": [
+    "Q9696",
+    "Q165421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx213",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q9696",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx214",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로버트 F. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로버트 F. 케네디의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q25310",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx215",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 존 F. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q9696",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx216",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로버트 F. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로버트 F. 케네디의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q25310",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx217",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로버트 F. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "로버트 F. 케네디 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로버트 F. 케네디의 아들 로버트 F. 케네디 주니어 (위키데이터)",
+   "wd": [
+    "Q25310",
+    "Q1352872"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx218",
+   "type": "family",
+   "a": {
+    "entity": "hx_harrison",
+    "person": "故 윌리엄 헨리 해리슨"
+   },
+   "b": {
+    "entity": "hx_harrison",
+    "person": "故 존 스콧 해리슨"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 헨리 해리슨의 아들 존 스콧 해리슨 (위키데이터)",
+   "wd": [
+    "Q11869",
+    "Q1701703"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx219",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "제나 부시 헤이거"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "로라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제나 부시 헤이거의 어머니 로라 (위키데이터)",
+   "wd": [
+    "Q153481",
+    "Q152019"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx220",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 에드워드 M. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드워드 M. 케네디의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q134549",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx221",
+   "type": "family",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "패리스 힐턴"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "캐시 힐턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "패리스 힐턴의 어머니 캐시 힐턴 (위키데이터)",
+   "wd": [
+    "Q47899",
+    "Q269846"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx222",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 에드워드 M. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드워드 M. 케네디의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q134549",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx223",
+   "type": "family",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 시어도어 루스벨트"
+   },
+   "b": {
+    "entity": "hx_roosevelt",
+    "person": "故 시어도어 루스벨트 주니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시어도어 루스벨트의 아들 시어도어 루스벨트 주니어 (위키데이터)",
+   "wd": [
+    "Q33866",
+    "Q449894"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx224",
+   "type": "family",
+   "a": {
+    "entity": "hx_astor",
+    "person": "故 존 제이컵 애스터"
+   },
+   "b": {
+    "entity": "hx_astor",
+    "person": "故 William Backhouse Astor Sr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 제이컵 애스터의 아들 William Backhouse Astor Sr. (위키데이터)",
+   "wd": [
+    "Q57423",
+    "Q870607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx225",
+   "type": "family",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "패리스 힐턴"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "리처드 힐턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "패리스 힐턴의 아버지 리처드 힐턴 (위키데이터)",
+   "wd": [
+    "Q47899",
+    "Q948705"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx226",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 에드워드 M. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "패트릭 J. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드워드 M. 케네디의 아들 패트릭 J. 케네디 (위키데이터)",
+   "wd": [
+    "Q134549",
+    "Q948920"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx227",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "b": {
+    "entity": "hx_bouvier",
+    "person": "故 John Vernou Bouvier III"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재클린 케네디 오나시스의 아버지 John Vernou Bouvier III (위키데이터)",
+   "wd": [
+    "Q165421",
+    "Q1776544"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx228",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Janet Lee Bouvier"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재클린 케네디 오나시스의 어머니 Janet Lee Bouvier (위키데이터)",
+   "wd": [
+    "Q165421",
+    "Q3097958"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx229",
+   "type": "marriage",
+   "a": {
+    "entity": "berkshire",
+    "person": "워런 버핏"
+   },
+   "b": {
+    "entity": "berkshire",
+    "person": "故 수전 버핏"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "워런 버핏과 수전 버핏은 부부 (위키데이터)",
+   "wd": [
+    "Q47213",
+    "Q7647630"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx230",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 캐슬린 캐번디시"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐슬린 캐번디시의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q268799",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx231",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 진 케네디 스미스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로즈 케네디의 딸 진 케네디 스미스 (위키데이터)",
+   "wd": [
+    "Q236540",
+    "Q272401"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx232",
+   "type": "marriage",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로즈 케네디와 조지프 P. 케네디는 부부 (위키데이터)",
+   "wd": [
+    "Q236540",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx233",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 캐슬린 캐번디시"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐슬린 캐번디시의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q268799",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx234",
+   "type": "family",
+   "a": {
+    "entity": "hx_shriver",
+    "person": "마리아 슈라이버"
+   },
+   "b": {
+    "entity": "hx_shriver",
+    "person": "패트릭 슈워제네거"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마리아 슈라이버의 아들 패트릭 슈워제네거 (위키데이터)",
+   "wd": [
+    "Q230654",
+    "Q901541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx235",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hilton",
+    "person": "캐시 힐턴"
+   },
+   "b": {
+    "entity": "hx_hilton",
+    "person": "리처드 힐턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐시 힐턴과 리처드 힐턴은 부부 (위키데이터)",
+   "wd": [
+    "Q269846",
+    "Q948705"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx236",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "b": {
+    "entity": "hx_fitzgerald",
+    "person": "故 존 프랜시스 피츠제럴드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로즈 케네디의 아버지 존 프랜시스 피츠제럴드 (위키데이터)",
+   "wd": [
+    "Q236540",
+    "Q966182"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx237",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Janet Auchincloss Rutherfurd"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재클린 케네디 오나시스와 Janet Auchincloss Rutherfurd는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q165421",
+    "Q10305226"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx238",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 로즈 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Mary Josephine Hannon"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로즈 케네디의 어머니 Mary Josephine Hannon (위키데이터)",
+   "wd": [
+    "Q236540",
+    "Q75326953"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx239",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 재클린 케네디 오나시스"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "James Lee Auchincloss"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재클린 케네디 오나시스와 James Lee Auchincloss는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q165421",
+    "Q75327206"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx240",
+   "type": "family",
+   "a": {
+    "entity": "kennedy",
+    "person": "故 조지프 P. 케네디"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 진 케네디 스미스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지프 P. 케네디의 딸 진 케네디 스미스 (위키데이터)",
+   "wd": [
+    "Q313696",
+    "Q272401"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx241",
+   "type": "family",
+   "a": {
+    "entity": "hx_bush",
+    "person": "故 프레스콧 부시"
+   },
+   "b": {
+    "entity": "hx_bush",
+    "person": "故 새뮤얼 P. 부시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레스콧 부시의 아버지 새뮤얼 P. 부시 (위키데이터)",
+   "wd": [
+    "Q324742",
+    "Q1376227"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx242",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "빌 포드"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "故 William Clay Ford Sr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 포드의 아버지 William Clay Ford Sr. (위키데이터)",
+   "wd": [
+    "Q321698",
+    "Q1679715"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx243",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 제이 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 존 D. 록펠러 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제이 록펠러의 아버지 존 D. 록펠러 3세 (위키데이터)",
+   "wd": [
+    "Q285102",
+    "Q1699735"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx244",
+   "type": "family",
+   "a": {
+    "entity": "hx_astor",
+    "person": "故 William Waldorf Astor"
+   },
+   "b": {
+    "entity": "hx_astor",
+    "person": "故 Waldorf Astor, 2nd Viscount Astor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Waldorf Astor의 아들 Waldorf Astor, 2nd Viscount Astor (위키데이터)",
+   "wd": [
+    "Q326229",
+    "Q2619726"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx245",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_roosevelt",
+    "person": "故 제임스 루스벨트"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Betsey Cushing Roosevelt Whitney"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "제임스 루스벨트와 Betsey Cushing Roosevelt Whitney는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q359797",
+    "Q4898231"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx246",
+   "type": "family",
+   "a": {
+    "entity": "hx_hearst",
+    "person": "故 윌리엄 랜돌프 허스트"
+   },
+   "b": {
+    "entity": "hx_hearst",
+    "person": "故 William Randolph Hearst Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 랜돌프 허스트의 아들 William Randolph Hearst Jr. (위키데이터)",
+   "wd": [
+    "Q294931",
+    "Q8017363"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx247",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "빌 포드"
+   },
+   "b": {
+    "entity": "hx_firestone",
+    "person": "故 Martha Firestone Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "빌 포드의 어머니 Martha Firestone Ford (위키데이터)",
+   "wd": [
+    "Q321698",
+    "Q18324601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx248",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "S. 롭슨 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "故 샘 월턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "S. 롭슨 월턴의 아버지 샘 월턴 (위키데이터)",
+   "wd": [
+    "Q736477",
+    "Q497827"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx249",
+   "type": "family",
+   "a": {
+    "entity": "walton",
+    "person": "짐 월턴"
+   },
+   "b": {
+    "entity": "walton",
+    "person": "故 샘 월턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "짐 월턴의 아버지 샘 월턴 (위키데이터)",
+   "wd": [
+    "Q741784",
+    "Q497827"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx250",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 윌리엄 헨리 밴더빌트"
+   },
+   "b": {
+    "entity": "hx_vanderbilt",
+    "person": "故 윌리엄 키섬 밴더빌트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윌리엄 헨리 밴더빌트의 아들 윌리엄 키섬 밴더빌트 (위키데이터)",
+   "wd": [
+    "Q578647",
+    "Q1812538"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx251",
+   "type": "family",
+   "a": {
+    "entity": "hx_mccormick",
+    "person": "故 마크 해나"
+   },
+   "b": {
+    "entity": "hx_mccormick",
+    "person": "故 루스 해나 매코믹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마크 해나의 딸 루스 해나 매코믹 (위키데이터)",
+   "wd": [
+    "Q509441",
+    "Q2177707"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx252",
+   "type": "family",
+   "a": {
+    "entity": "rockefeller",
+    "person": "故 윈스럽 록펠러"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 Winthrop Paul Rockefeller"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈스럽 록펠러의 아들 Winthrop Paul Rockefeller (위키데이터)",
+   "wd": [
+    "Q878708",
+    "Q8026578"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx253",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "故 메리앤 트럼프 배리"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "故 메리 앤 매클라우드 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메리앤 트럼프 배리의 어머니 메리 앤 매클라우드 트럼프 (위키데이터)",
+   "wd": [
+    "Q736223",
+    "Q22952511"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx254",
+   "type": "family",
+   "a": {
+    "entity": "hx_bouvier",
+    "person": "故 John Vernou Bouvier III"
+   },
+   "b": {
+    "entity": "hx_bouvier",
+    "person": "故 리 라지윌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "John Vernou Bouvier III의 딸 리 라지윌 (위키데이터)",
+   "wd": [
+    "Q1776544",
+    "Q1081523"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx255",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bouvier",
+    "person": "故 John Vernou Bouvier III"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Janet Lee Bouvier"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "John Vernou Bouvier III와(과) Janet Lee Bouvier는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1776544",
+    "Q3097958"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx256",
+   "type": "family",
+   "a": {
+    "entity": "pritzker",
+    "person": "故 제이 프리츠커"
+   },
+   "b": {
+    "entity": "pritzker",
+    "person": "Thomas Pritzker"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제이 프리츠커의 아들 Thomas Pritzker (위키데이터)",
+   "wd": [
+    "Q1378735",
+    "Q7793302"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx257",
+   "type": "marriage",
+   "a": {
+    "entity": "ford",
+    "person": "故 William Clay Ford Sr."
+   },
+   "b": {
+    "entity": "hx_firestone",
+    "person": "故 Martha Firestone Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Clay Ford Sr.와(과) Martha Firestone Ford는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1679715",
+    "Q18324601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx258",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 William Clay Ford Sr."
+   },
+   "b": {
+    "entity": "ford",
+    "person": "Martha Parke Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Clay Ford Sr.의 딸 Martha Parke Ford (위키데이터)",
+   "wd": [
+    "Q1679715",
+    "Q75787651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx259",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 William Clay Ford Sr."
+   },
+   "b": {
+    "entity": "ford",
+    "person": "Sheila Firestone Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Clay Ford Sr.의 딸 Sheila Firestone Ford (위키데이터)",
+   "wd": [
+    "Q1679715",
+    "Q75787652"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx260",
+   "type": "family",
+   "a": {
+    "entity": "ford",
+    "person": "故 William Clay Ford Sr."
+   },
+   "b": {
+    "entity": "ford",
+    "person": "Elizabeth Hudson Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Clay Ford Sr.의 딸 Elizabeth Hudson Ford (위키데이터)",
+   "wd": [
+    "Q1679715",
+    "Q75787657"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx261",
+   "type": "family",
+   "a": {
+    "entity": "hx_bouvier",
+    "person": "故 리 라지윌"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Janet Lee Bouvier"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리 라지윌의 어머니 Janet Lee Bouvier (위키데이터)",
+   "wd": [
+    "Q1081523",
+    "Q3097958"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx262",
+   "type": "family",
+   "a": {
+    "entity": "hx_aldrich",
+    "person": "故 넬슨 W. 앨드리치"
+   },
+   "b": {
+    "entity": "hx_aldrich",
+    "person": "故 Winthrop W. Aldrich"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "넬슨 W. 앨드리치의 아들 Winthrop W. Aldrich (위키데이터)",
+   "wd": [
+    "Q927573",
+    "Q8026589"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx263",
+   "type": "family",
+   "a": {
+    "entity": "hx_bouvier",
+    "person": "故 리 라지윌"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Janet Auchincloss Rutherfurd"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리 라지윌과 Janet Auchincloss Rutherfurd는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q1081523",
+    "Q10305226"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx264",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_fitzgerald",
+    "person": "故 존 프랜시스 피츠제럴드"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "故 Mary Josephine Hannon"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 프랜시스 피츠제럴드와 Mary Josephine Hannon는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q966182",
+    "Q75326953"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx265",
+   "type": "family",
+   "a": {
+    "entity": "hx_bouvier",
+    "person": "故 리 라지윌"
+   },
+   "b": {
+    "entity": "kennedy",
+    "person": "James Lee Auchincloss"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리 라지윌과 James Lee Auchincloss는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q1081523",
+    "Q75327206"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx266",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_aldrich",
+    "person": "故 넬슨 W. 앨드리치"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 Abigail Pearce Truman Chapman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "넬슨 W. 앨드리치와 Abigail Pearce Truman Chapman는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q927573",
+    "Q96217122"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx267",
+   "type": "marriage",
+   "a": {
+    "entity": "trump",
+    "person": "말라 메이플스"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "도널드 트럼프"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "말라 메이플스와 도널드 트럼프는 부부 (위키데이터)",
+   "wd": [
+    "Q2597050",
+    "Q22686"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx268",
+   "type": "family",
+   "a": {
+    "entity": "hx_vanderbilt",
+    "person": "故 Reginald Claypoole Vanderbilt"
+   },
+   "b": {
+    "entity": "hx_rothschildus",
+    "person": "故 Alice Claypoole Gwynne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Reginald Claypoole Vanderbilt의 어머니 Alice Claypoole Gwynne (위키데이터)",
+   "wd": [
+    "Q2010288",
+    "Q4725780"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx269",
+   "type": "family",
+   "a": {
+    "entity": "trump",
+    "person": "말라 메이플스"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "티파니 트럼프"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "말라 메이플스의 딸 티파니 트럼프 (위키데이터)",
+   "wd": [
+    "Q2597050",
+    "Q12071552"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx270",
+   "type": "family",
+   "a": {
+    "entity": "musk",
+    "person": "메이 머스크"
+   },
+   "b": {
+    "entity": "musk",
+    "person": "토스카 머스크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메이 머스크의 딸 토스카 머스크 (위키데이터)",
+   "wd": [
+    "Q24007468",
+    "Q7827568"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx271",
+   "type": "family",
+   "a": {
+    "entity": "kushner",
+    "person": "재러드 쿠슈너"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "Arabella Rose Kushner"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재러드 쿠슈너의 딸 Arabella Rose Kushner (위키데이터)",
+   "wd": [
+    "Q13628723",
+    "Q23000820"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx272",
+   "type": "family",
+   "a": {
+    "entity": "kushner",
+    "person": "재러드 쿠슈너"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "Joseph Frederick Kushner"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재러드 쿠슈너의 아들 Joseph Frederick Kushner (위키데이터)",
+   "wd": [
+    "Q13628723",
+    "Q23000821"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx273",
+   "type": "family",
+   "a": {
+    "entity": "kushner",
+    "person": "재러드 쿠슈너"
+   },
+   "b": {
+    "entity": "trump",
+    "person": "Theodore James Kushner"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "재러드 쿠슈너의 아들 Theodore James Kushner (위키데이터)",
+   "wd": [
+    "Q13628723",
+    "Q23647575"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx274",
+   "type": "family",
+   "a": {
+    "entity": "hx_firestone",
+    "person": "故 Martha Firestone Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "Martha Parke Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Martha Firestone Ford의 딸 Martha Parke Ford (위키데이터)",
+   "wd": [
+    "Q18324601",
+    "Q75787651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx275",
+   "type": "family",
+   "a": {
+    "entity": "hx_firestone",
+    "person": "故 Martha Firestone Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "Sheila Firestone Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Martha Firestone Ford의 딸 Sheila Firestone Ford (위키데이터)",
+   "wd": [
+    "Q18324601",
+    "Q75787652"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx276",
+   "type": "family",
+   "a": {
+    "entity": "hx_firestone",
+    "person": "故 Martha Firestone Ford"
+   },
+   "b": {
+    "entity": "ford",
+    "person": "Elizabeth Hudson Ford"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Martha Firestone Ford의 딸 Elizabeth Hudson Ford (위키데이터)",
+   "wd": [
+    "Q18324601",
+    "Q75787657"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx277",
+   "type": "family",
+   "a": {
+    "entity": "hx_aldrich",
+    "person": "故 Winthrop W. Aldrich"
+   },
+   "b": {
+    "entity": "rockefeller",
+    "person": "故 Abigail Pearce Truman Chapman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Winthrop W. Aldrich의 어머니 Abigail Pearce Truman Chapman (위키데이터)",
+   "wd": [
+    "Q8026589",
+    "Q96217122"
+   ],
+   "hist": 1
   }
  ]
 }

@@ -1,286 +1,1146 @@
 {
-"_doc": "이탈리아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "agnelli",
-"person": "잔니 아녤리"
-},
-"b": {
-"entity": "agnelli",
-"person": "수잔나 아녤리"
-},
-"status": "current",
-"source": "w_susanna",
-"note": "남매"
-},
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "agnelli",
-"person": "잔니 아녤리"
-},
-"b": {
-"entity": "senato",
-"person": "종신 상원의원(1991~2003)"
-},
-"status": "current",
-"source": "w_gianni",
-"note": "피아트 회장(1966~1996)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "agnelli",
-"person": "수잔나 아녤리"
-},
-"b": {
-"entity": "palazzochigi",
-"person": "외무장관(1995~1996)"
-},
-"status": "current",
-"source": "w_susanna",
-"note": "이탈리아 최초 여성 외무장관"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "agnelli",
-"person": "잔니 아녤리"
-},
-"b": {
-"entity": "agnelli",
-"person": "마르게리타 아녤리"
-},
-"status": "current",
-"source": "w_margherita",
-"note": "부녀"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "agnelli",
-"person": "마르게리타 아녤리"
-},
-"b": {
-"entity": "agnelli",
-"person": "알랭 엘칸"
-},
-"status": "divorced",
-"source": "w_margherita",
-"note": "1975년 결혼, 1981년 이혼. 아들이 존 엘칸"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "agnelli",
-"person": "마르게리타 아녤리"
-},
-"b": {
-"entity": "agnelli",
-"person": "존 엘칸"
-},
-"status": "current",
-"source": "w_elkann",
-"note": "모자. 존 엘칸은 엑소르 CEO·스텔란티스 회장. 상속을 놓고 법적 분쟁(보도)"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "berlusconi",
-"person": "실비오 베를루스코니"
-},
-"b": {
-"entity": "palazzochigi",
-"person": "총리(1994~1995, 2001~2006, 2008~2011)"
-},
-"status": "current",
-"source": "w_berlusconi",
-"note": "2023년 별세"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "berlusconi",
-"person": "실비오 베를루스코니"
-},
-"b": {
-"entity": "fi",
-"person": "전진이탈리아 창당(1994)"
-},
-"status": "current",
-"source": "w_berlusconi"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "berlusconi",
-"person": "실비오 베를루스코니"
-},
-"b": {
-"entity": "berlusconi",
-"person": "마리나 베를루스코니"
-},
-"status": "current",
-"source": "w_marina",
-"note": "부녀. 마리나는 핀인베스트·몬다도리 회장"
-},
-{
-"id": "f05",
-"type": "family",
-"a": {
-"entity": "berlusconi",
-"person": "실비오 베를루스코니"
-},
-"b": {
-"entity": "berlusconi",
-"person": "피에르실비오 베를루스코니"
-},
-"status": "current",
-"source": "w_marina",
-"note": "부자. 피에르실비오는 MFE CEO"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "meloni",
-"person": "조르자 멜로니"
-},
-"b": {
-"entity": "palazzochigi",
-"person": "총리(2022.10~)"
-},
-"status": "current",
-"source": "w_meloni"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "meloni",
-"person": "조르자 멜로니"
-},
-"b": {
-"entity": "fdi",
-"person": "이탈리아의 형제들 대표(2014~)"
-},
-"status": "current",
-"source": "w_meloni"
-},
-{
-"id": "pr01",
-"type": "partner",
-"a": {
-"entity": "berlusconi",
-"person": "실비오 베를루스코니"
-},
-"b": {
-"entity": "meloni",
-"person": "조르자 멜로니"
-},
-"status": "current",
-"source": "w_meloni",
-"note": "전진이탈리아가 멜로니 연립정부에 참여(2022~)"
-},
-{
-"id": "m02",
-"type": "marriage",
-"a": {
-"entity": "prada",
-"person": "미우치아 프라다"
-},
-"b": {
-"entity": "prada",
-"person": "파트리치오 베르텔리"
-},
-"status": "current",
-"source": "w_prada",
-"note": "1987년 결혼. 함께 프라다를 키움"
-},
-{
-"id": "m03",
-"type": "marriage",
-"a": {
-"entity": "caltagirone",
-"person": "아추라 칼타지로네"
-},
-"b": {
-"entity": "caltagirone",
-"person": "피에르 페르디난도 카시니"
-},
-"status": "divorced",
-"source": "w_casini",
-"note": "2007년 결혼, 이후 결별. 카시니는 하원의장(2001~2006)을 지낸 정치인"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "caltagirone",
-"person": "피에르 페르디난도 카시니"
-},
-"b": {
-"entity": "senato",
-"person": "상원의원(2013~)"
-},
-"status": "current",
-"source": "w_casini"
-},
-{
-"id": "pt08",
-"type": "party",
-"a": {
-"entity": "mef",
-"person": "경제재무부"
-},
-"b": {
-"entity": "palazzochigi",
-"person": "정부 부처"
-},
-"status": "current",
-"source": "w_cdp",
-"note": "CDP를 거쳐 에니·스남·테르나·포스테·핀칸티에리 지분 관리"
-},
-{
-"id": "f06",
-"type": "family",
-"a": {
-"entity": "delvecchio",
-"person": "레오나르도 델 베키오"
-},
-"b": {
-"entity": "delvecchio",
-"person": "레오나르도 마리아 델 베키오"
-},
-"status": "current",
-"source": "w_delvecchio",
-"note": "부자. 델핀 상속인 8명 중 1명"
-},
-{
-"id": "f07",
-"type": "family",
-"a": {
-"entity": "ferrero",
-"person": "미켈레 페레로"
-},
-"b": {
-"entity": "ferrero",
-"person": "조반니 페레로"
-},
-"status": "current",
-"source": "w_ferrero",
-"note": "부자. 조반니는 페레로 회장"
-}
-]
+ "_doc": "이탈리아 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "잔니 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "수잔나 아녤리"
+   },
+   "status": "current",
+   "source": "w_susanna",
+   "note": "남매"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "agnelli",
+    "person": "잔니 아녤리"
+   },
+   "b": {
+    "entity": "senato",
+    "person": "종신 상원의원(1991~2003)"
+   },
+   "status": "current",
+   "source": "w_gianni",
+   "note": "피아트 회장(1966~1996)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "agnelli",
+    "person": "수잔나 아녤리"
+   },
+   "b": {
+    "entity": "palazzochigi",
+    "person": "외무장관(1995~1996)"
+   },
+   "status": "current",
+   "source": "w_susanna",
+   "note": "이탈리아 최초 여성 외무장관"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "잔니 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "마르게리타 아녤리"
+   },
+   "status": "current",
+   "source": "w_margherita",
+   "note": "부녀"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "agnelli",
+    "person": "마르게리타 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "알랭 엘칸"
+   },
+   "status": "divorced",
+   "source": "w_margherita",
+   "note": "1975년 결혼, 1981년 이혼. 아들이 존 엘칸"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "마르게리타 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "존 엘칸"
+   },
+   "status": "current",
+   "source": "w_elkann",
+   "note": "모자. 존 엘칸은 엑소르 CEO·스텔란티스 회장. 상속을 놓고 법적 분쟁(보도)"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "palazzochigi",
+    "person": "총리(1994~1995, 2001~2006, 2008~2011)"
+   },
+   "status": "current",
+   "source": "w_berlusconi",
+   "note": "2023년 별세"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "fi",
+    "person": "전진이탈리아 창당(1994)"
+   },
+   "status": "current",
+   "source": "w_berlusconi"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "berlusconi",
+    "person": "마리나 베를루스코니"
+   },
+   "status": "current",
+   "source": "w_marina",
+   "note": "부녀. 마리나는 핀인베스트·몬다도리 회장"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "berlusconi",
+    "person": "피에르실비오 베를루스코니"
+   },
+   "status": "current",
+   "source": "w_marina",
+   "note": "부자. 피에르실비오는 MFE CEO"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "meloni",
+    "person": "조르자 멜로니"
+   },
+   "b": {
+    "entity": "palazzochigi",
+    "person": "총리(2022.10~)"
+   },
+   "status": "current",
+   "source": "w_meloni"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "meloni",
+    "person": "조르자 멜로니"
+   },
+   "b": {
+    "entity": "fdi",
+    "person": "이탈리아의 형제들 대표(2014~)"
+   },
+   "status": "current",
+   "source": "w_meloni"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "meloni",
+    "person": "조르자 멜로니"
+   },
+   "status": "current",
+   "source": "w_meloni",
+   "note": "전진이탈리아가 멜로니 연립정부에 참여(2022~)"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "prada",
+    "person": "미우치아 프라다"
+   },
+   "b": {
+    "entity": "prada",
+    "person": "파트리치오 베르텔리"
+   },
+   "status": "current",
+   "source": "w_prada",
+   "note": "1987년 결혼. 함께 프라다를 키움"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "caltagirone",
+    "person": "아추라 칼타지로네"
+   },
+   "b": {
+    "entity": "caltagirone",
+    "person": "피에르 페르디난도 카시니"
+   },
+   "status": "divorced",
+   "source": "w_casini",
+   "note": "2007년 결혼, 이후 결별. 카시니는 하원의장(2001~2006)을 지낸 정치인"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "caltagirone",
+    "person": "피에르 페르디난도 카시니"
+   },
+   "b": {
+    "entity": "senato",
+    "person": "상원의원(2013~)"
+   },
+   "status": "current",
+   "source": "w_casini"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "mef",
+    "person": "경제재무부"
+   },
+   "b": {
+    "entity": "palazzochigi",
+    "person": "정부 부처"
+   },
+   "status": "current",
+   "source": "w_cdp",
+   "note": "CDP를 거쳐 에니·스남·테르나·포스테·핀칸티에리 지분 관리"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "delvecchio",
+    "person": "레오나르도 델 베키오"
+   },
+   "b": {
+    "entity": "delvecchio",
+    "person": "레오나르도 마리아 델 베키오"
+   },
+   "status": "current",
+   "source": "w_delvecchio",
+   "note": "부자. 델핀 상속인 8명 중 1명"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "ferrero",
+    "person": "미켈레 페레로"
+   },
+   "b": {
+    "entity": "ferrero",
+    "person": "조반니 페레로"
+   },
+   "status": "current",
+   "source": "w_ferrero",
+   "note": "부자. 조반니는 페레로 회장"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 3세"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 Margherita of Savoy"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비토리오 에마누엘레 3세의 어머니 Margherita of Savoy (위키데이터)",
+   "wd": [
+    "Q150642",
+    "Q135631"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 움베르토 1세"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 Margherita of Savoy"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "움베르토 1세와 Margherita of Savoy는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q153688",
+    "Q135631"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 움베르토 1세"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "움베르토 1세의 아들 비토리오 에마누엘레 3세 (위키데이터)",
+   "wd": [
+    "Q153688",
+    "Q150642"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 움베르토 1세"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "움베르토 1세의 아버지 비토리오 에마누엘레 2세 (위키데이터)",
+   "wd": [
+    "Q153688",
+    "Q168691"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_medici",
+    "person": "故 레오 10세"
+   },
+   "b": {
+    "entity": "hx_medici",
+    "person": "故 로렌초 데 메디치"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레오 10세의 아버지 로렌초 데 메디치 (위키데이터)",
+   "wd": [
+    "Q49237",
+    "Q177854"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 벨기에의 마리아 이오세"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 움베르토 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벨기에의 마리아 이오세와 움베르토 2세는 부부 (위키데이터)",
+   "wd": [
+    "Q72919",
+    "Q187149"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_savoy",
+    "person": "故 비토리오 에마누엘레 3세"
+   },
+   "b": {
+    "entity": "hx_savoy",
+    "person": "故 움베르토 2세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "비토리오 에마누엘레 3세의 아들 움베르토 2세 (위키데이터)",
+   "wd": [
+    "Q150642",
+    "Q187149"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 베니토 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "故 에다 무솔리니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베니토 무솔리니의 딸 에다 무솔리니 (위키데이터)",
+   "wd": [
+    "Q23559",
+    "Q259934"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "marriage",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "berlusconi",
+    "person": "베로니카 라리오"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "실비오 베를루스코니와 베로니카 라리오는 부부 (위키데이터)",
+   "wd": [
+    "Q11860",
+    "Q268099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 베니토 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "故 로마노 무솔리니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베니토 무솔리니의 아들 로마노 무솔리니 (위키데이터)",
+   "wd": [
+    "Q23559",
+    "Q446421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 베니토 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "故 레이첼 무솔리니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베니토 무솔리니와 레이첼 무솔리니는 부부 (위키데이터)",
+   "wd": [
+    "Q23559",
+    "Q714884"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "berlusconi",
+    "person": "Pier Silvio Berlusconi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "실비오 베를루스코니의 아들 Pier Silvio Berlusconi (위키데이터)",
+   "wd": [
+    "Q11860",
+    "Q940243"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "안드레아 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "故 움베르토 아녤리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안드레아 아녤리의 아버지 움베르토 아녤리 (위키데이터)",
+   "wd": [
+    "Q138351",
+    "Q967846"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "berlusconi",
+    "person": "Barbara Berlusconi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "실비오 베를루스코니의 딸 Barbara Berlusconi (위키데이터)",
+   "wd": [
+    "Q11860",
+    "Q3634593"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 에다 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "故 갈레아초 치아노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에다 무솔리니와 갈레아초 치아노는 부부 (위키데이터)",
+   "wd": [
+    "Q259934",
+    "Q220105"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 에다 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "故 레이첼 무솔리니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에다 무솔리니의 어머니 레이첼 무솔리니 (위키데이터)",
+   "wd": [
+    "Q259934",
+    "Q714884"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "존 엘칸"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "Alain Elkann"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 엘칸의 아버지 Alain Elkann (위키데이터)",
+   "wd": [
+    "Q284011",
+    "Q1065346"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "ferrero",
+    "person": "故 Michele Ferrero"
+   },
+   "b": {
+    "entity": "ferrero",
+    "person": "故 Pietro Ferrero"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Michele Ferrero의 아버지 Pietro Ferrero (위키데이터)",
+   "wd": [
+    "Q251751",
+    "Q1296559"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "marriage",
+   "a": {
+    "entity": "prada",
+    "person": "미우치아 프라다"
+   },
+   "b": {
+    "entity": "prada",
+    "person": "Patrizio Bertelli"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미우치아 프라다와 Patrizio Bertelli는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q242342",
+    "Q2058209"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "berlusconi",
+    "person": "베로니카 라리오"
+   },
+   "b": {
+    "entity": "berlusconi",
+    "person": "Barbara Berlusconi"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베로니카 라리오의 딸 Barbara Berlusconi (위키데이터)",
+   "wd": [
+    "Q268099",
+    "Q3634593"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "ferrero",
+    "person": "故 Michele Ferrero"
+   },
+   "b": {
+    "entity": "ferrero",
+    "person": "Giovanni Ferrero"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Michele Ferrero의 아들 Giovanni Ferrero (위키데이터)",
+   "wd": [
+    "Q251751",
+    "Q3767222"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "marriage",
+   "a": {
+    "entity": "meloni",
+    "person": "아리안나 멜로니"
+   },
+   "b": {
+    "entity": "hx_lollobrigida",
+    "person": "프란체스코 롤로브리지다"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아리안나 멜로니와 프란체스코 롤로브리지다는 부부 (위키데이터)",
+   "wd": [
+    "Q117827616",
+    "Q56433809"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 로마노 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "알레산드라 무솔리니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로마노 무솔리니의 딸 알레산드라 무솔리니 (위키데이터)",
+   "wd": [
+    "Q446421",
+    "Q285543"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_mussolini",
+    "person": "故 레이첼 무솔리니"
+   },
+   "b": {
+    "entity": "hx_mussolini",
+    "person": "故 로마노 무솔리니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레이첼 무솔리니의 아들 로마노 무솔리니 (위키데이터)",
+   "wd": [
+    "Q714884",
+    "Q446421"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "Alain Elkann"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "Lapo Elkann"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alain Elkann의 아들 Lapo Elkann (위키데이터)",
+   "wd": [
+    "Q1065346",
+    "Q941751"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "Alain Elkann"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "Ginevra Elkann"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alain Elkann의 딸 Ginevra Elkann (위키데이터)",
+   "wd": [
+    "Q1065346",
+    "Q2286760"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_olivetti",
+    "person": "故 카밀로 올리베티"
+   },
+   "b": {
+    "entity": "hx_olivetti",
+    "person": "故 아드리아노 올리베티"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카밀로 올리베티의 아들 아드리아노 올리베티 (위키데이터)",
+   "wd": [
+    "Q1029394",
+    "Q2755047"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "agnelli",
+    "person": "故 움베르토 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "故 Giovanni Alberto Agnelli"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "움베르토 아녤리의 아들 Giovanni Alberto Agnelli (위키데이터)",
+   "wd": [
+    "Q967846",
+    "Q3106984"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "marriage",
+   "a": {
+    "entity": "agnelli",
+    "person": "잔니 아녤리"
+   },
+   "b": {
+    "entity": "agnelli",
+    "person": "故 Marella Agnelli"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "잔니 아녤리와 Marella Agnelli는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q356351",
+    "Q3290404"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "알레산드로 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "루차노 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알레산드로 베네톤의 아버지 루차노 베네톤 (위키데이터)",
+   "wd": [
+    "Q461249",
+    "Q3838528"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_gucci",
+    "person": "故 구찌오 구찌"
+   },
+   "b": {
+    "entity": "hx_gucci",
+    "person": "故 로돌포 구찌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구찌오 구찌의 아들 로돌포 구찌 (위키데이터)",
+   "wd": [
+    "Q714126",
+    "Q3852571"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_pirelli",
+    "person": "故 조반니 바티스타 피렐리"
+   },
+   "b": {
+    "entity": "hx_pirelli",
+    "person": "故 피에로 피렐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조반니 바티스타 피렐리의 아들 피에로 피렐리 (위키데이터)",
+   "wd": [
+    "Q731108",
+    "Q3903338"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_gucci",
+    "person": "故 구찌오 구찌"
+   },
+   "b": {
+    "entity": "hx_gucci",
+    "person": "故 알도 구찌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구찌오 구찌의 아들 알도 구찌 (위키데이터)",
+   "wd": [
+    "Q714126",
+    "Q16012440"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_mattarella",
+    "person": "故 베르나르도 마타렐라"
+   },
+   "b": {
+    "entity": "hx_mattarella",
+    "person": "故 피에르산티 마타렐라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베르나르도 마타렐라의 아들 피에르산티 마타렐라 (위키데이터)",
+   "wd": [
+    "Q3638792",
+    "Q2063147"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "루차노 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "故 길베르토 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루차노 베네톤과 길베르토 베네톤은 형제자매 (위키데이터)",
+   "wd": [
+    "Q3838528",
+    "Q3105931"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "故 카를로 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "故 길베르토 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를로 베네톤과 길베르토 베네톤은 형제자매 (위키데이터)",
+   "wd": [
+    "Q19975608",
+    "Q3105931"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "줄리아나 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "故 길베르토 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "줄리아나 베네톤과 길베르토 베네톤은 형제자매 (위키데이터)",
+   "wd": [
+    "Q19975609",
+    "Q3105931"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_mattarella",
+    "person": "세르조 마타렐라"
+   },
+   "b": {
+    "entity": "hx_mattarella",
+    "person": "故 베르나르도 마타렐라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세르조 마타렐라의 아버지 베르나르도 마타렐라 (위키데이터)",
+   "wd": [
+    "Q3956186",
+    "Q3638792"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "故 카를로 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "루차노 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "카를로 베네톤과 루차노 베네톤은 형제자매 (위키데이터)",
+   "wd": [
+    "Q19975608",
+    "Q3838528"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "줄리아나 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "루차노 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "줄리아나 베네톤과 루차노 베네톤은 형제자매 (위키데이터)",
+   "wd": [
+    "Q19975609",
+    "Q3838528"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_gucci",
+    "person": "故 마우리치오 구찌"
+   },
+   "b": {
+    "entity": "hx_gucci",
+    "person": "故 로돌포 구찌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마우리치오 구찌의 아버지 로돌포 구찌 (위키데이터)",
+   "wd": [
+    "Q3852623",
+    "Q3852571"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_gucci",
+    "person": "파트리치아 레지아니"
+   },
+   "b": {
+    "entity": "hx_gucci",
+    "person": "故 마우리치오 구찌"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "파트리치아 레지아니와 마우리치오 구찌는 부부 (위키데이터)",
+   "wd": [
+    "Q7148087",
+    "Q3852623"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "benetton",
+    "person": "줄리아나 베네톤"
+   },
+   "b": {
+    "entity": "benetton",
+    "person": "故 카를로 베네톤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "줄리아나 베네톤과 카를로 베네톤은 형제자매 (위키데이터)",
+   "wd": [
+    "Q19975609",
+    "Q19975608"
+   ],
+   "hist": 1
+  }
+ ]
 }

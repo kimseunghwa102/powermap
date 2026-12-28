@@ -1,431 +1,1731 @@
 {
-"_doc": "프랑스 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "arnault",
-"person": "베르나르 아르노"
-},
-"b": {
-"entity": "arnault",
-"person": "엘렌 메르시에"
-},
-"status": "current",
-"source": "w_arnault",
-"note": "1991년 결혼(재혼). 엘렌 메르시에는 캐나다 출신 피아니스트"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "arnault",
-"person": "베르나르 아르노"
-},
-"b": {
-"entity": "arnault",
-"person": "델핀 아르노"
-},
-"status": "current",
-"source": "w_delphine",
-"note": "부녀. 델핀은 크리스챤 디올 쿠튀르 회장 겸 CEO"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "arnault",
-"person": "베르나르 아르노"
-},
-"b": {
-"entity": "arnault",
-"person": "앙투안 아르노"
-},
-"status": "current",
-"source": "w_antoine",
-"note": "부자. 앙투안은 크리스챤 디올 SE CEO"
-},
-{
-"id": "m02",
-"type": "marriage",
-"a": {
-"entity": "arnault",
-"person": "앙투안 아르노"
-},
-"b": {
-"entity": "arnault",
-"person": "나탈리아 보디아노바"
-},
-"status": "current",
-"source": "w_antoine",
-"note": "2020년 결혼. 보디아노바는 러시아 출신 모델"
-},
-{
-"id": "pr01",
-"type": "partner",
-"a": {
-"entity": "arnault",
-"person": "델핀 아르노"
-},
-"b": {
-"entity": "niel",
-"person": "그자비에 닐"
-},
-"status": "current",
-"source": "w_niel",
-"note": "오랜 동반자(보도). 그자비에 닐은 통신사 일리아드 창업자"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "bettencourt",
-"person": "릴리안 베탕쿠르"
-},
-"b": {
-"entity": "bettencourt",
-"person": "프랑수아즈 베탕쿠르 메이예르"
-},
-"status": "current",
-"source": "w_fbm",
-"note": "모녀. 로레알 창업자 외젠 슈엘러의 딸이 릴리안"
-},
-{
-"id": "m03",
-"type": "marriage",
-"a": {
-"entity": "bettencourt",
-"person": "프랑수아즈 베탕쿠르 메이예르"
-},
-"b": {
-"entity": "bettencourt",
-"person": "장피에르 메이예르"
-},
-"status": "current",
-"source": "w_fbm",
-"note": "1984년 결혼. 장피에르 메이예르는 로레알 이사회 부의장"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "pinault",
-"person": "프랑수아 피노"
-},
-"b": {
-"entity": "pinault",
-"person": "프랑수아앙리 피노"
-},
-"status": "current",
-"source": "w_fhp",
-"note": "부자. 프랑수아앙리는 케링 회장"
-},
-{
-"id": "m04",
-"type": "marriage",
-"a": {
-"entity": "pinault",
-"person": "프랑수아앙리 피노"
-},
-"b": {
-"entity": "pinault",
-"person": "셀마 헤이엑"
-},
-"status": "current",
-"source": "w_fhp",
-"note": "2009년 결혼. 셀마 헤이엑은 멕시코 출신 배우"
-},
-{
-"id": "f05",
-"type": "family",
-"a": {
-"entity": "dassault",
-"person": "마르셀 다쏘"
-},
-"b": {
-"entity": "dassault",
-"person": "세르주 다쏘"
-},
-"status": "current",
-"source": "w_serge",
-"note": "부자. 마르셀 다쏘는 다쏘항공 창업자"
-},
-{
-"id": "f06",
-"type": "family",
-"a": {
-"entity": "dassault",
-"person": "세르주 다쏘"
-},
-"b": {
-"entity": "dassault",
-"person": "올리비에 다쏘"
-},
-"status": "current",
-"source": "w_olivier",
-"note": "부자"
-},
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "dassault",
-"person": "세르주 다쏘"
-},
-"b": {
-"entity": "senat",
-"person": "상원의원(2004~2017, 우파)"
-},
-"status": "current",
-"source": "w_serge"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "dassault",
-"person": "올리비에 다쏘"
-},
-"b": {
-"entity": "assemblee",
-"person": "하원의원(2002~2021, 공화당)"
-},
-"status": "current",
-"source": "w_olivier",
-"note": "2021년 헬기 사고로 사망"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "dassault",
-"person": "마르셀 다쏘"
-},
-"b": {
-"entity": "assemblee",
-"person": "하원의원(1951~1955, 1958~1986)"
-},
-"status": "current",
-"source": "w_marcel"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "dassault",
-"person": "세르주 다쏘"
-},
-"b": {
-"entity": "lr",
-"person": "공화당(옛 UMP) 소속"
-},
-"status": "current",
-"source": "w_serge"
-},
-{
-"id": "pr02",
-"type": "partner",
-"a": {
-"entity": "bouygues",
-"person": "마르탱 부이그"
-},
-"b": {
-"entity": "sarkozy",
-"person": "니콜라 사르코지"
-},
-"status": "current",
-"source": "w_mbouygues",
-"note": "마르탱 부이그는 사르코지 아들 루이의 대부(보도)"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "sarkozy",
-"person": "니콜라 사르코지"
-},
-"b": {
-"entity": "elysee",
-"person": "대통령(2007~2012)"
-},
-"status": "current",
-"source": "w_sarkozy"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "sarkozy",
-"person": "니콜라 사르코지"
-},
-"b": {
-"entity": "lr",
-"person": "UMP 대표(2004~2007, 2014~2015)"
-},
-"status": "current",
-"source": "w_sarkozy"
-},
-{
-"id": "m05",
-"type": "marriage",
-"a": {
-"entity": "sarkozy",
-"person": "니콜라 사르코지"
-},
-"b": {
-"entity": "sarkozy",
-"person": "카를라 브루니"
-},
-"status": "current",
-"source": "w_bruni",
-"note": "2008년 결혼. 카를라 브루니는 이탈리아 타이어 회사 CEAT 창업 가문(브루니 테데스키) 출신"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "macron",
-"person": "에마뉘엘 마크롱"
-},
-"b": {
-"entity": "elysee",
-"person": "대통령(2017~)"
-},
-"status": "current",
-"source": "w_macron"
-},
-{
-"id": "pt08",
-"type": "party",
-"a": {
-"entity": "macron",
-"person": "에마뉘엘 마크롱"
-},
-"b": {
-"entity": "renaissance",
-"person": "르네상스(앙마르슈) 창당(2016)"
-},
-"status": "current",
-"source": "w_macron"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "macron",
-"person": "에마뉘엘 마크롱"
-},
-"b": {
-"entity": "rothschild",
-"person": "로스차일드 은행 투자은행가(2008~2012)"
-},
-"status": "current",
-"source": "w_macron"
-},
-{
-"id": "pt09",
-"type": "party",
-"a": {
-"entity": "macron",
-"person": "에마뉘엘 마크롱"
-},
-"b": {
-"entity": "govt",
-"person": "경제장관(2014~2016)"
-},
-"status": "current",
-"source": "w_macron"
-},
-{
-"id": "pt10",
-"type": "party",
-"a": {
-"entity": "etat",
-"person": "국가지분청(APE)"
-},
-"b": {
-"entity": "govt",
-"person": "경제재무부 산하"
-},
-"status": "current",
-"source": "w_ape",
-"note": "오랑주·엔지·에어버스·르노·사프란·탈레스 등 지분 관리"
-},
-{
-"id": "f07",
-"type": "family",
-"a": {
-"entity": "hermes",
-"person": "장루이 뒤마"
-},
-"b": {
-"entity": "hermes",
-"person": "악셀 뒤마"
-},
-"status": "current",
-"source": "w_axel",
-"note": "숙질(삼촌·조카). 악셀 뒤마는 에르메스 CEO"
-},
-{
-"id": "f08",
-"type": "family",
-"a": {
-"entity": "bollore",
-"person": "뱅상 볼로레"
-},
-"b": {
-"entity": "bollore",
-"person": "얀닉 볼로레"
-},
-"status": "current",
-"source": "w_bollore",
-"note": "부자. 얀닉은 볼로레 그룹 회장"
-},
-{
-"id": "f09",
-"type": "family",
-"a": {
-"entity": "bollore",
-"person": "뱅상 볼로레"
-},
-"b": {
-"entity": "bollore",
-"person": "시릴 볼로레"
-},
-"status": "current",
-"source": "w_bollore",
-"note": "부자. 시릴은 볼로레 SE CEO"
-},
-{
-"id": "f10",
-"type": "family",
-"a": {
-"entity": "wertheimer",
-"person": "알랭 베르트하이머"
-},
-"b": {
-"entity": "wertheimer",
-"person": "제라르 베르트하이머"
-},
-"status": "current",
-"source": "w_wertheimer",
-"note": "형제(샤넬 공동 소유)"
-},
-{
-"id": "f11",
-"type": "family",
-"a": {
-"entity": "saade",
-"person": "자크 사데"
-},
-"b": {
-"entity": "saade",
-"person": "로돌프 사데"
-},
-"status": "current",
-"source": "w_saade",
-"note": "부자. 자크 사데가 CMA CGM 창업"
-}
-]
+ "_doc": "프랑스 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "arnault",
+    "person": "베르나르 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "엘렌 메르시에"
+   },
+   "status": "current",
+   "source": "w_arnault",
+   "note": "1991년 결혼(재혼). 엘렌 메르시에는 캐나다 출신 피아니스트"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "arnault",
+    "person": "베르나르 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "델핀 아르노"
+   },
+   "status": "current",
+   "source": "w_delphine",
+   "note": "부녀. 델핀은 크리스챤 디올 쿠튀르 회장 겸 CEO"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "arnault",
+    "person": "베르나르 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "앙투안 아르노"
+   },
+   "status": "current",
+   "source": "w_antoine",
+   "note": "부자. 앙투안은 크리스챤 디올 SE CEO"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "arnault",
+    "person": "앙투안 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "나탈리아 보디아노바"
+   },
+   "status": "current",
+   "source": "w_antoine",
+   "note": "2020년 결혼. 보디아노바는 러시아 출신 모델"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "arnault",
+    "person": "델핀 아르노"
+   },
+   "b": {
+    "entity": "niel",
+    "person": "그자비에 닐"
+   },
+   "status": "current",
+   "source": "w_niel",
+   "note": "오랜 동반자(보도). 그자비에 닐은 통신사 일리아드 창업자"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "bettencourt",
+    "person": "릴리안 베탕쿠르"
+   },
+   "b": {
+    "entity": "bettencourt",
+    "person": "프랑수아즈 베탕쿠르 메이예르"
+   },
+   "status": "current",
+   "source": "w_fbm",
+   "note": "모녀. 로레알 창업자 외젠 슈엘러의 딸이 릴리안"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "bettencourt",
+    "person": "프랑수아즈 베탕쿠르 메이예르"
+   },
+   "b": {
+    "entity": "bettencourt",
+    "person": "장피에르 메이예르"
+   },
+   "status": "current",
+   "source": "w_fbm",
+   "note": "1984년 결혼. 장피에르 메이예르는 로레알 이사회 부의장"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "pinault",
+    "person": "프랑수아 피노"
+   },
+   "b": {
+    "entity": "pinault",
+    "person": "프랑수아앙리 피노"
+   },
+   "status": "current",
+   "source": "w_fhp",
+   "note": "부자. 프랑수아앙리는 케링 회장"
+  },
+  {
+   "id": "m04",
+   "type": "marriage",
+   "a": {
+    "entity": "pinault",
+    "person": "프랑수아앙리 피노"
+   },
+   "b": {
+    "entity": "pinault",
+    "person": "셀마 헤이엑"
+   },
+   "status": "current",
+   "source": "w_fhp",
+   "note": "2009년 결혼. 셀마 헤이엑은 멕시코 출신 배우"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "dassault",
+    "person": "마르셀 다쏘"
+   },
+   "b": {
+    "entity": "dassault",
+    "person": "세르주 다쏘"
+   },
+   "status": "current",
+   "source": "w_serge",
+   "note": "부자. 마르셀 다쏘는 다쏘항공 창업자"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "dassault",
+    "person": "세르주 다쏘"
+   },
+   "b": {
+    "entity": "dassault",
+    "person": "올리비에 다쏘"
+   },
+   "status": "current",
+   "source": "w_olivier",
+   "note": "부자"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "dassault",
+    "person": "세르주 다쏘"
+   },
+   "b": {
+    "entity": "senat",
+    "person": "상원의원(2004~2017, 우파)"
+   },
+   "status": "current",
+   "source": "w_serge"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "dassault",
+    "person": "올리비에 다쏘"
+   },
+   "b": {
+    "entity": "assemblee",
+    "person": "하원의원(2002~2021, 공화당)"
+   },
+   "status": "current",
+   "source": "w_olivier",
+   "note": "2021년 헬기 사고로 사망"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "dassault",
+    "person": "마르셀 다쏘"
+   },
+   "b": {
+    "entity": "assemblee",
+    "person": "하원의원(1951~1955, 1958~1986)"
+   },
+   "status": "current",
+   "source": "w_marcel"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "dassault",
+    "person": "세르주 다쏘"
+   },
+   "b": {
+    "entity": "lr",
+    "person": "공화당(옛 UMP) 소속"
+   },
+   "status": "current",
+   "source": "w_serge"
+  },
+  {
+   "id": "pr02",
+   "type": "partner",
+   "a": {
+    "entity": "bouygues",
+    "person": "마르탱 부이그"
+   },
+   "b": {
+    "entity": "sarkozy",
+    "person": "니콜라 사르코지"
+   },
+   "status": "current",
+   "source": "w_mbouygues",
+   "note": "마르탱 부이그는 사르코지 아들 루이의 대부(보도)"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "sarkozy",
+    "person": "니콜라 사르코지"
+   },
+   "b": {
+    "entity": "elysee",
+    "person": "대통령(2007~2012)"
+   },
+   "status": "current",
+   "source": "w_sarkozy"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "sarkozy",
+    "person": "니콜라 사르코지"
+   },
+   "b": {
+    "entity": "lr",
+    "person": "UMP 대표(2004~2007, 2014~2015)"
+   },
+   "status": "current",
+   "source": "w_sarkozy"
+  },
+  {
+   "id": "m05",
+   "type": "marriage",
+   "a": {
+    "entity": "sarkozy",
+    "person": "니콜라 사르코지"
+   },
+   "b": {
+    "entity": "sarkozy",
+    "person": "카를라 브루니"
+   },
+   "status": "current",
+   "source": "w_bruni",
+   "note": "2008년 결혼. 카를라 브루니는 이탈리아 타이어 회사 CEAT 창업 가문(브루니 테데스키) 출신"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "macron",
+    "person": "에마뉘엘 마크롱"
+   },
+   "b": {
+    "entity": "elysee",
+    "person": "대통령(2017~)"
+   },
+   "status": "current",
+   "source": "w_macron"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "macron",
+    "person": "에마뉘엘 마크롱"
+   },
+   "b": {
+    "entity": "renaissance",
+    "person": "르네상스(앙마르슈) 창당(2016)"
+   },
+   "status": "current",
+   "source": "w_macron"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "macron",
+    "person": "에마뉘엘 마크롱"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "로스차일드 은행 투자은행가(2008~2012)"
+   },
+   "status": "current",
+   "source": "w_macron"
+  },
+  {
+   "id": "pt09",
+   "type": "party",
+   "a": {
+    "entity": "macron",
+    "person": "에마뉘엘 마크롱"
+   },
+   "b": {
+    "entity": "govt",
+    "person": "경제장관(2014~2016)"
+   },
+   "status": "current",
+   "source": "w_macron"
+  },
+  {
+   "id": "pt10",
+   "type": "party",
+   "a": {
+    "entity": "etat",
+    "person": "국가지분청(APE)"
+   },
+   "b": {
+    "entity": "govt",
+    "person": "경제재무부 산하"
+   },
+   "status": "current",
+   "source": "w_ape",
+   "note": "오랑주·엔지·에어버스·르노·사프란·탈레스 등 지분 관리"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "hermes",
+    "person": "장루이 뒤마"
+   },
+   "b": {
+    "entity": "hermes",
+    "person": "악셀 뒤마"
+   },
+   "status": "current",
+   "source": "w_axel",
+   "note": "숙질(삼촌·조카). 악셀 뒤마는 에르메스 CEO"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "bollore",
+    "person": "뱅상 볼로레"
+   },
+   "b": {
+    "entity": "bollore",
+    "person": "얀닉 볼로레"
+   },
+   "status": "current",
+   "source": "w_bollore",
+   "note": "부자. 얀닉은 볼로레 그룹 회장"
+  },
+  {
+   "id": "f09",
+   "type": "family",
+   "a": {
+    "entity": "bollore",
+    "person": "뱅상 볼로레"
+   },
+   "b": {
+    "entity": "bollore",
+    "person": "시릴 볼로레"
+   },
+   "status": "current",
+   "source": "w_bollore",
+   "note": "부자. 시릴은 볼로레 SE CEO"
+  },
+  {
+   "id": "f10",
+   "type": "family",
+   "a": {
+    "entity": "wertheimer",
+    "person": "알랭 베르트하이머"
+   },
+   "b": {
+    "entity": "wertheimer",
+    "person": "제라르 베르트하이머"
+   },
+   "status": "current",
+   "source": "w_wertheimer",
+   "note": "형제(샤넬 공동 소유)"
+  },
+  {
+   "id": "f11",
+   "type": "family",
+   "a": {
+    "entity": "saade",
+    "person": "자크 사데"
+   },
+   "b": {
+    "entity": "saade",
+    "person": "로돌프 사데"
+   },
+   "status": "current",
+   "source": "w_saade",
+   "note": "부자. 자크 사데가 CMA CGM 창업"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 2세"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 보나파르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나폴레옹 2세의 아버지 나폴레옹 보나파르트 (위키데이터)",
+   "wd": [
+    "Q7723",
+    "Q517"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 3세"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 루이 보나파르트"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나폴레옹 3세의 아버지 루이 보나파르트 (위키데이터)",
+   "wd": [
+    "Q7721",
+    "Q7729"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_lepen",
+    "person": "故 장마리 르펜"
+   },
+   "b": {
+    "entity": "hx_lepen",
+    "person": "마린 르펜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장마리 르펜의 딸 마린 르펜 (위키데이터)",
+   "wd": [
+    "Q7177",
+    "Q12927"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 보나파르트"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 마리 루이즈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나폴레옹 보나파르트와 마리 루이즈는 부부 (위키데이터)",
+   "wd": [
+    "Q517",
+    "Q157491"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 2세"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 마리 루이즈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나폴레옹 2세의 어머니 마리 루이즈 (위키데이터)",
+   "wd": [
+    "Q7723",
+    "Q157491"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 보나파르트"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 조제핀 드 보아르네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나폴레옹 보나파르트와 조제핀 드 보아르네는 부부 (위키데이터)",
+   "wd": [
+    "Q517",
+    "Q171480"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 나폴레옹 3세"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 오르탕스 드 보아르네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나폴레옹 3세의 어머니 오르탕스 드 보아르네 (위키데이터)",
+   "wd": [
+    "Q7721",
+    "Q229875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_pompidou",
+    "person": "故 조르주 퐁피두"
+   },
+   "b": {
+    "entity": "hx_pompidou",
+    "person": "故 클로드 퐁피두"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조르주 퐁피두와 클로드 퐁피두는 부부 (위키데이터)",
+   "wd": [
+    "Q2185",
+    "Q269422"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mitterrand",
+    "person": "故 프랑수아 미테랑"
+   },
+   "b": {
+    "entity": "hx_mitterrand",
+    "person": "故 다니엘 미테랑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랑수아 미테랑과 다니엘 미테랑은 부부 (위키데이터)",
+   "wd": [
+    "Q2038",
+    "Q270703"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_chirac",
+    "person": "故 자크 시라크"
+   },
+   "b": {
+    "entity": "hx_chirac",
+    "person": "故 베르나데트 시라크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자크 시라크와 베르나데트 시라크는 부부 (위키데이터)",
+   "wd": [
+    "Q2105",
+    "Q431115"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_degaulle",
+    "person": "故 샤를 드골"
+   },
+   "b": {
+    "entity": "hx_degaulle",
+    "person": "故 이본 드골"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를 드골과 이본 드골은 부부 (위키데이터)",
+   "wd": [
+    "Q2042",
+    "Q433393"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_hollande",
+    "person": "프랑수아 올랑드"
+   },
+   "b": {
+    "entity": "hx_hollande",
+    "person": "쥘리 가예"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랑수아 올랑드와 쥘리 가예는 부부 (위키데이터)",
+   "wd": [
+    "Q157",
+    "Q435925"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitterrand",
+    "person": "故 프랑수아 미테랑"
+   },
+   "b": {
+    "entity": "hx_mitterrand",
+    "person": "마자린 팽조"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랑수아 미테랑의 딸 마자린 팽조 (위키데이터)",
+   "wd": [
+    "Q2038",
+    "Q462950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_giscard",
+    "person": "故 발레리 지스카르 데스탱"
+   },
+   "b": {
+    "entity": "hx_giscard",
+    "person": "안에몬 지스카르 데스탱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발레리 지스카르 데스탱과 안에몬 지스카르 데스탱은 부부 (위키데이터)",
+   "wd": [
+    "Q2124",
+    "Q467628"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "sarkozy",
+    "person": "니콜라 사르코지"
+   },
+   "b": {
+    "entity": "sarkozy",
+    "person": "장 사르코지"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "니콜라 사르코지의 아들 장 사르코지 (위키데이터)",
+   "wd": [
+    "Q329",
+    "Q946961"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_degaulle",
+    "person": "故 샤를 드골"
+   },
+   "b": {
+    "entity": "hx_degaulle",
+    "person": "故 필리프 드골"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "샤를 드골의 아들 필리프 드골 (위키데이터)",
+   "wd": [
+    "Q2042",
+    "Q1281308"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitterrand",
+    "person": "故 프랑수아 미테랑"
+   },
+   "b": {
+    "entity": "hx_mitterrand",
+    "person": "故 장크리스토프 미테랑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랑수아 미테랑의 아들 장크리스토프 미테랑 (위키데이터)",
+   "wd": [
+    "Q2038",
+    "Q1684727"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_chirac",
+    "person": "故 자크 시라크"
+   },
+   "b": {
+    "entity": "hx_chirac",
+    "person": "클로드 시라크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자크 시라크의 딸 클로드 시라크 (위키데이터)",
+   "wd": [
+    "Q2105",
+    "Q2977194"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_giscard",
+    "person": "故 발레리 지스카르 데스탱"
+   },
+   "b": {
+    "entity": "hx_giscard",
+    "person": "루이 지스카르 데스탱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "발레리 지스카르 데스탱의 아들 루이 지스카르 데스탱 (위키데이터)",
+   "wd": [
+    "Q2124",
+    "Q3262045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "hx_lepen",
+    "person": "故 장마리 르펜"
+   },
+   "b": {
+    "entity": "hx_lepen",
+    "person": "마리카롤린 르펜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장마리 르펜의 딸 마리카롤린 르펜 (위키데이터)",
+   "wd": [
+    "Q7177",
+    "Q3291581"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 루이 보나파르트"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 오르탕스 드 보아르네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "루이 보나파르트와 오르탕스 드 보아르네는 부부 (위키데이터)",
+   "wd": [
+    "Q7729",
+    "Q229875"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "marriage",
+   "a": {
+    "entity": "pinault",
+    "person": "살마 하예크"
+   },
+   "b": {
+    "entity": "pinault",
+    "person": "프랑수아앙리 피노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "살마 하예크와 프랑수아앙리 피노는 부부 (위키데이터)",
+   "wd": [
+    "Q125106",
+    "Q1371822"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "marriage",
+   "a": {
+    "entity": "arnault",
+    "person": "베르나르 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "엘렌 메르시에아르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베르나르 아르노와 엘렌 메르시에아르노는 부부 (위키데이터)",
+   "wd": [
+    "Q32055",
+    "Q3144816"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "arnault",
+    "person": "베르나르 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "프레데리크 아르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베르나르 아르노의 아들 프레데리크 아르노 (위키데이터)",
+   "wd": [
+    "Q32055",
+    "Q105037449"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "marriage",
+   "a": {
+    "entity": "sarkozy",
+    "person": "세실리아 아티아스"
+   },
+   "b": {
+    "entity": "sarkozy",
+    "person": "니콜라 사르코지"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세실리아 아티아스와 니콜라 사르코지는 부부 (위키데이터)",
+   "wd": [
+    "Q235177",
+    "Q329"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "hx_bonaparte",
+    "person": "故 오르탕스 드 보아르네"
+   },
+   "b": {
+    "entity": "hx_bonaparte",
+    "person": "故 조제핀 드 보아르네"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오르탕스 드 보아르네의 어머니 조제핀 드 보아르네 (위키데이터)",
+   "wd": [
+    "Q229875",
+    "Q171480"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "dassault",
+    "person": "故 마르셀 다소"
+   },
+   "b": {
+    "entity": "dassault",
+    "person": "故 세르주 다소"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마르셀 다소의 아들 세르주 다소 (위키데이터)",
+   "wd": [
+    "Q160802",
+    "Q981270"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "marriage",
+   "a": {
+    "entity": "arnault",
+    "person": "나탈리야 보댜노바"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "앙투안 아르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나탈리야 보댜노바와 앙투안 아르노는 부부 (위키데이터)",
+   "wd": [
+    "Q232754",
+    "Q2853612"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "bettencourt",
+    "person": "故 외젠 슈엘러"
+   },
+   "b": {
+    "entity": "bettencourt",
+    "person": "릴리안 베탕쿠르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "외젠 슈엘러의 딸 릴리안 베탕쿠르 (위키데이터)",
+   "wd": [
+    "Q369937",
+    "Q297804"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "bettencourt",
+    "person": "릴리안 베탕쿠르"
+   },
+   "b": {
+    "entity": "bettencourt",
+    "person": "프랑수아즈 베탕쿠르 메예르스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "릴리안 베탕쿠르의 딸 프랑수아즈 베탕쿠르 메예르스 (위키데이터)",
+   "wd": [
+    "Q297804",
+    "Q516720"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "marriage",
+   "a": {
+    "entity": "bettencourt",
+    "person": "릴리안 베탕쿠르"
+   },
+   "b": {
+    "entity": "bettencourt",
+    "person": "故 앙드레 베탕쿠르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "릴리안 베탕쿠르와 앙드레 베탕쿠르는 부부 (위키데이터)",
+   "wd": [
+    "Q297804",
+    "Q517072"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "rothschild",
+    "person": "故 Philippine de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "故 Philippe de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Philippine de Rothschild의 아버지 Philippe de Rothschild (위키데이터)",
+   "wd": [
+    "Q292558",
+    "Q557930"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_lagardere",
+    "person": "故 장뤼크 라가르데르"
+   },
+   "b": {
+    "entity": "hx_lagardere",
+    "person": "아르노 라가르데르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장뤼크 라가르데르의 아들 아르노 라가르데르 (위키데이터)",
+   "wd": [
+    "Q321042",
+    "Q691440"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_debre",
+    "person": "故 미셸 드브레"
+   },
+   "b": {
+    "entity": "hx_debre",
+    "person": "故 장루이 드브레"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미셸 드브레의 아들 장루이 드브레 (위키데이터)",
+   "wd": [
+    "Q296386",
+    "Q713235"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_debre",
+    "person": "故 미셸 드브레"
+   },
+   "b": {
+    "entity": "hx_debre",
+    "person": "故 로베르 드브레"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미셸 드브레의 아버지 로베르 드브레 (위키데이터)",
+   "wd": [
+    "Q296386",
+    "Q743684"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_degaulle",
+    "person": "故 이본 드골"
+   },
+   "b": {
+    "entity": "hx_degaulle",
+    "person": "故 필리프 드골"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이본 드골의 아들 필리프 드골 (위키데이터)",
+   "wd": [
+    "Q433393",
+    "Q1281308"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "rothschild",
+    "person": "Édouard de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "故 Guy de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Édouard de Rothschild의 아버지 Guy de Rothschild (위키데이터)",
+   "wd": [
+    "Q274477",
+    "Q1379005"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitterrand",
+    "person": "故 다니엘 미테랑"
+   },
+   "b": {
+    "entity": "hx_mitterrand",
+    "person": "故 장크리스토프 미테랑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다니엘 미테랑의 아들 장크리스토프 미테랑 (위키데이터)",
+   "wd": [
+    "Q270703",
+    "Q1684727"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hx_schneider",
+    "person": "故 Eugène Schneider"
+   },
+   "b": {
+    "entity": "hx_schneider",
+    "person": "故 Henri Schneider"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Eugène Schneider의 아들 Henri Schneider (위키데이터)",
+   "wd": [
+    "Q368966",
+    "Q2034069"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_debre",
+    "person": "故 미셸 드브레"
+   },
+   "b": {
+    "entity": "hx_debre",
+    "person": "故 베르나르 드브레"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미셸 드브레의 아들 베르나르 드브레 (위키데이터)",
+   "wd": [
+    "Q296386",
+    "Q2897761"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_chirac",
+    "person": "故 베르나데트 시라크"
+   },
+   "b": {
+    "entity": "hx_chirac",
+    "person": "클로드 시라크"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "베르나데트 시라크의 딸 클로드 시라크 (위키데이터)",
+   "wd": [
+    "Q431115",
+    "Q2977194"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "hx_michelin",
+    "person": "故 Édouard Michelin"
+   },
+   "b": {
+    "entity": "hx_michelin",
+    "person": "故 François Michelin"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Édouard Michelin의 아버지 François Michelin (위키데이터)",
+   "wd": [
+    "Q274392",
+    "Q3085360"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_giscard",
+    "person": "안에몬 지스카르 데스탱"
+   },
+   "b": {
+    "entity": "hx_giscard",
+    "person": "루이 지스카르 데스탱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안에몬 지스카르 데스탱의 아들 루이 지스카르 데스탱 (위키데이터)",
+   "wd": [
+    "Q467628",
+    "Q3262045"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "bettencourt",
+    "person": "故 앙드레 베탕쿠르"
+   },
+   "b": {
+    "entity": "bettencourt",
+    "person": "프랑수아즈 베탕쿠르 메예르스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "앙드레 베탕쿠르의 딸 프랑수아즈 베탕쿠르 메예르스 (위키데이터)",
+   "wd": [
+    "Q517072",
+    "Q516720"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "rothschild",
+    "person": "故 Benjamin de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "Nadine de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Benjamin de Rothschild의 어머니 Nadine de Rothschild (위키데이터)",
+   "wd": [
+    "Q554620",
+    "Q531387"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "bouygues",
+    "person": "Martin Bouygues"
+   },
+   "b": {
+    "entity": "bouygues",
+    "person": "故 프랑시스 부이그"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Martin Bouygues의 아버지 프랑시스 부이그 (위키데이터)",
+   "wd": [
+    "Q680669",
+    "Q579773"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "rothschild",
+    "person": "故 Benjamin de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "Ariane de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Benjamin de Rothschild와(과) Ariane de Rothschild는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q554620",
+    "Q2861214"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "bouygues",
+    "person": "故 프랑시스 부이그"
+   },
+   "b": {
+    "entity": "bouygues",
+    "person": "Olivier Bouygues"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랑시스 부이그의 아들 Olivier Bouygues (위키데이터)",
+   "wd": [
+    "Q579773",
+    "Q3350857"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "bollore",
+    "person": "뱅상 볼로레"
+   },
+   "b": {
+    "entity": "bollore",
+    "person": "야니크 볼로레"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "뱅상 볼로레의 아들 야니크 볼로레 (위키데이터)",
+   "wd": [
+    "Q721491",
+    "Q3571729"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "wertheimer",
+    "person": "Alain Wertheimer"
+   },
+   "b": {
+    "entity": "wertheimer",
+    "person": "故 Jacques Wertheimer"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alain Wertheimer의 아버지 Jacques Wertheimer (위키데이터)",
+   "wd": [
+    "Q557074",
+    "Q6120939"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "wertheimer",
+    "person": "Gérard Wertheimer"
+   },
+   "b": {
+    "entity": "wertheimer",
+    "person": "故 Jacques Wertheimer"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gérard Wertheimer의 아버지 Jacques Wertheimer (위키데이터)",
+   "wd": [
+    "Q732167",
+    "Q6120939"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "rothschild",
+    "person": "故 Guy de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "David René de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Guy de Rothschild의 아들 David René de Rothschild (위키데이터)",
+   "wd": [
+    "Q1379005",
+    "Q1176310"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "rothschild",
+    "person": "故 James Mayer de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "故 Alphonse James de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "James Mayer de Rothschild의 아들 Alphonse James de Rothschild (위키데이터)",
+   "wd": [
+    "Q922667",
+    "Q2494198"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "niel",
+    "person": "그자비에 니엘"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "델핀 아르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그자비에 니엘과 델핀 아르노는 부부 (위키데이터)",
+   "wd": [
+    "Q1450891",
+    "Q3021804"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "dassault",
+    "person": "故 세르주 다소"
+   },
+   "b": {
+    "entity": "dassault",
+    "person": "로랑 다소"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세르주 다소의 아들 로랑 다소 (위키데이터)",
+   "wd": [
+    "Q981270",
+    "Q3219157"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "dassault",
+    "person": "故 세르주 다소"
+   },
+   "b": {
+    "entity": "dassault",
+    "person": "故 올리비에 다소"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "세르주 다소의 아들 올리비에 다소 (위키데이터)",
+   "wd": [
+    "Q981270",
+    "Q3350961"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "hermes",
+    "person": "장루이 뒤마"
+   },
+   "b": {
+    "entity": "hermes",
+    "person": "Pierre-Alexis Dumas"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장루이 뒤마의 아들 Pierre-Alexis Dumas (위키데이터)",
+   "wd": [
+    "Q1684964",
+    "Q7191959"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "family",
+   "a": {
+    "entity": "rothschild",
+    "person": "David René de Rothschild"
+   },
+   "b": {
+    "entity": "rothschild",
+    "person": "Alexandre de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "David René de Rothschild의 아들 Alexandre de Rothschild (위키데이터)",
+   "wd": [
+    "Q1176310",
+    "Q55784971"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "niel",
+    "person": "그자비에 니엘"
+   },
+   "b": {
+    "entity": "niel",
+    "person": "Elisa Niel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그자비에 니엘의 딸 Elisa Niel (위키데이터)",
+   "wd": [
+    "Q1450891",
+    "Q105037467"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "niel",
+    "person": "그자비에 니엘"
+   },
+   "b": {
+    "entity": "niel",
+    "person": "Joseph Niel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "그자비에 니엘의 아들 Joseph Niel (위키데이터)",
+   "wd": [
+    "Q1450891",
+    "Q136011099"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "marriage",
+   "a": {
+    "entity": "macron",
+    "person": "브리지트 마크롱"
+   },
+   "b": {
+    "entity": "macron",
+    "person": "에마뉘엘 마크롱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "브리지트 마크롱과 에마뉘엘 마크롱은 부부 (위키데이터)",
+   "wd": [
+    "Q21511883",
+    "Q3052772"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "arnault",
+    "person": "프레데리크 아르노"
+   },
+   "b": {
+    "entity": "arnault",
+    "person": "엘렌 메르시에아르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프레데리크 아르노의 어머니 엘렌 메르시에아르노 (위키데이터)",
+   "wd": [
+    "Q105037449",
+    "Q3144816"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "family",
+   "a": {
+    "entity": "wertheimer",
+    "person": "故 Jacques Wertheimer"
+   },
+   "b": {
+    "entity": "wertheimer",
+    "person": "故 Pierre Wertheimer"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Jacques Wertheimer의 아버지 Pierre Wertheimer (위키데이터)",
+   "wd": [
+    "Q6120939",
+    "Q3387358"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "family",
+   "a": {
+    "entity": "arnault",
+    "person": "델핀 아르노"
+   },
+   "b": {
+    "entity": "niel",
+    "person": "Elisa Niel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "델핀 아르노의 딸 Elisa Niel (위키데이터)",
+   "wd": [
+    "Q3021804",
+    "Q105037467"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "family",
+   "a": {
+    "entity": "arnault",
+    "person": "델핀 아르노"
+   },
+   "b": {
+    "entity": "niel",
+    "person": "Joseph Niel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "델핀 아르노의 아들 Joseph Niel (위키데이터)",
+   "wd": [
+    "Q3021804",
+    "Q136011099"
+   ],
+   "hist": 1
+  }
+ ]
 }

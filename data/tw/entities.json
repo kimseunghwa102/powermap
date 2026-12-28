@@ -201,6 +201,56 @@
    "count": null,
    "note": "1966년 정옌(證嚴) 법사가 화롄에 세운 불교 자선 단체. 다아이(大愛) TV, 츠지병원, 츠지대학, 재활용 사업체 다아이간언과학기술을 거느림. 공개된 상장사 지분·정당 관계는 찾지 못함",
    "rel": true
+  },
+  {
+   "id": "hx_sun",
+   "name": "쑨원 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_soongtw",
+   "name": "쑹씨 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_lth",
+   "name": "리덩후이 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_csb",
+   "name": "천수이볜 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_ma",
+   "name": "마잉주 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
   }
  ]
 }

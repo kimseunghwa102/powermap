@@ -130,6 +130,46 @@
    "note": "퀘벡 분리주의 정당(주 정당)",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "hx_trudeau",
+   "name": "트뤼도 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_stronach",
+   "name": "스트로낙 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": true,
+   "hist": 1
+  },
+  {
+   "id": "hx_bronfman",
+   "name": "브론프먼 가문",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
+  },
+  {
+   "id": "hx_molson",
+   "name": "몰슨 가문",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
   }
  ]
 }

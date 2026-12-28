@@ -1,305 +1,705 @@
 {
-"_doc": "튀르키예 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "erdogan",
-"person": "레제프 타이이프 에르도안"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_erdogan",
-"note": "대통령(2014~), 총리(2003~2014)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "erdogan",
-"person": "레제프 타이이프 에르도안"
-},
-"b": {
-"entity": "akp",
-"person": ""
-},
-"status": "current",
-"source": "w_erdogan",
-"note": "정의개발당 창당·대표"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "erdogan",
-"person": "레제프 타이이프 에르도안"
-},
-"b": {
-"entity": "state",
-"person": ""
-},
-"status": "current",
-"source": "w_tvf",
-"note": "국부펀드(TVF) 이사회 의장(2018~)"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "baykar",
-"person": "셀추크 바이락타르"
-},
-"b": {
-"entity": "erdogan",
-"person": "쉬메이예 에르도안"
-},
-"status": "current",
-"source": "w_bayraktar",
-"note": "2016년 결혼. 바이락타르는 드론 회사 바이카르 이사회 의장"
-},
-{
-"id": "m02",
-"type": "marriage",
-"a": {
-"entity": "calik",
-"person": "베라트 알바이라크"
-},
-"b": {
-"entity": "erdogan",
-"person": "에스라 에르도안"
-},
-"status": "current",
-"source": "w_albayrak",
-"note": "2004년 결혼"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "calik",
-"person": "베라트 알바이라크"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_albayrak",
-"note": "에너지장관(2015~2018), 재무장관(2018~2020). 그 전 찰르크 홀딩 CEO(2007~2013)"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "isbank",
-"person": ""
-},
-"b": {
-"entity": "chp",
-"person": ""
-},
-"status": "current",
-"source": "w_isbank",
-"note": "아타튀르크가 남긴 이시은행 지분(약 28%)의 권리를 공화인민당이 행사"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "koc",
-"person": "베흐비 코치"
-},
-"b": {
-"entity": "koc",
-"person": "라흐미 코치"
-},
-"status": "current",
-"source": "w_koc",
-"note": "부자. 베흐비 코치가 1926년 창업"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "koc",
-"person": "라흐미 코치"
-},
-"b": {
-"entity": "koc",
-"person": "외메르 코치"
-},
-"status": "current",
-"source": "w_koc",
-"note": "부자. 외메르가 코치 홀딩 회장"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "sabanci",
-"person": "사크프 사반즈"
-},
-"b": {
-"entity": "sabanci",
-"person": "귈레르 사반즈"
-},
-"status": "current",
-"source": "w_sabanci",
-"note": "삼촌–조카. 귈레르가 사반즈 홀딩 회장"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "sabanci",
-"person": "하즈 외메르 사반즈"
-},
-"b": {
-"entity": "esas",
-"person": "셰브켓 사반즈"
-},
-"status": "current",
-"source": "w_esas",
-"note": "부자(분가). 셰브켓 사반즈 가문의 에사스 홀딩이 페가수스 대주주"
-},
-{
-"id": "pr01",
-"type": "partner",
-"a": {
-"entity": "anadolu",
-"person": "카밀 야즈즈"
-},
-"b": {
-"entity": "anadolu",
-"person": "이제트 외질한"
-},
-"status": "current",
-"source": "w_anadolu",
-"note": "1950년대 함께 창업한 두 가문이 공동 경영"
-},
-{
-"id": "o03",
-"type": "org",
-"a": {
-"entity": "state",
-"person": ""
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_koza",
-"note": "튀르크 알튼(옛 코자 알튼)은 2016년부터 정부 기관(예금보험기금 TMSF)이 관리"
-},
-{
-"id": "m03",
-"type": "marriage",
-"a": {
-"entity": "dogan",
-"person": "부슬라트 도안"
-},
-"b": {
-"entity": "esas",
-"person": "알리 사반즈"
-},
-"status": "current",
-"source": "w_vuslat",
-"note": "부슬라트 도안 사반즈(아이든 도안의 딸)와 페가수스 회장 알리 사반즈의 혼인"
-},
-{
-"id": "f05",
-"type": "family",
-"a": {
-"entity": "dogan",
-"person": "아이든 도안"
-},
-"b": {
-"entity": "dogan",
-"person": "부슬라트 도안 사반즈"
-},
-"status": "current",
-"source": "w_dogan",
-"note": "부녀. 부슬라트는 휘리예트 신문 대표를 지냄"
-},
-{
-"id": "f06",
-"type": "family",
-"a": {
-"entity": "dogan",
-"person": "아이든 도안"
-},
-"b": {
-"entity": "kaspi",
-"person": "한자데 도안 보이네르"
-},
-"status": "current",
-"source": "w_hanzade",
-"note": "부녀. 한자데가 헵시부라다를 창업했고 2025년 카스피가 경영권을 인수"
-},
-{
-"id": "f07",
-"type": "family",
-"a": {
-"entity": "yildiz",
-"person": "사비트 윌케르"
-},
-"b": {
-"entity": "yildiz",
-"person": "무라트 윌케르"
-},
-"status": "current",
-"source": "w_ulker",
-"note": "부자. 무라트 윌케르가 이을드즈 홀딩 회장"
-},
-{
-"id": "f08",
-"type": "family",
-"a": {
-"entity": "dogus",
-"person": "아이훈 샤헨크"
-},
-"b": {
-"entity": "dogus",
-"person": "페리트 샤헨크"
-},
-"status": "current",
-"source": "w_dogus",
-"note": "부자. 페리트 샤헨크가 도우시 그룹 회장"
-},
-{
-"id": "f09",
-"type": "family",
-"a": {
-"entity": "borusan",
-"person": "아시르 코자브익"
-},
-"b": {
-"entity": "borusan",
-"person": "아흐메트 코자브익"
-},
-"status": "current",
-"source": "w_borusan",
-"note": "부자. 보루산 창업 가문"
-},
-{
-"id": "f10",
-"type": "family",
-"a": {
-"entity": "eczacibasi",
-"person": "네자트 엑자즈바시"
-},
-"b": {
-"entity": "eczacibasi",
-"person": "뷜렌트 엑자즈바시"
-},
-"status": "current",
-"source": "w_ecza",
-"note": "부자. 엑자즈바시 그룹 창업 가문"
-}
-]
+ "_doc": "튀르키예 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "erdogan",
+    "person": "레제프 타이이프 에르도안"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_erdogan",
+   "note": "대통령(2014~), 총리(2003~2014)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "erdogan",
+    "person": "레제프 타이이프 에르도안"
+   },
+   "b": {
+    "entity": "akp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_erdogan",
+   "note": "정의개발당 창당·대표"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "erdogan",
+    "person": "레제프 타이이프 에르도안"
+   },
+   "b": {
+    "entity": "state",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tvf",
+   "note": "국부펀드(TVF) 이사회 의장(2018~)"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "baykar",
+    "person": "셀추크 바이락타르"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "쉬메이예 에르도안"
+   },
+   "status": "current",
+   "source": "w_bayraktar",
+   "note": "2016년 결혼. 바이락타르는 드론 회사 바이카르 이사회 의장"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "calik",
+    "person": "베라트 알바이라크"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "에스라 에르도안"
+   },
+   "status": "current",
+   "source": "w_albayrak",
+   "note": "2004년 결혼"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "calik",
+    "person": "베라트 알바이라크"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_albayrak",
+   "note": "에너지장관(2015~2018), 재무장관(2018~2020). 그 전 찰르크 홀딩 CEO(2007~2013)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "isbank",
+    "person": ""
+   },
+   "b": {
+    "entity": "chp",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_isbank",
+   "note": "아타튀르크가 남긴 이시은행 지분(약 28%)의 권리를 공화인민당이 행사"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "koc",
+    "person": "베흐비 코치"
+   },
+   "b": {
+    "entity": "koc",
+    "person": "라흐미 코치"
+   },
+   "status": "current",
+   "source": "w_koc",
+   "note": "부자. 베흐비 코치가 1926년 창업"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "koc",
+    "person": "라흐미 코치"
+   },
+   "b": {
+    "entity": "koc",
+    "person": "외메르 코치"
+   },
+   "status": "current",
+   "source": "w_koc",
+   "note": "부자. 외메르가 코치 홀딩 회장"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "sabanci",
+    "person": "사크프 사반즈"
+   },
+   "b": {
+    "entity": "sabanci",
+    "person": "귈레르 사반즈"
+   },
+   "status": "current",
+   "source": "w_sabanci",
+   "note": "삼촌–조카. 귈레르가 사반즈 홀딩 회장"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "sabanci",
+    "person": "하즈 외메르 사반즈"
+   },
+   "b": {
+    "entity": "esas",
+    "person": "셰브켓 사반즈"
+   },
+   "status": "current",
+   "source": "w_esas",
+   "note": "부자(분가). 셰브켓 사반즈 가문의 에사스 홀딩이 페가수스 대주주"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "anadolu",
+    "person": "카밀 야즈즈"
+   },
+   "b": {
+    "entity": "anadolu",
+    "person": "이제트 외질한"
+   },
+   "status": "current",
+   "source": "w_anadolu",
+   "note": "1950년대 함께 창업한 두 가문이 공동 경영"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_koza",
+   "note": "튀르크 알튼(옛 코자 알튼)은 2016년부터 정부 기관(예금보험기금 TMSF)이 관리"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "dogan",
+    "person": "부슬라트 도안"
+   },
+   "b": {
+    "entity": "esas",
+    "person": "알리 사반즈"
+   },
+   "status": "current",
+   "source": "w_vuslat",
+   "note": "부슬라트 도안 사반즈(아이든 도안의 딸)와 페가수스 회장 알리 사반즈의 혼인"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "dogan",
+    "person": "아이든 도안"
+   },
+   "b": {
+    "entity": "dogan",
+    "person": "부슬라트 도안 사반즈"
+   },
+   "status": "current",
+   "source": "w_dogan",
+   "note": "부녀. 부슬라트는 휘리예트 신문 대표를 지냄"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "dogan",
+    "person": "아이든 도안"
+   },
+   "b": {
+    "entity": "kaspi",
+    "person": "한자데 도안 보이네르"
+   },
+   "status": "current",
+   "source": "w_hanzade",
+   "note": "부녀. 한자데가 헵시부라다를 창업했고 2025년 카스피가 경영권을 인수"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "yildiz",
+    "person": "사비트 윌케르"
+   },
+   "b": {
+    "entity": "yildiz",
+    "person": "무라트 윌케르"
+   },
+   "status": "current",
+   "source": "w_ulker",
+   "note": "부자. 무라트 윌케르가 이을드즈 홀딩 회장"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "dogus",
+    "person": "아이훈 샤헨크"
+   },
+   "b": {
+    "entity": "dogus",
+    "person": "페리트 샤헨크"
+   },
+   "status": "current",
+   "source": "w_dogus",
+   "note": "부자. 페리트 샤헨크가 도우시 그룹 회장"
+  },
+  {
+   "id": "f09",
+   "type": "family",
+   "a": {
+    "entity": "borusan",
+    "person": "아시르 코자브익"
+   },
+   "b": {
+    "entity": "borusan",
+    "person": "아흐메트 코자브익"
+   },
+   "status": "current",
+   "source": "w_borusan",
+   "note": "부자. 보루산 창업 가문"
+  },
+  {
+   "id": "f10",
+   "type": "family",
+   "a": {
+    "entity": "eczacibasi",
+    "person": "네자트 엑자즈바시"
+   },
+   "b": {
+    "entity": "eczacibasi",
+    "person": "뷜렌트 엑자즈바시"
+   },
+   "status": "current",
+   "source": "w_ecza",
+   "note": "부자. 엑자즈바시 그룹 창업 가문"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_ataturk",
+    "person": "故 무스타파 케말 아타튀르크"
+   },
+   "b": {
+    "entity": "hx_ataturk",
+    "person": "故 Afet İnan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무스타파 케말 아타튀르크의 딸 Afet İnan (위키데이터)",
+   "wd": [
+    "Q5152",
+    "Q382163"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_ataturk",
+    "person": "故 무스타파 케말 아타튀르크"
+   },
+   "b": {
+    "entity": "hx_ataturk",
+    "person": "故 사비하 괵첸"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "무스타파 케말 아타튀르크의 딸 사비하 괵첸 (위키데이터)",
+   "wd": [
+    "Q5152",
+    "Q459104"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_inonu",
+    "person": "故 이스메트 이뇌뉘"
+   },
+   "b": {
+    "entity": "hx_inonu",
+    "person": "故 Erdal İnönü"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "이스메트 이뇌뉘의 아들 Erdal İnönü (위키데이터)",
+   "wd": [
+    "Q183297",
+    "Q1348747"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "erdogan",
+    "person": "레제프 타이이프 에르도안"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "에미네 에르도안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레제프 타이이프 에르도안과 에미네 에르도안은 부부 (위키데이터)",
+   "wd": [
+    "Q39259",
+    "Q2977143"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_ozal",
+    "person": "故 투르구트 외잘"
+   },
+   "b": {
+    "entity": "hx_ozal",
+    "person": "Semra Özal"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "투르구트 외잘과 Semra Özal는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q180280",
+    "Q6035020"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "koc",
+    "person": "故 Vehbi Koç"
+   },
+   "b": {
+    "entity": "koc",
+    "person": "Semahat Arsel"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Vehbi Koç의 딸 Semahat Arsel (위키데이터)",
+   "wd": [
+    "Q183099",
+    "Q6044302"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "koc",
+    "person": "故 Vehbi Koç"
+   },
+   "b": {
+    "entity": "koc",
+    "person": "Rahmi Koç"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Vehbi Koç의 아들 Rahmi Koç (위키데이터)",
+   "wd": [
+    "Q183099",
+    "Q7283539"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "erdogan",
+    "person": "레제프 타이이프 에르도안"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "Bilal Erdoğan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레제프 타이이프 에르도안의 아들 Bilal Erdoğan (위키데이터)",
+   "wd": [
+    "Q39259",
+    "Q17330106"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "erdogan",
+    "person": "레제프 타이이프 에르도안"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "Sümeyye Erdoğan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "레제프 타이이프 에르도안의 딸 Sümeyye Erdoğan (위키데이터)",
+   "wd": [
+    "Q39259",
+    "Q20471228"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "dogan",
+    "person": "Aydın Doğan"
+   },
+   "b": {
+    "entity": "dogan",
+    "person": "Arzuhan Doğan Yalçındağ"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Aydın Doğan의 딸 Arzuhan Doğan Yalçındağ (위키데이터)",
+   "wd": [
+    "Q792887",
+    "Q524601"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "sabanci",
+    "person": "故 Hacı Ömer Sabancı"
+   },
+   "b": {
+    "entity": "sabanci",
+    "person": "故 Sakıp Sabancı"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Hacı Ömer Sabancı의 아들 Sakıp Sabancı (위키데이터)",
+   "wd": [
+    "Q5637425",
+    "Q563432"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "eczacibasi",
+    "person": "Bülent Eczacıbaşı"
+   },
+   "b": {
+    "entity": "eczacibasi",
+    "person": "故 Nejat Eczacıbaşı"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bülent Eczacıbaşı의 아버지 Nejat Eczacıbaşı (위키데이터)",
+   "wd": [
+    "Q1020677",
+    "Q908757"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "erdogan",
+    "person": "Bilal Erdoğan"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "에미네 에르도안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bilal Erdoğan의 어머니 에미네 에르도안 (위키데이터)",
+   "wd": [
+    "Q17330106",
+    "Q2977143"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "erdogan",
+    "person": "Sümeyye Erdoğan"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "에미네 에르도안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Sümeyye Erdoğan의 어머니 에미네 에르도안 (위키데이터)",
+   "wd": [
+    "Q20471228",
+    "Q2977143"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "koc",
+    "person": "Rahmi Koç"
+   },
+   "b": {
+    "entity": "koc",
+    "person": "Ali Koç"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahmi Koç의 아들 Ali Koç (위키데이터)",
+   "wd": [
+    "Q7283539",
+    "Q4725272"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "sabanci",
+    "person": "故 Hacı Ömer Sabancı"
+   },
+   "b": {
+    "entity": "sabanci",
+    "person": "Erol Sabancı"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Hacı Ömer Sabancı의 아들 Erol Sabancı (위키데이터)",
+   "wd": [
+    "Q5637425",
+    "Q5395312"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "koc",
+    "person": "Rahmi Koç"
+   },
+   "b": {
+    "entity": "koc",
+    "person": "Ömer Koç"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahmi Koç의 아들 Ömer Koç (위키데이터)",
+   "wd": [
+    "Q7283539",
+    "Q6045741"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "marriage",
+   "a": {
+    "entity": "baykar",
+    "person": "셀추크 바이락타르"
+   },
+   "b": {
+    "entity": "erdogan",
+    "person": "Sümeyye Erdoğan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "셀추크 바이락타르와 Sümeyye Erdoğan는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q83544153",
+    "Q20471228"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "baykar",
+    "person": "故 Özdemir Bayraktar"
+   },
+   "b": {
+    "entity": "baykar",
+    "person": "셀추크 바이락타르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Özdemir Bayraktar의 아들 셀추크 바이락타르 (위키데이터)",
+   "wd": [
+    "Q110633319",
+    "Q83544153"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "baykar",
+    "person": "故 Özdemir Bayraktar"
+   },
+   "b": {
+    "entity": "baykar",
+    "person": "Haluk Bayraktar"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Özdemir Bayraktar의 아들 Haluk Bayraktar (위키데이터)",
+   "wd": [
+    "Q110633319",
+    "Q90500365"
+   ],
+   "hist": 1
+  }
+ ]
 }

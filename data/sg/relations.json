@@ -240,6 +240,366 @@
    "status": "current",
    "source": "wiki_hoching",
    "note": "국방부 엔지니어 출신, 싱가포르테크놀로지 사장(1997~), 테마섹 CEO(2004.1~2021.10), 테마섹 트러스트 의장(2022~)"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "故 리웨이링"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "故 리콴유"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리웨이링의 아버지 리콴유 (위키데이터)",
+   "wd": [
+    "Q28471254",
+    "Q131248"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "故 Lee Chin Koon"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "故 리콴유"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lee Chin Koon의 아들 리콴유 (위키데이터)",
+   "wd": [
+    "Q75977812",
+    "Q131248"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "故 리웨이링"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "故 Kwa Geok Choo"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리웨이링의 어머니 Kwa Geok Choo (위키데이터)",
+   "wd": [
+    "Q28471254",
+    "Q1076140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "uob",
+    "person": "故 Wee Kheng Chiang"
+   },
+   "b": {
+    "entity": "uob",
+    "person": "故 Wee Cho Yaw"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Wee Kheng Chiang의 아들 Wee Cho Yaw (위키데이터)",
+   "wd": [
+    "Q16008474",
+    "Q2484368"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "uob",
+    "person": "Wee Ee Cheong"
+   },
+   "b": {
+    "entity": "uob",
+    "person": "故 Wee Cho Yaw"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Wee Ee Cheong의 아버지 Wee Cho Yaw (위키데이터)",
+   "wd": [
+    "Q39050789",
+    "Q2484368"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hongleong",
+    "person": "故 Kwek Hong Png"
+   },
+   "b": {
+    "entity": "hongleong",
+    "person": "Kwek Leng Beng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Kwek Hong Png의 아들 Kwek Leng Beng (위키데이터)",
+   "wd": [
+    "Q10559663",
+    "Q8963128"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hongleong",
+    "person": "故 Kwek Leng Joo"
+   },
+   "b": {
+    "entity": "hongleong",
+    "person": "故 Kwek Hong Png"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Kwek Leng Joo의 아버지 Kwek Hong Png (위키데이터)",
+   "wd": [
+    "Q21501386",
+    "Q10559663"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "故 리콴유"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "리셴룽"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리콴유의 아들 리셴룽 (위키데이터)",
+   "wd": [
+    "Q131248",
+    "Q57643"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "marriage",
+   "a": {
+    "entity": "lky",
+    "person": "호칭"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "리셴룽"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호칭과 리셴룽은 부부 (위키데이터)",
+   "wd": [
+    "Q455666",
+    "Q57643"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "故 Kwa Geok Choo"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "리셴룽"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Kwa Geok Choo의 아들 리셴룽 (위키데이터)",
+   "wd": [
+    "Q1076140",
+    "Q57643"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "fareast",
+    "person": "故 응텡퐁"
+   },
+   "b": {
+    "entity": "sino_hk",
+    "person": "응치시옹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "응텡퐁의 아들 응치시옹 (위키데이터)",
+   "wd": [
+    "Q718141",
+    "Q126488"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "lky",
+    "person": "故 Kwa Geok Choo"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "故 리콴유"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Kwa Geok Choo와(과) 리콴유는 부부 (위키데이터)",
+   "wd": [
+    "Q1076140",
+    "Q131248"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "리셴양"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "故 리콴유"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리셴양의 아버지 리콴유 (위키데이터)",
+   "wd": [
+    "Q2904984",
+    "Q131248"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_aw",
+    "person": "Sally Aw"
+   },
+   "b": {
+    "entity": "hx_aw",
+    "person": "故 Aw Boon Haw"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Sally Aw의 아버지 Aw Boon Haw (위키데이터)",
+   "wd": [
+    "Q7405057",
+    "Q791575"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "lky",
+    "person": "리셴양"
+   },
+   "b": {
+    "entity": "lky",
+    "person": "故 Kwa Geok Choo"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리셴양의 어머니 Kwa Geok Choo (위키데이터)",
+   "wd": [
+    "Q2904984",
+    "Q1076140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "ocbc",
+    "person": "故 Lee Seng Wee"
+   },
+   "b": {
+    "entity": "ocbc",
+    "person": "故 Lee Kong Chian"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lee Seng Wee의 아버지 Lee Kong Chian (위키데이터)",
+   "wd": [
+    "Q8994986",
+    "Q3847031"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "tankahkee",
+    "person": "故 Tan Kah Kee"
+   },
+   "b": {
+    "entity": "tankahkee",
+    "person": "Tan Ai-lay"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Tan Kah Kee의 딸 Tan Ai-lay (위키데이터)",
+   "wd": [
+    "Q709049",
+    "Q134080969"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "ocbc",
+    "person": "故 Lee Seng Wee"
+   },
+   "b": {
+    "entity": "tankahkee",
+    "person": "Tan Ai-lay"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lee Seng Wee의 어머니 Tan Ai-lay (위키데이터)",
+   "wd": [
+    "Q8994986",
+    "Q134080969"
+   ],
+   "hist": 1
   }
  ]
 }

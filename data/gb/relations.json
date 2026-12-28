@@ -1,208 +1,3288 @@
 {
-"_doc": "영국 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "sunak",
-"person": "리시 수낙"
-},
-"b": {
-"entity": "govt",
-"person": "총리(2022.10~2024.7)"
-},
-"status": "current",
-"source": "w_sunak"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "sunak",
-"person": "리시 수낙"
-},
-"b": {
-"entity": "conservative",
-"person": "보수당 대표(2022~2024)"
-},
-"status": "current",
-"source": "w_sunak"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "sunak",
-"person": "리시 수낙"
-},
-"b": {
-"entity": "sunak",
-"person": "악샤타 무르티"
-},
-"status": "current",
-"source": "w_murty",
-"note": "2009년 결혼. 악샤타 무르티는 인도 인포시스 공동창업자 N. R. 나라야나 무르티의 딸"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "bamford",
-"person": "앤서니 뱀퍼드"
-},
-"b": {
-"entity": "lords",
-"person": "상원의원(2013~, 보수당)"
-},
-"status": "current",
-"source": "w_bamford",
-"note": "보수당 고액 후원자로 알려짐"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "bamford",
-"person": "앤서니 뱀퍼드"
-},
-"b": {
-"entity": "conservative",
-"person": "보수당 상원의원·후원자"
-},
-"status": "current",
-"source": "w_bamford"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "bamford",
-"person": "앤서니 뱀퍼드"
-},
-"b": {
-"entity": "bamford",
-"person": "조 뱀퍼드"
-},
-"status": "current",
-"source": "w_bamford",
-"note": "부자. 창업자 조지프 시릴 뱀퍼드의 아들이 앤서니"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "sainsbury",
-"person": "데이비드 세인즈버리"
-},
-"b": {
-"entity": "labour",
-"person": "과학 담당 정무차관(1998~2006), 노동당 후원자"
-},
-"status": "current",
-"source": "w_sainsbury"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "sainsbury",
-"person": "데이비드 세인즈버리"
-},
-"b": {
-"entity": "lords",
-"person": "상원의원(1997~, 노동당)"
-},
-"status": "current",
-"source": "w_sainsbury"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "weston",
-"person": "개리 웨스턴"
-},
-"b": {
-"entity": "weston",
-"person": "조지 웨스턴"
-},
-"status": "current",
-"source": "w_abf",
-"note": "부자. 조지 웨스턴은 ABF CEO"
-},
-{
-"id": "pr01",
-"type": "partner",
-"a": {
-"entity": "ineos",
-"person": "짐 랫클리프"
-},
-"b": {
-"entity": "ashley",
-"person": "마이크 애슐리"
-},
-"status": "current",
-"source": "w_manu",
-"note": "둘 다 영국 프로축구 구단 지분 보유(랫클리프는 맨체스터 유나이티드 약 29%)"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "ineos",
-"person": "짐 랫클리프"
-},
-"b": {
-"entity": "govt",
-"person": "2018년 기사 작위"
-},
-"status": "current",
-"source": "w_ratcliffe"
-},
-{
-"id": "pt08",
-"type": "party",
-"a": {
-"entity": "dyson",
-"person": "제임스 다이슨"
-},
-"b": {
-"entity": "govt",
-"person": "2007년 기사 작위"
-},
-"status": "current",
-"source": "w_dyson"
-},
-{
-"id": "o30",
-"type": "org",
-"a": {
-"entity": "ratcliffe",
-"person": "짐 랫클리프"
-},
-"b": {
-"entity": "ineos",
-"person": ""
-},
-"status": "current",
-"source": "w_manu",
-"note": "이네오스 창업자·회장"
-},
-{
-"id": "o31",
-"type": "org",
-"a": {
-"entity": "ratcliffe",
-"person": "짐 랫클리프"
-},
-"b": {
-"entity": "glazer",
-"person": ""
-},
-"status": "current",
-"source": "w_manu",
-"note": "2024년 맨체스터 유나이티드 지분 약 29%를 인수해 글레이저 가문과 공동 소유"
-}
-]
+ "_doc": "영국 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "sunak",
+    "person": "리시 수낙"
+   },
+   "b": {
+    "entity": "govt",
+    "person": "총리(2022.10~2024.7)"
+   },
+   "status": "current",
+   "source": "w_sunak"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "sunak",
+    "person": "리시 수낙"
+   },
+   "b": {
+    "entity": "conservative",
+    "person": "보수당 대표(2022~2024)"
+   },
+   "status": "current",
+   "source": "w_sunak"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "sunak",
+    "person": "리시 수낙"
+   },
+   "b": {
+    "entity": "sunak",
+    "person": "악샤타 무르티"
+   },
+   "status": "current",
+   "source": "w_murty",
+   "note": "2009년 결혼. 악샤타 무르티는 인도 인포시스 공동창업자 N. R. 나라야나 무르티의 딸"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "bamford",
+    "person": "앤서니 뱀퍼드"
+   },
+   "b": {
+    "entity": "lords",
+    "person": "상원의원(2013~, 보수당)"
+   },
+   "status": "current",
+   "source": "w_bamford",
+   "note": "보수당 고액 후원자로 알려짐"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "bamford",
+    "person": "앤서니 뱀퍼드"
+   },
+   "b": {
+    "entity": "conservative",
+    "person": "보수당 상원의원·후원자"
+   },
+   "status": "current",
+   "source": "w_bamford"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "bamford",
+    "person": "앤서니 뱀퍼드"
+   },
+   "b": {
+    "entity": "bamford",
+    "person": "조 뱀퍼드"
+   },
+   "status": "current",
+   "source": "w_bamford",
+   "note": "부자. 창업자 조지프 시릴 뱀퍼드의 아들이 앤서니"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "sainsbury",
+    "person": "데이비드 세인즈버리"
+   },
+   "b": {
+    "entity": "labour",
+    "person": "과학 담당 정무차관(1998~2006), 노동당 후원자"
+   },
+   "status": "current",
+   "source": "w_sainsbury"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "sainsbury",
+    "person": "데이비드 세인즈버리"
+   },
+   "b": {
+    "entity": "lords",
+    "person": "상원의원(1997~, 노동당)"
+   },
+   "status": "current",
+   "source": "w_sainsbury"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "weston",
+    "person": "개리 웨스턴"
+   },
+   "b": {
+    "entity": "weston",
+    "person": "조지 웨스턴"
+   },
+   "status": "current",
+   "source": "w_abf",
+   "note": "부자. 조지 웨스턴은 ABF CEO"
+  },
+  {
+   "id": "pr01",
+   "type": "partner",
+   "a": {
+    "entity": "ineos",
+    "person": "짐 랫클리프"
+   },
+   "b": {
+    "entity": "ashley",
+    "person": "마이크 애슐리"
+   },
+   "status": "current",
+   "source": "w_manu",
+   "note": "둘 다 영국 프로축구 구단 지분 보유(랫클리프는 맨체스터 유나이티드 약 29%)"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "ineos",
+    "person": "짐 랫클리프"
+   },
+   "b": {
+    "entity": "govt",
+    "person": "2018년 기사 작위"
+   },
+   "status": "current",
+   "source": "w_ratcliffe"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "dyson",
+    "person": "제임스 다이슨"
+   },
+   "b": {
+    "entity": "govt",
+    "person": "2007년 기사 작위"
+   },
+   "status": "current",
+   "source": "w_dyson"
+  },
+  {
+   "id": "o30",
+   "type": "org",
+   "a": {
+    "entity": "ratcliffe",
+    "person": "짐 랫클리프"
+   },
+   "b": {
+    "entity": "ineos",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_manu",
+   "note": "이네오스 창업자·회장"
+  },
+  {
+   "id": "o31",
+   "type": "org",
+   "a": {
+    "entity": "ratcliffe",
+    "person": "짐 랫클리프"
+   },
+   "b": {
+    "entity": "glazer",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_manu",
+   "note": "2024년 맨체스터 유나이티드 지분 약 29%를 인수해 글레이저 가문과 공동 소유"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 7세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드워드 7세의 어머니 빅토리아 (위키데이터)",
+   "wd": [
+    "Q20875",
+    "Q9439"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "웨일스 공 윌리엄"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 웨일스 공작부인 다이애나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스 공 윌리엄의 어머니 웨일스 공작부인 다이애나 (위키데이터)",
+   "wd": [
+    "Q36812",
+    "Q9685"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "케임브리지 공작부인 캐서린"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "웨일스 공 윌리엄"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "케임브리지 공작부인 캐서린과 웨일스 공 윌리엄은 부부 (위키데이터)",
+   "wd": [
+    "Q10479",
+    "Q36812"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 엘리자베스 2세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 2세의 아들 찰스 3세 (위키데이터)",
+   "wd": [
+    "Q9682",
+    "Q43274"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 웨일스 공작부인 다이애나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "웨일스 공작부인 다이애나와 찰스 3세는 부부 (위키데이터)",
+   "wd": [
+    "Q9685",
+    "Q43274"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "웨일스 공 윌리엄"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스 공 윌리엄의 아버지 찰스 3세 (위키데이터)",
+   "wd": [
+    "Q36812",
+    "Q43274"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_thatcher",
+    "person": "故 마거릿 대처"
+   },
+   "b": {
+    "entity": "hx_thatcher",
+    "person": "故 데니스 대처"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마거릿 대처와 데니스 대처는 부부 (위키데이터)",
+   "wd": [
+    "Q7416",
+    "Q46172"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 엘리자베스 2세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 2세와 에든버러 공작 필립은 부부 (위키데이터)",
+   "wd": [
+    "Q9682",
+    "Q80976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 엘리자베스 2세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "프린세스 로열 앤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 2세의 딸 프린세스 로열 앤 (위키데이터)",
+   "wd": [
+    "Q9682",
+    "Q151754"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 웨일스 공작부인 다이애나"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "서식스 공작 해리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스 공작부인 다이애나의 아들 서식스 공작 해리 (위키데이터)",
+   "wd": [
+    "Q9685",
+    "Q152316"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 엘리자베스 2세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "에든버러 공작 에드워드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 2세의 아들 에든버러 공작 에드워드 (위키데이터)",
+   "wd": [
+    "Q9682",
+    "Q154920"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 윈스턴 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 랜돌프 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈스턴 처칠의 아들 랜돌프 처칠 (위키데이터)",
+   "wd": [
+    "Q8016",
+    "Q183105"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_kennedygb",
+    "person": "故 존 F. 케네디"
+   },
+   "b": {
+    "entity": "hx_kennedygb",
+    "person": "故 로즈 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디의 어머니 로즈 케네디 (위키데이터)",
+   "wd": [
+    "Q9696",
+    "Q236540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 웨일스 공작부인 다이애나"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "故 프랜시스 섄드 키드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스 공작부인 다이애나의 어머니 프랜시스 섄드 키드 (위키데이터)",
+   "wd": [
+    "Q9685",
+    "Q256893"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 윈스턴 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 클레멘타인 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈스턴 처칠과 클레멘타인 처칠은 부부 (위키데이터)",
+   "wd": [
+    "Q8016",
+    "Q263454"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 7세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드워드 7세의 아들 조지 5세 (위키데이터)",
+   "wd": [
+    "Q20875",
+    "Q269412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 엘리자베스 2세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 6세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "엘리자베스 2세의 아버지 조지 6세 (위키데이터)",
+   "wd": [
+    "Q9682",
+    "Q280856"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_kennedygb",
+    "person": "故 존 F. 케네디"
+   },
+   "b": {
+    "entity": "hx_kennedygb",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "존 F. 케네디의 아버지 조지프 P. 케네디 (위키데이터)",
+   "wd": [
+    "Q9696",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 윈스턴 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 랜돌프 처칠 경"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈스턴 처칠의 아버지 랜돌프 처칠 경 (위키데이터)",
+   "wd": [
+    "Q8016",
+    "Q314773"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 윈스턴 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 메리 소메스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈스턴 처칠의 딸 메리 소메스 (위키데이터)",
+   "wd": [
+    "Q8016",
+    "Q508525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 웨일스 공작부인 다이애나"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "故 제8대 스펜서 백작 존 스펜서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨일스 공작부인 다이애나의 아버지 제8대 스펜서 백작 존 스펜서 (위키데이터)",
+   "wd": [
+    "Q9685",
+    "Q593671"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_thatcher",
+    "person": "故 마거릿 대처"
+   },
+   "b": {
+    "entity": "hx_thatcher",
+    "person": "마크 대처"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마거릿 대처의 아들 마크 대처 (위키데이터)",
+   "wd": [
+    "Q7416",
+    "Q713468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_thatcher",
+    "person": "故 마거릿 대처"
+   },
+   "b": {
+    "entity": "hx_thatcher",
+    "person": "캐럴 대처"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마거릿 대처의 딸 캐럴 대처 (위키데이터)",
+   "wd": [
+    "Q7416",
+    "Q2449855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_cameron",
+    "person": "데이비드 캐머런"
+   },
+   "b": {
+    "entity": "hx_cameron",
+    "person": "서맨사 캐머런"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데이비드 캐머런과 서맨사 캐머런은 부부 (위키데이터)",
+   "wd": [
+    "Q192",
+    "Q2636948"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 윈스턴 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 다이애나 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈스턴 처칠의 딸 다이애나 처칠 (위키데이터)",
+   "wd": [
+    "Q8016",
+    "Q5271122"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "케임브리지 공작부인 캐서린"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "마이클 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "케임브리지 공작부인 캐서린의 아버지 마이클 미들턴 (위키데이터)",
+   "wd": [
+    "Q10479",
+    "Q14244505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "케임브리지 공작부인 캐서린"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "캐럴 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "케임브리지 공작부인 캐서린의 어머니 캐럴 미들턴 (위키데이터)",
+   "wd": [
+    "Q10479",
+    "Q14244952"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립의 아들 찰스 3세 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q43274"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_mountbatten",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 아버지 바텐베르크 공자 루이스 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q57468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mountbatten",
+    "person": "故 바텐베르크 공자 루이스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공자 루이스와 헤센 공녀 빅토리아는 부부 (위키데이터)",
+   "wd": [
+    "Q57468",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 헤센 공녀 빅토리아"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 어머니 헤센 공녀 빅토리아 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q57658"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스의 아들 에든버러 공작 필립 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q80976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "프린세스 로열 앤"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프린세스 로열 앤의 아버지 에든버러 공작 필립 (위키데이터)",
+   "wd": [
+    "Q151754",
+    "Q80976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "자라 필립스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "프린세스 로열 앤"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자라 필립스의 어머니 프린세스 로열 앤 (위키데이터)",
+   "wd": [
+    "Q147663",
+    "Q151754"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "영국 왕비 카밀라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰스 3세와 영국 왕비 카밀라는 부부 (위키데이터)",
+   "wd": [
+    "Q43274",
+    "Q152239"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "서식스 공작 해리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰스 3세의 아들 서식스 공작 해리 (위키데이터)",
+   "wd": [
+    "Q43274",
+    "Q152316"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "에든버러 공작 에드워드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립의 아들 에든버러 공작 에드워드 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q154920"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 에든버러 공작 필립"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에든버러 공작 필립의 아버지 그리스와 덴마크의 왕자 안드레아스 (위키데이터)",
+   "wd": [
+    "Q80976",
+    "Q156531"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 바텐베르크 공녀 앨리스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 그리스와 덴마크의 왕자 안드레아스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바텐베르크 공녀 앨리스와 그리스와 덴마크의 왕자 안드레아스는 부부 (위키데이터)",
+   "wd": [
+    "Q116062",
+    "Q156531"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 테크의 메리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "테크의 메리와 조지 5세는 부부 (위키데이터)",
+   "wd": [
+    "Q76927",
+    "Q269412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 테크의 메리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 6세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "테크의 메리의 아들 조지 6세 (위키데이터)",
+   "wd": [
+    "Q76927",
+    "Q280856"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 해럴드 맥밀런"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 모리스 맥밀런"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "해럴드 맥밀런의 아들 모리스 맥밀런 (위키데이터)",
+   "wd": [
+    "Q128985",
+    "Q332897"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "故 마이어 암셸 로스차일드"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Nathan Mayer Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마이어 암셸 로스차일드의 아들 Nathan Mayer Rothschild (위키데이터)",
+   "wd": [
+    "Q76988",
+    "Q547291"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "자라 필립스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "마크 필립스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자라 필립스의 아버지 마크 필립스 (위키데이터)",
+   "wd": [
+    "Q147663",
+    "Q547893"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 테크의 메리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 8세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "테크의 메리의 아들 에드워드 8세 (위키데이터)",
+   "wd": [
+    "Q76927",
+    "Q590227"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_thatcher",
+    "person": "故 데니스 대처"
+   },
+   "b": {
+    "entity": "hx_thatcher",
+    "person": "마크 대처"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데니스 대처의 아들 마크 대처 (위키데이터)",
+   "wd": [
+    "Q46172",
+    "Q713468"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "자라 필립스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "마이크 틴달"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자라 필립스와 마이크 틴달은 부부 (위키데이터)",
+   "wd": [
+    "Q147663",
+    "Q1386944"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_thatcher",
+    "person": "故 데니스 대처"
+   },
+   "b": {
+    "entity": "hx_thatcher",
+    "person": "캐럴 대처"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "데니스 대처의 딸 캐럴 대처 (위키데이터)",
+   "wd": [
+    "Q46172",
+    "Q2449855"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 해럴드 맥밀런"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Lady Dorothy Macmillan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "해럴드 맥밀런과 Lady Dorothy Macmillan는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q128985",
+    "Q3037179"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_blair",
+    "person": "Cherie Blair"
+   },
+   "b": {
+    "entity": "hx_blair",
+    "person": "토니 블레어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Cherie Blair와(과) 토니 블레어는 부부 (위키데이터)",
+   "wd": [
+    "Q174214",
+    "Q9545"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "웨식스 백작부인 소피"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "에든버러 공작 에드워드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "웨식스 백작부인 소피와 에든버러 공작 에드워드는 부부 (위키데이터)",
+   "wd": [
+    "Q155203",
+    "Q154920"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 왕녀 마거릿"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 6세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "영국 왕녀 마거릿의 아버지 조지 6세 (위키데이터)",
+   "wd": [
+    "Q153815",
+    "Q280856"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Max Mosley"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 오즈왈드 모즐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Max Mosley의 아버지 오즈왈드 모즐리 (위키데이터)",
+   "wd": [
+    "Q173246",
+    "Q332400"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 영국 왕녀 마거릿"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 제1대 스노든 백작 앤서니 암스트롱존스"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "영국 왕녀 마거릿과 제1대 스노든 백작 앤서니 암스트롱존스는 부부 (위키데이터)",
+   "wd": [
+    "Q153815",
+    "Q335260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Max Mosley"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 제3대 모인 남작 조너선 기니스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Max Mosley와(과) 제3대 모인 남작 조너선 기니스는 형제자매 (위키데이터)",
+   "wd": [
+    "Q173246",
+    "Q336852"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "프린세스 로열 앤"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "피터 필립스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프린세스 로열 앤의 아들 피터 필립스 (위키데이터)",
+   "wd": [
+    "Q151754",
+    "Q344908"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Max Mosley"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 다이애나 모즐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Max Mosley의 어머니 다이애나 모즐리 (위키데이터)",
+   "wd": [
+    "Q173246",
+    "Q462574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "영국 왕비 카밀라"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "앤드루 파커 볼스"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "영국 왕비 카밀라와 앤드루 파커 볼스는 부부 (위키데이터)",
+   "wd": [
+    "Q152239",
+    "Q2221868"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "서식스 공작 해리"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "서식스 공작부인 메건"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "서식스 공작 해리와 서식스 공작부인 메건은 부부 (위키데이터)",
+   "wd": [
+    "Q152316",
+    "Q3304418"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_johnson",
+    "person": "보리스 존슨"
+   },
+   "b": {
+    "entity": "hx_johnson",
+    "person": "Marina Wheeler"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "보리스 존슨과 Marina Wheeler는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q180589",
+    "Q6763940"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "sainsbury",
+    "person": "David Sainsbury, Baron Sainsbury of Turville"
+   },
+   "b": {
+    "entity": "sainsbury",
+    "person": "故 Robert Sainsbury"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "David Sainsbury, Baron Sainsbury of Turville의 아버지 Robert Sainsbury (위키데이터)",
+   "wd": [
+    "Q174327",
+    "Q15452738"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "hx_blair",
+    "person": "Cherie Blair"
+   },
+   "b": {
+    "entity": "hx_blair",
+    "person": "Euan Blair"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Cherie Blair의 아들 Euan Blair (위키데이터)",
+   "wd": [
+    "Q174214",
+    "Q58376195"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_johnson",
+    "person": "보리스 존슨"
+   },
+   "b": {
+    "entity": "hx_johnson",
+    "person": "캐리 존슨"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보리스 존슨과 캐리 존슨은 부부 (위키데이터)",
+   "wd": [
+    "Q180589",
+    "Q64732854"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 클레멘타인 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 랜돌프 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클레멘타인 처칠의 아들 랜돌프 처칠 (위키데이터)",
+   "wd": [
+    "Q263454",
+    "Q183105"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx065",
+   "type": "family",
+   "a": {
+    "entity": "hx_kennedygb",
+    "person": "故 로즈 케네디"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 캐슬린 캐번디시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로즈 케네디의 딸 캐슬린 캐번디시 (위키데이터)",
+   "wd": [
+    "Q236540",
+    "Q268799"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx066",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_kennedygb",
+    "person": "故 로즈 케네디"
+   },
+   "b": {
+    "entity": "hx_kennedygb",
+    "person": "故 조지프 P. 케네디"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로즈 케네디와 조지프 P. 케네디는 부부 (위키데이터)",
+   "wd": [
+    "Q236540",
+    "Q313696"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx067",
+   "type": "family",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "故 프랜시스 섄드 키드"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "제9대 스펜서 백작 찰스 스펜서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랜시스 섄드 키드의 아들 제9대 스펜서 백작 찰스 스펜서 (위키데이터)",
+   "wd": [
+    "Q256893",
+    "Q331287"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx068",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 랜돌프 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 Winston Churchill"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "랜돌프 처칠의 아들 Winston Churchill (위키데이터)",
+   "wd": [
+    "Q183105",
+    "Q332528"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx069",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 클레멘타인 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 메리 소메스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클레멘타인 처칠의 딸 메리 소메스 (위키데이터)",
+   "wd": [
+    "Q263454",
+    "Q508525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx070",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 윈저 공작 부인 월리스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 8세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "윈저 공작 부인 월리스와 에드워드 8세는 부부 (위키데이터)",
+   "wd": [
+    "Q209417",
+    "Q590227"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx071",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "故 프랜시스 섄드 키드"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "故 제8대 스펜서 백작 존 스펜서"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "프랜시스 섄드 키드와 제8대 스펜서 백작 존 스펜서는 부부 (위키데이터)",
+   "wd": [
+    "Q256893",
+    "Q593671"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx072",
+   "type": "family",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "故 프랜시스 섄드 키드"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "레이디 사라 매코쿼데일"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "프랜시스 섄드 키드의 딸 레이디 사라 매코쿼데일 (위키데이터)",
+   "wd": [
+    "Q256893",
+    "Q915964"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx073",
+   "type": "family",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "故 바바라 카틀랜드"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "故 스펜서 백작부인 레인 스펜서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바바라 카틀랜드의 딸 스펜서 백작부인 레인 스펜서 (위키데이터)",
+   "wd": [
+    "Q235965",
+    "Q1792973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx074",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 랜돌프 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 Pamela Harriman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "랜돌프 처칠과 Pamela Harriman는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q183105",
+    "Q2723519"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx075",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 유니티 밋퍼드"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 David Freeman-Mitford, 2nd Baron Redesdale"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "유니티 밋퍼드의 아버지 David Freeman-Mitford, 2nd Baron Redesdale (위키데이터)",
+   "wd": [
+    "Q254659",
+    "Q5233847"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx076",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 낸시 밋퍼드"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 David Freeman-Mitford, 2nd Baron Redesdale"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "낸시 밋퍼드의 아버지 David Freeman-Mitford, 2nd Baron Redesdale (위키데이터)",
+   "wd": [
+    "Q260026",
+    "Q5233847"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx077",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 Duncan Sandys"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 다이애나 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Duncan Sandys와(과) 다이애나 처칠은 부부 (위키데이터)",
+   "wd": [
+    "Q203129",
+    "Q5271122"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx078",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 클레멘타인 처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 다이애나 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클레멘타인 처칠의 딸 다이애나 처칠 (위키데이터)",
+   "wd": [
+    "Q263454",
+    "Q5271122"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx079",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "故 제5대 로즈베리 백작 아치볼드 프림로즈"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Hannah Primrose, Countess of Rosebery"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제5대 로즈베리 백작 아치볼드 프림로즈와 Hannah Primrose, Countess of Rosebery는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q244620",
+    "Q5648935"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx080",
+   "type": "family",
+   "a": {
+    "entity": "hx_middleton",
+    "person": "피파 미들턴"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "마이클 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피파 미들턴의 아버지 마이클 미들턴 (위키데이터)",
+   "wd": [
+    "Q232465",
+    "Q14244505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx081",
+   "type": "family",
+   "a": {
+    "entity": "hx_middleton",
+    "person": "피파 미들턴"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "캐럴 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피파 미들턴의 어머니 캐럴 미들턴 (위키데이터)",
+   "wd": [
+    "Q232465",
+    "Q14244952"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx082",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 제9대 말버러 공작 찰스 스펜서처칠"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 Consuelo Vanderbilt"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제9대 말버러 공작 찰스 스펜서처칠과 Consuelo Vanderbilt는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q290107",
+    "Q265898"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx083",
+   "type": "family",
+   "a": {
+    "entity": "hx_kennedygb",
+    "person": "故 조지프 P. 케네디"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 캐슬린 캐번디시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지프 P. 케네디의 딸 캐슬린 캐번디시 (위키데이터)",
+   "wd": [
+    "Q313696",
+    "Q268799"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx084",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 6세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 6세의 아버지 조지 5세 (위키데이터)",
+   "wd": [
+    "Q280856",
+    "Q269412"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx085",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 랜돌프 처칠 경"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 제7대 말버러 공작 존 스펜서 처칠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "랜돌프 처칠 경의 아버지 제7대 말버러 공작 존 스펜서 처칠 (위키데이터)",
+   "wd": [
+    "Q314773",
+    "Q333355"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx086",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "故 월터 로스차일드"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 제1대 로스차일드 남작 네이선 로스차일드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "월터 로스차일드의 아버지 제1대 로스차일드 남작 네이선 로스차일드 (위키데이터)",
+   "wd": [
+    "Q316669",
+    "Q334120"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx087",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 조지 5세"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "故 에드워드 8세"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "조지 5세의 아들 에드워드 8세 (위키데이터)",
+   "wd": [
+    "Q269412",
+    "Q590227"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx088",
+   "type": "family",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "제9대 스펜서 백작 찰스 스펜서"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "故 제8대 스펜서 백작 존 스펜서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제9대 스펜서 백작 찰스 스펜서의 아버지 제8대 스펜서 백작 존 스펜서 (위키데이터)",
+   "wd": [
+    "Q331287",
+    "Q593671"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx089",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 캐슬린 캐번디시"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 William Cavendish, Marquess of Hartington"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐슬린 캐번디시와 William Cavendish, Marquess of Hartington는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q268799",
+    "Q717540"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx090",
+   "type": "family",
+   "a": {
+    "entity": "hx_astorgb",
+    "person": "故 William Waldorf Astor"
+   },
+   "b": {
+    "entity": "hx_astorgb",
+    "person": "故 Waldorf Astor, 2nd Viscount Astor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Waldorf Astor의 아들 Waldorf Astor, 2nd Viscount Astor (위키데이터)",
+   "wd": [
+    "Q326229",
+    "Q2619726"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx091",
+   "type": "family",
+   "a": {
+    "entity": "hx_guinness",
+    "person": "故 Edward Guinness, 1st Earl of Iveagh"
+   },
+   "b": {
+    "entity": "hx_guinness",
+    "person": "故 Walter Guinness, 1st Baron Moyne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edward Guinness, 1st Earl of Iveagh의 아들 Walter Guinness, 1st Baron Moyne (위키데이터)",
+   "wd": [
+    "Q336690",
+    "Q332475"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx092",
+   "type": "family",
+   "a": {
+    "entity": "hx_guinness",
+    "person": "故 Edward Guinness, 1st Earl of Iveagh"
+   },
+   "b": {
+    "entity": "hx_guinness",
+    "person": "故 Benjamin Guinness"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edward Guinness, 1st Earl of Iveagh의 아버지 Benjamin Guinness (위키데이터)",
+   "wd": [
+    "Q336690",
+    "Q334284"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx093",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "니컬러스 솜스"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 크리스토퍼 솜스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "니컬러스 솜스의 아버지 크리스토퍼 솜스 (위키데이터)",
+   "wd": [
+    "Q390192",
+    "Q336050"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx094",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 크리스토퍼 솜스"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 메리 소메스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "크리스토퍼 솜스와 메리 소메스는 부부 (위키데이터)",
+   "wd": [
+    "Q336050",
+    "Q508525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx095",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "니컬러스 솜스"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 메리 소메스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "니컬러스 솜스의 어머니 메리 소메스 (위키데이터)",
+   "wd": [
+    "Q390192",
+    "Q508525"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx096",
+   "type": "family",
+   "a": {
+    "entity": "hx_royal",
+    "person": "피터 필립스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "마크 필립스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피터 필립스의 아버지 마크 필립스 (위키데이터)",
+   "wd": [
+    "Q344908",
+    "Q547893"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx097",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire와(과) Deborah Cavendish, Duchess of Devonshire는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q2019530"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx098",
+   "type": "family",
+   "a": {
+    "entity": "hx_guinness",
+    "person": "故 Edward Guinness, 1st Earl of Iveagh"
+   },
+   "b": {
+    "entity": "hx_guinness",
+    "person": "故 Rupert Guinness, 2nd Earl of Iveagh"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Edward Guinness, 1st Earl of Iveagh의 아들 Rupert Guinness, 2nd Earl of Iveagh (위키데이터)",
+   "wd": [
+    "Q336690",
+    "Q2176533"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx099",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 W. Averell Harriman"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 Pamela Harriman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "W. Averell Harriman와(과) Pamela Harriman는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q345531",
+    "Q2723519"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx100",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Edward Cavendish, 10th Duke of Devonshire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 아버지 Edward Cavendish, 10th Duke of Devonshire (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q2761950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx101",
+   "type": "family",
+   "a": {
+    "entity": "hx_harmsworth",
+    "person": "故 Harold Harmsworth, 1st Viscount Rothermere"
+   },
+   "b": {
+    "entity": "hx_harmsworth",
+    "person": "故 Esmond Harmsworth, 2nd Viscount Rothermere"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Harold Harmsworth, 1st Viscount Rothermere의 아들 Esmond Harmsworth, 2nd Viscount Rothermere (위키데이터)",
+   "wd": [
+    "Q336483",
+    "Q5398564"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx102",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "Sophia Topley"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 딸 Sophia Topley (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q6470541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx103",
+   "type": "family",
+   "a": {
+    "entity": "hx_grosvenor",
+    "person": "故 Gerald Grosvenor, 6th Duke of Westminster"
+   },
+   "b": {
+    "entity": "hx_grosvenor",
+    "person": "Hugh Grosvenor, 7th Duke of Westminster"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Gerald Grosvenor, 6th Duke of Westminster의 아들 Hugh Grosvenor, 7th Duke of Westminster (위키데이터)",
+   "wd": [
+    "Q336580",
+    "Q22005379"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx104",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_royal",
+    "person": "마크 필립스"
+   },
+   "b": {
+    "entity": "hx_royal",
+    "person": "프린세스 로열 앤"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "마크 필립스와 프린세스 로열 앤은 부부 (위키데이터)",
+   "wd": [
+    "Q547893",
+    "Q151754"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx105",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Nathan Mayer Rothschild"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Lionel de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nathan Mayer Rothschild의 아들 Lionel de Rothschild (위키데이터)",
+   "wd": [
+    "Q547291",
+    "Q333605"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx106",
+   "type": "family",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "故 제8대 스펜서 백작 존 스펜서"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "레이디 사라 매코쿼데일"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제8대 스펜서 백작 존 스펜서의 딸 레이디 사라 매코쿼데일 (위키데이터)",
+   "wd": [
+    "Q593671",
+    "Q915964"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx107",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_spencer",
+    "person": "故 제8대 스펜서 백작 존 스펜서"
+   },
+   "b": {
+    "entity": "hx_spencer",
+    "person": "故 스펜서 백작부인 레인 스펜서"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제8대 스펜서 백작 존 스펜서와 스펜서 백작부인 레인 스펜서는 부부 (위키데이터)",
+   "wd": [
+    "Q593671",
+    "Q1792973"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx108",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 William Cavendish, Marquess of Hartington"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Edward Cavendish, 10th Duke of Devonshire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Cavendish, Marquess of Hartington의 아버지 Edward Cavendish, 10th Duke of Devonshire (위키데이터)",
+   "wd": [
+    "Q717540",
+    "Q2761950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx109",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 제시카 밋퍼드"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 David Freeman-Mitford, 2nd Baron Redesdale"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제시카 밋퍼드의 아버지 David Freeman-Mitford, 2nd Baron Redesdale (위키데이터)",
+   "wd": [
+    "Q457856",
+    "Q5233847"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx110",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "Peregrine Cavendish, 12th Duke of Devonshire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 아들 Peregrine Cavendish, 12th Duke of Devonshire (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q7167791"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx111",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Mark Cavendish"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 아들 Mark Cavendish (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q75248603"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx112",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Lord Victor Cavendish"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 아들 Lord Victor Cavendish (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q75248604"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx113",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "Lady Emma Tennant"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 딸 Lady Emma Tennant (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q75248606"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx114",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Andrew Cavendish, 11th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Mary Cavendish"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Andrew Cavendish, 11th Duke of Devonshire의 딸 Mary Cavendish (위키데이터)",
+   "wd": [
+    "Q391058",
+    "Q75248607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx115",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "故 제1대 로스차일드 남작 네이선 로스차일드"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Lionel de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제1대 로스차일드 남작 네이선 로스차일드의 아버지 Lionel de Rothschild (위키데이터)",
+   "wd": [
+    "Q334120",
+    "Q333605"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx116",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 오즈왈드 모즐리"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 다이애나 모즐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오즈왈드 모즐리와 다이애나 모즐리는 부부 (위키데이터)",
+   "wd": [
+    "Q332400",
+    "Q462574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx117",
+   "type": "family",
+   "a": {
+    "entity": "hx_guinness",
+    "person": "故 Walter Guinness, 1st Baron Moyne"
+   },
+   "b": {
+    "entity": "hx_guinness",
+    "person": "故 Bryan Guinness, 2nd Baron Moyne"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Walter Guinness, 1st Baron Moyne의 아들 Bryan Guinness, 2nd Baron Moyne (위키데이터)",
+   "wd": [
+    "Q332475",
+    "Q995016"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx118",
+   "type": "family",
+   "a": {
+    "entity": "hx_churchill",
+    "person": "故 Winston Churchill"
+   },
+   "b": {
+    "entity": "hx_churchill",
+    "person": "故 Pamela Harriman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Winston Churchill의 어머니 Pamela Harriman (위키데이터)",
+   "wd": [
+    "Q332528",
+    "Q2723519"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx119",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 모리스 맥밀런"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Lady Dorothy Macmillan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "모리스 맥밀런의 어머니 Lady Dorothy Macmillan (위키데이터)",
+   "wd": [
+    "Q332897",
+    "Q3037179"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx120",
+   "type": "family",
+   "a": {
+    "entity": "hx_guinness",
+    "person": "故 Bryan Guinness, 2nd Baron Moyne"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 제3대 모인 남작 조너선 기니스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bryan Guinness, 2nd Baron Moyne의 아들 제3대 모인 남작 조너선 기니스 (위키데이터)",
+   "wd": [
+    "Q995016",
+    "Q336852"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx121",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_guinness",
+    "person": "故 Bryan Guinness, 2nd Baron Moyne"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 다이애나 모즐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bryan Guinness, 2nd Baron Moyne와(과) 다이애나 모즐리는 부부 (위키데이터)",
+   "wd": [
+    "Q995016",
+    "Q462574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx122",
+   "type": "family",
+   "a": {
+    "entity": "hx_cameron",
+    "person": "William Astor, 4th Viscount Astor"
+   },
+   "b": {
+    "entity": "hx_cameron",
+    "person": "故 윌리엄 애스터, 3대 애스터 자작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "William Astor, 4th Viscount Astor의 아버지 윌리엄 애스터, 3대 애스터 자작 (위키데이터)",
+   "wd": [
+    "Q739556",
+    "Q2580935"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx123",
+   "type": "family",
+   "a": {
+    "entity": "hx_astorgb",
+    "person": "故 David Astor"
+   },
+   "b": {
+    "entity": "hx_astorgb",
+    "person": "故 Waldorf Astor, 2nd Viscount Astor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "David Astor의 아버지 Waldorf Astor, 2nd Viscount Astor (위키데이터)",
+   "wd": [
+    "Q1173598",
+    "Q2619726"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx124",
+   "type": "family",
+   "a": {
+    "entity": "hx_cadbury",
+    "person": "故 John Cadbury"
+   },
+   "b": {
+    "entity": "hx_cadbury",
+    "person": "故 George Cadbury"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "John Cadbury의 아들 George Cadbury (위키데이터)",
+   "wd": [
+    "Q1380129",
+    "Q3272164"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx125",
+   "type": "marriage",
+   "a": {
+    "entity": "sunak",
+    "person": "나라야나 무르티"
+   },
+   "b": {
+    "entity": "sunak",
+    "person": "수다 무르티"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나라야나 무르티와 수다 무르티는 부부 (위키데이터)",
+   "wd": [
+    "Q1398708",
+    "Q3520225"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx126",
+   "type": "family",
+   "a": {
+    "entity": "sainsbury",
+    "person": "故 John Sainsbury, Baron Sainsbury of Preston Candover"
+   },
+   "b": {
+    "entity": "sainsbury",
+    "person": "故 Alan Sainsbury, Baron Sainsbury"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "John Sainsbury, Baron Sainsbury of Preston Candover의 아버지 Alan Sainsbury, Baron Sainsbury (위키데이터)",
+   "wd": [
+    "Q1701670",
+    "Q4707698"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx127",
+   "type": "family",
+   "a": {
+    "entity": "hx_cadbury",
+    "person": "故 John Cadbury"
+   },
+   "b": {
+    "entity": "hx_cadbury",
+    "person": "故 Richard Cadbury"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "John Cadbury의 아들 Richard Cadbury (위키데이터)",
+   "wd": [
+    "Q1380129",
+    "Q7324583"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx128",
+   "type": "family",
+   "a": {
+    "entity": "sunak",
+    "person": "나라야나 무르티"
+   },
+   "b": {
+    "entity": "sunak",
+    "person": "Akshata Murty"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "나라야나 무르티의 딸 Akshata Murty (위키데이터)",
+   "wd": [
+    "Q1398708",
+    "Q22997426"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx129",
+   "type": "family",
+   "a": {
+    "entity": "hx_astorgb",
+    "person": "故 Waldorf Astor, 2nd Viscount Astor"
+   },
+   "b": {
+    "entity": "hx_cameron",
+    "person": "故 윌리엄 애스터, 3대 애스터 자작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Waldorf Astor, 2nd Viscount Astor의 아들 윌리엄 애스터, 3대 애스터 자작 (위키데이터)",
+   "wd": [
+    "Q2619726",
+    "Q2580935"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx130",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Victor Cavendish, 9th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Edward Cavendish, 10th Duke of Devonshire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Victor Cavendish, 9th Duke of Devonshire의 아들 Edward Cavendish, 10th Duke of Devonshire (위키데이터)",
+   "wd": [
+    "Q2411883",
+    "Q2761950"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx131",
+   "type": "family",
+   "a": {
+    "entity": "hx_cavendish",
+    "person": "故 Victor Cavendish, 9th Duke of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Lady Dorothy Macmillan"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Victor Cavendish, 9th Duke of Devonshire의 딸 Lady Dorothy Macmillan (위키데이터)",
+   "wd": [
+    "Q2411883",
+    "Q3037179"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx132",
+   "type": "family",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "故 제4대 로스차일드 남작 제이콥 로스차일드"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Victor Rothschild, 3rd Baron Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제4대 로스차일드 남작 제이콥 로스차일드의 아버지 Victor Rothschild, 3rd Baron Rothschild (위키데이터)",
+   "wd": [
+    "Q2026032",
+    "Q3557561"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx133",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 David Freeman-Mitford, 2nd Baron Redesdale"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 아버지 David Freeman-Mitford, 2nd Baron Redesdale (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q5233847"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx134",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "Sophia Topley"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 딸 Sophia Topley (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q6470541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx135",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "Peregrine Cavendish, 12th Duke of Devonshire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 아들 Peregrine Cavendish, 12th Duke of Devonshire (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q7167791"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx136",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Mark Cavendish"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 아들 Mark Cavendish (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q75248603"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx137",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Lord Victor Cavendish"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 아들 Lord Victor Cavendish (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q75248604"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx138",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "Lady Emma Tennant"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 딸 Lady Emma Tennant (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q75248606"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx139",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 Deborah Cavendish, Duchess of Devonshire"
+   },
+   "b": {
+    "entity": "hx_cavendish",
+    "person": "故 Mary Cavendish"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Deborah Cavendish, Duchess of Devonshire의 딸 Mary Cavendish (위키데이터)",
+   "wd": [
+    "Q2019530",
+    "Q75248607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx140",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 David Freeman-Mitford, 2nd Baron Redesdale"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 다이애나 모즐리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "David Freeman-Mitford, 2nd Baron Redesdale의 딸 다이애나 모즐리 (위키데이터)",
+   "wd": [
+    "Q5233847",
+    "Q462574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx141",
+   "type": "family",
+   "a": {
+    "entity": "sainsbury",
+    "person": "故 Alan Sainsbury, Baron Sainsbury"
+   },
+   "b": {
+    "entity": "sainsbury",
+    "person": "故 Simon Sainsbury"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alan Sainsbury, Baron Sainsbury의 아들 Simon Sainsbury (위키데이터)",
+   "wd": [
+    "Q4707698",
+    "Q12067883"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx142",
+   "type": "family",
+   "a": {
+    "entity": "sunak",
+    "person": "수다 무르티"
+   },
+   "b": {
+    "entity": "sunak",
+    "person": "Akshata Murty"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수다 무르티의 딸 Akshata Murty (위키데이터)",
+   "wd": [
+    "Q3520225",
+    "Q22997426"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx143",
+   "type": "family",
+   "a": {
+    "entity": "hx_mitford",
+    "person": "故 David Freeman-Mitford, 2nd Baron Redesdale"
+   },
+   "b": {
+    "entity": "hx_mitford",
+    "person": "故 패멀라 밋퍼드"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "David Freeman-Mitford, 2nd Baron Redesdale의 딸 패멀라 밋퍼드 (위키데이터)",
+   "wd": [
+    "Q5233847",
+    "Q47520334"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx144",
+   "type": "family",
+   "a": {
+    "entity": "hx_harmsworth",
+    "person": "故 Vere Harmsworth, 3rd Viscount Rothermere"
+   },
+   "b": {
+    "entity": "hx_harmsworth",
+    "person": "故 Esmond Harmsworth, 2nd Viscount Rothermere"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Vere Harmsworth, 3rd Viscount Rothermere의 아버지 Esmond Harmsworth, 2nd Viscount Rothermere (위키데이터)",
+   "wd": [
+    "Q7921180",
+    "Q5398564"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx145",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_rothschildgb",
+    "person": "Lynn Forester de Rothschild"
+   },
+   "b": {
+    "entity": "hx_rothschildgb",
+    "person": "故 Evelyn de Rothschild"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lynn Forester de Rothschild와(과) Evelyn de Rothschild는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q6709020",
+    "Q5416419"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx146",
+   "type": "family",
+   "a": {
+    "entity": "weston",
+    "person": "George G. Weston"
+   },
+   "b": {
+    "entity": "weston",
+    "person": "故 Garry Weston"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "George G. Weston의 아버지 Garry Weston (위키데이터)",
+   "wd": [
+    "Q5539565",
+    "Q5524246"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx147",
+   "type": "family",
+   "a": {
+    "entity": "hx_harmsworth",
+    "person": "故 Vere Harmsworth, 3rd Viscount Rothermere"
+   },
+   "b": {
+    "entity": "hx_harmsworth",
+    "person": "Jonathan Harmsworth, 4th Viscount Rothermere"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Vere Harmsworth, 3rd Viscount Rothermere의 아들 Jonathan Harmsworth, 4th Viscount Rothermere (위키데이터)",
+   "wd": [
+    "Q7921180",
+    "Q6273342"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx148",
+   "type": "family",
+   "a": {
+    "entity": "hx_blair",
+    "person": "Euan Blair"
+   },
+   "b": {
+    "entity": "hx_blair",
+    "person": "토니 블레어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Euan Blair의 아버지 토니 블레어 (위키데이터)",
+   "wd": [
+    "Q58376195",
+    "Q9545"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx149",
+   "type": "family",
+   "a": {
+    "entity": "hx_middleton",
+    "person": "제임스 미들턴"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "마이클 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "제임스 미들턴의 아버지 마이클 미들턴 (위키데이터)",
+   "wd": [
+    "Q14244704",
+    "Q14244505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx150",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_middleton",
+    "person": "캐럴 미들턴"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "마이클 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐럴 미들턴과 마이클 미들턴은 부부 (위키데이터)",
+   "wd": [
+    "Q14244952",
+    "Q14244505"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx151",
+   "type": "family",
+   "a": {
+    "entity": "hx_middleton",
+    "person": "캐럴 미들턴"
+   },
+   "b": {
+    "entity": "hx_middleton",
+    "person": "제임스 미들턴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "캐럴 미들턴의 아들 제임스 미들턴 (위키데이터)",
+   "wd": [
+    "Q14244952",
+    "Q14244704"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx152",
+   "type": "family",
+   "a": {
+    "entity": "swire",
+    "person": "Merlin Swire"
+   },
+   "b": {
+    "entity": "swire",
+    "person": "故 Adrian Swire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Merlin Swire의 아버지 Adrian Swire (위키데이터)",
+   "wd": [
+    "Q19962524",
+    "Q19840880"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx153",
+   "type": "marriage",
+   "a": {
+    "entity": "sunak",
+    "person": "Akshata Murty"
+   },
+   "b": {
+    "entity": "sunak",
+    "person": "리시 수낵"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Akshata Murty와(과) 리시 수낵은 부부 (위키데이터)",
+   "wd": [
+    "Q22997426",
+    "Q20055561"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx154",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_grosvenor",
+    "person": "Olivia Grosvenor, Duchess of Westminster"
+   },
+   "b": {
+    "entity": "hx_grosvenor",
+    "person": "Hugh Grosvenor, 7th Duke of Westminster"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Olivia Grosvenor, Duchess of Westminster와(과) Hugh Grosvenor, 7th Duke of Westminster는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q126393163",
+    "Q22005379"
+   ],
+   "hist": 1
+  }
+ ]
 }

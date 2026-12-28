@@ -453,6 +453,886 @@
    "status": "current",
    "source": "djstk",
    "note": "반차오 린씨의 린슝정 기금회가 공영 화난금융 지분 1.77%를 가짐(2026.11)"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_sun",
+    "person": "故 쑨커"
+   },
+   "b": {
+    "entity": "hx_sun",
+    "person": "故 쑨원"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑨커의 아버지 쑨원 (위키데이터)",
+   "wd": [
+    "Q701897",
+    "Q8573"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "chiang",
+    "person": "故 마오푸메이"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장제스"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "마오푸메이와 장제스는 부부 (위키데이터)",
+   "wd": [
+    "Q710811",
+    "Q16574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 찰리 쑹"
+   },
+   "b": {
+    "entity": "hx_sun",
+    "person": "故 쑹칭링"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰리 쑹의 딸 쑹칭링 (위키데이터)",
+   "wd": [
+    "Q702111",
+    "Q17132"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 찰리 쑹"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 쑹메이링"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰리 쑹의 딸 쑹메이링 (위키데이터)",
+   "wd": [
+    "Q702111",
+    "Q17135"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_ma",
+    "person": "故 Ma Ho-ling"
+   },
+   "b": {
+    "entity": "hx_ma",
+    "person": "마잉주"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ma Ho-ling의 아들 마잉주 (위키데이터)",
+   "wd": [
+    "Q4121049",
+    "Q19216"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_ma",
+    "person": "저우메이칭"
+   },
+   "b": {
+    "entity": "hx_ma",
+    "person": "마잉주"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "저우메이칭과 마잉주는 부부 (위키데이터)",
+   "wd": [
+    "Q4121057",
+    "Q19216"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_csb",
+    "person": "오숙진"
+   },
+   "b": {
+    "entity": "hx_csb",
+    "person": "천수이볜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "오숙진과 천수이볜은 부부 (위키데이터)",
+   "wd": [
+    "Q698512",
+    "Q22368"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 찰리 쑹"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 쑹아이링"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰리 쑹의 딸 쑹아이링 (위키데이터)",
+   "wd": [
+    "Q702111",
+    "Q256411"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 마오푸메이"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장징궈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오푸메이의 아들 장징궈 (위키데이터)",
+   "wd": [
+    "Q710811",
+    "Q313598"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 장샤오원"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장징궈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장샤오원의 아버지 장징궈 (위키데이터)",
+   "wd": [
+    "Q5095185",
+    "Q313598"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 장샤오우"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장징궈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장샤오우의 아버지 장징궈 (위키데이터)",
+   "wd": [
+    "Q5095186",
+    "Q313598"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "cathay",
+    "person": "차이훙투"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "故 차이완린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이훙투의 아버지 차이완린 (위키데이터)",
+   "wd": [
+    "Q1521235",
+    "Q563379"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 구셴룽"
+   },
+   "b": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 고진보"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구셴룽의 아들 고진보 (위키데이터)",
+   "wd": [
+    "Q698083",
+    "Q697695"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "htc",
+    "person": "왕쉐훙"
+   },
+   "b": {
+    "entity": "formosa",
+    "person": "故 왕영경"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "왕쉐훙의 아버지 왕영경 (위키데이터)",
+   "wd": [
+    "Q700913",
+    "Q697939"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 쑹쯔원"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 찰리 쑹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹쯔원의 아버지 찰리 쑹 (위키데이터)",
+   "wd": [
+    "Q716051",
+    "Q702111"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 찰리 쑹"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 니구이전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰리 쑹과 니구이전은 부부 (위키데이터)",
+   "wd": [
+    "Q702111",
+    "Q4195655"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 쑹쯔원"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 니구이전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹쯔원의 어머니 니구이전 (위키데이터)",
+   "wd": [
+    "Q716051",
+    "Q4195655"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "formosa",
+    "person": "故 왕영경"
+   },
+   "b": {
+    "entity": "formosa",
+    "person": "왕몬양"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "왕영경의 아들 왕몬양 (위키데이터)",
+   "wd": [
+    "Q697939",
+    "Q6112826"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 구셴룽"
+   },
+   "b": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 구콴민"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "구셴룽의 아들 구콴민 (위키데이터)",
+   "wd": [
+    "Q698083",
+    "Q8349547"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 고진보"
+   },
+   "b": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 Leslie Koo"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "고진보의 아들 Leslie Koo (위키데이터)",
+   "wd": [
+    "Q697695",
+    "Q9349921"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "evergreen",
+    "person": "故 Chang Yung-fa"
+   },
+   "b": {
+    "entity": "evergreen",
+    "person": "장궈웨이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Chang Yung-fa의 아들 장궈웨이 (위키데이터)",
+   "wd": [
+    "Q2723735",
+    "Q16905091"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sun",
+    "person": "故 쑹칭링"
+   },
+   "b": {
+    "entity": "hx_sun",
+    "person": "故 쑨원"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹칭링과 쑨원은 부부 (위키데이터)",
+   "wd": [
+    "Q17132",
+    "Q8573"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "marriage",
+   "a": {
+    "entity": "chiang",
+    "person": "故 쑹메이링"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장제스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹메이링과 장제스는 부부 (위키데이터)",
+   "wd": [
+    "Q17135",
+    "Q16574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 장징궈"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장제스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장징궈의 아버지 장제스 (위키데이터)",
+   "wd": [
+    "Q313598",
+    "Q16574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 쿵상시"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 쑹아이링"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쿵상시와 쑹아이링은 부부 (위키데이터)",
+   "wd": [
+    "Q631416",
+    "Q256411"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 장제스"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장웨이궈"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장제스의 아들 장웨이궈 (위키데이터)",
+   "wd": [
+    "Q16574",
+    "Q701020"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "hx_sun",
+    "person": "故 쑹칭링"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 니구이전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹칭링의 어머니 니구이전 (위키데이터)",
+   "wd": [
+    "Q17132",
+    "Q4195655"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 쑹메이링"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 니구이전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹메이링의 어머니 니구이전 (위키데이터)",
+   "wd": [
+    "Q17135",
+    "Q4195655"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "hx_soongtw",
+    "person": "故 쑹아이링"
+   },
+   "b": {
+    "entity": "hx_soongtw",
+    "person": "故 니구이전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹아이링의 어머니 니구이전 (위키데이터)",
+   "wd": [
+    "Q256411",
+    "Q4195655"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 장징궈"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "故 장샤오융"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장징궈의 아들 장샤오융 (위키데이터)",
+   "wd": [
+    "Q313598",
+    "Q5095188"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "故 장징궈"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "장샤오옌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장징궈의 아들 장샤오옌 (위키데이터)",
+   "wd": [
+    "Q313598",
+    "Q5371883"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "lien",
+    "person": "롄잔"
+   },
+   "b": {
+    "entity": "lien",
+    "person": "롄성원"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "롄잔의 아들 롄성원 (위키데이터)",
+   "wd": [
+    "Q558718",
+    "Q7441162"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_lth",
+    "person": "故 리덩후이"
+   },
+   "b": {
+    "entity": "hx_lth",
+    "person": "증문혜"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리덩후이와 증문혜는 부부 (위키데이터)",
+   "wd": [
+    "Q315528",
+    "Q8264155"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "lien",
+    "person": "롄잔"
+   },
+   "b": {
+    "entity": "lien",
+    "person": "故 Lien Chen-tung"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "롄잔의 아버지 Lien Chen-tung (위키데이터)",
+   "wd": [
+    "Q558718",
+    "Q8270075"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "koo_ctbc_fam",
+    "person": "리처드 쿠"
+   },
+   "b": {
+    "entity": "koo_ctbc_fam",
+    "person": "故 구콴민"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리처드 쿠의 아버지 구콴민 (위키데이터)",
+   "wd": [
+    "Q528299",
+    "Q8349547"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "cathay",
+    "person": "故 차이완린"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "故 차이완더"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이완린과 차이완더는 형제자매 (위키데이터)",
+   "wd": [
+    "Q563379",
+    "Q9337916"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "cathay",
+    "person": "故 차이완린"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "故 차이완춘"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이완린과 차이완춘은 형제자매 (위키데이터)",
+   "wd": [
+    "Q563379",
+    "Q15935260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "chiang",
+    "person": "장완안"
+   },
+   "b": {
+    "entity": "chiang",
+    "person": "장샤오옌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장완안의 아버지 장샤오옌 (위키데이터)",
+   "wd": [
+    "Q15920021",
+    "Q5371883"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "lien",
+    "person": "故 Lien Chen-tung"
+   },
+   "b": {
+    "entity": "lien",
+    "person": "故 롄헝"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lien Chen-tung의 아버지 롄헝 (위키데이터)",
+   "wd": [
+    "Q8270075",
+    "Q6539891"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "fubon",
+    "person": "차이밍중"
+   },
+   "b": {
+    "entity": "fubon",
+    "person": "故 차이완차이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이밍중의 아버지 차이완차이 (위키데이터)",
+   "wd": [
+    "Q20984205",
+    "Q7849316"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "fubon",
+    "person": "차이밍싱"
+   },
+   "b": {
+    "entity": "fubon",
+    "person": "故 차이완차이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이밍싱의 아버지 차이완차이 (위키데이터)",
+   "wd": [
+    "Q20984206",
+    "Q7849316"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "fubon",
+    "person": "故 차이완차이"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "故 차이완더"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이완차이와 차이완더는 형제자매 (위키데이터)",
+   "wd": [
+    "Q7849316",
+    "Q9337916"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "fubon",
+    "person": "故 차이완차이"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "故 차이완춘"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이완차이와 차이완춘은 형제자매 (위키데이터)",
+   "wd": [
+    "Q7849316",
+    "Q15935260"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "tsai_wanchun",
+    "person": "故 차이천저우"
+   },
+   "b": {
+    "entity": "cathay",
+    "person": "故 차이완춘"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "차이천저우의 아버지 차이완춘 (위키데이터)",
+   "wd": [
+    "Q15919277",
+    "Q15935260"
+   ],
+   "hist": 1
   }
  ]
 }

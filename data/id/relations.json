@@ -660,6 +660,886 @@
    "status": "current",
    "source": "w_bayan",
    "note": "부녀. 일레인 로는 바얀 22% 주주"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "메가와티 수카르노푸트리"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 수카르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메가와티 수카르노푸트리의 아버지 수카르노 (위키데이터)",
+   "wd": [
+    "Q76179",
+    "Q76127"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 파트마와티"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 수카르노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파트마와티와 수카르노는 부부 (위키데이터)",
+   "wd": [
+    "Q468519",
+    "Q76127"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_gusdur",
+    "person": "故 Wahid Hasyim"
+   },
+   "b": {
+    "entity": "hx_gusdur",
+    "person": "故 압두라만 와힛"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Wahid Hasyim의 아들 압두라만 와힛 (위키데이터)",
+   "wd": [
+    "Q981398",
+    "Q76167"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 파트마와티"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "메가와티 수카르노푸트리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파트마와티의 딸 메가와티 수카르노푸트리 (위키데이터)",
+   "wd": [
+    "Q468519",
+    "Q76179"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "토미 수하르토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수하르토의 아들 토미 수하르토 (위키데이터)",
+   "wd": [
+    "Q44819",
+    "Q3177695"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_habibie",
+    "person": "故 바하루딘 유숩 하비비"
+   },
+   "b": {
+    "entity": "hx_habibie",
+    "person": "故 하스리 아이눈 하비비"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바하루딘 유숩 하비비와 하스리 아이눈 하비비는 부부 (위키데이터)",
+   "wd": [
+    "Q76156",
+    "Q3294779"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_gusdur",
+    "person": "故 압두라만 와힛"
+   },
+   "b": {
+    "entity": "hx_gusdur",
+    "person": "예니 와힛"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압두라만 와힛의 딸 예니 와힛 (위키데이터)",
+   "wd": [
+    "Q76167",
+    "Q3572174"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sby",
+    "person": "수실로 밤방 유도요노"
+   },
+   "b": {
+    "entity": "hx_sby",
+    "person": "故 Ani Yudhoyono"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수실로 밤방 유도요노와 Ani Yudhoyono는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q57405",
+    "Q4200758"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "메가와티 수카르노푸트리"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 Taufiq Kiemas"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메가와티 수카르노푸트리와 Taufiq Kiemas는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q76179",
+    "Q4201140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "故 시티 하르티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수하르토와 시티 하르티나는 부부 (위키데이터)",
+   "wd": [
+    "Q44819",
+    "Q4201169"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_gusdur",
+    "person": "故 Wahid Hasyim"
+   },
+   "b": {
+    "entity": "hx_gusdur",
+    "person": "故 Hasyim Asy'arie"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Wahid Hasyim의 아버지 Hasyim Asy'arie (위키데이터)",
+   "wd": [
+    "Q981398",
+    "Q4202200"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_gusdur",
+    "person": "故 압두라만 와힛"
+   },
+   "b": {
+    "entity": "hx_gusdur",
+    "person": "신타 누리야"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압두라만 와힛과 신타 누리야는 부부 (위키데이터)",
+   "wd": [
+    "Q76167",
+    "Q4264061"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 수카르노"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 구루 수카르노푸트라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수카르노의 아들 구루 수카르노푸트라 (위키데이터)",
+   "wd": [
+    "Q76127",
+    "Q4264069"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 파트마와티"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 구루 수카르노푸트라"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파트마와티의 아들 구루 수카르노푸트라 (위키데이터)",
+   "wd": [
+    "Q468519",
+    "Q4264069"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "Siti Hardiyanti Rukmana"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수하르토의 딸 Siti Hardiyanti Rukmana (위키데이터)",
+   "wd": [
+    "Q44819",
+    "Q7531876"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_sby",
+    "person": "수실로 밤방 유도요노"
+   },
+   "b": {
+    "entity": "hx_sby",
+    "person": "Agus Harimurti Yudhoyono"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수실로 밤방 유도요노의 아들 Agus Harimurti Yudhoyono (위키데이터)",
+   "wd": [
+    "Q57405",
+    "Q7805962"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 수카르노"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 라크마와티 수카르노푸트리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수카르노의 딸 라크마와티 수카르노푸트리 (위키데이터)",
+   "wd": [
+    "Q76127",
+    "Q12507600"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 파트마와티"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 라크마와티 수카르노푸트리"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파트마와티의 딸 라크마와티 수카르노푸트리 (위키데이터)",
+   "wd": [
+    "Q468519",
+    "Q12507600"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_gusdur",
+    "person": "故 Wahid Hasyim"
+   },
+   "b": {
+    "entity": "hx_gusdur",
+    "person": "故 Salahuddin Wahid"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Wahid Hasyim의 아들 Salahuddin Wahid (위키데이터)",
+   "wd": [
+    "Q981398",
+    "Q12511575"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "수하르토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "티틱 수하르토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수하르토의 딸 티틱 수하르토 (위키데이터)",
+   "wd": [
+    "Q44819",
+    "Q12515517"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 수카르노"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "Sukmawati Sukarnoputri"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수카르노의 딸 Sukmawati Sukarnoputri (위키데이터)",
+   "wd": [
+    "Q76127",
+    "Q12517042"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 파트마와티"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "Sukmawati Sukarnoputri"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "파트마와티의 딸 Sukmawati Sukarnoputri (위키데이터)",
+   "wd": [
+    "Q468519",
+    "Q12517042"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "메가와티 수카르노푸트리"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "푸한 마하라니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "메가와티 수카르노푸트리의 딸 푸한 마하라니 (위키데이터)",
+   "wd": [
+    "Q76179",
+    "Q15646541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "故 수카르노"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 Hartini"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수카르노와 Hartini는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q76127",
+    "Q16180134"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "sinarmas",
+    "person": "Oei Hong Leong"
+   },
+   "b": {
+    "entity": "sinarmas",
+    "person": "故 Eka Tjipta Widjaja"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Oei Hong Leong의 아버지 Eka Tjipta Widjaja (위키데이터)",
+   "wd": [
+    "Q17410891",
+    "Q1322162"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "디딧 헤디프라세툐"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "디딧 헤디프라세툐의 아버지 프라보워 수비안토 (위키데이터)",
+   "wd": [
+    "Q17410486",
+    "Q2107268"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "jokowi_fam",
+    "person": "Kaesang Pangarep"
+   },
+   "b": {
+    "entity": "jokowi_fam",
+    "person": "조코 위도도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Kaesang Pangarep의 아버지 조코 위도도 (위키데이터)",
+   "wd": [
+    "Q18342896",
+    "Q3318231"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "hx_sukarno",
+    "person": "푸한 마하라니"
+   },
+   "b": {
+    "entity": "hx_sukarno",
+    "person": "故 Taufiq Kiemas"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "푸한 마하라니의 아버지 Taufiq Kiemas (위키데이터)",
+   "wd": [
+    "Q15646541",
+    "Q4201140"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "故 Margono Djojohadikusumo"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "故 수미트로 조요하디쿠수모"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Margono Djojohadikusumo의 아들 수미트로 조요하디쿠수모 (위키데이터)",
+   "wd": [
+    "Q19746197",
+    "Q7553510"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "아료 조요하디쿠수모"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "하심 조요하디쿠수모"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "아료 조요하디쿠수모의 아버지 하심 조요하디쿠수모 (위키데이터)",
+   "wd": [
+    "Q59656271",
+    "Q12485398"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "디딧 헤디프라세툐"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "티틱 수하르토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "디딧 헤디프라세툐의 어머니 티틱 수하르토 (위키데이터)",
+   "wd": [
+    "Q17410486",
+    "Q12515517"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "故 수미트로 조요하디쿠수모"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "수미트로 조요하디쿠수모의 아들 프라보워 수비안토 (위키데이터)",
+   "wd": [
+    "Q7553510",
+    "Q2107268"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "marriage",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "티틱 수하르토"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "프라보워 수비안토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "티틱 수하르토와 프라보워 수비안토는 부부 (위키데이터)",
+   "wd": [
+    "Q12515517",
+    "Q2107268"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_sby",
+    "person": "故 사르워 에디 위보워"
+   },
+   "b": {
+    "entity": "hx_sby",
+    "person": "故 Ani Yudhoyono"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사르워 에디 위보워의 딸 Ani Yudhoyono (위키데이터)",
+   "wd": [
+    "Q7424827",
+    "Q4200758"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_sby",
+    "person": "Agus Harimurti Yudhoyono"
+   },
+   "b": {
+    "entity": "hx_sby",
+    "person": "故 Ani Yudhoyono"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Agus Harimurti Yudhoyono의 어머니 Ani Yudhoyono (위키데이터)",
+   "wd": [
+    "Q7805962",
+    "Q4200758"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "Siti Hardiyanti Rukmana"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "故 시티 하르티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Siti Hardiyanti Rukmana의 어머니 시티 하르티나 (위키데이터)",
+   "wd": [
+    "Q7531876",
+    "Q4201169"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "티틱 수하르토"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "故 시티 하르티나"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "티틱 수하르토의 어머니 시티 하르티나 (위키데이터)",
+   "wd": [
+    "Q12515517",
+    "Q4201169"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "lippo",
+    "person": "목타르 리아디"
+   },
+   "b": {
+    "entity": "lippo",
+    "person": "James Riady"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "목타르 리아디의 아들 James Riady (위키데이터)",
+   "wd": [
+    "Q8995080",
+    "Q6069896"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hartono",
+    "person": "故 우이위관"
+   },
+   "b": {
+    "entity": "hartono",
+    "person": "故 마이클 밤방 하르토노"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "우이위관의 아들 마이클 밤방 하르토노 (위키데이터)",
+   "wd": [
+    "Q7078539",
+    "Q6828395"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "hx_sby",
+    "person": "故 사르워 에디 위보워"
+   },
+   "b": {
+    "entity": "hx_sby",
+    "person": "故 Pramono Edhie Wibowo"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "사르워 에디 위보워의 아들 Pramono Edhie Wibowo (위키데이터)",
+   "wd": [
+    "Q7424827",
+    "Q7238276"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "prabowo_fam",
+    "person": "하심 조요하디쿠수모"
+   },
+   "b": {
+    "entity": "prabowo_fam",
+    "person": "故 수미트로 조요하디쿠수모"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "하심 조요하디쿠수모의 아버지 수미트로 조요하디쿠수모 (위키데이터)",
+   "wd": [
+    "Q12485398",
+    "Q7553510"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_sby",
+    "person": "Annisa Pohan"
+   },
+   "b": {
+    "entity": "hx_sby",
+    "person": "Agus Harimurti Yudhoyono"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Annisa Pohan와(과) Agus Harimurti Yudhoyono는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q7806784",
+    "Q7805962"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "soeharto_fam",
+    "person": "故 시티 하르티나"
+   },
+   "b": {
+    "entity": "soeharto_fam",
+    "person": "토미 수하르토"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시티 하르티나의 아들 토미 수하르토 (위키데이터)",
+   "wd": [
+    "Q4201169",
+    "Q3177695"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "family",
+   "a": {
+    "entity": "hx_gusdur",
+    "person": "신타 누리야"
+   },
+   "b": {
+    "entity": "hx_gusdur",
+    "person": "예니 와힛"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "신타 누리야의 딸 예니 와힛 (위키데이터)",
+   "wd": [
+    "Q4264061",
+    "Q3572174"
+   ],
+   "hist": 1
   }
  ]
 }

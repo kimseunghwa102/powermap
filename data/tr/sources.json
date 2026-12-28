@@ -1,104 +1,109 @@
 {
-"sources": [
-{
-"id": "w_erdogan",
-"name": "위키백과, 레제프 타이이프 에르도안",
-"url": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
-},
-{
-"id": "w_albayrak",
-"name": "위키백과, 베라트 알바이라크",
-"url": "https://en.wikipedia.org/wiki/Berat_Albayrak"
-},
-{
-"id": "w_bayraktar",
-"name": "위키백과, 셀추크 바이락타르",
-"url": "https://en.wikipedia.org/wiki/Sel%C3%A7uk_Bayraktar"
-},
-{
-"id": "w_tvf",
-"name": "위키백과, 튀르키예 국부펀드",
-"url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_Wealth_Fund"
-},
-{
-"id": "w_isbank",
-"name": "위키백과, 이시은행",
-"url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1"
-},
-{
-"id": "w_koc",
-"name": "위키백과, 코치 가문",
-"url": "https://en.wikipedia.org/wiki/Ko%C3%A7_family"
-},
-{
-"id": "w_sabanci",
-"name": "위키백과, 사반즈 가문",
-"url": "https://en.wikipedia.org/wiki/Sabanc%C4%B1_family"
-},
-{
-"id": "w_aselsan",
-"name": "위키백과, 아셀산",
-"url": "https://en.wikipedia.org/wiki/Aselsan"
-},
-{
-"id": "w_anadolu",
-"name": "위키백과, 아나돌루 그룹",
-"url": "https://en.wikipedia.org/wiki/Anadolu_Group"
-},
-{
-"id": "w_esas",
-"name": "위키백과, 에사스 홀딩",
-"url": "https://en.wikipedia.org/wiki/Esas_Holding"
-},
-{
-"id": "w_koza",
-"name": "위키백과, 코자 이페크",
-"url": "https://en.wikipedia.org/wiki/Koza-%C4%B0pek_Holding"
-},
-{
-"id": "w_dogan",
-"name": "위키백과, 아이든 도안",
-"url": "https://en.wikipedia.org/wiki/Ayd%C4%B1n_Do%C4%9Fan"
-},
-{
-"id": "w_vuslat",
-"name": "위키백과, 부슬라트 도안 사반즈",
-"url": "https://en.wikipedia.org/wiki/Vuslat_Do%C4%9Fan_Sabanc%C4%B1"
-},
-{
-"id": "w_hanzade",
-"name": "위키백과, 한자데 도안 보이네르",
-"url": "https://en.wikipedia.org/wiki/Hanzade_Do%C4%9Fan_Boyner"
-},
-{
-"id": "w_kaspi",
-"name": "카스피, 헵시부라다 인수 발표(2025)",
-"url": "https://ir.kaspi.kz/"
-},
-{
-"id": "w_ulker",
-"name": "위키백과, 이을드즈 홀딩",
-"url": "https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1z_Holding"
-},
-{
-"id": "w_dogus",
-"name": "위키백과, 도우시 그룹",
-"url": "https://en.wikipedia.org/wiki/Do%C4%9Fu%C5%9F_Group"
-},
-{
-"id": "w_borusan",
-"name": "위키백과, 보루산 홀딩",
-"url": "https://en.wikipedia.org/wiki/Borusan_Holding"
-},
-{
-"id": "w_ecza",
-"name": "위키백과, 엑자즈바시 홀딩",
-"url": "https://en.wikipedia.org/wiki/Eczac%C4%B1ba%C5%9F%C4%B1_Holding"
-},
-{
-"id": "w_petkim",
-"name": "위키백과, 페트킴",
-"url": "https://en.wikipedia.org/wiki/Petkim"
-}
-]
+ "sources": [
+  {
+   "id": "w_erdogan",
+   "name": "위키백과, 레제프 타이이프 에르도안",
+   "url": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
+  },
+  {
+   "id": "w_albayrak",
+   "name": "위키백과, 베라트 알바이라크",
+   "url": "https://en.wikipedia.org/wiki/Berat_Albayrak"
+  },
+  {
+   "id": "w_bayraktar",
+   "name": "위키백과, 셀추크 바이락타르",
+   "url": "https://en.wikipedia.org/wiki/Sel%C3%A7uk_Bayraktar"
+  },
+  {
+   "id": "w_tvf",
+   "name": "위키백과, 튀르키예 국부펀드",
+   "url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_Wealth_Fund"
+  },
+  {
+   "id": "w_isbank",
+   "name": "위키백과, 이시은행",
+   "url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1"
+  },
+  {
+   "id": "w_koc",
+   "name": "위키백과, 코치 가문",
+   "url": "https://en.wikipedia.org/wiki/Ko%C3%A7_family"
+  },
+  {
+   "id": "w_sabanci",
+   "name": "위키백과, 사반즈 가문",
+   "url": "https://en.wikipedia.org/wiki/Sabanc%C4%B1_family"
+  },
+  {
+   "id": "w_aselsan",
+   "name": "위키백과, 아셀산",
+   "url": "https://en.wikipedia.org/wiki/Aselsan"
+  },
+  {
+   "id": "w_anadolu",
+   "name": "위키백과, 아나돌루 그룹",
+   "url": "https://en.wikipedia.org/wiki/Anadolu_Group"
+  },
+  {
+   "id": "w_esas",
+   "name": "위키백과, 에사스 홀딩",
+   "url": "https://en.wikipedia.org/wiki/Esas_Holding"
+  },
+  {
+   "id": "w_koza",
+   "name": "위키백과, 코자 이페크",
+   "url": "https://en.wikipedia.org/wiki/Koza-%C4%B0pek_Holding"
+  },
+  {
+   "id": "w_dogan",
+   "name": "위키백과, 아이든 도안",
+   "url": "https://en.wikipedia.org/wiki/Ayd%C4%B1n_Do%C4%9Fan"
+  },
+  {
+   "id": "w_vuslat",
+   "name": "위키백과, 부슬라트 도안 사반즈",
+   "url": "https://en.wikipedia.org/wiki/Vuslat_Do%C4%9Fan_Sabanc%C4%B1"
+  },
+  {
+   "id": "w_hanzade",
+   "name": "위키백과, 한자데 도안 보이네르",
+   "url": "https://en.wikipedia.org/wiki/Hanzade_Do%C4%9Fan_Boyner"
+  },
+  {
+   "id": "w_kaspi",
+   "name": "카스피, 헵시부라다 인수 발표(2025)",
+   "url": "https://ir.kaspi.kz/"
+  },
+  {
+   "id": "w_ulker",
+   "name": "위키백과, 이을드즈 홀딩",
+   "url": "https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1z_Holding"
+  },
+  {
+   "id": "w_dogus",
+   "name": "위키백과, 도우시 그룹",
+   "url": "https://en.wikipedia.org/wiki/Do%C4%9Fu%C5%9F_Group"
+  },
+  {
+   "id": "w_borusan",
+   "name": "위키백과, 보루산 홀딩",
+   "url": "https://en.wikipedia.org/wiki/Borusan_Holding"
+  },
+  {
+   "id": "w_ecza",
+   "name": "위키백과, 엑자즈바시 홀딩",
+   "url": "https://en.wikipedia.org/wiki/Eczac%C4%B1ba%C5%9F%C4%B1_Holding"
+  },
+  {
+   "id": "w_petkim",
+   "name": "위키백과, 페트킴",
+   "url": "https://en.wikipedia.org/wiki/Petkim"
+  },
+  {
+   "id": "wikidata_hx",
+   "name": "위키데이터(Wikidata), 인물 사이의 혼인·부모·자녀·형제 관계 (2026.12.28 조회)",
+   "url": "https://www.wikidata.org/"
+  }
+ ]
 }

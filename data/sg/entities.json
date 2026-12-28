@@ -106,6 +106,16 @@
    "note": "자치 이전 영국 식민지 시기의 입법 기구",
    "pol": true,
    "party": true
+  },
+  {
+   "id": "hx_aw",
+   "name": "오분호 가문",
+   "kind": "family",
+   "sector": "식품·소비재",
+   "count": null,
+   "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
+   "pol": false,
+   "hist": 1
   }
  ]
 }

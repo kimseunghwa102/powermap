@@ -870,6 +870,506 @@
    "status": "current",
    "source": "std0119",
    "note": "14기 전국정협 위원, 갤럭시 엔터테인먼트 부회장"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "pccw",
+    "person": "리처드 리"
+   },
+   "b": {
+    "entity": "ckh",
+    "person": "리자청"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리처드 리의 아버지 리자청 (위키데이터)",
+   "wd": [
+    "Q712663",
+    "Q20151"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "sino",
+    "person": "故 응텡퐁"
+   },
+   "b": {
+    "entity": "sino",
+    "person": "응치시옹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "응텡퐁의 아들 응치시옹 (위키데이터)",
+   "wd": [
+    "Q718141",
+    "Q126488"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "shkp",
+    "person": "퀑시우힝"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "故 궉빙성"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "퀑시우힝의 아들 궉빙성 (위키데이터)",
+   "wd": [
+    "Q1012622",
+    "Q380602"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hotung",
+    "person": "故 스탠리 호"
+   },
+   "b": {
+    "entity": "hotung",
+    "person": "허자오이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스탠리 호의 딸 허자오이 (위키데이터)",
+   "wd": [
+    "Q735458",
+    "Q455691"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "shkp",
+    "person": "故 궉빙성"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "故 Kwok Tak-seng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "궉빙성의 아버지 Kwok Tak-seng (위키데이터)",
+   "wd": [
+    "Q380602",
+    "Q6450499"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "shkp",
+    "person": "퀑시우힝"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "故 Kwok Tak-seng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "퀑시우힝과 Kwok Tak-seng는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q1012622",
+    "Q6450499"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "rong",
+    "person": "故 룽이런"
+   },
+   "b": {
+    "entity": "rong",
+    "person": "룽즈젠"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룽이런의 아들 룽즈젠 (위키데이터)",
+   "wd": [
+    "Q1396175",
+    "Q6491333"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "henderson",
+    "person": "故 리자오지"
+   },
+   "b": {
+    "entity": "henderson",
+    "person": "리가싱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리자오지의 아들 리가싱 (위키데이터)",
+   "wd": [
+    "Q716047",
+    "Q6775988"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "henderson",
+    "person": "故 리자오지"
+   },
+   "b": {
+    "entity": "henderson",
+    "person": "리가깃"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리자오지의 아들 리가깃 (위키데이터)",
+   "wd": [
+    "Q716047",
+    "Q7175408"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "ckh",
+    "person": "리자청"
+   },
+   "b": {
+    "entity": "pccw",
+    "person": "故 종윗밍"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리자청과 종윗밍은 부부 (위키데이터)",
+   "wd": [
+    "Q20151",
+    "Q7212474"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "pccw",
+    "person": "리처드 리"
+   },
+   "b": {
+    "entity": "pccw",
+    "person": "故 종윗밍"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리처드 리의 어머니 종윗밍 (위키데이터)",
+   "wd": [
+    "Q712663",
+    "Q7212474"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "shkp",
+    "person": "퀑시우힝"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "궉빙륀"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "퀑시우힝의 아들 궉빙륀 (위키데이터)",
+   "wd": [
+    "Q1012622",
+    "Q7298936"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "shkp",
+    "person": "퀑시우힝"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "궉빅공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "퀑시우힝의 아들 궉빅공 (위키데이터)",
+   "wd": [
+    "Q1012622",
+    "Q7791618"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "nwd",
+    "person": "故 Cheng Yu-tung"
+   },
+   "b": {
+    "entity": "nwd",
+    "person": "Henry Cheng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Cheng Yu-tung의 아들 Henry Cheng (위키데이터)",
+   "wd": [
+    "Q1069911",
+    "Q8426897"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "marriage",
+   "a": {
+    "entity": "guojj",
+    "person": "궈징징"
+   },
+   "b": {
+    "entity": "fok",
+    "person": "폭카이공"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "궈징징과 폭카이공은 부부 (위키데이터)",
+   "wd": [
+    "Q270693",
+    "Q8958593"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hotung",
+    "person": "故 스탠리 호"
+   },
+   "b": {
+    "entity": "hotung",
+    "person": "Pansy Ho"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스탠리 호의 딸 Pansy Ho (위키데이터)",
+   "wd": [
+    "Q735458",
+    "Q8965221"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hotung",
+    "person": "故 스탠리 호"
+   },
+   "b": {
+    "entity": "hotung",
+    "person": "로런스 호"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "스탠리 호의 아들 로런스 호 (위키데이터)",
+   "wd": [
+    "Q735458",
+    "Q10886337"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "fok",
+    "person": "폭잔완"
+   },
+   "b": {
+    "entity": "fok",
+    "person": "故 폭잉둥"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "폭잔완의 아버지 폭잉둥 (위키데이터)",
+   "wd": [
+    "Q9372313",
+    "Q3236818"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "swire",
+    "person": "Merlin Swire"
+   },
+   "b": {
+    "entity": "swire",
+    "person": "故 Adrian Swire"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Merlin Swire의 아버지 Adrian Swire (위키데이터)",
+   "wd": [
+    "Q19962524",
+    "Q19840880"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "fok",
+    "person": "폭잔팅"
+   },
+   "b": {
+    "entity": "fok",
+    "person": "故 폭잉둥"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "폭잔팅의 아버지 폭잉둥 (위키데이터)",
+   "wd": [
+    "Q7807201",
+    "Q3236818"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "kadoorie",
+    "person": "故 Horace Kadoorie"
+   },
+   "b": {
+    "entity": "kadoorie",
+    "person": "故 Elly Kadoorie"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Horace Kadoorie의 아버지 Elly Kadoorie (위키데이터)",
+   "wd": [
+    "Q5901911",
+    "Q5366214"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "shkp",
+    "person": "궉빙륀"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "故 Kwok Tak-seng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "궉빙륀의 아버지 Kwok Tak-seng (위키데이터)",
+   "wd": [
+    "Q7298936",
+    "Q6450499"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "shkp",
+    "person": "궉빅공"
+   },
+   "b": {
+    "entity": "shkp",
+    "person": "故 Kwok Tak-seng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "궉빅공의 아버지 Kwok Tak-seng (위키데이터)",
+   "wd": [
+    "Q7791618",
+    "Q6450499"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "fok",
+    "person": "폭카이공"
+   },
+   "b": {
+    "entity": "fok",
+    "person": "폭잔팅"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "폭카이공의 아버지 폭잔팅 (위키데이터)",
+   "wd": [
+    "Q8958593",
+    "Q7807201"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "nwd",
+    "person": "Adrian Cheng"
+   },
+   "b": {
+    "entity": "nwd",
+    "person": "Henry Cheng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Adrian Cheng의 아버지 Henry Cheng (위키데이터)",
+   "wd": [
+    "Q9086912",
+    "Q8426897"
+   ],
+   "hist": 1
   }
  ]
 }

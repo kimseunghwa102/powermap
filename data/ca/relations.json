@@ -1,410 +1,1270 @@
 {
-"_doc": "캐나다 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
-"relations": [
-{
-"id": "pt01",
-"type": "party",
-"a": {
-"entity": "carney",
-"person": "마크 카니"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "current",
-"source": "w_carney",
-"note": "총리(2025년 3월~)"
-},
-{
-"id": "pt02",
-"type": "party",
-"a": {
-"entity": "carney",
-"person": "마크 카니"
-},
-"b": {
-"entity": "liberal",
-"person": ""
-},
-"status": "current",
-"source": "w_carney",
-"note": "자유당 대표(2025~)"
-},
-{
-"id": "o01",
-"type": "org",
-"a": {
-"entity": "carney",
-"person": "마크 카니"
-},
-"b": {
-"entity": "brookfield",
-"person": ""
-},
-"status": "past",
-"source": "w_carney",
-"note": "브룩필드 자산운용 회장(2020~2025). 총리가 되며 물러남"
-},
-{
-"id": "m01",
-"type": "marriage",
-"a": {
-"entity": "desmarais",
-"person": "앙드레 데마레"
-},
-"b": {
-"entity": "chretien",
-"person": "프랑스 크레티앵"
-},
-"status": "current",
-"source": "w_andre",
-"note": "1981년 결혼. 프랑스는 장 크레티앵 전 총리의 딸"
-},
-{
-"id": "f01",
-"type": "family",
-"a": {
-"entity": "desmarais",
-"person": "폴 데마레"
-},
-"b": {
-"entity": "desmarais",
-"person": "앙드레 데마레"
-},
-"status": "current",
-"source": "w_pds",
-"note": "부자. 폴 데마레(2013년 별세)가 파워 코퍼레이션을 키움"
-},
-{
-"id": "f02",
-"type": "family",
-"a": {
-"entity": "desmarais",
-"person": "폴 데마레"
-},
-"b": {
-"entity": "desmarais",
-"person": "폴 데마레 주니어"
-},
-"status": "current",
-"source": "w_pds",
-"note": "부자"
-},
-{
-"id": "pt03",
-"type": "party",
-"a": {
-"entity": "chretien",
-"person": "장 크레티앵"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_chretien",
-"note": "총리(1993~2003)"
-},
-{
-"id": "pt04",
-"type": "party",
-"a": {
-"entity": "chretien",
-"person": "장 크레티앵"
-},
-"b": {
-"entity": "liberal",
-"person": ""
-},
-"status": "past",
-"source": "w_chretien",
-"note": "자유당 대표(1990~2003)"
-},
-{
-"id": "o02",
-"type": "org",
-"a": {
-"entity": "martin",
-"person": "폴 마틴"
-},
-"b": {
-"entity": "desmarais",
-"person": ""
-},
-"status": "past",
-"source": "w_martin",
-"note": "파워 코퍼레이션 임원을 지냈고, 1981년 그 계열사였던 캐나다 스팀십 라인을 인수"
-},
-{
-"id": "pt05",
-"type": "party",
-"a": {
-"entity": "martin",
-"person": "폴 마틴"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_martin",
-"note": "총리(2003~2006)"
-},
-{
-"id": "pt06",
-"type": "party",
-"a": {
-"entity": "mulroney",
-"person": "브라이언 멀로니"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_mulroney",
-"note": "총리(1984~1993)"
-},
-{
-"id": "pt07",
-"type": "party",
-"a": {
-"entity": "mulroney",
-"person": "브라이언 멀로니"
-},
-"b": {
-"entity": "conservative",
-"person": ""
-},
-"status": "past",
-"source": "w_mulroney",
-"note": "진보보수당 대표"
-},
-{
-"id": "o03",
-"type": "org",
-"a": {
-"entity": "mulroney",
-"person": "브라이언 멀로니"
-},
-"b": {
-"entity": "peladeau",
-"person": ""
-},
-"status": "past",
-"source": "w_mulroney",
-"note": "퀘베코 이사회 의장을 지냄"
-},
-{
-"id": "m02",
-"type": "marriage",
-"a": {
-"entity": "weston",
-"person": "갤런 웨스턴"
-},
-"b": {
-"entity": "weston",
-"person": "힐러리 웨스턴"
-},
-"status": "current",
-"source": "w_hilary",
-"note": "1966년 결혼. 갤런 웨스턴은 2021년 별세"
-},
-{
-"id": "pt08",
-"type": "party",
-"a": {
-"entity": "weston",
-"person": "힐러리 웨스턴"
-},
-"b": {
-"entity": "crown",
-"person": ""
-},
-"status": "past",
-"source": "w_hilary",
-"note": "온타리오주 부총독(1997~2002)"
-},
-{
-"id": "f03",
-"type": "family",
-"a": {
-"entity": "weston",
-"person": "갤런 웨스턴"
-},
-"b": {
-"entity": "weston",
-"person": "갤런 G. 웨스턴"
-},
-"status": "current",
-"source": "w_galen",
-"note": "부자. 영국 ABF의 웨스턴 가문과 같은 집안"
-},
-{
-"id": "f04",
-"type": "family",
-"a": {
-"entity": "thomson",
-"person": "케네스 톰슨"
-},
-"b": {
-"entity": "thomson",
-"person": "데이비드 톰슨"
-},
-"status": "current",
-"source": "w_thomson",
-"note": "부자. 할아버지 로이 톰슨은 영국 상원의원(톰슨 오브 플리트 남작)"
-},
-{
-"id": "f05",
-"type": "family",
-"a": {
-"entity": "rogers",
-"person": "테드 로저스"
-},
-"b": {
-"entity": "rogers",
-"person": "에드워드 로저스"
-},
-"status": "current",
-"source": "w_edward",
-"note": "부자. 2021년 가족 간 경영권 분쟁"
-},
-{
-"id": "f06",
-"type": "family",
-"a": {
-"entity": "rogers",
-"person": "테드 로저스"
-},
-"b": {
-"entity": "rogers",
-"person": "마사 로저스"
-},
-"status": "current",
-"source": "w_ted",
-"note": "부녀"
-},
-{
-"id": "f07",
-"type": "family",
-"a": {
-"entity": "peladeau",
-"person": "피에르 펠라도"
-},
-"b": {
-"entity": "peladeau",
-"person": "피에르 카를 펠라도"
-},
-"status": "current",
-"source": "w_pkp",
-"note": "부자. 아버지가 퀘베코 창업"
-},
-{
-"id": "pt09",
-"type": "party",
-"a": {
-"entity": "peladeau",
-"person": "피에르 카를 펠라도"
-},
-"b": {
-"entity": "pq",
-"person": ""
-},
-"status": "past",
-"source": "w_pkp",
-"note": "퀘벡당 대표(2015~2016), 주의원"
-},
-{
-"id": "pt10",
-"type": "party",
-"a": {
-"entity": "stronach",
-"person": "벨린다 스트로낙"
-},
-"b": {
-"entity": "parliament",
-"person": ""
-},
-"status": "past",
-"source": "w_belinda",
-"note": "하원의원(2004~2008)"
-},
-{
-"id": "pt11",
-"type": "party",
-"a": {
-"entity": "stronach",
-"person": "벨린다 스트로낙"
-},
-"b": {
-"entity": "govt",
-"person": ""
-},
-"status": "past",
-"source": "w_belinda",
-"note": "인적자원부 장관(2005~2006). 보수당에서 자유당으로 옮김"
-},
-{
-"id": "m03",
-"type": "marriage",
-"a": {
-"entity": "bombardier",
-"person": "로랑 보두앵"
-},
-"b": {
-"entity": "bombardier",
-"person": "클레르 봄바르디에"
-},
-"status": "current",
-"source": "w_beaudoin",
-"note": "봄바르디에 창업자 조제프아르망 봄바르디에의 사위. 아들 피에르 보두앵이 회장"
-},
-{
-"id": "f08",
-"type": "family",
-"a": {
-"entity": "irving",
-"person": "K.C. 어빙"
-},
-"b": {
-"entity": "irving",
-"person": "아서 어빙"
-},
-"status": "current",
-"source": "w_irving",
-"note": "부자. 아서는 어빙 오일, 형제 J.K.는 J.D. 어빙을 맡음"
-},
-{
-"id": "f09",
-"type": "family",
-"a": {
-"entity": "mccain",
-"person": "해리슨 맥케인"
-},
-"b": {
-"entity": "mccain",
-"person": "월리스 맥케인"
-},
-"status": "current",
-"source": "w_mccain",
-"note": "형제. 월리스는 분가해 메이플리프 푸드를 이끎"
-},
-{
-"id": "f10",
-"type": "family",
-"a": {
-"entity": "saputo",
-"person": "주세페 사푸토"
-},
-"b": {
-"entity": "saputo",
-"person": "리노 사푸토"
-},
-"status": "current",
-"source": "w_saputo",
-"note": "부자"
-}
-]
+ "_doc": "캐나다 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "carney",
+    "person": "마크 카니"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_carney",
+   "note": "총리(2025년 3월~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "carney",
+    "person": "마크 카니"
+   },
+   "b": {
+    "entity": "liberal",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_carney",
+   "note": "자유당 대표(2025~)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "carney",
+    "person": "마크 카니"
+   },
+   "b": {
+    "entity": "brookfield",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_carney",
+   "note": "브룩필드 자산운용 회장(2020~2025). 총리가 되며 물러남"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "desmarais",
+    "person": "앙드레 데마레"
+   },
+   "b": {
+    "entity": "chretien",
+    "person": "프랑스 크레티앵"
+   },
+   "status": "current",
+   "source": "w_andre",
+   "note": "1981년 결혼. 프랑스는 장 크레티앵 전 총리의 딸"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "폴 데마레"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "앙드레 데마레"
+   },
+   "status": "current",
+   "source": "w_pds",
+   "note": "부자. 폴 데마레(2013년 별세)가 파워 코퍼레이션을 키움"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "폴 데마레"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "폴 데마레 주니어"
+   },
+   "status": "current",
+   "source": "w_pds",
+   "note": "부자"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "chretien",
+    "person": "장 크레티앵"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_chretien",
+   "note": "총리(1993~2003)"
+  },
+  {
+   "id": "pt04",
+   "type": "party",
+   "a": {
+    "entity": "chretien",
+    "person": "장 크레티앵"
+   },
+   "b": {
+    "entity": "liberal",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_chretien",
+   "note": "자유당 대표(1990~2003)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "martin",
+    "person": "폴 마틴"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_martin",
+   "note": "파워 코퍼레이션 임원을 지냈고, 1981년 그 계열사였던 캐나다 스팀십 라인을 인수"
+  },
+  {
+   "id": "pt05",
+   "type": "party",
+   "a": {
+    "entity": "martin",
+    "person": "폴 마틴"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_martin",
+   "note": "총리(2003~2006)"
+  },
+  {
+   "id": "pt06",
+   "type": "party",
+   "a": {
+    "entity": "mulroney",
+    "person": "브라이언 멀로니"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_mulroney",
+   "note": "총리(1984~1993)"
+  },
+  {
+   "id": "pt07",
+   "type": "party",
+   "a": {
+    "entity": "mulroney",
+    "person": "브라이언 멀로니"
+   },
+   "b": {
+    "entity": "conservative",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_mulroney",
+   "note": "진보보수당 대표"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "mulroney",
+    "person": "브라이언 멀로니"
+   },
+   "b": {
+    "entity": "peladeau",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_mulroney",
+   "note": "퀘베코 이사회 의장을 지냄"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "weston",
+    "person": "갤런 웨스턴"
+   },
+   "b": {
+    "entity": "weston",
+    "person": "힐러리 웨스턴"
+   },
+   "status": "current",
+   "source": "w_hilary",
+   "note": "1966년 결혼. 갤런 웨스턴은 2021년 별세"
+  },
+  {
+   "id": "pt08",
+   "type": "party",
+   "a": {
+    "entity": "weston",
+    "person": "힐러리 웨스턴"
+   },
+   "b": {
+    "entity": "crown",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_hilary",
+   "note": "온타리오주 부총독(1997~2002)"
+  },
+  {
+   "id": "f03",
+   "type": "family",
+   "a": {
+    "entity": "weston",
+    "person": "갤런 웨스턴"
+   },
+   "b": {
+    "entity": "weston",
+    "person": "갤런 G. 웨스턴"
+   },
+   "status": "current",
+   "source": "w_galen",
+   "note": "부자. 영국 ABF의 웨스턴 가문과 같은 집안"
+  },
+  {
+   "id": "f04",
+   "type": "family",
+   "a": {
+    "entity": "thomson",
+    "person": "케네스 톰슨"
+   },
+   "b": {
+    "entity": "thomson",
+    "person": "데이비드 톰슨"
+   },
+   "status": "current",
+   "source": "w_thomson",
+   "note": "부자. 할아버지 로이 톰슨은 영국 상원의원(톰슨 오브 플리트 남작)"
+  },
+  {
+   "id": "f05",
+   "type": "family",
+   "a": {
+    "entity": "rogers",
+    "person": "테드 로저스"
+   },
+   "b": {
+    "entity": "rogers",
+    "person": "에드워드 로저스"
+   },
+   "status": "current",
+   "source": "w_edward",
+   "note": "부자. 2021년 가족 간 경영권 분쟁"
+  },
+  {
+   "id": "f06",
+   "type": "family",
+   "a": {
+    "entity": "rogers",
+    "person": "테드 로저스"
+   },
+   "b": {
+    "entity": "rogers",
+    "person": "마사 로저스"
+   },
+   "status": "current",
+   "source": "w_ted",
+   "note": "부녀"
+  },
+  {
+   "id": "f07",
+   "type": "family",
+   "a": {
+    "entity": "peladeau",
+    "person": "피에르 펠라도"
+   },
+   "b": {
+    "entity": "peladeau",
+    "person": "피에르 카를 펠라도"
+   },
+   "status": "current",
+   "source": "w_pkp",
+   "note": "부자. 아버지가 퀘베코 창업"
+  },
+  {
+   "id": "pt09",
+   "type": "party",
+   "a": {
+    "entity": "peladeau",
+    "person": "피에르 카를 펠라도"
+   },
+   "b": {
+    "entity": "pq",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_pkp",
+   "note": "퀘벡당 대표(2015~2016), 주의원"
+  },
+  {
+   "id": "pt10",
+   "type": "party",
+   "a": {
+    "entity": "stronach",
+    "person": "벨린다 스트로낙"
+   },
+   "b": {
+    "entity": "parliament",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_belinda",
+   "note": "하원의원(2004~2008)"
+  },
+  {
+   "id": "pt11",
+   "type": "party",
+   "a": {
+    "entity": "stronach",
+    "person": "벨린다 스트로낙"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "past",
+   "source": "w_belinda",
+   "note": "인적자원부 장관(2005~2006). 보수당에서 자유당으로 옮김"
+  },
+  {
+   "id": "m03",
+   "type": "marriage",
+   "a": {
+    "entity": "bombardier",
+    "person": "로랑 보두앵"
+   },
+   "b": {
+    "entity": "bombardier",
+    "person": "클레르 봄바르디에"
+   },
+   "status": "current",
+   "source": "w_beaudoin",
+   "note": "봄바르디에 창업자 조제프아르망 봄바르디에의 사위. 아들 피에르 보두앵이 회장"
+  },
+  {
+   "id": "f08",
+   "type": "family",
+   "a": {
+    "entity": "irving",
+    "person": "K.C. 어빙"
+   },
+   "b": {
+    "entity": "irving",
+    "person": "아서 어빙"
+   },
+   "status": "current",
+   "source": "w_irving",
+   "note": "부자. 아서는 어빙 오일, 형제 J.K.는 J.D. 어빙을 맡음"
+  },
+  {
+   "id": "f09",
+   "type": "family",
+   "a": {
+    "entity": "mccain",
+    "person": "해리슨 맥케인"
+   },
+   "b": {
+    "entity": "mccain",
+    "person": "월리스 맥케인"
+   },
+   "status": "current",
+   "source": "w_mccain",
+   "note": "형제. 월리스는 분가해 메이플리프 푸드를 이끎"
+  },
+  {
+   "id": "f10",
+   "type": "family",
+   "a": {
+    "entity": "saputo",
+    "person": "주세페 사푸토"
+   },
+   "b": {
+    "entity": "saputo",
+    "person": "리노 사푸토"
+   },
+   "status": "current",
+   "source": "w_saputo",
+   "note": "부자"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "쥐스탱 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "故 피에르 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쥐스탱 트뤼도의 아버지 피에르 트뤼도 (위키데이터)",
+   "wd": [
+    "Q3099714",
+    "Q8619"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "마거릿 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "故 피에르 트뤼도"
+   },
+   "status": "divorced",
+   "source": "wikidata_hx",
+   "note": "마거릿 트뤼도와 피에르 트뤼도는 부부 (위키데이터)",
+   "wd": [
+    "Q3290526",
+    "Q8619"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "알렉상드르 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "故 피에르 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉상드르 트뤼도의 아버지 피에르 트뤼도 (위키데이터)",
+   "wd": [
+    "Q4720909",
+    "Q8619"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "故 Charles-Émile Trudeau"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "故 피에르 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Charles-Émile Trudeau의 아들 피에르 트뤼도 (위키데이터)",
+   "wd": [
+    "Q5083036",
+    "Q8619"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "故 미셸 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "故 피에르 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미셸 트뤼도의 아버지 피에르 트뤼도 (위키데이터)",
+   "wd": [
+    "Q5232929",
+    "Q8619"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "chretien",
+    "person": "故 Aline Chrétien"
+   },
+   "b": {
+    "entity": "chretien",
+    "person": "장 크레티앵"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Aline Chrétien와(과) 장 크레티앵은 부부 (위키데이터)",
+   "wd": [
+    "Q2837024",
+    "Q128543"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "France Chrétien Desmarais"
+   },
+   "b": {
+    "entity": "chretien",
+    "person": "장 크레티앵"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "France Chrétien Desmarais의 아버지 장 크레티앵 (위키데이터)",
+   "wd": [
+    "Q5478272",
+    "Q128543"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "mulroney",
+    "person": "Mila Mulroney"
+   },
+   "b": {
+    "entity": "mulroney",
+    "person": "브라이언 멀로니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mila Mulroney와(과) 브라이언 멀로니는 부부 (위키데이터)",
+   "wd": [
+    "Q3313820",
+    "Q128563"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_bronfman",
+    "person": "클레어 브론프먼"
+   },
+   "b": {
+    "entity": "hx_bronfman",
+    "person": "故 에드거 브론프먼 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "클레어 브론프먼의 아버지 에드거 브론프먼 시니어 (위키데이터)",
+   "wd": [
+    "Q5126130",
+    "Q327888"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "mulroney",
+    "person": "Mila Mulroney"
+   },
+   "b": {
+    "entity": "mulroney",
+    "person": "벤 멀로니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mila Mulroney의 아들 벤 멀로니 (위키데이터)",
+   "wd": [
+    "Q3313820",
+    "Q367056"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "marriage",
+   "a": {
+    "entity": "mccain",
+    "person": "마거릿 매케인"
+   },
+   "b": {
+    "entity": "mccain",
+    "person": "故 월리스 매케인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마거릿 매케인과 월리스 매케인은 부부 (위키데이터)",
+   "wd": [
+    "Q3290515",
+    "Q517674"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "family",
+   "a": {
+    "entity": "hx_bronfman",
+    "person": "필리스 랑베르"
+   },
+   "b": {
+    "entity": "hx_bronfman",
+    "person": "故 새뮤얼 브론프먼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "필리스 랑베르의 아버지 새뮤얼 브론프먼 (위키데이터)",
+   "wd": [
+    "Q3381859",
+    "Q711851"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "thomson",
+    "person": "故 Roy Thomson, 1st Baron Thomson of Fleet"
+   },
+   "b": {
+    "entity": "thomson",
+    "person": "故 Kenneth Thomson, 2nd Baron Thomson of Fleet"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Roy Thomson, 1st Baron Thomson of Fleet의 아들 Kenneth Thomson, 2nd Baron Thomson of Fleet (위키데이터)",
+   "wd": [
+    "Q2474750",
+    "Q1346291"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "irving",
+    "person": "故 Arthur Irving"
+   },
+   "b": {
+    "entity": "irving",
+    "person": "故 K. C. Irving"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Arthur Irving의 아버지 K. C. Irving (위키데이터)",
+   "wd": [
+    "Q2865163",
+    "Q1738850"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "France Chrétien Desmarais"
+   },
+   "b": {
+    "entity": "chretien",
+    "person": "故 Aline Chrétien"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "France Chrétien Desmarais의 어머니 Aline Chrétien (위키데이터)",
+   "wd": [
+    "Q5478272",
+    "Q2837024"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "故 Paul Desmarais"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "André Desmarais"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Paul Desmarais의 아들 André Desmarais (위키데이터)",
+   "wd": [
+    "Q3371061",
+    "Q2847645"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "marriage",
+   "a": {
+    "entity": "desmarais",
+    "person": "France Chrétien Desmarais"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "André Desmarais"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "France Chrétien Desmarais와(과) André Desmarais는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q5478272",
+    "Q2847645"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "마거릿 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "쥐스탱 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마거릿 트뤼도의 아들 쥐스탱 트뤼도 (위키데이터)",
+   "wd": [
+    "Q3290526",
+    "Q3099714"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "소피 그레구아르 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "쥐스탱 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "소피 그레구아르 트뤼도와 쥐스탱 트뤼도는 부부 (위키데이터)",
+   "wd": [
+    "Q3788185",
+    "Q3099714"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "marriage",
+   "a": {
+    "entity": "peladeau",
+    "person": "피에르 칼 펠라도"
+   },
+   "b": {
+    "entity": "peladeau",
+    "person": "Julie Snyder"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 칼 펠라도와 Julie Snyder는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q3385672",
+    "Q3189271"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "알렉상드르 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "마거릿 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "알렉상드르 트뤼도의 어머니 마거릿 트뤼도 (위키데이터)",
+   "wd": [
+    "Q4720909",
+    "Q3290526"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "hx_trudeau",
+    "person": "故 미셸 트뤼도"
+   },
+   "b": {
+    "entity": "hx_trudeau",
+    "person": "마거릿 트뤼도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "미셸 트뤼도의 어머니 마거릿 트뤼도 (위키데이터)",
+   "wd": [
+    "Q5232929",
+    "Q3290526"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "故 Paul Desmarais"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "폴 데스메레스 Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Paul Desmarais의 아들 폴 데스메레스 Jr. (위키데이터)",
+   "wd": [
+    "Q3371061",
+    "Q3371058"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "peladeau",
+    "person": "피에르 펠라도"
+   },
+   "b": {
+    "entity": "peladeau",
+    "person": "피에르 칼 펠라도"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "피에르 펠라도의 아들 피에르 칼 펠라도 (위키데이터)",
+   "wd": [
+    "Q3386717",
+    "Q3385672"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_molson",
+    "person": "Eric Molson"
+   },
+   "b": {
+    "entity": "hx_molson",
+    "person": "Geoff Molson"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Eric Molson의 아들 Geoff Molson (위키데이터)",
+   "wd": [
+    "Q5387118",
+    "Q5534231"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "mccain",
+    "person": "마거릿 매케인"
+   },
+   "b": {
+    "entity": "mccain",
+    "person": "마이클 매케인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마거릿 매케인의 아들 마이클 매케인 (위키데이터)",
+   "wd": [
+    "Q3290515",
+    "Q6832621"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "André Desmarais"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "故 Jacqueline Desmarais"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "André Desmarais의 어머니 Jacqueline Desmarais (위키데이터)",
+   "wd": [
+    "Q2847645",
+    "Q18685700"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "desmarais",
+    "person": "폴 데스메레스 Jr."
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "故 Jacqueline Desmarais"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "폴 데스메레스 Jr.의 어머니 Jacqueline Desmarais (위키데이터)",
+   "wd": [
+    "Q3371058",
+    "Q18685700"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "marriage",
+   "a": {
+    "entity": "desmarais",
+    "person": "故 Paul Desmarais"
+   },
+   "b": {
+    "entity": "desmarais",
+    "person": "故 Jacqueline Desmarais"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Paul Desmarais와(과) Jacqueline Desmarais는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q3371061",
+    "Q18685700"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "mulroney",
+    "person": "Mila Mulroney"
+   },
+   "b": {
+    "entity": "mulroney",
+    "person": "캐럴라인 멀로니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mila Mulroney의 딸 캐럴라인 멀로니 (위키데이터)",
+   "wd": [
+    "Q3313820",
+    "Q21964347"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "family",
+   "a": {
+    "entity": "hx_stronach",
+    "person": "Belinda Stronach"
+   },
+   "b": {
+    "entity": "hx_stronach",
+    "person": "Frank Stronach"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Belinda Stronach의 아버지 Frank Stronach (위키데이터)",
+   "wd": [
+    "Q548048",
+    "Q84699"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "family",
+   "a": {
+    "entity": "martin",
+    "person": "故 폴 마틴 시니어"
+   },
+   "b": {
+    "entity": "martin",
+    "person": "폴 마틴"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "폴 마틴 시니어의 아들 폴 마틴 (위키데이터)",
+   "wd": [
+    "Q524772",
+    "Q128529"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "mulroney",
+    "person": "벤 멀로니"
+   },
+   "b": {
+    "entity": "mulroney",
+    "person": "브라이언 멀로니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "벤 멀로니의 아버지 브라이언 멀로니 (위키데이터)",
+   "wd": [
+    "Q367056",
+    "Q128563"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "hx_bronfman",
+    "person": "에드거 브론프먼 주니어"
+   },
+   "b": {
+    "entity": "hx_bronfman",
+    "person": "故 에드거 브론프먼 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드거 브론프먼 주니어의 아버지 에드거 브론프먼 시니어 (위키데이터)",
+   "wd": [
+    "Q328520",
+    "Q327888"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_bronfman",
+    "person": "故 새뮤얼 브론프먼"
+   },
+   "b": {
+    "entity": "hx_bronfman",
+    "person": "故 에드거 브론프먼 시니어"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "새뮤얼 브론프먼의 아들 에드거 브론프먼 시니어 (위키데이터)",
+   "wd": [
+    "Q711851",
+    "Q327888"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "family",
+   "a": {
+    "entity": "hx_bronfman",
+    "person": "故 새뮤얼 브론프먼"
+   },
+   "b": {
+    "entity": "hx_bronfman",
+    "person": "찰스 브론프먼"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "새뮤얼 브론프먼의 아들 찰스 브론프먼 (위키데이터)",
+   "wd": [
+    "Q711851",
+    "Q328699"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "thomson",
+    "person": "故 Kenneth Thomson, 2nd Baron Thomson of Fleet"
+   },
+   "b": {
+    "entity": "thomson",
+    "person": "David Thomson, 3rd Baron Thomson of Fleet"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Kenneth Thomson, 2nd Baron Thomson of Fleet의 아들 David Thomson, 3rd Baron Thomson of Fleet (위키데이터)",
+   "wd": [
+    "Q1346291",
+    "Q981262"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "mccain",
+    "person": "故 월리스 매케인"
+   },
+   "b": {
+    "entity": "mccain",
+    "person": "마이클 매케인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "월리스 매케인의 아들 마이클 매케인 (위키데이터)",
+   "wd": [
+    "Q517674",
+    "Q6832621"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "family",
+   "a": {
+    "entity": "hx_bronfman",
+    "person": "故 에드거 브론프먼 시니어"
+   },
+   "b": {
+    "entity": "hx_bronfman",
+    "person": "Sara Bronfman"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "에드거 브론프먼 시니어의 딸 Sara Bronfman (위키데이터)",
+   "wd": [
+    "Q327888",
+    "Q7421577"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "mulroney",
+    "person": "브라이언 멀로니"
+   },
+   "b": {
+    "entity": "mulroney",
+    "person": "캐럴라인 멀로니"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "브라이언 멀로니의 딸 캐럴라인 멀로니 (위키데이터)",
+   "wd": [
+    "Q128563",
+    "Q21964347"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "marriage",
+   "a": {
+    "entity": "carney",
+    "person": "마크 카니"
+   },
+   "b": {
+    "entity": "carney",
+    "person": "다이애나 폭스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마크 카니와 다이애나 폭스는 부부 (위키데이터)",
+   "wd": [
+    "Q192533",
+    "Q75449953"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "weston",
+    "person": "故 Hilary Weston"
+   },
+   "b": {
+    "entity": "weston",
+    "person": "Galen Weston Jr."
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Hilary Weston의 아들 Galen Weston Jr. (위키데이터)",
+   "wd": [
+    "Q5761100",
+    "Q5518370"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "weston",
+    "person": "Alannah Weston"
+   },
+   "b": {
+    "entity": "weston",
+    "person": "故 Hilary Weston"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Alannah Weston의 어머니 Hilary Weston (위키데이터)",
+   "wd": [
+    "Q106569829",
+    "Q5761100"
+   ],
+   "hist": 1
+  }
+ ]
 }

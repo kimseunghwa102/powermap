@@ -1545,6 +1545,1286 @@
    "status": "current",
    "source": "cppcc14",
    "note": "14기 전국정협 위원(구삼학사 부문), 치후360 창업자"
+  },
+  {
+   "id": "hx001",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 쑹칭링"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 쑨원"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹칭링과 쑨원은 부부 (위키데이터)",
+   "wd": [
+    "Q17132",
+    "Q8573"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 쑹메이링"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 장제스"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹메이링과 장제스는 부부 (위키데이터)",
+   "wd": [
+    "Q17135",
+    "Q16574"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "deng",
+    "person": "故 덩샤오핑"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "덩푸팡"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덩샤오핑의 아들 덩푸팡 (위키데이터)",
+   "wd": [
+    "Q16977",
+    "Q137538"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "deng",
+    "person": "故 덩샤오핑"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "故 줘린"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덩샤오핑과 줘린은 부부 (위키데이터)",
+   "wd": [
+    "Q16977",
+    "Q198231"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 마오쩌둥"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 장칭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오쩌둥과 장칭은 부부 (위키데이터)",
+   "wd": [
+    "Q5816",
+    "Q236017"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_zhou",
+    "person": "故 저우언라이"
+   },
+   "b": {
+    "entity": "hx_zhou",
+    "person": "故 덩잉차오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "저우언라이와 덩잉차오는 부부 (위키데이터)",
+   "wd": [
+    "Q17410",
+    "Q253682"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hu",
+    "person": "후진타오"
+   },
+   "b": {
+    "entity": "hu",
+    "person": "후하이펑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후진타오의 아들 후하이펑 (위키데이터)",
+   "wd": [
+    "Q15029",
+    "Q262261"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_liushaoqi",
+    "person": "故 류사오치"
+   },
+   "b": {
+    "entity": "hx_liushaoqi",
+    "person": "故 왕광메이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "류사오치와 왕광메이는 부부 (위키데이터)",
+   "wd": [
+    "Q16988",
+    "Q272307"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 마오쩌둥"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 허쯔전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오쩌둥과 허쯔전은 부부 (위키데이터)",
+   "wd": [
+    "Q5816",
+    "Q272321"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 마오쩌둥"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 양카이후이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오쩌둥과 양카이후이는 부부 (위키데이터)",
+   "wd": [
+    "Q5816",
+    "Q284278"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "시진핑"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "故 시중쉰"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시진핑의 아버지 시중쉰 (위키데이터)",
+   "wd": [
+    "Q15031",
+    "Q301282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_xi",
+    "person": "시진핑"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "펑리위안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시진핑과 펑리위안은 부부 (위키데이터)",
+   "wd": [
+    "Q15031",
+    "Q430911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 마오쩌둥"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 마오안잉"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오쩌둥의 아들 마오안잉 (위키데이터)",
+   "wd": [
+    "Q5816",
+    "Q482807"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "marriage",
+   "a": {
+    "entity": "hu",
+    "person": "후진타오"
+   },
+   "b": {
+    "entity": "hu",
+    "person": "류융칭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후진타오와 류융칭은 부부 (위키데이터)",
+   "wd": [
+    "Q15029",
+    "Q487095"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "deng",
+    "person": "故 덩샤오핑"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "덩난"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덩샤오핑의 딸 덩난 (위키데이터)",
+   "wd": [
+    "Q16977",
+    "Q500745"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 쑹칭링"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 찰리 쑹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹칭링의 아버지 찰리 쑹 (위키데이터)",
+   "wd": [
+    "Q17132",
+    "Q702111"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 쑹메이링"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 찰리 쑹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹메이링의 아버지 찰리 쑹 (위키데이터)",
+   "wd": [
+    "Q17135",
+    "Q702111"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "marriage",
+   "a": {
+    "entity": "jiang",
+    "person": "故 장쩌민"
+   },
+   "b": {
+    "entity": "jiang",
+    "person": "왕예핑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장쩌민과 왕예핑은 부부 (위키데이터)",
+   "wd": [
+    "Q16597",
+    "Q717483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 마오쩌둥"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 마오안칭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오쩌둥의 아들 마오안칭 (위키데이터)",
+   "wd": [
+    "Q5816",
+    "Q922651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "wen",
+    "person": "원자바오"
+   },
+   "b": {
+    "entity": "wen",
+    "person": "Wen Yunsong"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "원자바오의 아들 Wen Yunsong (위키데이터)",
+   "wd": [
+    "Q16628",
+    "Q3380941"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "jiang",
+    "person": "故 장쩌민"
+   },
+   "b": {
+    "entity": "jiang",
+    "person": "장몐헝"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장쩌민의 아들 장몐헝 (위키데이터)",
+   "wd": [
+    "Q16597",
+    "Q4120678"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "family",
+   "a": {
+    "entity": "deng",
+    "person": "故 덩샤오핑"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "덩룽"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "덩샤오핑의 딸 덩룽 (위키데이터)",
+   "wd": [
+    "Q16977",
+    "Q4121541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "marriage",
+   "a": {
+    "entity": "wen",
+    "person": "원자바오"
+   },
+   "b": {
+    "entity": "wen",
+    "person": "Zhang Peili"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "원자바오와 Zhang Peili는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q16628",
+    "Q4122281"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "시진핑"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "시밍쩌"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시진핑의 딸 시밍쩌 (위키데이터)",
+   "wd": [
+    "Q15031",
+    "Q8044049"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "시진핑"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "치신"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시진핑의 어머니 치신 (위키데이터)",
+   "wd": [
+    "Q15031",
+    "Q17499761"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx026",
+   "type": "family",
+   "a": {
+    "entity": "hx_qing",
+    "person": "故 자이펑"
+   },
+   "b": {
+    "entity": "hx_qing",
+    "person": "故 푸제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "자이펑의 아들 푸제 (위키데이터)",
+   "wd": [
+    "Q144348",
+    "Q77895"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx027",
+   "type": "family",
+   "a": {
+    "entity": "deng",
+    "person": "故 줘린"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "덩푸팡"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "줘린의 아들 덩푸팡 (위키데이터)",
+   "wd": [
+    "Q198231",
+    "Q137538"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx028",
+   "type": "family",
+   "a": {
+    "entity": "hx_qing",
+    "person": "故 푸이"
+   },
+   "b": {
+    "entity": "hx_qing",
+    "person": "故 자이펑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "푸이의 아버지 자이펑 (위키데이터)",
+   "wd": [
+    "Q185152",
+    "Q144348"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx029",
+   "type": "family",
+   "a": {
+    "entity": "hx_qing",
+    "person": "故 서태후"
+   },
+   "b": {
+    "entity": "hx_qing",
+    "person": "故 광서제"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "서태후의 아들 광서제 (위키데이터)",
+   "wd": [
+    "Q47842",
+    "Q299710"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx030",
+   "type": "family",
+   "a": {
+    "entity": "hx_huyaobang",
+    "person": "故 후야오방"
+   },
+   "b": {
+    "entity": "hx_huyaobang",
+    "person": "후더핑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후야오방의 아들 후더핑 (위키데이터)",
+   "wd": [
+    "Q99850",
+    "Q382318"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx031",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_qing",
+    "person": "故 푸제"
+   },
+   "b": {
+    "entity": "hx_qing",
+    "person": "故 사가 히로"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "푸제와 사가 히로는 부부 (위키데이터)",
+   "wd": [
+    "Q77895",
+    "Q448018"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx032",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_qing",
+    "person": "故 푸이"
+   },
+   "b": {
+    "entity": "hx_qing",
+    "person": "故 완룽"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "푸이와 완룽은 부부 (위키데이터)",
+   "wd": [
+    "Q185152",
+    "Q464563"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx033",
+   "type": "family",
+   "a": {
+    "entity": "hu",
+    "person": "후하이펑"
+   },
+   "b": {
+    "entity": "hu",
+    "person": "류융칭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "후하이펑의 어머니 류융칭 (위키데이터)",
+   "wd": [
+    "Q262261",
+    "Q487095"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx034",
+   "type": "family",
+   "a": {
+    "entity": "deng",
+    "person": "故 줘린"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "덩난"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "줘린의 딸 덩난 (위키데이터)",
+   "wd": [
+    "Q198231",
+    "Q500745"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx035",
+   "type": "family",
+   "a": {
+    "entity": "hx_bo",
+    "person": "보시라이"
+   },
+   "b": {
+    "entity": "hx_bo",
+    "person": "故 보이보"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보시라이의 아버지 보이보 (위키데이터)",
+   "wd": [
+    "Q21822",
+    "Q553682"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx036",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 쑹아이링"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 쿵상시"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹아이링과 쿵상시는 부부 (위키데이터)",
+   "wd": [
+    "Q256411",
+    "Q631416"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx037",
+   "type": "family",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 쑹아이링"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 찰리 쑹"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쑹아이링의 아버지 찰리 쑹 (위키데이터)",
+   "wd": [
+    "Q256411",
+    "Q702111"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx038",
+   "type": "family",
+   "a": {
+    "entity": "lipeng",
+    "person": "故 리펑"
+   },
+   "b": {
+    "entity": "lipeng",
+    "person": "Li Xiaolin"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "리펑의 딸 Li Xiaolin (위키데이터)",
+   "wd": [
+    "Q18301",
+    "Q709111"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx039",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_bo",
+    "person": "보시라이"
+   },
+   "b": {
+    "entity": "hx_bo",
+    "person": "구카이라이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보시라이와 구카이라이는 부부 (위키데이터)",
+   "wd": [
+    "Q21822",
+    "Q2499132"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx040",
+   "type": "family",
+   "a": {
+    "entity": "deng",
+    "person": "故 줘린"
+   },
+   "b": {
+    "entity": "deng",
+    "person": "덩룽"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "줘린의 딸 덩룽 (위키데이터)",
+   "wd": [
+    "Q198231",
+    "Q4121541"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx041",
+   "type": "family",
+   "a": {
+    "entity": "hx_bo",
+    "person": "보시라이"
+   },
+   "b": {
+    "entity": "hx_bo",
+    "person": "Bo Guagua"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "보시라이의 아들 Bo Guagua (위키데이터)",
+   "wd": [
+    "Q21822",
+    "Q4931095"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx042",
+   "type": "family",
+   "a": {
+    "entity": "zhu",
+    "person": "故 주룽지"
+   },
+   "b": {
+    "entity": "zhu",
+    "person": "Zhu Yunlai"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "주룽지의 아들 Zhu Yunlai (위키데이터)",
+   "wd": [
+    "Q18285",
+    "Q6687392"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx043",
+   "type": "family",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 양창지"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 양카이후이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "양창지의 딸 양카이후이 (위키데이터)",
+   "wd": [
+    "Q14949048",
+    "Q284278"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx044",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_xi",
+    "person": "치신"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "故 시중쉰"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "치신과 시중쉰은 부부 (위키데이터)",
+   "wd": [
+    "Q17499761",
+    "Q301282"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx045",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "시밍쩌"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "펑리위안"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시밍쩌의 어머니 펑리위안 (위키데이터)",
+   "wd": [
+    "Q8044049",
+    "Q430911"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx046",
+   "type": "family",
+   "a": {
+    "entity": "hx_ye",
+    "person": "故 예쉬안닝"
+   },
+   "b": {
+    "entity": "hx_ye",
+    "person": "故 예젠잉"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "예쉬안닝의 아버지 예젠잉 (위키데이터)",
+   "wd": [
+    "Q8321129",
+    "Q504372"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx047",
+   "type": "family",
+   "a": {
+    "entity": "wangzhen",
+    "person": "故 Wang Jun"
+   },
+   "b": {
+    "entity": "wangzhen",
+    "person": "故 왕전"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Wang Jun의 아버지 왕전 (위키데이터)",
+   "wd": [
+    "Q7967499",
+    "Q513976"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx048",
+   "type": "family",
+   "a": {
+    "entity": "hx_rong",
+    "person": "故 Rong Desheng"
+   },
+   "b": {
+    "entity": "hx_rong",
+    "person": "故 룽이런"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rong Desheng의 아들 룽이런 (위키데이터)",
+   "wd": [
+    "Q13406319",
+    "Q1396175"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx049",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "치신"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "치차오차오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "치신의 딸 치차오차오 (위키데이터)",
+   "wd": [
+    "Q17499761",
+    "Q1441290"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx050",
+   "type": "family",
+   "a": {
+    "entity": "hx_wanda",
+    "person": "왕스총"
+   },
+   "b": {
+    "entity": "hx_wanda",
+    "person": "Wang Jianlin"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "왕스총의 아버지 Wang Jianlin (위키데이터)",
+   "wd": [
+    "Q18110121",
+    "Q2105413"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx051",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "치신"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "시위안핑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "치신의 아들 시위안핑 (위키데이터)",
+   "wd": [
+    "Q17499761",
+    "Q4119708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx052",
+   "type": "family",
+   "a": {
+    "entity": "hx_rong",
+    "person": "故 Rong Zongjing"
+   },
+   "b": {
+    "entity": "hx_rong",
+    "person": "故 Rong Desheng"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rong Zongjing와(과) Rong Desheng는(은) 형제자매 (위키데이터)",
+   "wd": [
+    "Q15939733",
+    "Q13406319"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx053",
+   "type": "family",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 마오안잉"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 양카이후이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오안잉의 어머니 양카이후이 (위키데이터)",
+   "wd": [
+    "Q482807",
+    "Q284278"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx054",
+   "type": "family",
+   "a": {
+    "entity": "hx_soong",
+    "person": "故 찰리 쑹"
+   },
+   "b": {
+    "entity": "hx_soong",
+    "person": "故 쑹쯔원"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "찰리 쑹의 아들 쑹쯔원 (위키데이터)",
+   "wd": [
+    "Q702111",
+    "Q716051"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx055",
+   "type": "family",
+   "a": {
+    "entity": "hx_mao",
+    "person": "故 양카이후이"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 마오안칭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "양카이후이의 아들 마오안칭 (위키데이터)",
+   "wd": [
+    "Q284278",
+    "Q922651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx056",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "故 시중쉰"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "치차오차오"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시중쉰의 딸 치차오차오 (위키데이터)",
+   "wd": [
+    "Q301282",
+    "Q1441290"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx057",
+   "type": "family",
+   "a": {
+    "entity": "hx_xi",
+    "person": "故 시중쉰"
+   },
+   "b": {
+    "entity": "hx_xi",
+    "person": "시위안핑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "시중쉰의 아들 시위안핑 (위키데이터)",
+   "wd": [
+    "Q301282",
+    "Q4119708"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx058",
+   "type": "family",
+   "a": {
+    "entity": "hx_ye",
+    "person": "故 예젠잉"
+   },
+   "b": {
+    "entity": "hx_ye",
+    "person": "故 예쉬안핑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "예젠잉의 아들 예쉬안핑 (위키데이터)",
+   "wd": [
+    "Q504372",
+    "Q5972648"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx059",
+   "type": "family",
+   "a": {
+    "entity": "hx_liu_huaqing",
+    "person": "故 류화칭"
+   },
+   "b": {
+    "entity": "hx_liu_huaqing",
+    "person": "류차오잉"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "류화칭의 딸 류차오잉 (위키데이터)",
+   "wd": [
+    "Q602876",
+    "Q6653459"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx060",
+   "type": "family",
+   "a": {
+    "entity": "jiang",
+    "person": "장몐헝"
+   },
+   "b": {
+    "entity": "jiang",
+    "person": "왕예핑"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "장몐헝의 어머니 왕예핑 (위키데이터)",
+   "wd": [
+    "Q4120678",
+    "Q717483"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx061",
+   "type": "family",
+   "a": {
+    "entity": "hx_mao",
+    "person": "마오신위"
+   },
+   "b": {
+    "entity": "hx_mao",
+    "person": "故 마오안칭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마오신위의 아버지 마오안칭 (위키데이터)",
+   "wd": [
+    "Q1934544",
+    "Q922651"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx062",
+   "type": "family",
+   "a": {
+    "entity": "hx_rong",
+    "person": "룽즈젠"
+   },
+   "b": {
+    "entity": "hx_rong",
+    "person": "故 룽이런"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "룽즈젠의 아버지 룽이런 (위키데이터)",
+   "wd": [
+    "Q6491333",
+    "Q1396175"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx063",
+   "type": "family",
+   "a": {
+    "entity": "hx_bo",
+    "person": "Bo Guagua"
+   },
+   "b": {
+    "entity": "hx_bo",
+    "person": "구카이라이"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Bo Guagua의 어머니 구카이라이 (위키데이터)",
+   "wd": [
+    "Q4931095",
+    "Q2499132"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx064",
+   "type": "family",
+   "a": {
+    "entity": "wen",
+    "person": "Zhang Peili"
+   },
+   "b": {
+    "entity": "wen",
+    "person": "Wen Yunsong"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Zhang Peili의 아들 Wen Yunsong (위키데이터)",
+   "wd": [
+    "Q4122281",
+    "Q3380941"
+   ],
+   "hist": 1
   }
  ]
 }

@@ -270,6 +270,226 @@
    "status": "current",
    "source": "dnse",
    "note": "다바코 회장, 16기 국회의원(2026.3)"
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "hx_nguyendyn",
+    "person": "故 민망"
+   },
+   "b": {
+    "entity": "hx_nguyendyn",
+    "person": "故 자롱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "민망의 아버지 자롱 (위키데이터)",
+   "wd": [
+    "Q434419",
+    "Q210417"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "family",
+   "a": {
+    "entity": "hx_nguyendyn",
+    "person": "故 바오다이"
+   },
+   "b": {
+    "entity": "hx_nguyendyn",
+    "person": "故 카이딘"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바오다이의 아버지 카이딘 (위키데이터)",
+   "wd": [
+    "Q223771",
+    "Q468758"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "hx_nguyendyn",
+    "person": "故 바오다이"
+   },
+   "b": {
+    "entity": "hx_nguyendyn",
+    "person": "故 구엔 바오 롱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바오다이의 아들 구엔 바오 롱 (위키데이터)",
+   "wd": [
+    "Q223771",
+    "Q959607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_nguyendyn",
+    "person": "故 바오다이"
+   },
+   "b": {
+    "entity": "hx_nguyendyn",
+    "person": "故 Nam Phương"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "바오다이와 Nam Phương는(은) 부부 (위키데이터)",
+   "wd": [
+    "Q223771",
+    "Q3844447"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "hx_hcm",
+    "person": "故 호찌민"
+   },
+   "b": {
+    "entity": "hx_hcm",
+    "person": "故 응우옌신삭"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "호찌민의 아버지 응우옌신삭 (위키데이터)",
+   "wd": [
+    "Q36014",
+    "Q7023106"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "nguyen_tandung",
+    "person": "응우옌떤중"
+   },
+   "b": {
+    "entity": "nguyen_tandung",
+    "person": "Nguyễn Thanh Nghị"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "응우옌떤중의 아들 Nguyễn Thanh Nghị (위키데이터)",
+   "wd": [
+    "Q57600",
+    "Q10799491"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_ngo",
+    "person": "故 쩐레수언"
+   },
+   "b": {
+    "entity": "hx_ngo",
+    "person": "故 응오딘누"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쩐레수언과 응오딘누는 부부 (위키데이터)",
+   "wd": [
+    "Q699241",
+    "Q650194"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "hx_ngo",
+    "person": "故 응오딘카"
+   },
+   "b": {
+    "entity": "hx_ngo",
+    "person": "故 응오딘누"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "응오딘카의 아들 응오딘누 (위키데이터)",
+   "wd": [
+    "Q15728202",
+    "Q650194"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_ngo",
+    "person": "故 쩐반총"
+   },
+   "b": {
+    "entity": "hx_ngo",
+    "person": "故 쩐레수언"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "쩐반총의 딸 쩐레수언 (위키데이터)",
+   "wd": [
+    "Q7833331",
+    "Q699241"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_nguyendyn",
+    "person": "故 Nam Phương"
+   },
+   "b": {
+    "entity": "hx_nguyendyn",
+    "person": "故 구엔 바오 롱"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Nam Phương의 아들 구엔 바오 롱 (위키데이터)",
+   "wd": [
+    "Q3844447",
+    "Q959607"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "hx_ngo",
+    "person": "故 응오딘카"
+   },
+   "b": {
+    "entity": "hx_ngo",
+    "person": "故 응오진깐"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "응오딘카의 아들 응오진깐 (위키데이터)",
+   "wd": [
+    "Q15728202",
+    "Q7022417"
+   ],
+   "hist": 1
   }
  ]
 }

@@ -435,6 +435,506 @@
    "status": "current",
    "source": "w_taib",
    "note": ""
+  },
+  {
+   "id": "hx001",
+   "type": "family",
+   "a": {
+    "entity": "razak",
+    "person": "故 Rahah Noah"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahah Noah의 아들 나집 라작 (위키데이터)",
+   "wd": [
+    "Q12701632",
+    "Q57675"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx002",
+   "type": "marriage",
+   "a": {
+    "entity": "razak",
+    "person": "故 Rahah Noah"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "故 압둘 라작 후세인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahah Noah와(과) 압둘 라작 후세인은 부부 (위키데이터)",
+   "wd": [
+    "Q12701632",
+    "Q264516"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx003",
+   "type": "family",
+   "a": {
+    "entity": "anwar",
+    "person": "누룰 이자흐 안와르"
+   },
+   "b": {
+    "entity": "anwar",
+    "person": "완 아지자 완 이스마일"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "누룰 이자흐 안와르의 어머니 완 아지자 완 이스마일 (위키데이터)",
+   "wd": [
+    "Q7070314",
+    "Q468579"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx004",
+   "type": "marriage",
+   "a": {
+    "entity": "hx_onn",
+    "person": "故 Suhailah Noah"
+   },
+   "b": {
+    "entity": "hx_onn",
+    "person": "故 후세인 온"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Suhailah Noah와(과) 후세인 온은 부부 (위키데이터)",
+   "wd": [
+    "Q7635204",
+    "Q529391"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx005",
+   "type": "family",
+   "a": {
+    "entity": "genting",
+    "person": "Lim Kok Thay"
+   },
+   "b": {
+    "entity": "genting",
+    "person": "故 림고통"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Lim Kok Thay의 아버지 림고통 (위키데이터)",
+   "wd": [
+    "Q7682124",
+    "Q716826"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx006",
+   "type": "family",
+   "a": {
+    "entity": "ytl",
+    "person": "故 Yeoh Tiong Lay"
+   },
+   "b": {
+    "entity": "ytl",
+    "person": "프랜시스 요"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Yeoh Tiong Lay의 아들 프랜시스 요 (위키데이터)",
+   "wd": [
+    "Q8052422",
+    "Q3661782"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx007",
+   "type": "family",
+   "a": {
+    "entity": "hx_onn",
+    "person": "故 Suhailah Noah"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "히샤무딘 후세인"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Suhailah Noah의 아들 히샤무딘 후세인 (위키데이터)",
+   "wd": [
+    "Q7635204",
+    "Q5772615"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx008",
+   "type": "family",
+   "a": {
+    "entity": "razak",
+    "person": "故 Rahah Noah"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "Nazir Razak"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Rahah Noah의 아들 Nazir Razak (위키데이터)",
+   "wd": [
+    "Q12701632",
+    "Q6983484"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx009",
+   "type": "family",
+   "a": {
+    "entity": "hx_noah",
+    "person": "故 Mohamed Noah Omar"
+   },
+   "b": {
+    "entity": "hx_onn",
+    "person": "故 Suhailah Noah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mohamed Noah Omar의 딸 Suhailah Noah (위키데이터)",
+   "wd": [
+    "Q14917258",
+    "Q7635204"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx010",
+   "type": "family",
+   "a": {
+    "entity": "hx_noah",
+    "person": "故 Mohamed Noah Omar"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "故 Rahah Noah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Mohamed Noah Omar의 딸 Rahah Noah (위키데이터)",
+   "wd": [
+    "Q14917258",
+    "Q12701632"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx011",
+   "type": "family",
+   "a": {
+    "entity": "razak",
+    "person": "故 압둘 라작 후세인"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘 라작 후세인의 아들 나집 라작 (위키데이터)",
+   "wd": [
+    "Q264516",
+    "Q57675"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx012",
+   "type": "marriage",
+   "a": {
+    "entity": "razak",
+    "person": "로스마흐 만소르"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "나집 라작"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "로스마흐 만소르와 나집 라작은 부부 (위키데이터)",
+   "wd": [
+    "Q1100237",
+    "Q57675"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx013",
+   "type": "family",
+   "a": {
+    "entity": "hx_onn",
+    "person": "故 다토 온 자파르"
+   },
+   "b": {
+    "entity": "hx_onn",
+    "person": "故 후세인 온"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "다토 온 자파르의 아들 후세인 온 (위키데이터)",
+   "wd": [
+    "Q1058538",
+    "Q529391"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx014",
+   "type": "family",
+   "a": {
+    "entity": "johor_royal",
+    "person": "故 Iskandar of Johor"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "이브라힘 이스칸다르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Iskandar of Johor의 아들 이브라힘 이스칸다르 (위키데이터)",
+   "wd": [
+    "Q375278",
+    "Q2657043"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx015",
+   "type": "family",
+   "a": {
+    "entity": "hx_tunku",
+    "person": "故 툰쿠 압둘 라만"
+   },
+   "b": {
+    "entity": "hx_tunku",
+    "person": "故 Abdul Hamid Halim of Kedah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "툰쿠 압둘 라만의 아버지 Abdul Hamid Halim of Kedah (위키데이터)",
+   "wd": [
+    "Q296317",
+    "Q4207009"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx016",
+   "type": "family",
+   "a": {
+    "entity": "johor_royal",
+    "person": "故 Iskandar of Johor"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "故 Ismail of Johor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Iskandar of Johor의 아버지 Ismail of Johor (위키데이터)",
+   "wd": [
+    "Q375278",
+    "Q6084910"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx017",
+   "type": "family",
+   "a": {
+    "entity": "hx_mahathir",
+    "person": "마하티르 빈 모하마드"
+   },
+   "b": {
+    "entity": "hx_mahathir",
+    "person": "마리나 마하티르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하티르 빈 모하마드의 딸 마리나 마하티르 (위키데이터)",
+   "wd": [
+    "Q181383",
+    "Q6763863"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx018",
+   "type": "family",
+   "a": {
+    "entity": "hx_mahathir",
+    "person": "마하티르 빈 모하마드"
+   },
+   "b": {
+    "entity": "hx_mahathir",
+    "person": "모크자니 마하티르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하티르 빈 모하마드의 아들 모크자니 마하티르 (위키데이터)",
+   "wd": [
+    "Q181383",
+    "Q6895334"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx019",
+   "type": "family",
+   "a": {
+    "entity": "hx_mahathir",
+    "person": "마하티르 빈 모하마드"
+   },
+   "b": {
+    "entity": "hx_mahathir",
+    "person": "무크리즈 마하티르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "마하티르 빈 모하마드의 아들 무크리즈 마하티르 (위키데이터)",
+   "wd": [
+    "Q181383",
+    "Q6933490"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx020",
+   "type": "family",
+   "a": {
+    "entity": "razak",
+    "person": "故 압둘 라작 후세인"
+   },
+   "b": {
+    "entity": "razak",
+    "person": "Nazir Razak"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "압둘 라작 후세인의 아들 Nazir Razak (위키데이터)",
+   "wd": [
+    "Q264516",
+    "Q6983484"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx021",
+   "type": "family",
+   "a": {
+    "entity": "anwar",
+    "person": "안와르 이브라힘"
+   },
+   "b": {
+    "entity": "anwar",
+    "person": "누룰 이자흐 안와르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "안와르 이브라힘의 딸 누룰 이자흐 안와르 (위키데이터)",
+   "wd": [
+    "Q299574",
+    "Q7070314"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx022",
+   "type": "marriage",
+   "a": {
+    "entity": "johor_royal",
+    "person": "Raja Zarith Sofiah"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "이브라힘 이스칸다르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Raja Zarith Sofiah와(과) 이브라힘 이스칸다르는 부부 (위키데이터)",
+   "wd": [
+    "Q3281697",
+    "Q2657043"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx023",
+   "type": "family",
+   "a": {
+    "entity": "johor_royal",
+    "person": "Tunku Ismail Idris"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "이브라힘 이스칸다르"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Tunku Ismail Idris의 아버지 이브라힘 이스칸다르 (위키데이터)",
+   "wd": [
+    "Q4115405",
+    "Q2657043"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx024",
+   "type": "family",
+   "a": {
+    "entity": "johor_royal",
+    "person": "Tunku Ismail Idris"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "Raja Zarith Sofiah"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Tunku Ismail Idris의 어머니 Raja Zarith Sofiah (위키데이터)",
+   "wd": [
+    "Q4115405",
+    "Q3281697"
+   ],
+   "hist": 1
+  },
+  {
+   "id": "hx025",
+   "type": "family",
+   "a": {
+    "entity": "johor_royal",
+    "person": "故 Ismail of Johor"
+   },
+   "b": {
+    "entity": "johor_royal",
+    "person": "故 Ibrahim of Johor"
+   },
+   "status": "current",
+   "source": "wikidata_hx",
+   "note": "Ismail of Johor의 아버지 Ibrahim of Johor (위키데이터)",
+   "wd": [
+    "Q6084910",
+    "Q4992331"
+   ],
+   "hist": 1
   }
  ]
 }
