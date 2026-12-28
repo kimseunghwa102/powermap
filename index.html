@@ -4,7 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#020806">
-<title>파워맵</title>
+<title>PowerMap · 파워맵</title>
+<meta name="description" content="PowerMap: interactive maps of who controls the economy in 65 countries — business groups, ruling families, top listed companies, shareholdings, marriages and political ties, from public sources. 7 languages.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PowerMap">
+<meta property="og:title" content="PowerMap · Who controls each country's economy">
+<meta property="og:description" content="Business groups, ruling families, shareholdings, marriages and political ties in 65 countries, from public sources. Korean, English, Vietnamese, Spanish, Chinese, Japanese, Indonesian.">
+<meta property="og:url" content="https://kimseunghwa102.github.io/powermap/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2333ff99' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%2333ff99'/%3E%3Cpath d='M32 2v12M32 50v12M2 32h12M50 32h12' stroke='%2333ff99' stroke-width='4'/%3E%3C/svg%3E">
 <meta name="claude:search" content="한국·일본 등 나라별로 경제를 움직이는 대기업집단(일본은 게이레쓰)과 지배 가문, 시가총액 상위 기업, 가문 사이의 혼인·혈연과 정관계 사돈 관계를 보여 주는 인터랙티브 지도 사이트. 국가를 고르고, 데이터 이야기가 담긴 홈과 기업·그룹·인물을 누르며 탐색하는 관계 지도, 두 그룹 사이 경로 찾기, 출처 소개를 볼 수 있다. 주요주주 지분을 화살표로 잇는 지분 지도도 있다. 밝고 깔끔한 애플풍 화면(다크 모드 지원)에 업종별 색 원, 금색 혼인선, 청록 혈연선이 이어지는 재벌 혼맥도·지배구조·경제 권력 지도.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +36,7 @@ function tr(s){if(L==='ko'||s==null)return s;s=String(s);if(!/[가-힣]/.test(s)
  var o=s.replace(MONEY,function(m,n,u,c){return money(parseFloat(n.replace(/,/g,''))*(u==='조'?1e12:1e8),CUR[c]||'KRW')});
  o=o.replace(/(\d{4})년 (\d{1,2})월 (\d{1,2})일/g,function(m,y,a,d){return y+'-'+pad(a)+'-'+pad(d)}).replace(/(\d{4})년 (\d{1,2})월/g,function(m,y,a){return y+'-'+pad(a)});
  o=o.replace(/(\d[\d,.]*)\s?(곳|개|건|명|다리|위)(?![가-힣])/g,function(m,n,u){return (I.u[u]||'{n}').replace('{n}',n)});
- if(RX)o=o.replace(RX,function(m){return I.t[m]});
+ if(RX)o=o.replace(RX,function(m,p,k){return p+I.t[k]});
  return o}
 function tp(k,v){var s=(I.p||{})[k]||'';for(var x in v)s=s.split('{'+x+'}').join(v[x]);return s}
 function ln(cc,n){if(L==='ko'||!n)return n;var m=NM[cc]||{};if(m[n])return m[n];var b=String(n).replace(/^故\s*/,'');if(m[b])return '† '+m[b];
@@ -38,7 +46,7 @@ var FL={acceptNode:function(n){return (n.nodeType===1&&(n.tagName==='SCRIPT'||n.
 function one(n){if(n.nodeType===3){if(/[가-힣]/.test(n.data)){var t=tr(n.data);if(t!==n.data)n.data=t}}else if(n.nodeType===1){for(var i=0;i<AT.length;i++){var a=n.getAttribute(AT[i]);if(a&&/[가-힣]/.test(a))n.setAttribute(AT[i],tr(a))}}}
 function walk(root){if(L==='ko')return;if(root.nodeType===1&&FL.acceptNode(root)===NodeFilter.FILTER_REJECT)return;one(root);var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,FL),n;while((n=w.nextNode()))one(n)}
 var ready=L==='ko'?Promise.resolve():Promise.all([fetch('data/i18n/'+L+'.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('data/i18n/names.json',{cache:'no-cache'}).then(function(r){return r.json()})]).then(function(x){I=x[0];NM=x[1];
- KEYS=Object.keys(I.t).filter(function(k){return k.length>=2}).sort(function(a,b){return b.length-a.length});RX=new RegExp(KEYS.map(esc).join('|'),'g');
+ KEYS=Object.keys(I.t).filter(function(k){return k.length>=2}).sort(function(a,b){return b.length-a.length});RX=new RegExp('(^|[^가-힣])('+KEYS.map(esc).join('|')+')(?=(?:[은는이가을를의에도와과로만]|에서|으로|에게|까지|부터)?(?![가-힣]))','g');
  var go=function(){walk(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3){if(/[가-힣]/.test(a.data))a.data=tr(a.data)}else if(a.nodeType===1)walk(a)}}}).observe(document.body,{childList:true,subtree:true});
   document.title='PowerMap'};
  if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}).catch(function(e){console.warn('i18n',e)});
