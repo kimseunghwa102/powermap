@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -144,6 +145,215 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": false,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_nicoladigirolamo",
+   "name": "Nicola Di Girolamo",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Member of the Senate"
+  },
+  {
+   "id": "offp_jarnotrulli",
+   "name": "야르노 트룰리",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Italian former Formula 1 driver"
+  },
+  {
+   "id": "offp_barbaradurso",
+   "name": "바르바라 두르소",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Italian television actress and singer"
+  },
+  {
+   "id": "offp_francodragone",
+   "name": "Franco Dragone",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Italian-Belgian theatre director, best known"
+  },
+  {
+   "id": "offp_carloverdone",
+   "name": "카를로 베르도네",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Italian actor, screenwriter and film director"
+  },
+  {
+   "id": "offp_adrianochimento",
+   "name": "Adriano Chimento",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Italian jeweler"
+  },
+  {
+   "id": "offp_valentinofashionde",
+   "name": "발렌티노 가라바니",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Italian fashion designer and founder of the V"
+  },
+  {
+   "id": "offp_gabrielevolpi",
+   "name": "Gabriele Volpi",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Italian-born Nigerian businessman"
+  },
+  {
+   "id": "offp_flaviobriatore",
+   "name": "플라비오 브리아토레",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Italian Formula One businessperson"
+  },
+  {
+   "id": "offp_antonioangelucci",
+   "name": "Antonio Angelucci",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Italian businessman and entrepreneur"
+  },
+  {
+   "id": "offp_carloancelotti",
+   "name": "카를로 안첼로티",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Italian football manager"
+  },
+  {
+   "id": "offp_robertomancini",
+   "name": "로베르토 만치니",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Italian football manager and former player"
+  },
+  {
+   "id": "offp_minoraiola",
+   "name": "미노 라이올라",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Dutch-Italian football agent"
+  },
+  {
+   "id": "offp_gianlucavialli",
+   "name": "잔루카 비알리",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Italian football player"
+  },
+  {
+   "id": "offp_walterzenga",
+   "name": "발테르 젠가",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Italian footballer and manager"
+  },
+  {
+   "id": "offp_monicabellucci",
+   "name": "모니카 벨루치",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Italian actress and model"
+  },
+  {
+   "id": "offp_alessandraambrosio",
+   "name": "알레산드라 암브로지우",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Italian-Brazilian model"
+  },
+  {
+   "id": "offp_raffaeleamato",
+   "name": "Raffaele Amato",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "범죄 연루 혐의자. Italian crime boss and head of the Scissionis"
+  },
+  {
+   "id": "offp_delfozorzi",
+   "name": "Delfo Zorzi",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "범죄 연루 혐의자. Italian-born Japanese neo-fascist and alleged"
+  },
+  {
+   "id": "offp_lucacorderodimonte",
+   "name": "루카 코르데로 디 몬테체몰로",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Italian businessman and politician"
   }
  ]
 }

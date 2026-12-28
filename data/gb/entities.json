@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -262,6 +263,505 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": false,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_michaelashcroft",
+   "name": "마이클 애슈크로프트",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. retired Member of the House of Lords"
+  },
+  {
+   "id": "offp_tonybaldry",
+   "name": "Tony Baldry",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Member of the House of Commons"
+  },
+  {
+   "id": "offp_daviddavieselectri",
+   "name": "David Davies",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Chief Scientific Adviser to the Minist"
+  },
+  {
+   "id": "offp_michaelmates",
+   "name": "Michael Mates",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Member of the House of Commons"
+  },
+  {
+   "id": "offp_pamelasharplesbaro",
+   "name": "Pamela Sharples, Baroness Sharples",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Member of the House of Lords"
+  },
+  {
+   "id": "offp_andycole",
+   "name": "앤드루 콜",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. English former footballer"
+  },
+  {
+   "id": "offp_kevinkeegan",
+   "name": "케빈 키건",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. English former footballer and manager"
+  },
+  {
+   "id": "offp_nickfaldo",
+   "name": "닉 팔도",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. English professional golfer on the PGA Europe"
+  },
+  {
+   "id": "offp_emmawatson",
+   "name": "엠마 왓슨",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. English actress"
+  },
+  {
+   "id": "offp_simoncowell",
+   "name": "사이먼 코웰",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. English reality television personality, entre"
+  },
+  {
+   "id": "offp_paulburrell",
+   "name": "Paul Burrell",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. former butler to Princess Diana"
+  },
+  {
+   "id": "offp_arronbanks",
+   "name": "Arron Banks",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British political donor to the Tories and UKI"
+  },
+  {
+   "id": "offp_roccoforte",
+   "name": "Rocco Forte",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British hotelier"
+  },
+  {
+   "id": "offp_petergoldstein",
+   "name": "Peter Goldstein",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British co-founder of Superdrug"
+  },
+  {
+   "id": "offp_stuartgulliver",
+   "name": "Stuart Gulliver",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British banking business executive, CEO of HS"
+  },
+  {
+   "id": "offp_anthonygumbiner",
+   "name": "Anthony Gumbiner",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British businessman, chairman of Hallman Grou"
+  },
+  {
+   "id": "offp_johnjenningsbusine",
+   "name": "John Jennings",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. former chairman of Shell"
+  },
+  {
+   "id": "offp_souliemanmarouf",
+   "name": "Soulieman Marouf",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British-Syrian businessman"
+  },
+  {
+   "id": "offp_heathermills",
+   "name": "헤더 밀스",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British entrepreneur and environmentalist"
+  },
+  {
+   "id": "offp_nigelrudd",
+   "name": "Nigel Rudd",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British businessman"
+  },
+  {
+   "id": "offp_georgemaganbaronma",
+   "name": "George Magan, Baron Magan of Castletown",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. member of the House of Lords"
+  },
+  {
+   "id": "offp_jacobreesmogg",
+   "name": "제이컵 리스모그",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former member of the House of Commons"
+  },
+  {
+   "id": "offp_jamessassoonbarons",
+   "name": "James Sassoon, Baron Sassoon",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. member of the House of Lords and former Comme"
+  },
+  {
+   "id": "offp_lenblavatnik",
+   "name": "렌 블러바트닉",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of Access Industries"
+  },
+  {
+   "id": "offp_robertedmiston",
+   "name": "Robert Edmiston",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. billionaire motor trade entrepreneur and foun"
+  },
+  {
+   "id": "offp_hughvancutsem",
+   "name": "Hugh van Cutsem",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. landowner, banker, businessman, and horse-bre"
+  },
+  {
+   "id": "offp_jimmellon",
+   "name": "Jim Mellon",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. billionaire businessman"
+  },
+  {
+   "id": "offp_keiraknightley",
+   "name": "키이라 나이틀리",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. actress"
+  },
+  {
+   "id": "offp_garylineker",
+   "name": "게리 리네커",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. retired footballer and current sports broadca"
+  },
+  {
+   "id": "offp_lewishamilton",
+   "name": "루이스 해밀턴",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Formula One driver"
+  },
+  {
+   "id": "offp_barclays",
+   "name": "바클레이스",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Barclays"
+  },
+  {
+   "id": "offp_diageo",
+   "name": "디아지오",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Diageo"
+  },
+  {
+   "id": "offp_linklaters",
+   "name": "링클레이터스",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Linklaters"
+  },
+  {
+   "id": "offp_jonathanaitken",
+   "name": "조너선 에이킨",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Chief Secretary to the Treasury"
+  },
+  {
+   "id": "offp_pauldeightonbarond",
+   "name": "Paul Deighton, Baron Deighton",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. member of the House of Lords and Chairman of"
+  },
+  {
+   "id": "offp_benelliot",
+   "name": "벤 엘리엇",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. co-chairman of the Conservative Party"
+  },
+  {
+   "id": "offp_mohamedamersi",
+   "name": "Mohamed Amersi",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British businessperson"
+  },
+  {
+   "id": "offp_bengoldsmith",
+   "name": "Ben Goldsmith",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British financier and member of the Goldsmith"
+  },
+  {
+   "id": "offp_bernieecclestone",
+   "name": "버니 에클스턴",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British Formula One business magnate"
+  },
+  {
+   "id": "offp_eltonjohn",
+   "name": "엘튼 존",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. British singer"
+  },
+  {
+   "id": "offp_ringostarr",
+   "name": "링고 스타",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. British drummer and former member of The Beat"
+  },
+  {
+   "id": "offp_douglaslatchford",
+   "name": "더글러스 래치퍼드",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기타. British art dealer"
+  },
+  {
+   "id": "offp_tinagreen",
+   "name": "Tina Green",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기타. British treasurer to Charlene, Princess of Mo"
+  },
+  {
+   "id": "offp_bloomsburypublishi",
+   "name": "블룸즈버리 퍼블리싱",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. British publisher"
+  },
+  {
+   "id": "offp_farrerco",
+   "name": "Farrer & Co",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. British law firm"
+  },
+  {
+   "id": "offp_sarahduchessofyork",
+   "name": "요크 공작부인 세라",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. Duchess of York, former wife of Prince Andrew"
+  },
+  {
+   "id": "offp_iancameronstockbro",
+   "name": "이언 캐머런",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. father of former Prime Minister David Cameron"
+  },
+  {
+   "id": "offp_davidandfrederickb",
+   "name": "바클레이 형제",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. British retail and media moguls"
+  },
+  {
+   "id": "offp_helenadechair",
+   "name": "Helena de Chair",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. wife of Jacob Rees-Mogg"
   }
  ]
 }

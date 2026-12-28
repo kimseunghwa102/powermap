@@ -1,0 +1,664 @@
+PA|SAU|Salman of Saudi Arabia|HS|살만 빈 압둘아지즈 알사우드|King of Saudi Arabia
+PA|ARG|Mauricio Macri|HS|마우리시오 마크리|former President of Argentina
+PAPR|UKR|Petro Poroshenko|HS|페트로 포로셴코|former President of Ukraine
+PA|UAE|Khalifa bin Zayed Al Nahyan|HS|칼리파 빈 자이드 알 나얀|former President of the United Arab Emirates 
+PA|QAT|Hamad bin Khalifa Al Thani|HS|하마드 빈 할리파 알사니|former Emir of Qatar, is listed as owner of A
+PA|SUD|Ahmed al-Mirghani|HS|아메드 알미르가니|former President of Sudan (1986–1989).
+PA|PAK|Shahbaz Sharif|HG||Prime Minister of Pakistan
+PA|AUS|Malcolm Turnbull|HG|맬컴 턴불|former Prime Minister of Australia
+PA|ISL|Sigmundur Davíð Gunnlaugsson|HG|시그뮌뒤르 다비드 귄뢰익손|former Prime Minister of Iceland, left office
+PA|ISL|Bjarni Benediktsson (born 1970)|HG|비아르드니 베네딕트손|former Prime Minister of Iceland
+PA|ITA|Silvio Berlusconi|HG|실비오 베를루스코니|former Prime Minister of Italy
+PAPD|Georgia (country)|Bidzina Ivanishvili|HG|비지나 이바니슈빌리|former Prime Minister of Georgia
+PA|UKR|Pavlo Lazarenko|HG|파울로 라자렌코|former Prime Minister of Ukraine
+PA|MDA|Ion Sturza|HG||former Prime Minister of Moldova
+PA|IRQ|Ayad Allawi|HG||former Acting Prime Minister of Iraq
+PA|JOR|Ali Abu al-Ragheb|HG||former Prime Minister of Jordan
+PA|PAK|Benazir Bhutto|HG|베나지르 부토|former Prime Minister of Pakistan and a membe
+PA|PAK|Nawaz Sharif|HG|나와즈 샤리프|former Prime Minister of Pakistan
+PA|PAK|Asif Ali Zardari|HG|아시프 알리 자르다리|former Prime Minister of Pakistan
+PAPR|QAT|Hamad bin Jassim bin Jaber Al Thani|HG|하마드 빈 자심 빈 자베르 알사니|former Prime Minister of Qatar
+PA|DZ|Abdeslam Bouchouareb|PO||former Minister of Industry and Mines
+PA|AD|Jordi Cinca|PO||former Minister of Finance
+PA|AO|José Maria Botelho de Vasconcelos|PO||former Minister of Petroleum
+PA|AR|Néstor Grindetti|PO||Mayor of Lanús
+PA|AR|Jorge Macri|PO||Mayor of Vicente López, Buenos Aires and cou
+PA|AR|Esteban Bullrich|PO||former Minister of Education
+PA|AR|Carmen Polledo|PO||1st Vice President of the Legislature of the 
+PA||Darío Loperfido|PO||former Minister of Culture of Buenos Aires
+PA|AR|Gustavo Arribas|PO||former Head of the Federal Intelligence Agenc
+PA|AR|Waldo Wolff|PO||former deputy at the Chamber of Deputies
+PA|AU|Neville Wran|PO||former Premier of New South Wales
+PA|BW|Ian Kirby|PO||former President of the Botswana Court of App
+PA|BR|Joaquim Barbosa|PO||former president of the Supreme Federal Court
+PA||Newton Cardoso Jr|PO||federal deputy for Minas Gerais
+PA|IT/BR|Eduardo Cunha|PO||former president of the Chamber of Deputies a
+PA|BR|Edison Lobão|PO||former Governor of Maranhão, former senator f
+PA|BR|João Lyra|PO||former senator for Alagoas and former federal
+PA|KH|Ang Vong Vathana|PO||former Minister of Justice
+PA|CD|Jaynet Kabila|PO||Member of the National Assembly
+PA|CG|Bruno Itoua|PO||Minister of Higher Education and former chair
+PA|EC|Galo Chiriboga|PO||former attorney general
+PA|EC|Pedro Delgado Campaña|PO||cousin of President of Ecuador Rafael Correa 
+PA|FR|Jérôme Cahuzac|PO|제롬 카위자크|former Minister of the Budget
+PA|FR|Frédéric Chatillon|PO|프레데리크 샤티용|French businessman, and communications advise
+PA|FR|Jean-Marie Le Pen|PO|장마리 르펜|former leader of Front National and father of
+PA|FR|Jean-Noël Guérini|PO|장노엘 게리니|former president of the General council (cons
+PAPD|FR|Dominique Strauss-Kahn|PO|도미니크 스트로스칸|former managing director of the International
+PA|GR|Stavros Papastavrou|PO||advisor of former Prime Ministers Kostas Kara
+PA||Zsolt Horváth (politician, 1964)|PO||former Member of the National Assembly
+PA|GB/IS/IL|Dorrit Moussaieff|PO||First Lady of Iceland. Wife of president Ólaf
+PA||Júlíus Vífill Ingvarsson|PO||former Member of the Reykjavík City Council (
+PA|IS|Ólöf Nordal|PO||former Minister of the Interior
+PAPR|IN|Ravindra Kishore Sinha|PO||former BJP Member of Parliament of the Rajya 
+PA|IN|Anil Salgaocar|PO||former Member of the Goa Legislative Assembly
+PA|IL|Yoav Gallant|PO|요아브 갈란트|former Minister of Construction, later appoin
+PA||Dov Weissglass|PO||former advisor to Prime Minister Ariel Sharon
+PA|IT|Nicola Di Girolamo|PO||former Member of the Senate
+PA|KE/IN|Kalpana Rawal|PO||former Deputy Chief Justice of the Supreme Co
+PA|LB|Elias Bou Saab|PO||former Education Minister, current Deputy Spe
+PA|MT|Konrad Mizzi|PO||former Minister of Energy and Health.
+PA|MT|Keith Schembri|PO||former Chief of Staff to Prime Minister Josep
+PAPD|NL|Wopke Hoekstra|PO|봅커 훅스트라|former Deputy Prime Minister and former Minis
+PA|NG|Atiku Abubakar|PO||former Vice President
+PA|NG|James Ibori|PO||former Governor of Delta State
+PA||Olubuse II|PO||former ruler of Ife
+PA||Kim Chol-sam|PO||Daedong Credit Bank representative and presum
+PA|PK|Rehman Malik|PO||former Minister of the Interior and former Di
+PA|PK|Malik Mohammad Qayyum|PO||former Senior Advocate of the Supreme Court a
+PA|PK|Anwar Saifullah Khan|PO||Member of the Senate, former Minister for Pet
+PA|PK|Humayun Saifullah Khan|PO||former Member of the National Assembly
+PA||Osman Saifullah|PO||former Member of the Senate
+PA||Salim Saifullah Khan|PO||former Member of the Senate and a Pakistan Mu
+PA|PS|Mohammad Mustafa (politician)|PO||former Minister of National Economy
+PA||Riccardo Francolini|PO||former chairman of the state-owned Savings Ba
+PA|PA|Ramón Fonseca Mora|PO||former president of the Panameñista Party unt
+PA|PH|Imee Marcos|PO||Governor of Ilocos Norte, eldest daughter of 
+PA|PL|Paweł Piskorski|PO||former Mayor of Warsaw
+PA||Emmanuel Ndahiro|PO||brigadier general and former chief of the Nat
+PA|SA|Muhammad bin Nayef|PO|무하마드 빈 나예프|Crown Prince and Minister of the Interior of 
+PA||Muhammad bin Fahd|PO||Former Governor of Eastern Province
+PA|ES|José Manuel Soria|PO||Minister of Industry, Energy and Tourism. (re
+PA|ES|Rodrigo Rato|PO|로드리고 라토|former Vice President of the Government of Sp
+PA||Ignacio González González|PO||former president of the Community of Madrid. 
+PA|ES|Antonio Hernández Mancha|PO||retired senator of Senate of Spain and former
+PAPR|GB|Michael Ashcroft|PO|마이클 애슈크로프트|retired Member of the House of Lords
+PA|GB|Tony Baldry|PO||former Member of the House of Commons
+PA|GB|David Davies (electrical engineer)|PO||former Chief Scientific Adviser to the Minist
+PA|GB|Michael Mates|PO||former Member of the House of Commons
+PA|GB|Pamela Sharples, Baroness Sharples|PO||Member of the House of Lords
+PA|UY|Sergio Abreu (politician)|PO||former Minister of Industry and Ministry of F
+PA|UY|Pedro Bordaberry|PO||senator and former Minister of Tourism and Sp
+PA|UY|Edgardo Novick|PO||businessman and leader of "Partido de la Conc
+PA|VE|Victor Cruz Weffer|PO||former commander-in-chief of the army
+PA||Jesús Villanueva|PO||former Director of PDVSA
+PA|ZM|Atan Shansonga|PO||former Ambassador to the United States
+PA|AZ/SU|Mehriban Aliyeva|RL|메흐리반 알리예바|Leyla Aliyeva, Arzu Aliyeva, Heydar Aliyev, a
+PA|CA|Anthony Merchant|RL||husband of Senator Pana Merchant
+PA|CN|Deng Jiagui|RL|덩자구이|brother-in-law of paramount leader and Genera
+PA|CN|Li Xiaolin|RL||daughter of former Premier Li Peng
+PA|EG|Alaa Mubarak|RL||son of former President Hosni Mubarak
+PA|FR|Isabelle Balkany|RL||wife of Patrick Balkany
+PA|GH|John Addo Kufuor|RL||son of former President John Kufuor
+PA|GN|Mamadie Touré|RL||widow of former President Lansana Conté
+PA||Frank Flannery|RL||political consultant and Fine Gael's former D
+PAPR|IN|Amitabh Bachchan|RL|아미타브 바찬|an Indian actor, film producer, and televisio
+PAPD|IN|Vinod Adani|RL||Businessperson and elder brother of Gautam Ad
+PAPD|IN|Harish Salve|RL||former Solicitor General and son of N. K. P. 
+PA|MG|Mamy Ravatomanga|RL||Malagasy businessman, owner of the Sodiat gro
+PA|MX|Juan Armando Hinojosa|RL||"favourite contractor" of President Enrique P
+PA|MA|Mounir Majidi|RL||personal secretary of King Mohammed VI
+PA|PK|Maryam Nawaz|RL||Hasan Nawaz Sharif and Hussain Nawaz Sharif, 
+PA|PH|Irene Marcos|RL||youngest daughter of the late former presiden
+PAPD|RU/SU|Sergei Roldugin|RL||friend of President Vladimir Putin
+PAPR|RU/SU|Arkady Rotenberg|RL|아르카디 로텐베르크|friend of President Vladimir Putin
+PA|SA|Salman bin Abdulaziz Al Saud (born 1982)|RL||member of the Saudi royal family
+PA|ZA|Khulubuse Zuma|RL||nephew of President Jacob Zuma
+PA|ES|Infanta Pilar, Duchess of Badajoz|RL|바다호스 여공작 인판타 필라르|sister of former king Juan Carlos I, and her 
+PA|ES|Iñaki Urdangarin|RL|이냐키 우르단가린|former Duke of Palma and husband of Infanta C
+PAPRPD|DE|Corinna zu Sayn-Wittgenstein-Sayn|RL||Danish-German philanthropist and businesswoma
+PAPR|ES|Carmen Cervera|RL|카르멘 세르베라|son of Carmen Cervera, Baroness Thyssen-Borne
+PA|ES|Francisco Paesa|RL||a former agent of the Spanish National Intell
+PAPR|CY/SY|Rami Makhlouf|RL||cousins of former President Bashar al-Assad
+PA|GB|Mark Thatcher|RL|마크 대처|son of former Prime Minister Margaret Thatche
+PA|GH|Kojo Annan|RL|코조 아난|son of former Secretary-General Kofi Annan
+PA|Uruguay|Juan Pedro Damiani|SP||Uruguayan member of the FIFA Ethics Committee
+PA|Argentina|Eduardo Deluca|SP||former secretary general of CONMEBOL
+PA|Uruguay|Eugenio Figueredo|SP||Uruguayan-American former president of CONMEB
+PA|Switzerland|Gianni Infantino|SP|잔니 인판티노|Swiss-Italian President of FIFA
+PA|Argentina|Hugo Jinkis|SP||Argentine businessmen also implicated in the 
+PA|Paraguay|Nicolás Leoz|SP||former president of CONMEBOL
+PA|France|Michel Platini|SP|미셸 플라티니|French former president of UEFA
+PA|France|Jérôme Valcke|SP||French former secretary general of FIFA
+PA|France|Waldemar Kita|SP|발데마르 키타|Franco-Polish businessman, president of Footb
+PA|Ireland|Dermot Desmond|SP|더멋 데즈먼드|Irish businessman and majority shareholder of
+PA|Russia|Dmitry Rybolovlev|SP|드미트리 리볼로블레프|Russian businessman, president of AS Monaco
+PA|Uruguay|Daniel Fonseca|SP|다니엘 폰세카|Uruguayan former footballer, now a football a
+PA|France|Robert Louis-Dreyfus|SP|로베르 루이드레퓌스|French businessman, owner of Olympique de Mar
+PA|Greece|Sokratis Kokkalis|SP|소크라티스 코칼리스|Greek businessman, former owner of Olympiacos
+PA|Sweden|Mattias Asper|SP|마티아스 아스페르|Swedish retired goalkeeper
+PA|Turkey|Nihat Kahveci|SP|니하트 카흐베지|Turkish retired footballer
+PA|Turkey|Tayfun Korkut|SP||Turkish retired footballer and manager
+PA|Serbia|Darko Kovačević|SP|다르코 코바체비치|Serbian retired footballer
+PA|Argentina|Gabriel Schürrer|SP||Argentine retired defender
+PA|Netherlands|Sander Westerveld|SP|산더르 베스테르벨트|Dutch retired goalkeeper, current coach of Aj
+PA|UK|Andy Cole|SP|앤드루 콜|English former footballer
+PA|Argentina|Gabriel Heinze|SP|가브리엘 에인세|Argentine former footballer, account with his
+PA|UK|Kevin Keegan|SP|케빈 키건|English former footballer and manager
+PA|Argentina|Lionel Messi|SP|리오넬 메시|Argentine footballer for Inter Miami FC, and 
+PA|Denmark|Brian Steen Nielsen|SP|브리안 스텐 닐센|Danish former footballer and sports director 
+PA|Denmark|Marc Rieper|SP||Danish retired footballer
+PA|Netherlands|Clarence Seedorf|SP|클라렌스 세이도르프|Dutch retired footballer
+PA|Argentina|Leonardo Ulloa|SP|레오나르도 울로아|Argentine footballer
+PA|Brazil|Willian (footballer, born 1988)|SP|윌리안 보르제스 다 실바|Brazilian footballer formerly of Chelsea, now
+PA|Chile|Iván Zamorano|SP|이반 사모라노|Chilean retired footballer, account during Re
+PA|Uruguay |Diego Forlán|SP|디에고 포를란|Uruguayan footballer who plays for Peñarol, a
+PA|Spain|Àlex Crivillé|SP||Spanish former Grand Prix motorcycle road rac
+PA|Germany|Nico Rosberg|SP|니코 로스베르크|German 2016 Formula 1 World Champion
+PA|Italy|Jarno Trulli|SP|야르노 트룰리|Italian former Formula 1 driver
+PA|US|Bobby Fischer|SP|보비 피셔|late American former chess grandmaster and 11
+PA|UK|Nick Faldo|SP|닉 팔도|English professional golfer on the PGA Europe
+PA|IRL|Pádraig Harrington|SP|파드리그 해링턴|Irish professional golfer on the European Tou
+PA|Romania|Ion Țiriac|SP|이온 치리아크|retired Romanian professional tennis player a
+PA|DOM|Alfonso Soriano|SP|알폰소 소리아노|American Major League Baseball player
+PA|IRL|Paul McGuinness|MD||Irish manager of Irish rock group U2
+PA|Spain|Bertín Osborne|MD||Spanish singer and TV personality
+PA|Spain|Pedro Almodóvar|MD|페드로 알모도바르|Spanish film director, screenwriter, producer
+PA|Spain|Agustín Almodóvar|MD|아구스틴 알모도바르|Spanish film producer and younger brother of 
+PA|Spain|Imanol Arias|MD|이마놀 아리아스|Spanish actor
+PAPD|Spain|Mario Vargas Llosa|MD|마리오 바르가스 요사|Spanish-Peruvian writer, winner of the Nobel 
+PA|Spain|Juan Luis Cebrián|MD|후안 루이스 세브리안|Spanish journalist, co-founder of El País, CE
+PA|Spain|Carmen Lomana|MD||Spanish celebrity and socialite
+PA|USA|Stanley Kubrick|MD|스탠리 큐브릭|American filmmaker
+PA|USA|Emilio Estevez|MD|에밀리오 에스테베즈|American actor, director, and writer
+PA|USA|David Geffen|MD|데이비드 게펀|American business magnate, producer, film stu
+PA|Hong Kong|Jackie Chan|MD|성룡|Hong Kong actor
+PA|UK|Emma Watson|MD|엠마 왓슨|English actress
+PA|UK|Simon Cowell|MD|사이먼 코웰|English reality television personality, entre
+PA|UK|Paul Burrell|MD||former butler to Princess Diana
+PA|Italy|Barbara D'Urso|MD|바르바라 두르소|Italian television actress and singer
+PA|Italy|Franco Dragone|MD||Italian-Belgian theatre director, best known 
+PA|Italy|Carlo Verdone|MD|카를로 베르도네|Italian actor, screenwriter and film director
+PA|Mexico|Edith González|MD|에디트 곤살레스|Mexican actress and dancer.
+PA|Mexico|Alfonso de Angoitia|MD||Mexican Executive Vice President of Grupo Tel
+PA|Puerto Rico|Daddy Yankee|MD|대디 양키|Puerto Rican singer, songwriter, record produ
+PA|Dominican Republic|Juan Luis Guerra|MD|후안 루이스 게라|Dominican singer
+PA|Colombia|Juanes|MD|후아네스|Colombian singer
+PA|Uruguay|Orlando Petinatti|MD||Uruguayan entertainer and radio host
+PA|Taiwan|Nicky Wu|MD|우치룽|Taiwanese actor
+PA||Solomon Humes|BZ||Bahamian bishop of the Church of God of Proph
+PA|CA|Louise Blouin|BZ||Montreal native, former businesswoman
+PA|CA|Frank Giustra|BZ||Canadian mining magnate
+PA||David Ho (businessman)|BZ||Vancouver billionaire facing criminal charges
+PA|CN/MO|Ng Lap Seng|BZ||Macau-based real estate businessman
+PA|FR|Gérard Autajon|BZ||French businessman
+PA|FR|Pierre Papillaud|BZ||French billionaire businessman
+PA||Shishir Bajoria|BZ||Indian promoter of SK Bajoria Group, which ha
+PA||Mohan Lal Lohia|BZ||Indian, father of Sri Prakash Lohia, founder 
+PA|NL|Rattan Chadha|BZ||Indian-born Dutch businessman, founder of Mex
+PA|IN|Abdul Rashid Mir|BZ||kashmiri founder and CEO of Cottage Industrie
+PA|IN|Abasaheb Garware|BZ||Abasaheb Garware family from India's Maharash
+PA||Onkar Kanwar|BZ||Indian chairman & MD of Apollo Tyres
+PA|IN|Mallika Srinivasan|BZ|말리카 시니바산|chairman and CEO of TAFE - Tractors and Farm 
+PAPR|IN|Vijay Mallya|BZ||Indian businessman and former Member of Parli
+PA||Robbyanto Budiman|BZ||Indonesian businessman
+PA|IE|Sean Mulryan|BZ||Irish property developer
+PAPRPD|IL|Idan Ofer|BZ||London-based Israeli business magnate, founde
+PA|CY/IL|Teddy Sagi|BZ||a London-based Israeli billionaire businessma
+PA|IL|Jacob Engel|BZ||Israeli businessman active in the African min
+PAPR|IL|Dan Gertler|BZ||Israeli billionaire businessman, founder and 
+PA|IL|Jacob Weinroth|BZ||Israeli attorney, founding partner of Dr. J. 
+PA|RU/IL/SU|Lev Avnerovich Leviev|BZ||Israeli businessman, philanthropist, investor
+PAPD|FR/IL|Beny Steinmetz|BZ||Israeli businessman, with diamond-mining, eng
+PA||Adriano Chimento|BZ||Italian jeweler
+PA|IT|Valentino (fashion designer)|BZ|발렌티노 가라바니|Italian fashion designer and founder of the V
+PA|IT|Gabriele Volpi|BZ||Italian-born Nigerian businessman
+PA|MY|Vishen Lakhiani|BZ||co-founder and CEO of Mindvalley, and author 
+PAPR|MX|Ricardo Salinas Pliego|BZ||Mexican billionaire business mogul, who is ow
+PA|FR/MA|Richard Attias|BZ||Moroccan businessman and husband of Cecilia A
+PA|NL|Bert Meerstadt|BZ||board member of ABN-AMRO bank and former head
+PA|NG|Ronald Chagoury|BZ||CEO of Nigerian construction company Chagoury
+PAPR|PK|Sadruddin Hashwani|BZ||Pakistani businessman, chairman of Hashoo Gro
+PA|PK|Hussain Dawood|BZ||Pakistani businessman, chairman of Dawood Her
+PA|PA|Jürgen Mossack|BZ||co-founder of law firm Mossack Fonseca which 
+PA|SA/PS|Omar Aggad|BZ||Saudi businessman and former director of Arab
+PA|ES|Alberto Cortina|BZ||Spanish businessmen, owners of Grupo ACS, the
+PA|ES|Javier de la Rosa|BZ||Spanish businessman and lawyer.
+PA|ES|Miguel Blesa|BZ||Spanish financial officer, banker and preside
+PA|ES|Eufemiano Fuentes|BZ||Spanish sports doctor, implicated in the Oper
+PA|ES|Carlos Ortega (businessman)|BZ||CEO of Pepe Jeans, Spanish clothing group
+PA|SE|Percy Barnevik|BZ|퍼시 바르네비크|Swedish businessman, former CEO and chairman 
+PA|SE|Anders Wall|BZ||Swedish financier, former chairman of Volvo
+PAPR|GB|Arron Banks|BZ||British political donor to the Tories and UKI
+PA|GB|Rocco Forte|BZ||British hotelier
+PA||Peter Goldstein|BZ||British co-founder of Superdrug
+PA|GB|Stuart Gulliver|BZ||British banking business executive, CEO of HS
+PA||Anthony Gumbiner|BZ||British businessman, chairman of Hallman Grou
+PA||John Jennings (businessman)|BZ||former chairman of Shell
+PA||Soulieman Marouf|BZ||British-Syrian businessman
+PA|GB|Heather Mills|BZ|헤더 밀스|British entrepreneur and environmentalist
+PA|GB|Nigel Rudd|BZ||British businessman
+PA|US|Sanford I. Weill|BZ||when he was CEO of Citigroup, set up an offsh
+PA|US|Igor Olenicoff|BZ||American billionaire
+PA|US|Benjamin Wey|BZ||Chinese American financier, and president of 
+PA|US|Joseph Nakash|BZ||Nakash family members
+PA|BE|Patokh Chodiev|BZ||Uzbek billionaire, oligarch; and two of his r
+PA|VE|Javier Bertucci|BZ||evangelical pastor, businessman and president
+PA|Germany|Ronald Grierson|BZ||German-born British banker
+PA|Lebanon|David Nahmad|BZ||Lebanese-Monegasque retired art dealer
+PA|Romania|Frank Timiș|BZ||Romanian-born Australian businessman
+PA|Mexico|Rafael Caro Quintero|CR|라파엘 카로 킨테로|Mexican drug trafficker and one of the founde
+PA|India|Iqbal Mirchi|CR||right-hand man of India's most wanted crimina
+PA|Mexico|Gerardo González Valencia|CR||suspected Mexican drug lord and money launder
+PA|Mexico|Abigael González Valencia|CR||suspected Mexican drug lord and money launder
+PR|United Kingdom|Charles III|HS|찰스 3세|King of the United Kingdom and the other Comm
+PRPD|Azerbaijan|Ilham Aliyev|HS|일함 알리예프|current President of Azerbaijan.
+PR|Indonesia|Prabowo Subianto|HS|프라보워 수비안토|current President of Indonesia and chairman o
+PR|United Kingdom|Elizabeth II|HS|엘리자베스 2세|former Queen of the United Kingdom and the ot
+PR|Costa Rica|José María Figueres|HS|호세 마리아 피게레스 올센|former President of Costa Rica
+PR|Colombia|Juan Manuel Santos|HS|후안 마누엘 산토스|former President of Colombia
+PR|Liberia|Ellen Johnson Sirleaf|HS|엘런 존슨설리프|former President of Liberia
+PR|Pakistan|Shaukat Aziz|HS|샤우카트 아지즈|former Prime Minister of Pakistan
+PR|Canada|Jean Chrétien|HS|장 크레티앵|former Prime Minister of Canada
+PR|Austria|Alfred Gusenbauer|HS|알프레트 구젠바워|former Chancellor of Austria
+PR|Japan|Yukio Hatoyama|HS|하토야마 유키오|former Prime Minister of Japan
+PR|Canada|Paul Martin|HS|폴 마틴|former Prime Minister of Canada
+PR|Canada|Brian Mulroney|HS|브라이언 멀로니|former Prime Minister of Canada
+PR|Germany|Gerhard Schröder|HS|게르하르트 슈뢰더|former Chancellor of Germany
+PR|Argentina|Juan José Aranguren|PO||Minister of Energy
+PR|Argentina|Luis Caputo|PO||Minister of Finance
+PR|Brazil|Blairo Maggi|PO|블라이루 마지|Minister of Agriculture
+PR|Brazil|Henrique Meirelles|PO||Minister of Finance
+PR|India|Ashok Gehlot|PO||former Chief Minister of Rajasthan
+PR|India|Sachin Pilot|PO||former Minister of Corporate Affairs
+PR|India|Y. S. Jagan Mohan Reddy|PO||Opposition Leader, Andhra Pradesh
+PR|Kazakhstan|Mukhtar Ablyazov|PO||former Minister of Energy and Trade
+PR|Kazakhstan|Sauat Mynbayev|PO||Minister of Oil and Gas
+PR|Kenya|Sally Kosgei|PO||former Minister of Agriculture
+PR|Lebanon|Adnan Kassar|PO||former Minister of State and Minister of Econ
+PR|Mexico|Pedro Aspe|PO||former Secretary of Finance and Public Credit
+PR|Mexico|Alejandro Gertz Manero|PO||former Secretary of Public Security
+PR|Serbia|Nenad Popović|PO|네나드 포포비치|Minister without portfolio
+PR|US|Steven Mnuchin|PO|스티븐 므누신|former Secretary of the Treasury
+PR|US|Penny Pritzker|PO|페니 프리츠커|former Secretary of Commerce
+PR|US|Wilbur Ross|PO|윌버 로스|former Secretary of Commerce
+PR|US|Rex Tillerson|PO|렉스 틸러슨|former Secretary of State
+PR|Canada|Leo Kolber|PO||former member of the Senate
+PR|EU|Antanas Guoga|PO||Member of the European Parliament
+PR|India|Jayant Sinha|PO||member of the Lok Sabha and Minister of State
+PR|Japan|Masamitsu Naito|PO|나이토 마사미츠|member of the House of Councillors
+PR|Mexico|Joaquín Gamboa Pascoe|PO||former member of the Senate and Chamber of De
+PR|Nigeria|Bukola Saraki|PO||former President of the Senate of Nigeria
+PR|Russia|Aleksandr Skorobogatko|PO||former member of the State Duma
+PR|United Kingdom|George Magan, Baron Magan of Castletown|PO||member of the House of Lords
+PR|United Kingdom|Jacob Rees-Mogg|PO|제이컵 리스모그|former member of the House of Commons
+PR|United Kingdom|James Sassoon, Baron Sassoon|PO||member of the House of Lords and former Comme
+PR|El Salvador|Carlos Quintanilla Schmidt|PO||former Vice President of El Salvador
+PR|Indonesia|Sandiaga Uno|PO|산디아가 우노|former Deputy Governor of Jakarta
+PR|Saudi Arabia|Khalid bin Sultan Al Saud|PO||former Deputy Minister of Defense
+PR|Spain|Xavier Trias|PO||former Mayor of Barcelona
+PR|US|Wesley Clark|PO|웨슬리 클라크|former presidential candidate and Supreme All
+PR|US|Gary Cohn|PO|게리 콘|director of the National Economic Council
+PR|US|Jon Huntsman Jr.|PO|존 헌츠먼 주니어|Ambassador to Russia
+PR|US|Randal Quarles|PO||Vice Chairman for Supervision of the Federal 
+PR|Canada|Stephen Bronfman|RL|스티븐 브론프먼|close friend of former Prime Minister Justin 
+PR|Ghana|Ibrahim Mahama (businessman)|RL|이브라힘 마하마|brother of former President John Mahama
+PR|Indonesia|Tommy Suharto|RL|토미 수하르토|children of former President Suharto
+PR|Jordan|Queen Noor of Jordan|RL||former Queen consort of Jordan
+PR|US|Micky Arison|BZ||chairman of Carnival Corporation & plc
+PR|US/GB|Len Blavatnik|BZ|렌 블러바트닉|founder of Access Industries
+PR|PL/BR/CO/BO|Germán Efromovich|BZ||founder of Synergy Group
+PR|CH/ZA/AU|Ivan Glasenberg|BZ||CEO of Glencore
+PR|CH/AO|Jean-Claude Bastos de Morais|BZ||entrepreneur
+PR|ES/US/BE/IL|Marc Rich|BZ||Major shareholder in Glencore
+PR|CA|Lino Saputo|BZ||founder of Saputo Inc.
+PR|IL|Mark Scheinberg|BZ|마크 쉐인버그|founders of PokerStars
+PR|HU/US|George Soros|BZ|조지 소로스|founder of Soros Fund Management and Open Soc
+PR|Argentina|Alan Faena|BZ||hotelier and real estate developer
+PR|Australia|David Coe (businessman)|BZ||founder of Allco Finance Group
+PR|Australia|Richard Goyder|BZ||chairman of AFL Commission and former CEO of 
+PR|Canada|Michael DeGroote|BZ||businessman and philanthropist
+PR|Canada|Peter Nygård|BZ|피터 니가드|accused child sex trafficker, founder of Nyga
+PR|Canada|Thierry Vandal|BZ||former CEO of Hydro-Québec
+PR|France|Bernard Arnault|BZ|베르나르 아르노|CEO of LVMH
+PR|France|Philippe Starck|BZ|필리프 스타르크|designer
+PR|Germany|Curt Engelhorn|BZ||former owner of Roche Diagnostics and DePuy
+PR|Germany|Paul Gauselmann|BZ||founder and CEO of Gauselmann
+PR|Greece|Giannis Alafouzos|BZ|야니스 알라푸조스|owner of Panathinaikos F.C.
+PR|Greece|George Economou (shipbuilder)|BZ||shipowner
+PR|Greece|Telis Mistakidis|BZ||major shareholder in Glencore
+PR|Greece|Nikolas Tsakos|BZ||shipowner
+PR|Greece|Giannis Vardinogiannis|BZ|야니스 바르디노야니스|former owner of Panathinaikos F.C.
+PR|Greece|Vardis Vardinogiannis|BZ|바르디스 바르디노야니스|chairman and controlling shareholder of Motor
+PR|India|Niira Radia|BZ||former corporate lobbyist
+PR|India|Ashok Seth|BZ||chairman of Fortis-Escorts
+PR|Kazakhstan|Nurzhan Subkhanberdin|BZ||banker and former chairman of Kazkommertsbank
+PR|Mexico|Alberto Baillères|BZ||chairman of Grupo BAL and ITAM
+PR|Mexico|Carlos Slim|BZ|카를로스 슬림 엘루|owner of Grupo Carso
+PR|Pakistan|Mian Muhammad Mansha|BZ||chairman of Nishat Group
+PR|Russia|Roman Abramovich|BZ|로만 아브라모비치|owner of Millhouse Capital and Chelsea F.C.
+PR|Russia|Oleg Deripaska|BZ|올레크 데리파스카|founder and owner of Basic Element
+PR|Russia|Leonid Mikhelson|BZ||CEO of Novatek
+PR|Russia|Yuri Milner|BZ||US-based Russian Silicon Valley investor, and
+PR|Russia|Oleg Tinkov|BZ|올레크 틴코프|oligarch
+PR|Russia|Alisher Usmanov|BZ|알리셰르 우스마노프|oligarch
+PR|Saudi Arabia|Bakr bin Laden|BZ||chairman of the Saudi Binladen Group
+PRPD|Spain|Francisco Correa Sánchez|BZ||businessman and head of the Gürtel case
+PR|Spain|Daniel Maté|BZ||billionaire co-owner of Glencore
+PR|Spain|Joan Laporta|BZ|호안 라포르타|former president of FC Barcelona
+PR|Spain|Juan Villalonga|BZ||former CEO of Telefónica
+PR|Sweden|Christer Gardell|BZ||hedge fund manager
+PR|Sweden|Bertil Hult|BZ||founder of EF Education First
+PR|Sweden|Leif Östling|BZ|레이프 외스틀링|former CEO of Scania AB and chairman of Confe
+PR|United Kingdom|Robert Edmiston|BZ||billionaire motor trade entrepreneur and foun
+PR|United Kingdom|Hugh Grosvenor, 7th Duke of Westminster|BZ||businessman and landowner
+PR|United Kingdom|Hugh van Cutsem|BZ||landowner, banker, businessman, and horse-bre
+PR|United Kingdom|Jim Mellon|BZ||billionaire businessman
+PR|US|Sheldon Adelson|BZ|셸던 애덜슨|founder of the Las Vegas Sands
+PR|US|Paul Allen|BZ|폴 앨런|co-founder of Microsoft
+PR|US|Tom Barrack|BZ|토머스 J. 배럭 주니어|founder of Colony NorthStar
+PR|US|J. Christopher Burch|BZ||brothers
+PR|US|Jeffrey Epstein|BZ|제프리 엡스타인|late financier and convicted sex offender
+PR|US|John Augustine Hearst|BZ||business and media executive
+PR|US|Carl Icahn|BZ|칼 아이칸|founder of Icahn Enterprises
+PR|US|Peter Karmanos Jr.|BZ||majority owner of the Carolina Hurricanes
+PR|US|Charles Koch|BZ|찰스 코크|respectively CEO and EVP of Koch Industries
+PR|US|Robert Kraft|BZ|로버트 크래프트|founder and CEO of Kraft Group
+PR|US|Robert Mercer|BZ|로버트 머서|co-CEO of Renaissance Technologies
+PR|US|Pierre Omidyar|BZ|피에르 오미다이어|founder of eBay
+PR|US|Stephen Pagliuca|BZ||co-chairman of Bain Capital
+PR|US|Geoffrey Palmer (real estate developer)|BZ||real estate developer
+PR|US|Stephen A. Schwarzman|BZ|스티븐 슈워츠먼|founder of The Blackstone Group
+PR|US|Jim Simons|BZ|제임스 해리스 사이먼스|co-founder of Renaissance Technologies
+PR|US|Warren Stephens|BZ||chairman, president, and CEO of Stephens Inc.
+PR|US|Steve Wynn|BZ|스티브 윈|CEO of Wynn Resorts
+PR|Zambia|Hakainde Hichilema|BZ|하카인데 히칠레마|businessman and politician
+PR|Australia|Michael Hutchence|MD|마이클 허친스|singer
+PR|Australia|Nicole Kidman|MD|니콜 키드먼|actress
+PR|Australia|Keith Urban|MD|키스 어번|singer
+PR|Canada|Avril Lavigne|MD|에이브릴 라빈|singer
+PRPD|Colombia|Shakira|MD|샤키라|singer
+PR|France|Jean-Jacques Annaud|MD|장자크 아노|film director
+PR|India|Manyata Dutt|MD||actress
+PR|Ireland|Bono|MD|보노|singer and philanthropist
+PR|Spain|José María Cano|MD||painter and former member of Mecano
+PR|Spain|El Cordobés|MD||bullfighter
+PRPD|Spain|Julio Iglesias|MD|훌리오 이글레시아스|singer
+PR|Spain|Inés Sastre|MD||model and film actress
+PR|United Kingdom|Keira Knightley|MD|키이라 나이틀리|actress
+PR|United Kingdom|Gary Lineker|MD|게리 리네커|retired footballer and current sports broadca
+PR|US|Chubby Checker|MD|처비 체커|singer
+PR|US|Sheryl Crow|MD|셰릴 크로|singer
+PR|US|John Denver|MD|존 덴버|singer
+PR|US|Duke Ellington|MD|듀크 엘링턴|composer
+PR|US|Kelly Clarkson|MD|켈리 클락슨|singer
+PR|US|Madonna|MD|마돈나|singer
+PR|US|Martha Stewart|MD|마사 스튜어트|television personality, business woman, and c
+PR|US|Justin Timberlake|MD|저스틴 팀버레이크|singer
+PR|US|Harvey Weinstein|MD|하비 와인스틴|film producer and convicted sex offender
+PR|Mexico|Marcial Maciel|PO||Catholic priest and founder of the Legion of 
+PR|Spain|Fernando Alonso|PO|페르난도 알론소|and his manager, Luis García Abad
+PR|UK|Lewis Hamilton|PO|루이스 해밀턴|Formula One driver
+PR|Australia|Colonial First State|OR||Colonial First State
+PR|Australia|Commonwealth Bank|OR|코먼웰스 뱅크|Commonwealth Bank
+PR|Bermuda|Appleby (law firm)|OR||Appleby
+PR|Brazil|Odebrecht|OR||Odebrecht
+PR|Canada|Hydro-Québec|OR|하이드로 퀘벡|Hydro-Québec
+PR|Canada|Katanga Mining|OR||Katanga Mining
+PR|Canada|Loblaw Companies|OR|로블로우|Loblaw Companies
+PR|Canada|Maple Leaf Foods|OR|메이플 리프 푸즈|Maple Leaf Foods
+PR|Canada|Montreal Canadiens|OR|카나디앵 드 몽레알|Montreal Canadiens
+PR|Canada|Petro-Canada|OR|페트로캐나다|Petro-Canada
+PR|Canada|Suncor Energy|OR||Suncor Energy
+PR|Democratic Republic of the Congo|Gécamines|OR||Gécamines
+PR|France|Dassault Aviation|OR|다소 항공|Dassault Aviation
+PR|Germany|Allianz|OR|알리안츠|Allianz
+PR|Germany|Bayer|OR|바이엘|Bayer
+PR|Germany|Deutsche Bank|OR|도이체 방크|Deutsche Bank
+PR|Germany|Deutsche Post DHL Group|OR||Deutsche Post
+PR|Germany|Siemens|OR|지멘스 AG|Siemens
+PR|Germany|Sixt|OR||Sixt
+PR|Germany|Wirecard|OR|와이어카드|Wirecard
+PR|Greece|Intralot|OR||Intralot
+PR|India|Apollo Tyres|OR||Apollo Tyres
+PR|India|Emaar India|OR||Emaar India
+PR|India|Essel Group|OR||Essel Group
+PR|India|GMR Group|OR||GMR Group
+PR|India|Havells|OR||Havells
+PR|India|Hinduja Group|OR||Hindujas
+PR|India|Hiranandani Group|OR||Hiranandani Group
+PR|India|Jindal Steel and Power|OR||Jindal Steel and Power
+PR|India|SUN Group|OR||Sun Group
+PR|India|United Spirits|OR||United Spirits
+PR|India|Videocon Group|OR||Videocon
+PR|Isle of Man|Manx Financial Group|OR||Conister Bank
+PR|Panama|Avianca Group|OR|아비앙카 항공 홀딩스|Avianca Holdings
+PR|Russia|DST Global|OR||part of Mail.Ru Group
+PR|Russia|Gazprom|OR|가스프롬|Gazprom
+PR|Russia|TNK-BP|OR||TNK-BP
+PRPD|Russia|VTB Bank|OR|VTB 은행|VTB Bank
+PRPD|Singapore|Asiaciti Trust|OR||Asiaciti Trust
+PR|ZA|Illovo Sugar|OR||Illovo Sugar
+PR|ZA|Investec|OR||Investec
+PR|ZA|Shanduka Group|OR||Shanduka Group
+PR|ZA|Standard Bank|OR|스탠다드 은행|Standard Bank
+PR|Ukraine|Roshen|OR|로셴|Roshen
+PR|UK|Barclays|OR|바클레이스|Barclays
+PR|UK|Diageo|OR|디아지오|Diageo
+PR|UK|Linklaters|OR|링클레이터스|Linklaters
+PR|US|Amazon (company)|OR|아마존닷컴|Amazon
+PRPD|US|Apple Inc.|OR|애플|Apple Inc.
+PRPD|US|Baker McKenzie|OR|베이커 앤 맥킨지|Baker McKenzie
+PR|US|Bank of Utah|OR||Bank of Utah
+PR|US|Facebook|OR|페이스북|Facebook
+PR|US|Goldman Sachs|OR|골드만삭스|Goldman Sachs
+PR|US|McDonald's|OR|맥도날드|McDonald's
+PRPD|US|Nike, Inc.|OR|나이키|Inc.
+PR|US|Blackstone Inc.|OR|블랙스톤 그룹|The Blackstone Group
+PR|US|Twitter|OR|Twitter|Twitter
+PR|US|Uber|OR|우버|Uber
+PR|US|Walmart|OR|월마트|Walmart
+PR|US|Whirlpool Corporation|OR|월풀 (기업)|Whirlpool Corporation
+PR|US|Wynn Resorts|OR|윈 리조트|Wynn Resorts
+PR|US|Yahoo!|OR||Yahoo!
+PD|Chile|Sebastián Piñera|HS|세바스티안 피녜라|President of Chile
+PD|Republic of the Congo|Denis Sassou Nguesso|HS|드니 사수 응게소|President of the Republic of the Congo
+PD|Cyprus|Nicos Anastasiades|HS|니코스 아나스타시아디스|President of Cyprus
+PD|Dominican Republic|Luis Abinader|HS|루이스 아비나데르|President of the Dominican Republic
+PD|Ecuador|Guillermo Lasso|HS|기예르모 라소|President of Ecuador
+PD|Kenya|Uhuru Kenyatta|HS|우후루 케냐타|President of Kenya
+PD|Qatar|Tamim bin Hamad Al Thani|HS|타밈 빈 하마드 알사니|Emir of Qatar
+PD|Ukraine|Volodymyr Zelenskyy|HS|볼로디미르 젤렌스키|President of Ukraine
+PD|Colombia|César Gaviria|HS|세사르 가비리아|former president of Colombia.
+PD|Colombia|Andrés Pastrana Arango|HS|안드레스 파스트라나|former president of Colombia.
+PD|El Salvador|Alfredo Cristiani|HS|알프레도 크리스티아니|former president of El Salvador
+PD|El Salvador|Francisco Flores Pérez|HS|프란시스코 플로레스 페레스|former president of El Salvador
+PD|Honduras|Porfirio Lobo Sosa|HS|포르피리오 로보 소사|former president of Honduras
+PD|Panama|Ricardo Martinelli|HS|리카르도 마르티넬리|former president of Panama
+PD|Panama|Ernesto Pérez Balladares|HS|에르네스토 페레스바야다레스|former president of Panama
+PD|Panama|Juan Carlos Varela|HS|후안 카를로스 바렐라|former president of Panama
+PD|Paraguay|Horacio Cartes|HS|오라시오 카르테스|former president of Paraguay
+PD|Peru|Pedro Pablo Kuczynski|HS|페드로 파블로 쿠친스키|former president of Peru
+PD|Ivory Coast|Patrick Achi|HG|파트리크 아치|Prime Minister of Ivory Coast
+PD|Lebanon|Najib Mikati|HG|나지브 미카티|Prime Minister of Lebanon
+PD|United Arab Emirates|Mohammed bin Rashid Al Maktoum|HG|무하마드 빈 라시드 알막툼|Prime Minister of the United Arab Emirates an
+PD|CZE|Andrej Babiš|HG|안드레이 바비시|prime minister of the Czech Republic
+PD|Bahrain|Khalifa bin Salman Al Khalifa|HG|할리파 이븐 술만 알할리파|former prime minister of Bahrain
+PD|Haiti|Laurent Lamothe|HG|로랑 라모트|former prime minister of Haiti
+PD|Hong Kong|Leung Chun-ying|HG|렁춘잉|former chief executive of Hong Kong
+PD|Hong Kong|Tung Chee-hwa|HG|둥젠화|former chief executive of Hong Kong
+PD|Jordan|Abdul Karim Kabariti|HG||former prime minister of Jordan
+PD|Lebanon|Hassan Diab|HG|하산 디아브|former prime minister of Lebanon
+PD|Mongolia|Sükhbaataryn Batbold|HG|수흐바타링 바트벌드|former prime minister of Mongolia
+PD|Mongolia|Chimediin Saikhanbileg|HG|치메딘 사이한빌레그|former prime minister of Mongolia
+PD|Mozambique|Aires Ali|HG|아이르스 알리|former prime minister of Mozambique
+PD|UK|Tony Blair|HG|토니 블레어|former prime minister of the United Kingdom
+PD|Ukraine|Ivan Bakanov|PO||former Head of the Security Service of Ukrain
+PD|Mexico|Jorge Arganis Díaz Leal|PO||Secretary of Communications and Transport
+PD|Brazil|Paulo Guedes|PO||Minister of the Economy
+PD|Russia|Andrey Vavilov|PO||former Russian Deputy Finance Minister
+PD|Pakistan|Shaukat Tarin|PO||Finance Minister of Pakistan
+PD|Pakistan|Moonis Elahi|PO||Minister for Water Resources
+PD|Pakistan|Raja Nadir Pervez|PO||Former Minister for Interior of Pakistan
+PD|UK|Jonathan Aitken|PO|조너선 에이킨|former Chief Secretary to the Treasury
+PD|Malta|John Dalli|PO||former minister of economy, finance and forei
+PD|Philippines|Arthur Tugade|PO||incumbent secretary of transportation
+PD|Indonesia|Airlangga Hartarto|PO|아이를랑가 하르타르토|Coordinating Minister for Economic Affairs
+PD|Indonesia|Luhut Binsar Pandjaitan|PO|루훗 빈사르 판자이탄|Coordinating Minister for Maritime and invest
+PD|Uganda|Jim Muhwezi|PO||Ugandan Security Minister
+PD|Malaysia|Daim Zainuddin|PO||former Malaysian Minister of Finance and Chie
+PD|Malaysia|Tengku Zafrul Aziz|PO||Malaysian Minister of International Trade and
+PD|Malaysia|Yamani Hafez Musa|PO||former Malaysian Deputy Minister of Finance
+PD|Malaysia|Ahmad Zahid Hamidi|PO|아맛 자힛 하미디|Deputy Prime Minister of Malaysia and Preside
+PD|Serbia|Siniša Mali|PO||Minister of Finance and former Mayor of Belgr
+PD|Serbia|Novica Tončev|PO||Minister without portfolio and former mayor o
+PD|Sri Lanka|Nirupama Rajapaksa|PO||former deputy minister of Water Supply & Drai
+PD|Tunisia|Mohsen Marzouk|PO||secretary-general of the Arab Democracy Found
+PD|Venezuela|Nervis Villalobos|PO||viceminister of energy during the government 
+PD|Brazil|Roberto Campos Neto|BZ||president of the Central Bank of Brazil
+PD|Lebanon|Marwan Kheireddine|BZ||Lebanese banker, businessperson and former mi
+PD|Lebanon|Riad Salameh|BZ||Governor of Lebanon's central bank, Banque du
+PD|Switzerland|Tito Tettamanti|BZ||founder of Fidinam
+PD|Pakistan|Sultan Ali Lakhani|MD||CEO of Express Media Group
+PD|Pakistan|Arif Nizami|MD||journalist and editor of Pakistan Today
+PD|Pakistan|Mir Shakil-ur-Rahman|MD||editor-in-chief of Jang Media Group
+PD|Russia|Konstantin Ernst|MD||CEO of Channel One Russia
+PD|France|Sylvain Maillard|PO||member of the National Assembly and general d
+PD|Israel|Nir Barkat|PO||former mayor of Jerusalem and current member 
+PD|Israel|Haim Ramon|PO||former Vice Prime Minister of Israel
+PD|Pakistan|Aleem Khan|PO||Senior Minister of Punjab and Minister of Foo
+PD|Pakistan|Sharjeel Memon|PO||former member of the Provincial Assembly of S
+PD|Pakistan|Faisal Vawda|PO||member of the Senate of Pakistan, former memb
+PD|UK|Paul Deighton, Baron Deighton|PO||member of the House of Lords and Chairman of 
+PD|Malaysia|William Leong|PO||member of the Dewan Rakyat
+PD|India|Satish Sharma|PO||former member of the Union Cabinet in the Gov
+PD|Chad|Delyan Peevski|PO||Bulgarian politician and oligarch, former mem
+PD|Honduras|Nasry Asfura|PO|나스리 아스푸라|mayor of Tegucigalpa
+PD|Russia|Alexander Mamut|PO|알렉산드르 마무트|Russian billionaire and former advisor to Bor
+PD|UK|Ben Elliot|PO|벤 엘리엇|co-chairman of the Conservative Party
+PD|Belize|Glenn Godfrey|PO||former Attorney-General of Belize
+PD|Ecuador|Jaime Durán Barba|PO||consultant of former president of Argentina M
+PD|Argentina|Zulema María Eva Menem|PO||former First Lady of Argentina and daughter o
+PD|Philippines|Andres Bautista|PO||former chairman of the Commission on Election
+PD|Philippines|Dennis Uy|PO||chairman and CEO of Udenna Corporation, and C
+PD|France|Aymeric Chauprade|PO|에므리크 쇼프라드|former member of the European Parliament
+PD|France|Nicolas Perruchot|PO||former mayor of Blois and former member of th
+PD|Colombia|Guillermo Botero|PO||Colombian Ambassador to Chile and former Mini
+PD|Colombia|Alejandro Char Chaljub|PO||former mayor of Barranquilla and former gover
+PD|Colombia|Arturo Char Chaljub|PO||senator and former president of Congress.
+PD|Colombia|David Char Navas|PO||former congressman indicted for colliding wit
+PD|Dominican Republic|Carlos Morales Troncoso|PO|카를로스 모랄레스 트롱코소|former Vice President of the Dominican Republ
+PD|Nigeria|Peter Obi|PO|피터 오비|former Governor of Anambra, former vice presi
+PD|Nigeria|Abubakar Atiku Bagudu|PO||governor of Kebbi State
+PD|Morocco|Yassir Znagui|PO||advisor of Moroccan king Mohammed VI and form
+PD|Colombia|Marta Lucía Ramírez|PO|마르타 루시아 라미레스|Vice President of Colombia.
+PD|Honduras|Ricardo Álvarez Arias|PO||current Vice President of Honduras and former
+PD|Spain|Xavier García Albiol|PO||mayor of Badalona and former senator and memb
+PD|India|Sushil Gupta|PO||former income tax chief commissioner
+PD|Russia|Svetlana Krivonogikh|RL|스베틀라나 크리보노기흐|associate and alleged former lover of Russian
+PD|Russia|Gennady Timchenko|RL|겐나디 팀첸코|billionaire Russian oligarch and close friend
+PD|UK|Cherie Blair|RL||wife of former British prime minister Tony Bl
+PD|Italy|Marina Berlusconi|RL|마리나 베를루스코니|daughter of Silvio Berlusconi
+PD|Spain|Juan Carlos I|HS|후안 카를로스 1세|former King of Spain
+PD|Mexico|Luis Garza|RG||former Vicar General of the Legion of Christ
+PD|Nepal|Binod Chaudhary|BZ||Nepalese billionaire businessman
+PD|India|Niranjan Hiranandani|BZ||Indian businessperson
+PD|India|Pramod Mittal|BZ||Indian businessperson
+PD|India|Anil Ambani|BZ||Indian businessperson
+PD|India|Nirav Modi|BZ||Indian businessperson
+PD|India|Kiran Mazumdar-Shaw|BZ||Indian businessperson
+PD|USA|Robert F. Smith (investor)|BZ||American investor and CEO of Vista Equity Par
+PD|USA|Robert Brockman|BZ||American billionaire and CEO of Reynolds & Re
+PD|Russia|Yury Kovalchuk|BZ||Russian shareholder in Bank Rossiya
+PD|Russia|Semyon Vainshtok|BZ||CEO of Transneft
+PD|Russia|Suleyman Kerimov|BZ||Russian oligarch
+PD|Russia|Lubov Chernukhin|BZ||Russian-born British banker and major donor t
+PD|Pakistan|Javed Afridi|BZ||Owner of the Peshawar Zalmi franchise, Pakist
+PD|Mexico|María Asunción Aramburuzabala|BZ||Mexican businessperson
+PD|Mexico|Germán Larrea Mota-Velasco|BZ||Mexican businessperson
+PD|Canada|Bruce Rockowitz|BZ||Chairman of Rock Media International
+PD|Malaysia|Lim Kok Thay|BZ||Malaysian billionaire, Chairman & CEO Genting
+PD|Taiwan|Joseph Tsai|BZ||co-founder and executive vice chairman of Ali
+PD|Hong Kong|Allan Zeman|BZ||CEO of Mesco Shipyard Ltd
+PD|Montenegro|Aco Đukanović|BZ||Montenegrin businessperson, brother of Milo Đ
+PD|Ukraine|Ihor Kolomoyskyi|BZ|이호르 콜로모이스키|Ukrainian oligarch
+PD|Malaysia|Jho Low|BZ|조 로우|Malaysian financier and mastermind of the 1MD
+PD|Israel|Eyal Ofer|BZ||Israeli-Monégasque billionaire
+PD|Israel|Moshe Hogeg|BZ||Israeli businessperson
+PD|Israel|Eytan Stibbe|BZ||Israeli businessperson and astronaut
+PD|Israel|Arnon Milchan|BZ|아넌 밀천|Israeli billionaire and film producer
+PD|Nigeria|Aliko Dangote|BZ|알리코 단고테|Nigerian industrialist.
+PD|Zimbabwe|Billy Rautenbach|BZ||Zimbabwean mining magnate
+PD|Mexico|Olegario Vázquez Aldir|BZ||Mexican businessperson
+PD|Malaysia|Tony Fernandes|BZ|토니 페르난데스|Malaysian founder of AirAsia
+PD|Japan|Masayoshi Son|BZ|손정의|Japanese billionaire technology entrepreneur
+PD|Philippines|Enrique K. Razon|BZ||Chairman and CEO of International Container T
+PD|Italy|Flavio Briatore|BZ|플라비오 브리아토레|Italian Formula One businessperson
+PD|Italy|Antonio Angelucci|BZ||Italian businessman and entrepreneur
+PD|Hong Kong|Stanley Ho|BZ|스탠리 호|former chairman of Shun Tak Holdings
+PD|United Kingdom|Mohamed Amersi|BZ||British businessperson
+PD|United Kingdom|Ben Goldsmith|BZ||British financier and member of the Goldsmith
+PD|Russia|Alexander Temerko|BZ||Russian-born British businessman and Conserva
+PD|UK|Bernie Ecclestone|BZ|버니 에클스턴|British Formula One business magnate
+PD|France|Pierre Castel|BZ||French CEO of Castel Group
+PD|Colombia|Alejandro Santo Domingo|BZ||Colombian businessperson
+PD|Colombia|Luis Carlos Sarmiento|BZ||Colombian businessperson
+PD|Colombia|Isaac Gilinski Sragowicz|BZ||Jaime and Gabriel Gilinski, Colombian busines
+PD|Argentina|Ángel Di María|SP|앙헬 디 마리아|Argentine football player
+PD|Canada|Jacques Villeneuve|SP|자크 빌뇌브|Canadian racing driver
+PD|Canada|Elvis Stojko|SP|엘비스 스토이코|Canadian figure skater
+PD|France|Guy Forget|SP||French tennis administrator and retired profe
+PD|India|Sachin Tendulkar|SP|사친 텐둘카르|Indian cricketer
+PD|Italy|Carlo Ancelotti|SP|카를로 안첼로티|Italian football manager
+PD|Italy|Roberto Mancini|SP|로베르토 만치니|Italian football manager and former player
+PD|Italy|Mino Raiola|SP|미노 라이올라|Dutch-Italian football agent
+PD|Italy|Gianluca Vialli|SP|잔루카 비알리|Italian football player
+PD|Italy|Walter Zenga|SP|발테르 젠가|Italian footballer and manager
+PD|Spain|Pep Guardiola|SP|펩 과르디올라|Spanish football manager
+PD|Uruguay|Diego Godín|SP|디에고 고딘|Uruguayan football player
+PD|Uruguay|Luis Suárez (Uruguayan footballer)|SP|루이스 알베르토 수아레스|Uruguayan football player
+PD|Canada|David Furnish|MD|데이비드 퍼니시|Canadian filmmaker
+PD|Germany|Claudia Schiffer|MD|클라우디아 시퍼|German model
+PD|India|Jackie Shroff|MD|재키 슈로프|Indian Bollywood actor
+PD|Morocco|Morjana Alaoui|MD|모르자나 아나위|Moroccan actress
+PD|Morocco|RedOne|MD|레드원|Moroccan singer, songwriter, record producer 
+PD|South Korea|Lee Soo-man|MD|이수만|South Korean record executive and record prod
+PD|Spain|Miguel Bosé|MD|미겔 보세|Spanish singer
+PD|Spain|Paloma San Basilio|MD|팔로마 산바실리오|Spanish singer
+PD|Spain|José María Dols Samper|MD||Spanish bullfighter
+PD|UK|Elton John|MD|엘튼 존|British singer
+PD|UK|Ringo Starr|MD|링고 스타|British drummer and former member of The Beat
+PD|Italy|Monica Bellucci|MD|모니카 벨루치|Italian actress and model
+PD|Italy|Alessandra Ambrosio|MD|알레산드라 암브로지우|Italian-Brazilian model
+PD|Italy|Raffaele Amato|CR||Italian crime boss and head of the Scissionis
+PD|Italy|Delfo Zorzi|CR||Italian-born Japanese neo-fascist and alleged
+PD|Spain|Ricardo Bofill|OT|리카르도 보필|Spanish architect
+PD|Spain|Santiago Calatrava|OT|산티아고 칼라트라바|Spanish architect
+PD|UK|Douglas Latchford|OT|더글러스 래치퍼드|British art dealer
+PD|UK|Tina Green|OT||British treasurer to Charlene, Princess of Mo
+PD|USA|Robert Durst|OT||convicted murderer and real estate heir
+PD|Monaco|Unaoil|OR||Monaco based energy company
+PD|Panama|Alemán, Cordero, Galindo & Lee|OR||Panamanian law firm
+PD|Russia|Rostec|OR|로스텍|Russian arms manufacturer
+PD|Switzerland|Fidinam|OR||Swiss wealth consultancy
+PD|UK|Bloomsbury Publishing|OR|블룸즈버리 퍼블리싱|British publisher
+PD|UK|Farrer & Co|OR||British law firm
+PD|USA|Abbott Laboratories|OR|애벗 래버러토리스|American healthcare company
+PD|USA|RJR Nabisco|OR|RJR 나비스코|American tobacco manufacturer
+PA|KR|노재헌|RL|노재헌|son of former President Roh Tae-woo
+PA|MY|Mohd Nazifuddin Najib|RL||son of Prime Minister Najib Razak
+PA|RU|Boris Romanovich Rotenberg|RL|보리스 로텐베르크|friend of President Vladimir Putin
+PA|GB|Sarah, Duchess of York|RL|요크 공작부인 세라|Duchess of York, former wife of Prince Andrew
+PA|GB|Ian Cameron (stockbroker)|RL|이언 캐머런|father of former Prime Minister David Cameron
+PA|IN|K P Singh|BZ||chairman and CEO of DLF
+PA|IT|Luca Cordero di Montezemolo|BZ|루카 코르데로 디 몬테체몰로|Italian businessman and politician
+PAPR|GB|David and Frederick Barclay|BZ|바클레이 형제|British retail and media moguls
+PA|IN|Aishwarya Rai Bachchan|MD|아이쉬와리아 라이|Indian actress and former Miss World
+PR|US|Paul Singer (businessman)|BZ|폴 싱어|founder of Elliott Management Corporation
+PR|MY|Kamaruddin Taib|BZ||chairman of HSBC Bank Malaysia
+PR|GB|Helena de Chair|RL||wife of Jacob Rees-Mogg
+PD|RU|Petr Kolbin|RL||businessman and close friend of President Vladimir Putin
+PD|RU|Victor Fedotov|BZ||Russian oil tycoon
+PD|RU|Mikhail Gutseriyev|BZ|미하일 구체리예프|Russian oligarch
+PD|JO|Abdullah II of Jordan|HS|압둘라 2세|King of Jordan
+PD|GA|Ali Bongo Ondimba|HS|알리 봉고 온딤바|President of Gabon

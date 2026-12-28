@@ -1045,6 +1045,470 @@
     "Q765165"
    ],
    "hist": 1
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_sergeiroldugin",
+    "person": "Sergei Roldugin"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스 · 판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) · 판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Sergei Roldugin"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "rotenberg",
+    "person": "아르카디 로텐베르크"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스 · 파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) · 파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Arkady Rotenberg"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_dmitryrybolovlev",
+    "person": "드미트리 리볼로블레프"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Dmitry Rybolovlev"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_aleksandrskoroboga",
+    "person": "Aleksandr Skorobogatko"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Aleksandr Skorobogatko"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_abramovich",
+    "person": "로만 아브라모비치"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Roman Abramovich"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "deripaska",
+    "person": "올레크 데리파스카"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Oleg Deripaska"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "mikhelson",
+    "person": "레오니트 미헬손"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Leonid Mikhelson"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_yurimilner",
+    "person": "Yuri Milner"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Yuri Milner"
+  },
+  {
+   "id": "off_009",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_olegtinkov",
+    "person": "올레크 틴코프"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Oleg Tinkov"
+  },
+  {
+   "id": "off_010",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_alisherusmanov",
+    "person": "알리셰르 우스마노프"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alisher Usmanov"
+  },
+  {
+   "id": "off_011",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_dstglobal",
+    "person": "DST Global"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "DST Global"
+  },
+  {
+   "id": "off_012",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_gazprom",
+    "person": "가스프롬"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Gazprom"
+  },
+  {
+   "id": "off_013",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_tnkbp",
+    "person": "TNK-BP"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "TNK-BP"
+  },
+  {
+   "id": "off_014",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_vtbbank",
+    "person": "VTB 은행"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스 · 판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) · 판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "VTB Bank"
+  },
+  {
+   "id": "off_015",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_andreyvavilov",
+    "person": "Andrey Vavilov"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Andrey Vavilov"
+  },
+  {
+   "id": "off_016",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_konstantinernst",
+    "person": "Konstantin Ernst"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Konstantin Ernst"
+  },
+  {
+   "id": "off_017",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_alexandermamut",
+    "person": "알렉산드르 마무트"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alexander Mamut"
+  },
+  {
+   "id": "off_018",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_svetlanakrivonogik",
+    "person": "스베틀라나 크리보노기흐"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Svetlana Krivonogikh"
+  },
+  {
+   "id": "off_019",
+   "type": "offshore",
+   "a": {
+    "entity": "timchenko",
+    "person": "겐나디 팀첸코"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Gennady Timchenko"
+  },
+  {
+   "id": "off_020",
+   "type": "offshore",
+   "a": {
+    "entity": "kovalchuk",
+    "person": "유리 코발추크"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Yury Kovalchuk"
+  },
+  {
+   "id": "off_021",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_semyonvainshtok",
+    "person": "Semyon Vainshtok"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Semyon Vainshtok"
+  },
+  {
+   "id": "off_022",
+   "type": "offshore",
+   "a": {
+    "entity": "kerimov",
+    "person": "술레이만 케리모프"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Suleyman Kerimov"
+  },
+  {
+   "id": "off_023",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_lubovchernukhin",
+    "person": "Lubov Chernukhin"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Lubov Chernukhin"
+  },
+  {
+   "id": "off_024",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_alexandertemerko",
+    "person": "Alexander Temerko"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alexander Temerko"
+  },
+  {
+   "id": "off_025",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_rostec",
+    "person": "로스텍"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Rostec"
+  },
+  {
+   "id": "off_026",
+   "type": "offshore",
+   "a": {
+    "entity": "rotenberg",
+    "person": "보리스 로텐베르크"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Boris Romanovich Rotenberg"
+  },
+  {
+   "id": "off_027",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_petrkolbin",
+    "person": "Petr Kolbin"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Petr Kolbin"
+  },
+  {
+   "id": "off_028",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_victorfedotov",
+    "person": "Victor Fedotov"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Victor Fedotov"
+  },
+  {
+   "id": "off_029",
+   "type": "offshore",
+   "a": {
+    "entity": "gutseriev",
+    "person": "미하일 구체리예프"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Mikhail Gutseriyev"
   }
  ]
 }

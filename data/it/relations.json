@@ -1141,6 +1141,358 @@
     "Q19975608"
    ],
    "hist": 1
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "berlusconi",
+    "person": "실비오 베를루스코니"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정부 수반. 역외회사 보유 자체는 불법이 아님",
+   "en": "Silvio Berlusconi"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_nicoladigirolamo",
+    "person": "Nicola Di Girolamo"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Nicola Di Girolamo"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_jarnotrulli",
+    "person": "야르노 트룰리"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Jarno Trulli"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_barbaradurso",
+    "person": "바르바라 두르소"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Barbara D'Urso"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_francodragone",
+    "person": "Franco Dragone"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Franco Dragone"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_carloverdone",
+    "person": "카를로 베르도네"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Carlo Verdone"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_adrianochimento",
+    "person": "Adriano Chimento"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Adriano Chimento"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_valentinofashionde",
+    "person": "발렌티노 가라바니"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Valentino"
+  },
+  {
+   "id": "off_009",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_gabrielevolpi",
+    "person": "Gabriele Volpi"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Gabriele Volpi"
+  },
+  {
+   "id": "off_010",
+   "type": "offshore",
+   "a": {
+    "entity": "berlusconi",
+    "person": "마리나 베를루스코니"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Marina Berlusconi"
+  },
+  {
+   "id": "off_011",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_flaviobriatore",
+    "person": "플라비오 브리아토레"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Flavio Briatore"
+  },
+  {
+   "id": "off_012",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_antonioangelucci",
+    "person": "Antonio Angelucci"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Antonio Angelucci"
+  },
+  {
+   "id": "off_013",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_carloancelotti",
+    "person": "카를로 안첼로티"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Carlo Ancelotti"
+  },
+  {
+   "id": "off_014",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_robertomancini",
+    "person": "로베르토 만치니"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Roberto Mancini"
+  },
+  {
+   "id": "off_015",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_minoraiola",
+    "person": "미노 라이올라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Mino Raiola"
+  },
+  {
+   "id": "off_016",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_gianlucavialli",
+    "person": "잔루카 비알리"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Gianluca Vialli"
+  },
+  {
+   "id": "off_017",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_walterzenga",
+    "person": "발테르 젠가"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Walter Zenga"
+  },
+  {
+   "id": "off_018",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_monicabellucci",
+    "person": "모니카 벨루치"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Monica Bellucci"
+  },
+  {
+   "id": "off_019",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_alessandraambrosio",
+    "person": "알레산드라 암브로지우"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Alessandra Ambrosio"
+  },
+  {
+   "id": "off_020",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_raffaeleamato",
+    "person": "Raffaele Amato"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 범죄 연루 혐의자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Raffaele Amato"
+  },
+  {
+   "id": "off_021",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_delfozorzi",
+    "person": "Delfo Zorzi"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 범죄 연루 혐의자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Delfo Zorzi"
+  },
+  {
+   "id": "off_022",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_lucacorderodimonte",
+    "person": "루카 코르데로 디 몬테체몰로"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Luca Cordero di Montezemolo"
   }
  ]
 }

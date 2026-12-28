@@ -3283,6 +3283,886 @@
     "Q22005379"
    ],
    "hist": 1
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_michaelashcroft",
+    "person": "마이클 애슈크로프트"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스 · 파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) · 파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Michael Ashcroft"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_tonybaldry",
+    "person": "Tony Baldry"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Tony Baldry"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_daviddavieselectri",
+    "person": "David Davies"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "David Davies"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_michaelmates",
+    "person": "Michael Mates"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Michael Mates"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pamelasharplesbaro",
+    "person": "Pamela Sharples, Baroness Sharples"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Pamela Sharples, Baroness Sharples"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_thatcher",
+    "person": "마크 대처"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Mark Thatcher"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_andycole",
+    "person": "앤드루 콜"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Andy Cole"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_kevinkeegan",
+    "person": "케빈 키건"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Kevin Keegan"
+  },
+  {
+   "id": "off_009",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_nickfaldo",
+    "person": "닉 팔도"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 스포츠. 역외회사 보유 자체는 불법이 아님",
+   "en": "Nick Faldo"
+  },
+  {
+   "id": "off_010",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_emmawatson",
+    "person": "엠마 왓슨"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Emma Watson"
+  },
+  {
+   "id": "off_011",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_simoncowell",
+    "person": "사이먼 코웰"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Simon Cowell"
+  },
+  {
+   "id": "off_012",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_paulburrell",
+    "person": "Paul Burrell"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Paul Burrell"
+  },
+  {
+   "id": "off_013",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_arronbanks",
+    "person": "Arron Banks"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스 · 파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) · 파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Arron Banks"
+  },
+  {
+   "id": "off_014",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_roccoforte",
+    "person": "Rocco Forte"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Rocco Forte"
+  },
+  {
+   "id": "off_015",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_petergoldstein",
+    "person": "Peter Goldstein"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Peter Goldstein"
+  },
+  {
+   "id": "off_016",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_stuartgulliver",
+    "person": "Stuart Gulliver"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Stuart Gulliver"
+  },
+  {
+   "id": "off_017",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_anthonygumbiner",
+    "person": "Anthony Gumbiner"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Anthony Gumbiner"
+  },
+  {
+   "id": "off_018",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_johnjenningsbusine",
+    "person": "John Jennings"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "John Jennings"
+  },
+  {
+   "id": "off_019",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_souliemanmarouf",
+    "person": "Soulieman Marouf"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Soulieman Marouf"
+  },
+  {
+   "id": "off_020",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_heathermills",
+    "person": "헤더 밀스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Heather Mills"
+  },
+  {
+   "id": "off_021",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_nigelrudd",
+    "person": "Nigel Rudd"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Nigel Rudd"
+  },
+  {
+   "id": "off_022",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_royal",
+    "person": "찰스 3세"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Charles III"
+  },
+  {
+   "id": "off_023",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_royal",
+    "person": "故 엘리자베스 2세"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Elizabeth II"
+  },
+  {
+   "id": "off_024",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_georgemaganbaronma",
+    "person": "George Magan, Baron Magan of Castletown"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "George Magan, Baron Magan of Castletown"
+  },
+  {
+   "id": "off_025",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_jacobreesmogg",
+    "person": "제이컵 리스모그"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Jacob Rees-Mogg"
+  },
+  {
+   "id": "off_026",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_jamessassoonbarons",
+    "person": "James Sassoon, Baron Sassoon"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "James Sassoon, Baron Sassoon"
+  },
+  {
+   "id": "off_027",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_lenblavatnik",
+    "person": "렌 블러바트닉"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Len Blavatnik"
+  },
+  {
+   "id": "off_028",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_robertedmiston",
+    "person": "Robert Edmiston"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Robert Edmiston"
+  },
+  {
+   "id": "off_029",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_grosvenor",
+    "person": "Hugh Grosvenor, 7th Duke of Westminster"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Hugh Grosvenor, 7th Duke of Westminster"
+  },
+  {
+   "id": "off_030",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_hughvancutsem",
+    "person": "Hugh van Cutsem"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Hugh van Cutsem"
+  },
+  {
+   "id": "off_031",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_jimmellon",
+    "person": "Jim Mellon"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Jim Mellon"
+  },
+  {
+   "id": "off_032",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_keiraknightley",
+    "person": "키이라 나이틀리"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Keira Knightley"
+  },
+  {
+   "id": "off_033",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_garylineker",
+    "person": "게리 리네커"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Gary Lineker"
+  },
+  {
+   "id": "off_034",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_lewishamilton",
+    "person": "루이스 해밀턴"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Lewis Hamilton"
+  },
+  {
+   "id": "off_035",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_barclays",
+    "person": "바클레이스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Barclays"
+  },
+  {
+   "id": "off_036",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_diageo",
+    "person": "디아지오"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Diageo"
+  },
+  {
+   "id": "off_037",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_linklaters",
+    "person": "링클레이터스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Linklaters"
+  },
+  {
+   "id": "off_038",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_blair",
+    "person": "토니 블레어"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정부 수반. 역외회사 보유 자체는 불법이 아님",
+   "en": "Tony Blair"
+  },
+  {
+   "id": "off_039",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_jonathanaitken",
+    "person": "조너선 에이킨"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Jonathan Aitken"
+  },
+  {
+   "id": "off_040",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_pauldeightonbarond",
+    "person": "Paul Deighton, Baron Deighton"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Paul Deighton, Baron Deighton"
+  },
+  {
+   "id": "off_041",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_benelliot",
+    "person": "벤 엘리엇"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ben Elliot"
+  },
+  {
+   "id": "off_042",
+   "type": "offshore",
+   "a": {
+    "entity": "hx_blair",
+    "person": "Cherie Blair"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Cherie Blair"
+  },
+  {
+   "id": "off_043",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_mohamedamersi",
+    "person": "Mohamed Amersi"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Mohamed Amersi"
+  },
+  {
+   "id": "off_044",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_bengoldsmith",
+    "person": "Ben Goldsmith"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ben Goldsmith"
+  },
+  {
+   "id": "off_045",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_bernieecclestone",
+    "person": "버니 에클스턴"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Bernie Ecclestone"
+  },
+  {
+   "id": "off_046",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_eltonjohn",
+    "person": "엘튼 존"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Elton John"
+  },
+  {
+   "id": "off_047",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_ringostarr",
+    "person": "링고 스타"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ringo Starr"
+  },
+  {
+   "id": "off_048",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_douglaslatchford",
+    "person": "더글러스 래치퍼드"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기타. 역외회사 보유 자체는 불법이 아님",
+   "en": "Douglas Latchford"
+  },
+  {
+   "id": "off_049",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_tinagreen",
+    "person": "Tina Green"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기타. 역외회사 보유 자체는 불법이 아님",
+   "en": "Tina Green"
+  },
+  {
+   "id": "off_050",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_bloomsburypublishi",
+    "person": "블룸즈버리 퍼블리싱"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Bloomsbury Publishing"
+  },
+  {
+   "id": "off_051",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_farrerco",
+    "person": "Farrer & Co"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Farrer & Co"
+  },
+  {
+   "id": "off_052",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_sarahduchessofyork",
+    "person": "요크 공작부인 세라"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Sarah, Duchess of York"
+  },
+  {
+   "id": "off_053",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_iancameronstockbro",
+    "person": "이언 캐머런"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Ian Cameron"
+  },
+  {
+   "id": "off_054",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_davidandfrederickb",
+    "person": "바클레이 형제"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스 · 파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) · 파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "David and Frederick Barclay"
+  },
+  {
+   "id": "off_055",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_helenadechair",
+    "person": "Helena de Chair"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인 가족·측근. 역외회사 보유 자체는 불법이 아님",
+   "en": "Helena de Chair"
   }
  ]
 }

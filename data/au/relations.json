@@ -600,6 +600,150 @@
     "Q1412816"
    ],
    "hist": 1
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "turnbull",
+    "person": "맬컴 턴불"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정부 수반. 역외회사 보유 자체는 불법이 아님",
+   "en": "Malcolm Turnbull"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_nevillewran",
+    "person": "Neville Wran"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Neville Wran"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_davidcoebusinessma",
+    "person": "David Coe"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "David Coe"
+  },
+  {
+   "id": "off_004",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_richardgoyder",
+    "person": "Richard Goyder"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업인. 역외회사 보유 자체는 불법이 아님",
+   "en": "Richard Goyder"
+  },
+  {
+   "id": "off_005",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_michaelhutchence",
+    "person": "마이클 허친스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Michael Hutchence"
+  },
+  {
+   "id": "off_006",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_nicolekidman",
+    "person": "니콜 키드먼"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Nicole Kidman"
+  },
+  {
+   "id": "off_007",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_keithurban",
+    "person": "키스 어번"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 연예·미디어. 역외회사 보유 자체는 불법이 아님",
+   "en": "Keith Urban"
+  },
+  {
+   "id": "off_008",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_colonialfirststate",
+    "person": "Colonial First State"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Colonial First State"
+  },
+  {
+   "id": "off_009",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_commonwealthbank",
+    "person": "코먼웰스 뱅크"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Commonwealth Bank"
   }
  ]
 }

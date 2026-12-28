@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -342,6 +343,385 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": false,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_ravindrakishoresin",
+   "name": "Ravindra Kishore Sinha",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former BJP Member of Parliament of the Rajya"
+  },
+  {
+   "id": "offp_anilsalgaocar",
+   "name": "Anil Salgaocar",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Member of the Goa Legislative Assembly"
+  },
+  {
+   "id": "offp_harishsalve",
+   "name": "Harish Salve",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. former Solicitor General and son of N. K. P."
+  },
+  {
+   "id": "offp_shishirbajoria",
+   "name": "Shishir Bajoria",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian promoter of SK Bajoria Group, which ha"
+  },
+  {
+   "id": "offp_mohanlallohia",
+   "name": "Mohan Lal Lohia",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian, father of Sri Prakash Lohia, founder"
+  },
+  {
+   "id": "offp_abdulrashidmir",
+   "name": "Abdul Rashid Mir",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. kashmiri founder and CEO of Cottage Industrie"
+  },
+  {
+   "id": "offp_abasahebgarware",
+   "name": "Abasaheb Garware",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Abasaheb Garware family from India's Maharash"
+  },
+  {
+   "id": "offp_onkarkanwar",
+   "name": "Onkar Kanwar",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian chairman & MD of Apollo Tyres"
+  },
+  {
+   "id": "offp_mallikasrinivasan",
+   "name": "말리카 시니바산",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. chairman and CEO of TAFE - Tractors and Farm"
+  },
+  {
+   "id": "offp_vijaymallya",
+   "name": "Vijay Mallya",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian businessman and former Member of Parli"
+  },
+  {
+   "id": "offp_iqbalmirchi",
+   "name": "Iqbal Mirchi",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "범죄 연루 혐의자. right-hand man of India's most wanted crimina"
+  },
+  {
+   "id": "offp_ashokgehlot",
+   "name": "Ashok Gehlot",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Chief Minister of Rajasthan"
+  },
+  {
+   "id": "offp_ysjaganmohanreddy",
+   "name": "Y. S. Jagan Mohan Reddy",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Opposition Leader, Andhra Pradesh"
+  },
+  {
+   "id": "offp_jayantsinha",
+   "name": "Jayant Sinha",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. member of the Lok Sabha and Minister of State"
+  },
+  {
+   "id": "offp_niiraradia",
+   "name": "Niira Radia",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. former corporate lobbyist"
+  },
+  {
+   "id": "offp_ashokseth",
+   "name": "Ashok Seth",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. chairman of Fortis-Escorts"
+  },
+  {
+   "id": "offp_manyatadutt",
+   "name": "Manyata Dutt",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. actress"
+  },
+  {
+   "id": "offp_apollotyres",
+   "name": "Apollo Tyres",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Apollo Tyres"
+  },
+  {
+   "id": "offp_emaarindia",
+   "name": "Emaar India",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Emaar India"
+  },
+  {
+   "id": "offp_esselgroup",
+   "name": "Essel Group",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Essel Group"
+  },
+  {
+   "id": "offp_gmrgroup",
+   "name": "GMR Group",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. GMR Group"
+  },
+  {
+   "id": "offp_havells",
+   "name": "Havells",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Havells"
+  },
+  {
+   "id": "offp_hindujagroup",
+   "name": "Hinduja Group",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Hindujas"
+  },
+  {
+   "id": "offp_hiranandanigroup",
+   "name": "Hiranandani Group",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Hiranandani Group"
+  },
+  {
+   "id": "offp_jindalsteelandpowe",
+   "name": "Jindal Steel and Power",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Jindal Steel and Power"
+  },
+  {
+   "id": "offp_sungroup",
+   "name": "SUN Group",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Sun Group"
+  },
+  {
+   "id": "offp_unitedspirits",
+   "name": "United Spirits",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. United Spirits"
+  },
+  {
+   "id": "offp_videocongroup",
+   "name": "Videocon Group",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Videocon"
+  },
+  {
+   "id": "offp_satishsharma",
+   "name": "Satish Sharma",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former member of the Union Cabinet in the Gov"
+  },
+  {
+   "id": "offp_sushilgupta",
+   "name": "Sushil Gupta",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former income tax chief commissioner"
+  },
+  {
+   "id": "offp_niranjanhiranandan",
+   "name": "Niranjan Hiranandani",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian businessperson"
+  },
+  {
+   "id": "offp_pramodmittal",
+   "name": "Pramod Mittal",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian businessperson"
+  },
+  {
+   "id": "offp_niravmodi",
+   "name": "Nirav Modi",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian businessperson"
+  },
+  {
+   "id": "offp_kiranmazumdarshaw",
+   "name": "Kiran Mazumdar-Shaw",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Indian businessperson"
+  },
+  {
+   "id": "offp_sachintendulkar",
+   "name": "사친 텐둘카르",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Indian cricketer"
+  },
+  {
+   "id": "offp_jackieshroff",
+   "name": "재키 슈로프",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Indian Bollywood actor"
+  },
+  {
+   "id": "offp_aishwaryaraibachch",
+   "name": "아이쉬와리아 라이",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. Indian actress and former Miss World"
   }
  ]
 }

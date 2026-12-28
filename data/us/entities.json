@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -670,6 +671,585 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": false,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_bobbyfischer",
+   "name": "보비 피셔",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. late American former chess grandmaster and 11"
+  },
+  {
+   "id": "offp_stanleykubrick",
+   "name": "스탠리 큐브릭",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. American filmmaker"
+  },
+  {
+   "id": "offp_emilioestevez",
+   "name": "에밀리오 에스테베즈",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. American actor, director, and writer"
+  },
+  {
+   "id": "offp_davidgeffen",
+   "name": "데이비드 게펀",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. American business magnate, producer, film stu"
+  },
+  {
+   "id": "offp_sanfordiweill",
+   "name": "Sanford I. Weill",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. when he was CEO of Citigroup, set up an offsh"
+  },
+  {
+   "id": "offp_igorolenicoff",
+   "name": "Igor Olenicoff",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. American billionaire"
+  },
+  {
+   "id": "offp_benjaminwey",
+   "name": "Benjamin Wey",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Chinese American financier, and president of"
+  },
+  {
+   "id": "offp_josephnakash",
+   "name": "Joseph Nakash",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Nakash family members"
+  },
+  {
+   "id": "offp_wilburross",
+   "name": "윌버 로스",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Secretary of Commerce"
+  },
+  {
+   "id": "offp_wesleyclark",
+   "name": "웨슬리 클라크",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former presidential candidate and Supreme All"
+  },
+  {
+   "id": "offp_garycohn",
+   "name": "게리 콘",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. director of the National Economic Council"
+  },
+  {
+   "id": "offp_jonhuntsmanjr",
+   "name": "존 헌츠먼 주니어",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Ambassador to Russia"
+  },
+  {
+   "id": "offp_randalquarles",
+   "name": "Randal Quarles",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Vice Chairman for Supervision of the Federal"
+  },
+  {
+   "id": "offp_mickyarison",
+   "name": "Micky Arison",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. chairman of Carnival Corporation & plc"
+  },
+  {
+   "id": "offp_georgesoros",
+   "name": "조지 소로스",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of Soros Fund Management and Open Soc"
+  },
+  {
+   "id": "offp_sheldonadelson",
+   "name": "셸던 애덜슨",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of the Las Vegas Sands"
+  },
+  {
+   "id": "offp_paulallen",
+   "name": "폴 앨런",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. co-founder of Microsoft"
+  },
+  {
+   "id": "offp_tombarrack",
+   "name": "토머스 J. 배럭 주니어",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of Colony NorthStar"
+  },
+  {
+   "id": "offp_jchristopherburch",
+   "name": "J. Christopher Burch",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. brothers"
+  },
+  {
+   "id": "offp_jeffreyepstein",
+   "name": "제프리 엡스타인",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. late financier and convicted sex offender"
+  },
+  {
+   "id": "offp_johnaugustinehears",
+   "name": "John Augustine Hearst",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. business and media executive"
+  },
+  {
+   "id": "offp_carlicahn",
+   "name": "칼 아이칸",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of Icahn Enterprises"
+  },
+  {
+   "id": "offp_peterkarmanosjr",
+   "name": "Peter Karmanos Jr.",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. majority owner of the Carolina Hurricanes"
+  },
+  {
+   "id": "offp_robertkraft",
+   "name": "로버트 크래프트",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder and CEO of Kraft Group"
+  },
+  {
+   "id": "offp_robertmercer",
+   "name": "로버트 머서",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. co-CEO of Renaissance Technologies"
+  },
+  {
+   "id": "offp_pierreomidyar",
+   "name": "피에르 오미다이어",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of eBay"
+  },
+  {
+   "id": "offp_stephenpagliuca",
+   "name": "Stephen Pagliuca",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. co-chairman of Bain Capital"
+  },
+  {
+   "id": "offp_geoffreypalmerreal",
+   "name": "Geoffrey Palmer",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. real estate developer"
+  },
+  {
+   "id": "offp_jimsimons",
+   "name": "제임스 해리스 사이먼스",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. co-founder of Renaissance Technologies"
+  },
+  {
+   "id": "offp_warrenstephens",
+   "name": "Warren Stephens",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. chairman, president, and CEO of Stephens Inc."
+  },
+  {
+   "id": "offp_stevewynn",
+   "name": "스티브 윈",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. CEO of Wynn Resorts"
+  },
+  {
+   "id": "offp_chubbychecker",
+   "name": "처비 체커",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_sherylcrow",
+   "name": "셰릴 크로",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_johndenver",
+   "name": "존 덴버",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_dukeellington",
+   "name": "듀크 엘링턴",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. composer"
+  },
+  {
+   "id": "offp_kellyclarkson",
+   "name": "켈리 클락슨",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_madonna",
+   "name": "마돈나",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_marthastewart",
+   "name": "마사 스튜어트",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. television personality, business woman, and c"
+  },
+  {
+   "id": "offp_justintimberlake",
+   "name": "저스틴 팀버레이크",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. singer"
+  },
+  {
+   "id": "offp_harveyweinstein",
+   "name": "하비 와인스틴",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. film producer and convicted sex offender"
+  },
+  {
+   "id": "offp_appleinc",
+   "name": "애플",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Apple Inc."
+  },
+  {
+   "id": "offp_bakermckenzie",
+   "name": "베이커 앤 맥킨지",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Baker McKenzie"
+  },
+  {
+   "id": "offp_bankofutah",
+   "name": "Bank of Utah",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Bank of Utah"
+  },
+  {
+   "id": "offp_facebook",
+   "name": "페이스북",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Facebook"
+  },
+  {
+   "id": "offp_goldmansachs",
+   "name": "골드만삭스",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Goldman Sachs"
+  },
+  {
+   "id": "offp_mcdonalds",
+   "name": "맥도날드",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. McDonald's"
+  },
+  {
+   "id": "offp_twitter",
+   "name": "Twitter",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Twitter"
+  },
+  {
+   "id": "offp_uber",
+   "name": "우버",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Uber"
+  },
+  {
+   "id": "offp_whirlpoolcorporati",
+   "name": "월풀",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Whirlpool Corporation"
+  },
+  {
+   "id": "offp_wynnresorts",
+   "name": "윈 리조트",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Wynn Resorts"
+  },
+  {
+   "id": "offp_yahoo",
+   "name": "Yahoo!",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Yahoo!"
+  },
+  {
+   "id": "offp_robertfsmithinvest",
+   "name": "Robert F. Smith",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. American investor and CEO of Vista Equity Par"
+  },
+  {
+   "id": "offp_robertbrockman",
+   "name": "Robert Brockman",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. American billionaire and CEO of Reynolds & Re"
+  },
+  {
+   "id": "offp_robertdurst",
+   "name": "Robert Durst",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기타. convicted murderer and real estate heir"
+  },
+  {
+   "id": "offp_abbottlaboratories",
+   "name": "애벗 래버러토리스",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. American healthcare company"
+  },
+  {
+   "id": "offp_rjrnabisco",
+   "name": "RJR 나비스코",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. American tobacco manufacturer"
+  },
+  {
+   "id": "offp_paulsingerbusiness",
+   "name": "폴 싱어",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of Elliott Management Corporation"
   }
  ]
 }

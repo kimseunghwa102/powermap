@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -213,6 +214,205 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": true,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_jrmecahuzac",
+   "name": "제롬 카위자크",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Minister of the Budget"
+  },
+  {
+   "id": "offp_frdricchatillon",
+   "name": "프레데리크 샤티용",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. French businessman, and communications advise"
+  },
+  {
+   "id": "offp_jeannolgurini",
+   "name": "장노엘 게리니",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former president of the General council (cons"
+  },
+  {
+   "id": "offp_dominiquestrausska",
+   "name": "도미니크 스트로스칸",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former managing director of the International"
+  },
+  {
+   "id": "offp_isabellebalkany",
+   "name": "Isabelle Balkany",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. wife of Patrick Balkany"
+  },
+  {
+   "id": "offp_michelplatini",
+   "name": "미셸 플라티니",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. French former president of UEFA"
+  },
+  {
+   "id": "offp_jrmevalcke",
+   "name": "Jérôme Valcke",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. French former secretary general of FIFA"
+  },
+  {
+   "id": "offp_waldemarkita",
+   "name": "발데마르 키타",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Franco-Polish businessman, president of Footb"
+  },
+  {
+   "id": "offp_robertlouisdreyfus",
+   "name": "로베르 루이드레퓌스",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. French businessman, owner of Olympique de Mar"
+  },
+  {
+   "id": "offp_grardautajon",
+   "name": "Gérard Autajon",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. French businessman"
+  },
+  {
+   "id": "offp_pierrepapillaud",
+   "name": "Pierre Papillaud",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. French billionaire businessman"
+  },
+  {
+   "id": "offp_philippestarck",
+   "name": "필리프 스타르크",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. designer"
+  },
+  {
+   "id": "offp_jeanjacquesannaud",
+   "name": "장자크 아노",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. film director"
+  },
+  {
+   "id": "offp_dassaultaviation",
+   "name": "다소 항공",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Dassault Aviation"
+  },
+  {
+   "id": "offp_sylvainmaillard",
+   "name": "Sylvain Maillard",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. member of the National Assembly and general d"
+  },
+  {
+   "id": "offp_aymericchauprade",
+   "name": "에므리크 쇼프라드",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former member of the European Parliament"
+  },
+  {
+   "id": "offp_nicolasperruchot",
+   "name": "Nicolas Perruchot",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former mayor of Blois and former member of th"
+  },
+  {
+   "id": "offp_pierrecastel",
+   "name": "Pierre Castel",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. French CEO of Castel Group"
+  },
+  {
+   "id": "offp_guyforget",
+   "name": "Guy Forget",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. French tennis administrator and retired profe"
   }
  ]
 }

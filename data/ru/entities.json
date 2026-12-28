@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -172,6 +173,215 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": true,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_sergeiroldugin",
+   "name": "Sergei Roldugin",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. friend of President Vladimir Putin"
+  },
+  {
+   "id": "offp_dmitryrybolovlev",
+   "name": "드미트리 리볼로블레프",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Russian businessman, president of AS Monaco"
+  },
+  {
+   "id": "offp_aleksandrskoroboga",
+   "name": "Aleksandr Skorobogatko",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former member of the State Duma"
+  },
+  {
+   "id": "offp_yurimilner",
+   "name": "Yuri Milner",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. US-based Russian Silicon Valley investor, and"
+  },
+  {
+   "id": "offp_olegtinkov",
+   "name": "올레크 틴코프",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. oligarch"
+  },
+  {
+   "id": "offp_alisherusmanov",
+   "name": "알리셰르 우스마노프",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. oligarch"
+  },
+  {
+   "id": "offp_dstglobal",
+   "name": "DST Global",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. part of Mail.Ru Group"
+  },
+  {
+   "id": "offp_gazprom",
+   "name": "가스프롬",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Gazprom"
+  },
+  {
+   "id": "offp_tnkbp",
+   "name": "TNK-BP",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. TNK-BP"
+  },
+  {
+   "id": "offp_vtbbank",
+   "name": "VTB 은행",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. VTB Bank"
+  },
+  {
+   "id": "offp_andreyvavilov",
+   "name": "Andrey Vavilov",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Russian Deputy Finance Minister"
+  },
+  {
+   "id": "offp_konstantinernst",
+   "name": "Konstantin Ernst",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "연예·미디어. CEO of Channel One Russia"
+  },
+  {
+   "id": "offp_alexandermamut",
+   "name": "알렉산드르 마무트",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Russian billionaire and former advisor to Bor"
+  },
+  {
+   "id": "offp_svetlanakrivonogik",
+   "name": "스베틀라나 크리보노기흐",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. associate and alleged former lover of Russian"
+  },
+  {
+   "id": "offp_semyonvainshtok",
+   "name": "Semyon Vainshtok",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. CEO of Transneft"
+  },
+  {
+   "id": "offp_lubovchernukhin",
+   "name": "Lubov Chernukhin",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Russian-born British banker and major donor t"
+  },
+  {
+   "id": "offp_alexandertemerko",
+   "name": "Alexander Temerko",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Russian-born British businessman and Conserva"
+  },
+  {
+   "id": "offp_rostec",
+   "name": "로스텍",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Russian arms manufacturer"
+  },
+  {
+   "id": "offp_petrkolbin",
+   "name": "Petr Kolbin",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인 가족·측근. businessman and close friend of President Vladimir Putin"
+  },
+  {
+   "id": "offp_victorfedotov",
+   "name": "Victor Fedotov",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. Russian oil tycoon"
   }
  ]
 }

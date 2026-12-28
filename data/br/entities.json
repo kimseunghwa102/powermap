@@ -13,7 +13,8 @@
   "미디어": "#d63384",
   "기타": "#8a8f98",
   "정관계": "#9b8cff",
-  "종교계": "#c9a227"
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
  },
  "entities": [
   {
@@ -130,6 +131,105 @@
    "note": "역사 인물·정치 가문(위키데이터 혼인·혈연 기록으로 연결)",
    "pol": true,
    "hist": 1
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_joaquimbarbosa",
+   "name": "Joaquim Barbosa",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former president of the Supreme Federal Court"
+  },
+  {
+   "id": "offp_eduardocunha",
+   "name": "Eduardo Cunha",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former president of the Chamber of Deputies a"
+  },
+  {
+   "id": "offp_edisonlobo",
+   "name": "Edison Lobão",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former Governor of Maranhão, former senator f"
+  },
+  {
+   "id": "offp_joolyra",
+   "name": "João Lyra",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. former senator for Alagoas and former federal"
+  },
+  {
+   "id": "offp_willianfootballerb",
+   "name": "윌리안 보르제스 다 실바",
+   "kind": "family",
+   "sector": "미디어",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "스포츠. Brazilian footballer formerly of Chelsea, now"
+  },
+  {
+   "id": "offp_blairomaggi",
+   "name": "블라이루 마지",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "offadd": true,
+   "pol": true,
+   "note": "정치인·공직자. Minister of Agriculture"
+  },
+  {
+   "id": "offp_germnefromovich",
+   "name": "Germán Efromovich",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. founder of Synergy Group"
+  },
+  {
+   "id": "offp_odebrecht",
+   "name": "Odebrecht",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Odebrecht"
+  },
+  {
+   "id": "offp_robertocamposneto",
+   "name": "Roberto Campos Neto",
+   "kind": "family",
+   "sector": "금융",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업인. president of the Central Bank of Brazil"
   }
  ]
 }
