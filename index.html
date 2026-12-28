@@ -533,7 +533,7 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
  <div class="lock" id="glock" aria-live="polite"><div class="rd"><span class="amb">● LOCK ACQUIRED</span><b id="glname"></b><span class="dim" id="glsub"></span></div><button class="go" id="ggo">진입 ▸</button></div>
  <button class="skip" id="gskip">닫기 ✕</button>
 </div>
-<nav class="nav"><a href="#gate" class="brand" title="나라 고르기 화면"><i></i><span>파워맵</span></a><a href="#gate" class="globe" aria-label="지구본으로 돌아가기">◎ <span>지구본</span></a><label class="cc"><span class="sr">국가</span><select id="cc" aria-label="국가 선택"></select></label><label class="cc lg"><span class="sr">언어</span><select id="lang" aria-label="언어"></select></label><div class="links"><a href="#home" data-v="home">홈</a><a href="#map" data-v="map">지도</a><a href="#about" data-v="about">소개</a></div></nav>
+<nav class="nav"><a href="#gate" class="brand" title="나라 고르기 화면"><i></i><span>파워맵</span></a><a href="#gate" class="globe" aria-label="지구본으로 돌아가기">◎ <span>지구본</span></a><label class="cc"><span class="sr">국가</span><select id="cc" aria-label="국가 선택"></select></label><label class="cc lg"><span class="sr">언어</span><select id="lang" aria-label="언어"></select></label><div class="links"><a href="#home" data-v="home">홈</a><a href="#map" data-v="map">지도</a><a href="./forums.html" id="pmForumOpen">포럼</a><a href="#about" data-v="about">소개</a></div></nav>
 <!--WG:HTML--><section class="view" id="v-globe"><div id="wg">
  <canvas id="wgc" aria-label="전 세계 권력 지구본"></canvas>
  <div class="wg-scan" aria-hidden="true"></div><div class="wg-dive" id="wgDive" aria-hidden="true"></div>
@@ -1029,7 +1029,7 @@ const grat=d3.geoGraticule10();
 const K=s=>tr(s),NMx=x=>LANG==='ko'?x:(PMI.ln('world',x)||x);
 const cname=cc=>{const c=COUNTRIES.find(x=>x.id===cc);return c?c.name:cc};
 function fmtUSD(v){/* v = 억 달러 */const u=v*1e8;try{return new Intl.NumberFormat(LANG==='ko'?'ko-KR':LANG,{style:'currency',currency:'USD',notation:'compact',maximumFractionDigits:1}).format(u)}catch(e){return '$'+Math.round(u/1e9)+'B'}}
-function init(){if(D)return;fetch('data/world/globe.json').then(r=>r.json()).then(g=>{D=g;
+function init(){if(D)return;fetch('data/world/globe.json',{cache:'no-cache'}).then(r=>r.json()).then(g=>{D=g;
  COUNTRIES.forEach(c=>{if(c.id!=='world'&&c.lat!=null&&g.countries[c.id])CC[c.id]={...g.countries[c.id],id:c.id,lat:c.lat,lon:c.lon,iso:c.iso3,name:c.name}});
  maxCap=Math.max(...Object.values(CC).map(c=>c.cap||0),1);
  const nO=[0,1,2].map(o=>g.forums.filter((f,i)=>i%3===o).length);FS=g.forums.map((f,i)=>({...f,i,orb:i%3,ph:(Math.floor(i/3)/nO[i%3])*Math.PI*2+(i%3)*.7}));
@@ -1134,23 +1134,23 @@ function panel(){const P=$w('wgPanel');if(!P||!D)return;let h='';
  if(selF){const f=FS.find(x=>x.id===selF);const by={};f.m.forEach(m=>(by[m[0]]=by[m[0]]||[]).push(m));const ord=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
   h=`<button class="wg-x" data-x>← ${K('전체 보기')}</button><div class="k">FORUM · ORBIT ${f.orb+1}</div><h2>${esc(NMx(f.name))}</h2><p>${esc(LANG==='ko'?f.desc:(f.en||f.desc))}</p>
   <div class="wg-kv"><div><b>${f.n}</b><span>${K('지도와 이어진 사람·집안')}</span></div><div><b>${f.cc}</b><span>${K('나라')}</span></div></div>`;
-  h+=`<h4>${K('이 포럼의 회원')}</h4>`+(f.m.length?ord.map(cc=>by[cc].map(m=>{const g=byId[m[2]];return row(cc,NMx(m[1]),g?g.name.replace(/ · [^·]+$/,''):'',`data-e="${esc(m[2])}" data-p="${esc(m[2]+':'+m[1])}"`,m[3])}).join('')).join(''):`<p>${K('공개 명단에서 65개 나라 지도의 인물과 겹치는 사람을 찾지 못했어요.')}</p>`);
-  const ov=D.overlap.filter(o=>o[0]===f.id||o[1]===f.id).slice(0,6);if(ov.length)h+=`<h4>${K('같은 집안이 함께 있는 포럼')}</h4>`+ov.map(o=>{const x=FS.find(q=>q.id===(o[0]===f.id?o[1]:o[0]));return `<button class="wg-row" data-f="${esc(x.id)}"><b>${esc(NMx(x.name))}</b><small>${o[2]}</small></button>`}).join('');
-  if(f.all)h+=`<h4>${K('전체 공개 명단')} · ${f.all.toLocaleString()}${K('명')}</h4><p class="wg-note">${K('공식 명단·프로그램·보도에 이름이 나온 사람이에요. 함께 이름이 있다고 서로 개인적인 관계가 있다는 뜻은 아니에요.')}</p><input class="wg-rq" id="wgRq" type="search" placeholder="${esc(K('이름으로 찾기'))}"><div id="wgRl" class="wg-rl" data-fid="${esc(f.id)}">${K('불러오는 중')}…</div>`}
+  h+=`<h4>${(LANG==='ko'?'지도와 연결된 인물':'Linked people')}</h4>`+(f.m.length?ord.map(cc=>by[cc].map(m=>{const g=byId[m[2]];return row(cc,NMx(m[1]),g?g.name.replace(/ · [^·]+$/,''):'',`data-e="${esc(m[2])}" data-p="${esc(m[2]+':'+m[1])}"`,m[3])}).join('')).join(''):`<p>${K('공개 명단에서 65개 나라 지도의 인물과 겹치는 사람을 찾지 못했어요.')}</p>`);
+  const ov=D.overlap.filter(o=>o[0]===f.id||o[1]===f.id).slice(0,6);if(ov.length)h+=`<h4>${(LANG==='ko'?'같은 그룹·가문이 연결된 포럼':'Shared groups and families')}</h4>`+ov.map(o=>{const x=FS.find(q=>q.id===(o[0]===f.id?o[1]:o[0]));return `<button class="wg-row" data-f="${esc(x.id)}"><b>${esc(NMx(x.name))}</b><small>${o[2]}</small></button>`}).join('');
+  h+='<a style="display:block;color:#56efac;padding:12px 0" href="./forums.html#'+encodeURIComponent(f.id)+'">'+(LANG==='ko'?'명단 비교 · 인물별 기록 ↗':'Compare rosters ↗')+'</a>';if(f.all)h+=`<h4>${(LANG==='ko'?'수집된 공개 명단':'Collected names')} · ${f.all.toLocaleString()}${K('명')}</h4><p class="wg-note">${K('공식 명단·프로그램·보도에 이름이 나온 사람이에요. 함께 이름이 있다고 서로 개인적인 관계가 있다는 뜻은 아니에요.')}</p><input class="wg-rq" id="wgRq" type="search" placeholder="${esc(K('이름으로 찾기'))}"><div id="wgRl" class="wg-rl" data-fid="${esc(f.id)}">${K('불러오는 중')}…</div>`}
  else if(selC){const c=CC[selC];const fm=[];FS.forEach(f=>f.m.forEach(m=>{if(m[0]===selC)fm.push([f,m])}));const pr=D.pairs.filter(p=>p[0]===selC||p[1]===selC);
   h=`<button class="wg-x" data-x>← ${K('전체 보기')}</button><div class="k">TARGET · ${esc(c.iso)}</div><h2>${esc(c.name)}</h2>
   <div class="wg-kv"><div><b>${fmtUSD(c.cap)}</b><span>${K('상장사 가치')}</span></div><div><b>${c.co.toLocaleString()}</b><span>${K('지도 속 기업')}</span></div><div><b>${fm.length}</b><span>${K('포럼 연결')}</span></div><div><b>${c.off}</b><span>${K('역외 유출 문서')}</span></div></div>
   <button class="wg-go" data-dive="${esc(c.id)}">${K('이 나라 지도로 내려가기')} ▸</button>`;
   if(c.top&&c.top.length)h+=`<h4>${K('시가총액 상위')}</h4>`+c.top.map(x=>`<div class="wg-row" style="cursor:default"><b>${esc(LANG==='ko'?x[0]:(PMI.ln(c.id,x[0])||x[0]))}</b><small>${fmtUSD(x[1])}</small></div>`).join('');
-  if(fm.length)h+=`<h4>${K('이 나라의 포럼 회원')}</h4>`+fm.map(([f,m])=>{const g=byId[m[2]];return `<button class="wg-row${m[3]?' past':''}" data-f="${esc(f.id)}"><b>${esc(NMx(m[1]))}</b><small>${esc(NMx(f.name).replace(/\(.*?\)/g,''))}</small></button>`}).join('');
+  if(fm.length)h+=`<h4>${(LANG==='ko'?'포럼·행사에 연결된 인물':'People linked to forums')}</h4>`+fm.map(([f,m])=>{const g=byId[m[2]];return `<button class="wg-row${m[3]?' past':''}" data-f="${esc(f.id)}"><b>${esc(NMx(m[1]))}</b><small>${esc(NMx(f.name).replace(/\(.*?\)/g,''))}</small></button>`}).join('');
   if(pr.length)h+=`<h4>${K('같은 인물로 이어진 나라')}</h4>`+pr.map(p=>{const o=p[0]===selC?p[1]:p[0];return row(o,(CC[o]||{}).name||o,p[2],`data-c="${esc(o)}"`)}).join('')}
  else{const tc=Object.values(CC).sort((a,b)=>b.cap-a.cap).slice(0,8),top=Object.values(comp).sort((a,b)=>b.mcapE-a.mcapE).slice(0,8);
   h=`<div class="k">GLOBAL BRIEFING</div><h2>${K('세계 권력 지도')}</h2><p>${K('포럼을 누르면 회원이 있는 나라가 켜지고, 나라를 누르면 그 나라의 연결이 보여요. 확대하면 그 나라 지도로 내려가요.')}</p>`;
-  h+=`<h4>${K('회원이 많은 포럼')}</h4>`+FS.slice(0,6).map(f=>`<button class="wg-row" data-f="${esc(f.id)}"><b>${esc(NMx(f.name))}</b><small>${f.n} · ${f.cc}${K('개 나라')}</small></button>`).join('');
+  h+=`<h4>${(LANG==='ko'?'지도 연결이 많은 포럼':'Most map links')}</h4>`+FS.slice(0,6).map(f=>`<button class="wg-row" data-f="${esc(f.id)}"><b>${esc(NMx(f.name))}</b><small>${f.n} · ${f.cc}${K('개 나라')}</small></button>`).join('');
   h+=`<h4>${K('같은 인물이 많은 나라 쌍')}</h4>`+D.pairs.slice(0,6).map(p=>`<button class="wg-row" data-c="${esc(p[0])}"><b>${esc((CC[p[0]]||{}).name||p[0])} ↔ ${esc((CC[p[1]]||{}).name||p[1])}</b><small>${p[2]}</small></button>`).join('');
   h+=`<h4>${K('상장사 가치가 큰 나라')}</h4>`+tc.map(c=>row(c.id,c.name,fmtUSD(c.cap),`data-c="${esc(c.id)}"`)).join('');
   h+=`<h4>${K('세계 시가총액 상위')}</h4>`+top.map(c=>row(c.cc,c.name,fmtUSD(c.mcapE),`data-c="${esc(c.cc)}"`)).join('')}
- P.innerHTML=h;P.scrollTop=0;if(selF)roster(selF)}
+ if(!selF&&!selC)h='<a style="display:block;color:#56efac;padding:10px 0" href="./forums.html">'+(LANG==='ko'?'포럼 탐색 · 인물 검색 ↗':'Explore forums ↗')+'</a>'+h;P.innerHTML=h;P.scrollTop=0;if(selF)roster(selF)}
 function click(e){const b=e.target.closest('button,[data-c]');if(!b)return;if(b.hasAttribute('data-cx')){pickC(null);return}if(b.hasAttribute('data-unf')){pickF(null);return}if(b.hasAttribute('data-more')){const P=$w('wgPanel');P.scrollIntoView({behavior:'smooth',block:'start'});P.scrollTop=0;return}if(b.hasAttribute('data-x')){selF=null;selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(x=>x.setAttribute('aria-pressed','false'));panel();card();banner();return}
  if(b.dataset.dive){dive(b.dataset.dive);return}if(b.dataset.f){pickF(b.dataset.f);return}if(b.dataset.c){pickC(b.dataset.c);return}if(b.dataset.e){openMap(b.dataset.e)}}
 function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}else if(!drag&&!selC&&!RM)rot=[rot[0]+.06,rot[1],0];

@@ -1,0 +1,67 @@
+<!doctype html><html lang="ko"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PowerMap · 포럼 탐색</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ecfff5;background:#030c09;font:14px/1.55 system-ui,sans-serif;word-break:keep-all}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 17% 0,#1482521c,transparent 68%);z-index:-1}main{margin:auto;max-width:1370px;padding:24px 3vw}header,nav,.line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #1b392d}strong,a,.mint{color:#50e9a6}a{text-decoration:none}header strong{letter-spacing:2px;font:600 13px monospace}h1{font-size:clamp(24px,3vw,35px);letter-spacing:-1px;margin:20px 0 8px}h2{font-size:18px;margin:0 0 12px}small,p,footer{color:#9dbbb0}p{margin:7px 0 13px}button,input,select{border-radius:9px;background:#0b2019;border:1px solid #234738;font:inherit;color:inherit;padding:9px 12px;cursor:pointer;max-width:100%}button:hover,a:hover,button:focus-visible{border-color:#50e9a6;color:#62ffb9}input{flex:1;min-width:210px;cursor:text;font-size:16px}#quick{margin:10px 0 20px}#quick button{padding:5px 11px;font-size:13px;border-radius:24px}section,aside{border:1px solid #1f4335;border-radius:15px;background:#071711;min-width:0;padding:18px}.grid{display:grid;grid-template-columns:1.18fr 1fr;gap:15px}.scroll{max-height:62vh;overflow:auto;scrollbar-color:#295945 transparent}button.entry{display:flex;align-items:center;text-align:left;gap:10px;justify-content:space-between;width:100%;background:none;border:0;border-radius:0;border-top:1px solid #173329;padding:11px 6px}button.entry:hover{background:#0f2a20}i{font-style:normal;color:#ffc578;flex-shrink:0}article{padding:13px 2px;border-top:1px solid #1c392f}article button{padding:0;border:0;color:#6aeeb2;background:none;text-align:left;font-size:16px;font-weight:650}article a{display:block;font-size:13px;overflow-wrap:anywhere;margin-top:4px}footer{font-size:13px;margin:20px auto}svg{width:100%;display:block;margin:16px auto 2px;background:radial-gradient(ellipse,#12402e66,transparent 68%)}svg g{cursor:pointer}svg g:hover text{fill:#ffc578}select{min-width:0;flex:0 1 auto}.compare select{flex:1;width:40%;font-size:13px}.bar{display:inline-block;height:4px;border-radius:4px;background:#40df9d;vertical-align:middle;margin-right:9px}.reset{background:#46eba5;color:#012417;font-weight:bold}.reset:hover{color:#062617}.stat{font:600 12px monospace;letter-spacing:.5px;color:#91cbb1}.sub{font-size:13px;color:#a8bfb4;margin:12px 0}#quick .orange{color:#ffc578}#q::placeholder{color:#86ac9b}
+@media(max-width:760px){main{padding:16px 12px}.grid{grid-template-columns:1fr}section,aside{padding:14px}.scroll{max-height:49vh}nav input{flex-basis:100%}nav select{flex:1;width:25%;padding:10px 6px}#quick{gap:6px}header{padding-bottom:12px}header strong{font-size:11px}button.entry{font-size:14px}.grid.search aside{order:-1}.grid.person aside{order:2}h1{margin-top:14px}body{overflow-wrap:anywhere}}</style>
+<main><header><strong>POWERMAP　/　FORUM EXPLORER</strong><a id=back href="./index.html#home">← 파워맵</a></header>
+<h1>인물과 포럼의 연결</h1><p id=count>공개 기록을 읽고 있습니다…</p>
+<nav><input id=q type=search aria-label="통합 검색" placeholder="이름·영문 별칭·단체 검색"><select id=y aria-label="연도"><option value="">전체 연도</option><option value="null">연도 미지정</option></select><select id=k aria-label="유형"><option value="">모든 유형</option></select><select id=g aria-label="출처"><option value="">모든 출처</option><option value=S>공식 자료</option><option value=B>보도·2차 자료</option></select><button id=reset class=reset>초기화</button></nav><nav id=quick></nav>
+<div class=grid id=grid><section id=left></section><aside id=right></aside></div>
+<footer>자료 기준 2026.12.29 · 같은 명단에 등재된 기록은 개인적 친분이나 공동 투자, 동시 참석을 입증하지 않습니다. 기관·기업과 행사 시리즈는 별도 집계합니다. 일부 명단은 발췌본이며 이름 병합에 오류가 있을 수 있습니다. 출처를 눌러 원문에서 이름을 확인하세요. ‘공식’은 자료 발행처를 뜻하며 현직을 보증하지 않습니다.</footer></main>
+<script>
+const $=s=>document.getElementById(s),fmt=n=>n.toLocaleString(),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),normalize=s=>s.normalize('NFKD').toLowerCase().replace(/[\s\p{M}.,-]/gu,''),index=a=>Object.fromEntries(a.map(x=>[x.id,x]));
+const kinds={roster:'명부·직책',history:'역대 명부',committee:'운영위원회',program:'연사·프로그램',event:'행사 기록',pledge:'기부 서약',bio:'약력·소속',registration:'등록',scheduled:'참가 예정',directory:'디렉터리',invited:'초청'};
+async function init(){
+const d=await fetch('./data/world/forum-network.json').then(r=>r.json()),P=index(d.persons),O=index(d.organizations),S=index(d.sources),N={...P,...O},byName=Object.fromEntries(Object.values(N).map(x=>[x.name,x.id])),pool=Object.keys(N),terms=Object.fromEntries(pool.map(id=>[id,normalize([N[id].name,...N[id].aliases||[]].join(' '))]));
+for(let v of [...new Set(d.links.map(e=>e.year).filter(Boolean))].sort().reverse())$('y').add(new Option(v,v))
+for(let [v,t] of Object.entries(kinds))$('k').add(new Option(t,v))
+const koAlias={'서울국제포럼':'Seoul Forum for International Affairs SFIA','다보스 한국의 밤':'Korea Night in Davos','빌더버그 회의':'Bilderberg','삼극위원회':'Trilateral Commission','잭슨홀 경제정책 심포지엄':'Jackson Hole','선밸리 콘퍼런스':'Sun Valley','다보스 연차총회':'Davos','로마클럽':'Club of Rome','중앙포럼':'Joongang Forum','파리평화포럼':'Paris Peace Forum','밀켄 글로벌 콘퍼런스':'Milken Global Conference','세계지식포럼':'World Knowledge Forum WKF','아스펜 연구소':'Aspen Institute'};for(let [n,t] of Object.entries(koAlias))if(byName[n])terms[byName[n]]+=normalize(t);let a=d.orbit[location.hash.slice(1)]||byName['서울국제포럼'],b='',p='',links,A,groups,people,limit=60;
+const count=id=>A[id]?.size||0,label=id=>esc(N[id].name),btn=(id,msg)=>'<button class="entry" data-id="'+id+'"><span>'+label(id)+'</span><i>'+msg+' ›</i></button>';
+function refresh(){
+ links=d.links.filter(e=>(!$('y').value||String(e.year)==$('y').value)&&(!$('k').value||e.kind==$('k').value)&&(!$('g').value||e.grade==$('g').value))
+ A={};for(let {source:s,target:t} of links){(A[s]??=new Set).add(t);(A[t]??=new Set).add(s)}
+ groups=Object.keys(A).filter(i=>O[i]).sort((u,v)=>count(v)-count(u));people=Object.keys(A).filter(i=>P[i]).sort((u,v)=>count(v)-count(u))
+ if(!count(a))a=groups[0]||'';if(!count(b)||b===a)b='';if(!count(p))p=''
+ $('count').innerHTML='인물 <strong>'+fmt(people.length)+'</strong>　단체·행사 <strong>'+groups.length+'</strong>　기록 <strong>'+fmt(links.length)+'</strong>';
+ $('quick').innerHTML=['홍석현','이재용','Elon Musk','서울국제포럼','다보스 한국의 밤','빌더버그 회의','Dialog','WEF Young Global Leaders'].map(n=>byName[n]).filter(i=>count(i)).map(i=>'<button data-id="'+i+'">'+label(i)+'</button>').join('')+'<button class="orange" data-all>전체 목록</button>';limit=60;draw()
+}
+function diagram(mid,items){
+ const h=items.length*38+12;return '<svg viewBox="0 0 520 '+h+'">'+items.map(([id,c],j)=>{let y=j*38+24;return '<path d="M 40 '+h/2+' C 130 '+h/2+',108 '+y+',195 '+y+'" fill="none" stroke="#36db99" stroke-opacity=".5" stroke-width="'+Math.min(7,1+Math.log2(c))+'"/><g data-id="'+id+'"><circle cx="195" cy="'+y+'" r="5" fill="#60f8b4"/><text x="210" y="'+(y+5)+'" font-size="18" fill="#e6fff3">'+esc(N[id].name.slice(0,17))+'</text><text x="512" text-anchor="end" y="'+(y+5)+'" font-size="18" fill="#ffc578">'+c+'</text></g>'}).join('')+'<circle cx="40" cy="'+h/2+'" r="12" fill="#ffbf67"/></svg>'
+}
+function draw(){
+ const z=normalize($('q').value);let h='',s='',arr=[],title='';
+ $('grid').className='grid '+(z?'search':p?'person':'');
+ if(!groups.length){$('left').innerHTML='해당 필터에 일치하는 기록이 없습니다.';$('right').innerHTML='다른 연도나 출처를 선택하세요.';return}
+ if(z){arr=[...groups,...people].filter(i=>terms[i].includes(z));title='검색 결과';h='<h2>이름을 눌러 기록 열기</h2><p>숫자는 단체별 인물 수 또는 인물별 연결 대상 수입니다.</p>'}
+ else if(p){
+ let rows=links.filter(e=>e.source===p).sort((x,y)=>y.year-x.year);let ranks=[...A[p]].map(t=>[t,rows.filter(e=>e.target===t).length]).sort((u,v)=>v[1]-u[1])
+ h='<button data-back>← 명단</button><h1>'+label(p)+'</h1><p>'+P[p].aliases.map(esc).join(' · ')+'</p><div class=stat>'+count(p)+'개 대상　/　'+rows.length+'건</div>'+diagram(p,ranks.slice(0,12))+'<small>연결 대상별 기록 수 · 최대 12개 표시</small>'
+ s='<h2>연도별 근거</h2><div class=scroll>'+rows.map(e=>{let v=S[e.source_id];return '<article><button data-id="'+e.target+'">'+label(e.target)+'</button><div>'+esc([e.year||'연도 미지정',e.role,e.detail].filter(Boolean).join(' · '))+'</div><small>'+esc(e.listed_as)+'</small><a href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer">'+(v.grade==='S'?'공식':'보도·2차')+' ↗ '+esc(v.title)+'</a></article>'}).join('')+'</div>'
+ }else if(!a){h='<h2>전체 단체·행사</h2><div class=scroll>'+groups.map(i=>btn(i,count(i)+'명')).join('')+'</div>';title='복수 단체에 이름이 있는 인물';arr=people.filter(i=>count(i)>1)}
+ else {
+ let overlap={};for(let id of A[a])for(let t of A[id])if(t!==a)overlap[t]=(overlap[t]||0)+1
+ let pairs=Object.entries(overlap).sort((u,v)=>v[1]-u[1])
+ const opt=(v,exclude)=>groups.filter(i=>i!==exclude).map(i=>'<option value="'+i+'" '+(i===v?'selected':'')+'>'+label(i)+'</option>').join('')
+ h='<h2>두 명단 비교</h2><div class="line compare"><select id=first aria-label="기준 단체">'+opt(a,'')+'</select><span>∩</span><select id=second aria-label="비교 단체"><option value="">비교 대상 선택</option>'+opt(b,a)+'</select></div><h1>'+label(a)+'</h1><div class=stat>명단 '+fmt(count(a))+'명　/　공통 인물이 있는 대상 '+pairs.length+'개</div><p>연결선을 따라 단체를 누르면 공통 인물을 볼 수 있습니다.</p>'+diagram(a,pairs.slice(0,8))+'<small>공통 인물 수 상위 8곳 · 선택한 전체 기간 기준</small>'
+ arr=people.filter(i=>A[a].has(i)&&(!b||A[b].has(i)));title=b?'공통 인물 · '+label(b):'수록 인물'
+ }
+ if(!p||z)s='<h2>'+title+' · '+fmt(arr.length)+'</h2><div class=sub>인물 옆 숫자는 연결된 단체·행사 수입니다.</div><div class=scroll id=results>'+arr.slice(0,limit).map(i=>btn(i,count(i)+(P[i]?'곳':'명'))).join('')+(arr.length>limit?'<button data-more>더 보기</button>':'')+'</div>'
+ $('left').innerHTML=h;$('right').innerHTML=s
+ if($('first'))$('first').onchange=e=>{a=e.target.value;b='';limit=60;draw()}
+ if($('second'))$('second').onchange=e=>{b=e.target.value;limit=60;draw()}
+}
+document.addEventListener('click',e=>{let t=e.target.closest('[data-id],[data-back],[data-more],[data-all]');if(!t)return;let id=t.dataset.id;
+ if(t.hasAttribute('data-more')){let top=$('results').scrollTop;limit+=100;draw();$('results').scrollTop=top;return}
+ if(t.hasAttribute('data-all'))a=b=p='';
+ else if(t.hasAttribute('data-back'))p='';
+ else if(P[id])p=id;
+ else if(t.closest('svg')&&!p)b=b===id?'':id;
+ else {a=id;p=b=''}
+ $('q').value='';limit=60;draw();if(innerWidth<761)$(b&&!p?'right':'left').scrollIntoView({block:'start'})
+})
+$('q').oninput=()=>{limit=60;draw()}
+for(let k of ['k','g','y'])$(k).onchange=refresh
+$('reset').onclick=()=>{for(let k of ['k','g','y','q'])$(k).value='';p=b='';a=byName['서울국제포럼'];refresh()}
+refresh()
+}
+init().catch(e=>{$('count').textContent='명단 파일을 불러올 수 없습니다.';console.error(e)})
+</script></html>
