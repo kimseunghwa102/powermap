@@ -778,12 +778,15 @@ $('go').onclick=()=>{
   path=p;paint();
   out.innerHTML=`<p style="margin:14px 0 4px"><span class="w">${p.length-1}다리</span> 건너 이어져요</p>`+chainHTML(p);
 };
+let QA=null;function qAlt(){if(QA)return;QA={};fetch('data/search.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{for(const r of d.rows||[])if(r[4])QA[r[0]+'|'+r[1]]=r[4].toLowerCase();const el=$('q');if(el.value.trim())el.dispatchEvent(new Event('input'))}).catch(()=>{QA=null})}
+$('q').addEventListener('focus',qAlt);
 $('q').oninput=e=>{
   const q=e.target.value.trim(),out=$('hits');if(!q){out.innerHTML='';return}
-  const hs=[...Object.values(comp).filter(x=>x.name.includes(q)||(x.ja||'').includes(q)||x.code===q.toUpperCase()).map(x=>({id:x.id,h:`<span class="badge">${MK[x.market]||esc(x.market)}</span><b>${esc(x.name)}</b><small>${esc(x.mcap)}</small>`})),
-    ...Object.values(byId).filter(x=>(x.name.includes(q)||(x.aka||'').includes(q))&&(x.deg||x.g26)).map(x=>({id:x.id,h:embHTML(x)+(x.g26?`<small>${esc(SITE.rankBadge||'재계')} ${x.rank}위 · ${esc(x.owner)}</small>`:'')})),
-    ...Object.values(HN).filter(x=>x.name.includes(q)).map(x=>({id:x.id,h:`<span class="badge">${({holdco:'비상장',foundation:'재단',public:'공공'})[x.kind]}</span><b>${esc(x.name)}</b><small>지분 ${(OUT[x.id]||[]).length}곳</small>`})),
-    ...Object.values(people).filter(x=>x.name.includes(q)).map(x=>({id:x.id,h:`<span class="badge">인물</span><b>${esc(x.name)}</b><small>${esc(orgOf(x.org).name)}${PR[x.id]?.role?' · '+esc(PR[x.id].role):''}</small>`}))].slice(0,24);
+  qAlt();const ql=q.toLowerCase(),cid=(CUR&&CUR.id)||'',M=(x,...f)=>f.filter(Boolean).join(' ').toLowerCase().includes(ql)||(QA&&(QA[cid+'|'+x.id]||'').includes(ql));
+  const hs=[...Object.values(comp).filter(x=>M(x,x.name,x.ja,x.en)||x.code===q.toUpperCase()).map(x=>({id:x.id,h:`<span class="badge">${MK[x.market]||esc(x.market)}</span><b>${esc(x.name)}</b><small>${esc(x.mcap)}</small>`})),
+    ...Object.values(byId).filter(x=>M(x,x.name,x.aka)&&(x.deg||x.g26)).map(x=>({id:x.id,h:embHTML(x)+(x.g26?`<small>${esc(SITE.rankBadge||'재계')} ${x.rank}위 · ${esc(x.owner)}</small>`:'')})),
+    ...Object.values(HN).filter(x=>M(x,x.name)).map(x=>({id:x.id,h:`<span class="badge">${({holdco:'비상장',foundation:'재단',public:'공공'})[x.kind]}</span><b>${esc(x.name)}</b><small>지분 ${(OUT[x.id]||[]).length}곳</small>`})),
+    ...Object.values(people).filter(x=>M(x,x.name)).map(x=>({id:x.id,h:`<span class="badge">인물</span><b>${esc(x.name)}</b><small>${esc(orgOf(x.org).name)}${PR[x.id]?.role?' · '+esc(PR[x.id].role):''}</small>`}))].slice(0,24);
   out.innerHTML=hs.map(h=>`<li><button data-id="${esc(h.id)}">${h.h}</button></li>`).join('')||'<li class="hint" style="padding:8px">찾는 이름이 없어요</li>';
 };
 $('hits').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;$('hits').innerHTML='';$('q').value='';pick(id);focus(id)};

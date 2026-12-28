@@ -40,6 +40,22 @@
 "w_ryan": {
 "name": "위키백과, 라이언에어",
 "url": "https://en.wikipedia.org/wiki/Ryanair"
+},
+"icij_leaks": {
+"name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+"url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+},
+"icij_pa": {
+"name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+"url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+},
+"icij_pr": {
+"name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+"url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+},
+"icij_db": {
+"name": "ICIJ 역외 유출 데이터베이스",
+"url": "https://offshoreleaks.icij.org/"
 }
 },
 "profiles": {
