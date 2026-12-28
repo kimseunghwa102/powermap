@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" id="fnt"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
-<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw','vn','hk','cn','sg','in','us','my','id','gb','fr','de','it','ca','au','br','mx','ar','ru','sa','tr','za','il','nz','es','nl','ch','se','th','ph','cl','ae','lu','pa','fj','no','dk','fi','ie','be','at','pl','pt','gr','cz','hu','ro','pe','co','kh','cr','ky','vg','bm','je','gg','im','bs','mu','cy','mt','mc','li','world'].indexOf(cc)<0)cc='kr';try{if(sessionStorage.getItem('pm-warp')&&location.hash!=='#gate')document.documentElement.classList.add('warping')}catch(e){}var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}try{var l=document.getElementById('fnt'),on=function(){l.media='all'};if(l.sheet)on();else l.addEventListener('load',on)}catch(e){}})();</script>
+<script>/* 데이터 미리 받기: d3를 기다리지 않고 바로 시작 */(function(){try{var cc='kr';try{cc=localStorage.getItem('pm-cc')||'kr'}catch(e){}if(['kr','jp','tw','vn','hk','cn','sg','in','us','my','id','gb','fr','de','it','ca','au','br','mx','ar','ru','sa','tr','za','il','nz','es','nl','ch','se','th','ph','cl','ae','lu','pa','fj','no','dk','fi','ie','be','at','pl','pt','gr','cz','hu','ro','pe','co','kh','cr','ky','vg','bm','je','gg','im','bs','mu','cy','mt','mc','li','world'].indexOf(cc)<0)cc='kr';var hh=(location.hash||'').slice(1);if(hh===''||hh==='gate'){cc='world';try{localStorage.setItem('pm-cc','world')}catch(e){}}try{if(sessionStorage.getItem('pm-warp')&&location.hash!=='#gate')document.documentElement.classList.add('warping')}catch(e){}var P=window.__pre={};['data/countries.json'].concat(['entities','relations','profiles','photos','companies','stakes','site','sources','groups2026'].map(function(f){return 'data/'+cc+'/'+f+'.json'})).forEach(function(u){P[u]=fetch(u)})}catch(e){}try{var l=document.getElementById('fnt'),on=function(){l.media='all'};if(l.sheet)on();else l.addEventListener('load',on)}catch(e){}})();</script>
 <script>/* 언어: 화면 글자·이름·숫자를 고른 언어로 바꿔요 */(function(){
 var LS=['ko','en','vi','es','zh','ja','id'],L=null;
 try{var q=new URLSearchParams(location.search).get('lang');if(q&&LS.indexOf(q)>=0){localStorage.setItem('pm-lang',q)}L=localStorage.getItem('pm-lang')}catch(e){}
@@ -459,7 +459,31 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
  .wg-scan{height:56vh}
 }
 @media (prefers-reduced-motion:reduce){.wg-tick span{animation:none;padding-left:0}}
-</style>
+
+#wg .gsearch{position:absolute;top:max(16px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(520px,42vw);pointer-events:auto;z-index:3}
+#wg .gsearch input{width:100%;box-sizing:border-box;background:#020c08e6;border:1px solid #38f2a055;color:#eafff3;font:500 14px var(--f);letter-spacing:.01em;padding:11px 14px 11px 38px;outline:0;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#wg .gsearch input:focus{border-color:var(--g);box-shadow:0 0 0 1px var(--g),0 0 22px #38f2a033}
+#wg .gsearch input::placeholder{color:#5f9e80}
+#wg #ghits{list-style:none;margin:6px 0 0;padding:0;max-height:min(56vh,460px);overflow:auto;background:#020c08f0;border:1px solid #38f2a044;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#wg #ghits:empty{display:none}
+#wg #ghits button{display:grid;grid-template-columns:auto auto 1fr;gap:2px 10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #38f2a014;color:var(--g2);font:inherit;padding:9px 12px;cursor:pointer}
+#wg #ghits button:hover,#wg #ghits button.kb{background:#38f2a01f;box-shadow:inset 3px 0 0 var(--g)}
+#wg #ghits .cc{color:var(--amb);font-size:11px;letter-spacing:.12em}
+#wg #ghits .ty{font-size:10px;letter-spacing:.14em;color:#021;background:var(--g);padding:1px 5px}
+#wg #ghits .ty.p{background:var(--amb)}
+#wg #ghits .ty.g{background:#7fd3ff}
+#wg #ghits .ty.h{background:#c08cff}
+#wg #ghits b{font:700 14.5px var(--f);color:#eafff3;letter-spacing:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#wg #ghits small{grid-column:2/4;color:var(--dim);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#wg #ghits .hint{padding:10px 12px;color:var(--dim)}
+#wg .gsearch{top:calc(max(14px,env(safe-area-inset-top)) + 40px);left:10px;right:10px;width:auto;transform:none}
+#wg .gsearch{position:absolute;top:14px;left:calc(250px + (100% - 620px)/2);transform:translateX(-50%);width:min(440px,38vw);z-index:4}
+#wg .gsearch .gsi{position:absolute;left:12px;top:10px;color:#38f2a0;pointer-events:none}
+#wg{--g:#38f2a0;--g2:#bff7da;--amb:#ffb547}
+@media (max-width:820px){#wg .gsearch{position:relative;top:auto;left:auto;transform:none;width:auto;margin:8px 10px 0}}
+body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cubic-bezier(.5,0,.2,1),opacity .5s;transform-origin:50% 45%}
+.pm-out{position:fixed;inset:0;z-index:999;pointer-events:none;background:radial-gradient(circle at 50% 45%,transparent 0,#38f2a014 25%,#010604 65%);opacity:0;transition:opacity .45s}
+.pm-out.on{opacity:1}</style>
 </head>
 <body>
 <script>/* 새로고침 직후 첫 화면부터 진입 화면을 그대로 이어요 */(function(){try{var l=sessionStorage.getItem('pm-warp'),h=location.hash;if(!l||h===''||h==='#gate')return;var p=l.split('|'),w=document.createElement('div');w.id='warpin';w.className='hold';w.innerHTML='<div class="rg"><i></i><i></i><i></i><i></i><i></i></div><div class="ret"></div><div class="wt"><em></em><b></b><span></span><div class="pb"><i></i></div></div>';w.querySelector('em').textContent='\u25b8 FEED ESTABLISHED \u00b7 TGT '+(p[0]||'');w.querySelector('b').textContent=p[1]||'';w.querySelector('span').textContent='DECRYPTING OWNERSHIP NETWORK\u2026';document.body.appendChild(w);document.body.classList.add('warpin')}catch(e){}})()</script>
@@ -475,7 +499,7 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
  <div class="lock" id="glock" aria-live="polite"><div class="rd"><span class="amb">● LOCK ACQUIRED</span><b id="glname"></b><span class="dim" id="glsub"></span></div><button class="go" id="ggo">진입 ▸</button></div>
  <button class="skip" id="gskip">닫기 ✕</button>
 </div>
-<nav class="nav"><a href="#gate" class="brand" title="나라 고르기 화면"><i></i><span>파워맵</span></a><a href="#gate" class="globe" aria-label="지구본에서 나라 고르기">◎ <span>나라</span></a><label class="cc"><span class="sr">국가</span><select id="cc" aria-label="국가 선택"></select></label><label class="cc lg"><span class="sr">언어</span><select id="lang" aria-label="언어"></select></label><div class="links"><a href="#home" data-v="home">홈</a><a href="#map" data-v="map">지도</a><a href="#about" data-v="about">소개</a></div></nav>
+<nav class="nav"><a href="#gate" class="brand" title="나라 고르기 화면"><i></i><span>파워맵</span></a><a href="#gate" class="globe" aria-label="지구본으로 돌아가기">◎ <span>지구본</span></a><label class="cc"><span class="sr">국가</span><select id="cc" aria-label="국가 선택"></select></label><label class="cc lg"><span class="sr">언어</span><select id="lang" aria-label="언어"></select></label><div class="links"><a href="#home" data-v="home">홈</a><a href="#map" data-v="map">지도</a><a href="#about" data-v="about">소개</a></div></nav>
 <!--WG:HTML--><section class="view" id="v-globe"><div id="wg">
  <canvas id="wgc" aria-label="전 세계 권력 지구본"></canvas>
  <div class="wg-scan" aria-hidden="true"></div><div class="wg-dive" id="wgDive" aria-hidden="true"></div>
@@ -736,7 +760,7 @@ function build(){
     .force('sx',d3.forceX(d=>{if(C){const a=angS2(secOf(d)),f=d.t==='group'?.1+.22*Math.min(1,d.rank/102):.42;return w/2+Math.cos(a)*w*f}const a=ang(mode==='S'?secOf(d):d.sector);return w/2+Math.cos(a)*w*(mode==='S'?.34:.22)}).strength(d=>mode==='S'?.035:(d.t==='person'||(d.t==='company'&&d.group)?0:(d.t==='company'?.06:(C?.06:.04)))))
     .force('sy',d3.forceY(d=>{if(C){const a=angS2(secOf(d)),f=d.t==='group'?.1+.22*Math.min(1,d.rank/102):.42;return h/2+Math.sin(a)*h*f}const a=ang(mode==='S'?secOf(d):d.sector);return h/2+Math.sin(a)*h*(mode==='S'?.34:.22)}).strength(d=>mode==='S'?.035:(d.t==='person'||(d.t==='company'&&d.group)?0:(d.t==='company'?.06:(C?.06:.04)))))
     .on('tick',tick);
-  window.__uz=0;if(!zoom){zoom=d3.zoom().scaleExtent([.15,6]).on('zoom',e=>{if(e.sourceEvent)window.__uz=1;root.attr('transform',e.transform);labels(e.transform.k)});svg.call(zoom).on('dblclick.zoom',null)}
+  window.__uz=0;if(!zoom){zoom=d3.zoom().scaleExtent([.15,6]).on('zoom',e=>{if(e.sourceEvent)window.__uz=1;root.attr('transform',e.transform);labels(e.transform.k)});svg.call(zoom).on('dblclick.zoom',null);svg.on('wheel.back',e=>{if(e.deltaY>0&&d3.zoomTransform(svg.node()).k<=.16){window.__wo=(window.__wo||0)+1;if(window.__wo>3&&window.PM_back)PM_back()}else window.__wo=0})}
   labels(d3.zoomTransform(svg.node()).k);
   setTimeout(()=>{if(!window.__uz)fit()},C?2600:1700);sim.on('end',()=>{if(!window.__uz)fit()});paint();
 }
@@ -959,7 +983,7 @@ function hero(){
   n.append('title').text(d=>`${LANG!=='ko'?tp('inlaw',{name:d.g.name,n:d.g.deg}):d.g.name+' · 사돈 '+d.g.deg+'곳'}`);
 }
 
-/*WG:JS*//* 전 세계 통합: 지구본 위 권력 지도 (포럼 궤도·나라 사이 연결·역외 기록) */
+/*WG:JS*/window.PM_back=function(){if(LOADED==='world'){history.replaceState(null,'','#home');route();return}try{localStorage.setItem('pm-cc','world');sessionStorage.setItem('pm-back',LOADED);sessionStorage.removeItem('pm-warp')}catch(e){}const o=document.createElement('div');o.className='pm-out';document.body.appendChild(o);document.body.classList.add('pm-zo');requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>{location.hash='#home';location.reload()},matchMedia('(prefers-reduced-motion: reduce)').matches?30:520)};/* 전 세계 통합: 지구본 위 권력 지도 (포럼 궤도·나라 사이 연결·역외 기록) */
 window.WG=(function(){
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$w=id=>document.getElementById(id);
 let D=null,cv,ctx,W=0,H=0,R=0,cx=0,cy=0,dpr=1,proj,path,land=null,rot=[-30,-25,0],z=1,zt=1,run=false,drag=null,moved=0,pinch=null,
@@ -997,6 +1021,10 @@ function build(){cv=$w('wgc');ctx=cv.getContext('2d');
  const tp={};cv.addEventListener('touchstart',e=>{if(e.touches.length===2){const[a,b]=e.touches;pinch={d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),z:zt}}},{passive:true});
  cv.addEventListener('touchmove',e=>{if(pinch&&e.touches.length===2){const[a,b]=e.touches;zt=Math.max(.7,Math.min(3.2,pinch.z*Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)/pinch.d));checkDive()}},{passive:true});
  cv.addEventListener('touchend',()=>{if(pinch){pinch=null;drag=null}},{passive:true});
+ const gs=document.querySelector('#gate .gsearch');if(gs){const w=$w('wg');w.insertBefore(gs,w.firstChild)}
+ window.PM_go=x=>{if(!x)return;const hl=$w('ghits');hl&&(hl.innerHTML='');if(x.cc==='world'){pickF(x.id);return}if(!CC[x.cc])return;try{sessionStorage.setItem('pm-open',x.id)}catch(e){}pickC(x.cc);setTimeout(()=>dive(x.cc),RM?0:700)};
+ let bk=null;try{bk=sessionStorage.getItem('pm-back');sessionStorage.removeItem('pm-back')}catch(e){}
+ if(bk&&CC[bk]){const c=CC[bk];rot=[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0];z=zt=3.2;selC=bk;const d=$w('wgDive');d.classList.add('on');setTimeout(()=>{zt=1;d.classList.remove('on')},RM?0:120)}
  panel()}
 function size(){if(!cv)return;dpr=Math.min(2,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
  const mob=W<=820;R=mob?Math.min(W*.33,H*.28):Math.min((W-640)*.36,H*.34);R=Math.max(R,110);cx=mob?W/2:250+(W-250-370)/2;cy=mob?H*.6:H*.5;
@@ -1171,7 +1199,7 @@ function sxShow(){const q=$g('gq').value,ul=$g('ghits');if(!q.trim()){ul.innerHT
  if(!SX){ul.innerHTML='<li class="hint">검색 목록을 불러오는 중…</li>';sxLoad().then(sxShow);return}
  const hs=sxFind(q),nm=cc=>{const c=LIST.find(x=>x.id===cc);return c?c.iso3:cc.toUpperCase()};
  ul.innerHTML=hs.map((x,i)=>`<li><button role="option" data-i="${i}"><span class="cc">${E(nm(x.cc))}</span><span class="ty ${x.t}">${TY[x.t]}</span><b>${E(sxn(x))}</b><small>${E(PMI.ln(x.cc,x.s))}${x.a?' · '+E(x.a.slice(0,60)):''}</small></button></li>`).join('')||'<li class="hint">찾는 이름이 없어요</li>';ul._hs=hs}
-function sxGo(x){if(!x)return;try{sessionStorage.setItem('pm-open',x.id)}catch(e){}$g('ghits').innerHTML='';$g('gq').blur();
+function sxGo(x){if(!x)return;if(window.PM_go){PM_go(x);return}try{sessionStorage.setItem('pm-open',x.id)}catch(e){}$g('ghits').innerHTML='';$g('gq').blur();
  if(sel===x.cc&&lockA>=.9){enter(x.cc);return}aim(x.cc);setTimeout(()=>enter(x.cc),RM?0:950)}
 function openPending(){let id=null;try{id=sessionStorage.getItem('pm-open');sessionStorage.removeItem('pm-open')}catch(e){}if(!id)return;const t=performance.now();
  const tr=()=>{const ok=typeof window.__has==='function'&&window.__has(id);
@@ -1219,8 +1247,8 @@ PMI.ready.then(()=>fetch('data/countries.json',{cache:'no-cache'})).then(r=>r.js
 const ld=document.createElement('script');ld.src='https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js';ld.async=true;
 ld.onload=()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(r=>r.json()).then(t=>{land=topojson.feature(t,t.objects.land)}).catch(()=>{});document.head.appendChild(ld);
 const h=(location.hash||'').slice(1);let wl=null;try{wl=sessionStorage.getItem('pm-warp');sessionStorage.removeItem('pm-warp')}catch(e){}
-if(h===''||h==='gate'){document.documentElement.classList.remove('warping');const w=document.getElementById('warpin');w&&w.remove();document.body.classList.remove('warpin');open()}else if(wl){if(!document.getElementById('warpin'))warpShow(wl,'hold');warpOut(RM?0:520);openPending()}else document.documentElement.classList.remove('warping');
-addEventListener('hashchange',()=>{const v=(location.hash||'').slice(1);if(v==='gate')exitTo();else if(run&&v)close()});
+if(h===''||h==='gate'){document.documentElement.classList.remove('warping');const w=document.getElementById('warpin');w&&w.remove();document.body.classList.remove('warpin');history.replaceState(null,'','#home')}else if(wl){if(!document.getElementById('warpin'))warpShow(wl,'hold');warpOut(RM?0:520);openPending()}else document.documentElement.classList.remove('warping');
+addEventListener('hashchange',()=>{const v=(location.hash||'').slice(1);if(v==='gate'){if(window.PM_back)PM_back();else exitTo()}else if(run&&v)close()});
 })();
 </script>
 <script>/* 언어 고르기 */(function(){
