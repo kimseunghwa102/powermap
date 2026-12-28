@@ -489,6 +489,11 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
  .wg-sel{position:fixed;top:auto;bottom:calc(10px + env(safe-area-inset-bottom));left:50%;z-index:30}
  .wg-coach{position:fixed;z-index:40}
 }
+.wg-note{font-size:12px;color:#8fb8a5;margin:4px 0 8px}
+.wg-rq{width:100%;box-sizing:border-box;min-height:38px;margin:0 0 8px;padding:6px 10px;border-radius:10px;border:1px solid #38f2a044;background:#02120b;color:#eafff3;font:14px var(--f,system-ui)}
+.wg-rl{max-height:none}
+.wg-rr{padding:6px 2px;border-bottom:1px solid #38f2a01a}.wg-rr b{display:block;font-size:13px;color:#eafff3;font-weight:600}.wg-rr small{font-size:11px;color:#8fb8a5}.wg-rr a{color:#7fe3ff}
+
 #wg .gsearch{position:absolute;top:max(16px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(520px,42vw);pointer-events:auto;z-index:3}
 #wg .gsearch input{width:100%;box-sizing:border-box;background:#020c08e6;border:1px solid #38f2a055;color:#eafff3;font:500 14px var(--f);letter-spacing:.01em;padding:11px 14px 11px 38px;outline:0;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #wg .gsearch input:focus{border-color:var(--g);box-shadow:0 0 0 1px var(--g),0 0 22px #38f2a033}
@@ -1119,12 +1124,19 @@ function checkDive(){if(diving||zt<3)return;const c=selC?CC[selC]:Object.values(
 function dive(id){const c=CC[id];if(!c||diving)return;diving=true;rotTo(c);zt=6;const d=$w('wgDive');d.style.setProperty('--x',cx/W*100+'%');d.style.setProperty('--y',cy/H*100+'%');d.classList.add('on');
  setTimeout(()=>{try{localStorage.setItem('pm-cc',id);sessionStorage.setItem('pm-warp',(c.iso||'')+'|'+c.name)}catch(e){}location.hash='#home';location.reload()},RM?50:900)}
 function row(cc,name,sub,attr,past){return `<button class="wg-row${past?' past':''}" ${attr}><span class="cc">${esc((CC[cc]||{}).iso||cc)}</span><b>${esc(name)}${past?`<span class="wg-tag">${K('기록')}</span>`:''}</b><small>${esc(sub||'')}</small></button>`}
+let RST=null,RSTp=null;
+function roster(fid){const el=$w('wgRl');if(!el)return;(RSTp=RSTp||(D&&D.roster?Promise.resolve(RST=D.roster):fetch('data/world/forum_roster.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>RST=j).catch(()=>null))).then(()=>{const el=$w('wgRl');if(!el||el.dataset.fid!==fid)return;if(!RST){el.textContent=K('명단을 불러오지 못했어요.');return}
+ const rows=(RST.forums||{})[fid]||[],S=RST.sources||{},q=$w('wgRq');let lim=150;
+ const draw=()=>{const t=(q&&q.value||'').trim().toLowerCase();const L=t?rows.filter(r=>r[0].toLowerCase().includes(t)):rows;
+  el.innerHTML=L.slice(0,lim).map(r=>{const s=S[r[3]];return `<div class="wg-rr"><b>${esc(r[0])}</b><small>${esc(r[1])}${r[2]?' · '+esc(r[2]):''}${r[4]?' · '+K('과거'):''}${s?` · <a href="${esc(s[1])}" target="_blank" rel="noopener">${K('출처')}</a>`:''}</small></div>`}).join('')+(L.length>lim?`<button class="wg-more" data-rmore>${K('더 보기')} (${(L.length-lim).toLocaleString()})</button>`:'')+(L.length?'':`<p>${K('찾는 이름이 없어요.')}</p>`)};
+ el.onclick=e=>{if(e.target.closest('[data-rmore]')){lim+=300;draw()}};if(q)q.oninput=()=>{lim=150;draw()};draw()})}
 function panel(){const P=$w('wgPanel');if(!P||!D)return;let h='';
  if(selF){const f=FS.find(x=>x.id===selF);const by={};f.m.forEach(m=>(by[m[0]]=by[m[0]]||[]).push(m));const ord=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
   h=`<button class="wg-x" data-x>← ${K('전체 보기')}</button><div class="k">FORUM · ORBIT ${f.orb+1}</div><h2>${esc(NMx(f.name))}</h2><p>${esc(LANG==='ko'?f.desc:(f.en||f.desc))}</p>
   <div class="wg-kv"><div><b>${f.n}</b><span>${K('지도와 이어진 사람·집안')}</span></div><div><b>${f.cc}</b><span>${K('나라')}</span></div></div>`;
   h+=`<h4>${K('이 포럼의 회원')}</h4>`+(f.m.length?ord.map(cc=>by[cc].map(m=>{const g=byId[m[2]];return row(cc,NMx(m[1]),g?g.name.replace(/ · [^·]+$/,''):'',`data-e="${esc(m[2])}" data-p="${esc(m[2]+':'+m[1])}"`,m[3])}).join('')).join(''):`<p>${K('공개 명단에서 65개 나라 지도의 인물과 겹치는 사람을 찾지 못했어요.')}</p>`);
-  const ov=D.overlap.filter(o=>o[0]===f.id||o[1]===f.id).slice(0,6);if(ov.length)h+=`<h4>${K('같은 집안이 함께 있는 포럼')}</h4>`+ov.map(o=>{const x=FS.find(q=>q.id===(o[0]===f.id?o[1]:o[0]));return `<button class="wg-row" data-f="${esc(x.id)}"><b>${esc(NMx(x.name))}</b><small>${o[2]}</small></button>`}).join('')}
+  const ov=D.overlap.filter(o=>o[0]===f.id||o[1]===f.id).slice(0,6);if(ov.length)h+=`<h4>${K('같은 집안이 함께 있는 포럼')}</h4>`+ov.map(o=>{const x=FS.find(q=>q.id===(o[0]===f.id?o[1]:o[0]));return `<button class="wg-row" data-f="${esc(x.id)}"><b>${esc(NMx(x.name))}</b><small>${o[2]}</small></button>`}).join('');
+  if(f.all)h+=`<h4>${K('전체 공개 명단')} · ${f.all.toLocaleString()}${K('명')}</h4><p class="wg-note">${K('공식 명단·프로그램·보도에 이름이 나온 사람이에요. 함께 이름이 있다고 서로 개인적인 관계가 있다는 뜻은 아니에요.')}</p><input class="wg-rq" id="wgRq" type="search" placeholder="${esc(K('이름으로 찾기'))}"><div id="wgRl" class="wg-rl" data-fid="${esc(f.id)}">${K('불러오는 중')}…</div>`}
  else if(selC){const c=CC[selC];const fm=[];FS.forEach(f=>f.m.forEach(m=>{if(m[0]===selC)fm.push([f,m])}));const pr=D.pairs.filter(p=>p[0]===selC||p[1]===selC);
   h=`<button class="wg-x" data-x>← ${K('전체 보기')}</button><div class="k">TARGET · ${esc(c.iso)}</div><h2>${esc(c.name)}</h2>
   <div class="wg-kv"><div><b>${fmtUSD(c.cap)}</b><span>${K('상장사 가치')}</span></div><div><b>${c.co.toLocaleString()}</b><span>${K('지도 속 기업')}</span></div><div><b>${fm.length}</b><span>${K('포럼 연결')}</span></div><div><b>${c.off}</b><span>${K('역외 유출 문서')}</span></div></div>
@@ -1138,7 +1150,7 @@ function panel(){const P=$w('wgPanel');if(!P||!D)return;let h='';
   h+=`<h4>${K('같은 인물이 많은 나라 쌍')}</h4>`+D.pairs.slice(0,6).map(p=>`<button class="wg-row" data-c="${esc(p[0])}"><b>${esc((CC[p[0]]||{}).name||p[0])} ↔ ${esc((CC[p[1]]||{}).name||p[1])}</b><small>${p[2]}</small></button>`).join('');
   h+=`<h4>${K('상장사 가치가 큰 나라')}</h4>`+tc.map(c=>row(c.id,c.name,fmtUSD(c.cap),`data-c="${esc(c.id)}"`)).join('');
   h+=`<h4>${K('세계 시가총액 상위')}</h4>`+top.map(c=>row(c.cc,c.name,fmtUSD(c.mcapE),`data-c="${esc(c.cc)}"`)).join('')}
- P.innerHTML=h;P.scrollTop=0}
+ P.innerHTML=h;P.scrollTop=0;if(selF)roster(selF)}
 function click(e){const b=e.target.closest('button,[data-c]');if(!b)return;if(b.hasAttribute('data-cx')){pickC(null);return}if(b.hasAttribute('data-unf')){pickF(null);return}if(b.hasAttribute('data-more')){const P=$w('wgPanel');P.scrollIntoView({behavior:'smooth',block:'start'});P.scrollTop=0;return}if(b.hasAttribute('data-x')){selF=null;selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(x=>x.setAttribute('aria-pressed','false'));panel();card();banner();return}
  if(b.dataset.dive){dive(b.dataset.dive);return}if(b.dataset.f){pickF(b.dataset.f);return}if(b.dataset.c){pickC(b.dataset.c);return}if(b.dataset.e){openMap(b.dataset.e)}}
 function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}else if(!drag&&!selC&&!RM)rot=[rot[0]+.06,rot[1],0];
