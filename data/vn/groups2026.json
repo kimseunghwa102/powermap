@@ -2,7 +2,7 @@
 "_doc": "베트남 기업집단. 정부 지정 명단이 없어 창업 가문·대주주 지분·국가 소유 구조로 정리. affiliates=지도에 있는 계열사 수. 순위=상장 계열사 시가총액 합계.",
 "asOf": "2026-12-21",
 "totals": {
-"groups": 22
+"groups": 28
 },
 "sources": [],
 "extraSectors": {},
@@ -247,6 +247,72 @@
 "affiliates": 3,
 "assets": null,
 "sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "brg",
+"rank": 23,
+"name": "BRG 그룹",
+"owner": "응우옌티응아(Nguyễn Thị Nga)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "th",
+"rank": 24,
+"name": "TH 그룹",
+"owner": "타이흐엉(Thái Hương)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "nova",
+"rank": 25,
+"name": "노바 그룹",
+"owner": "부이타인년(Bùi Thành Nhơn)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "vtphat",
+"rank": 26,
+"name": "반틴팟 그룹",
+"owner": "쯔엉미란(Trương Mỹ Lan)",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "thp",
+"rank": 27,
+"name": "떤히엡팟",
+"owner": "쩐뀌타인(Trần Quí Thanh)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "flc",
+"rank": 28,
+"name": "FLC 그룹",
+"owner": "찐반뀌옛(Trịnh Văn Quyết)",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
 "cap": null
 }
 ]

@@ -1,0 +1,54 @@
+{
+ "sources": [
+  {
+   "id": "w_bs",
+   "name": "위키백과, 바하마 경제",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_the_Bahamas"
+  },
+  {
+   "id": "w_bl",
+   "name": "위키백과, 바하마 리크스",
+   "url": "https://en.wikipedia.org/wiki/Bahamas_Leaks"
+  },
+  {
+   "id": "w_ftx",
+   "name": "위키백과, FTX",
+   "url": "https://en.wikipedia.org/wiki/FTX"
+  },
+  {
+   "id": "w_sbf",
+   "name": "위키백과, 샘 뱅크먼프리드",
+   "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+  },
+  {
+   "id": "w_davis",
+   "name": "위키백과, 필립 데이비스",
+   "url": "https://en.wikipedia.org/wiki/Philip_Davis_(Bahamian_politician)"
+  },
+  {
+   "id": "w_kroes",
+   "name": "위키백과, 넬리 크루스",
+   "url": "https://en.wikipedia.org/wiki/Neelie_Kroes"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

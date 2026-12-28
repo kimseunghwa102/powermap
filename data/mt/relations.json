@@ -1,0 +1,188 @@
+{
+ "_doc": "몰타 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "mizzi",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_km",
+   "note": "파나마 페이퍼스: 장관 재임 중 파나마 회사와 뉴질랜드 신탁을 가진 것이 드러남"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "schembri",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ks",
+   "note": "파나마 페이퍼스: 비서실장 재임 중 파나마 회사를 가진 것이 드러남"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "fenech",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_yf",
+   "note": "미치·셈브리의 파나마 회사가 돈을 받을 곳으로 두바이 법인 17 블랙을 적었고, 17 블랙은 페네크 소유로 밝혀짐(2018 보도)"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "fenech",
+    "person": ""
+   },
+   "b": {
+    "entity": "daphne",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_yf",
+   "note": "2019년 페네크가 카루아나 갈리치아 살해 공모 혐의로 기소. 재판 진행 중"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "muscat",
+    "person": ""
+   },
+   "b": {
+    "entity": "schembri",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_jm",
+   "note": "무스카트 총리의 비서실장. 2019년 사임, 무스카트도 2020년 1월 사임"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "muscat",
+    "person": "조지프 무스카트"
+   },
+   "b": {
+    "entity": "labour",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_jm",
+   "note": "노동당 대표(2008~2020)"
+  },
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "abela",
+    "person": "故 조지 아벨라"
+   },
+   "b": {
+    "entity": "abela",
+    "person": "로버트 아벨라"
+   },
+   "status": "current",
+   "source": "w_ra",
+   "note": "부자. 아버지는 대통령(2009~2014), 아들은 총리(2020~)"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "abela",
+    "person": "로버트 아벨라"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ra",
+   "note": "총리(2020~)"
+  },
+  {
+   "id": "pt03",
+   "type": "party",
+   "a": {
+    "entity": "abela",
+    "person": "로버트 아벨라"
+   },
+   "b": {
+    "entity": "labour",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ra",
+   "note": "노동당 대표"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "mizzi",
+    "person": "콘라드 미치"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Konrad Mizzi"
+  },
+  {
+   "id": "off_002",
+   "type": "offshore",
+   "a": {
+    "entity": "schembri",
+    "person": "키스 셈브리"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파나마 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파나마 페이퍼스(2016) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "Keith Schembri"
+  },
+  {
+   "id": "off_003",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_johndalli",
+    "person": "John Dalli"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 정치인·공직자. 역외회사 보유 자체는 불법이 아님",
+   "en": "John Dalli"
+  }
+ ]
+}

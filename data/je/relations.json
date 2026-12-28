@@ -1,0 +1,65 @@
+{
+ "_doc": "저지 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "glencore",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pp",
+   "note": "파라다이스 페이퍼스에서 글렌코어가 애플비의 큰 고객이었고 콩고 광산 거래 관련 문서가 나옴(글렌코어는 위법을 부인)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "glencore",
+    "person": ""
+   },
+   "b": {
+    "entity": "glasenberg",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ig",
+   "note": "글라센버그가 CEO(2002~2021)이자 대주주"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "appleby",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pp",
+   "note": "애플비 저지 사무소 문서도 파라다이스 페이퍼스에 포함"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "uk",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_je",
+   "note": "영국 왕실령. 법인세 0%(금융업 10%)"
+  }
+ ]
+}

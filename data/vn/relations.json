@@ -490,6 +490,126 @@
     "Q7022417"
    ],
    "hist": 1
+  },
+  {
+   "id": "amp1",
+   "type": "org",
+   "a": {
+    "entity": "amplegal",
+    "person": ""
+   },
+   "b": {
+    "entity": "pvn",
+    "person": ""
+   },
+   "status": "current",
+   "source": "amplegal_proj",
+   "note": "회사 사이트의 자문 실적: 페트로베트남(PVN)의 비핵심 기업 구조조정 때 비나신에서 넘어온 회사들의 법률 실사, PVN 국내 석유 사업 투자 규정 검토"
+  },
+  {
+   "id": "amp2",
+   "type": "org",
+   "a": {
+    "entity": "amplegal",
+    "person": ""
+   },
+   "b": {
+    "entity": "tkv",
+    "person": ""
+   },
+   "status": "current",
+   "source": "amplegal_proj",
+   "note": "회사 사이트의 자문 실적: 석탄광물 그룹(비나코민)이 투자한 사업의 운영 계약 작성·협상"
+  },
+  {
+   "id": "x01",
+   "type": "family",
+   "a": {
+    "entity": "brg",
+    "person": "응우옌티응아(Nguyễn Thị Nga)"
+   },
+   "b": {
+    "entity": "brg",
+    "person": "레투투이(Lê Thu Thủy)"
+   },
+   "status": "current",
+   "source": "vi_nga",
+   "note": "모녀. 딸이 2018년 SeABank 대표가 됨"
+  },
+  {
+   "id": "x02",
+   "type": "family",
+   "a": {
+    "entity": "brg",
+    "person": "응우옌티응아(Nguyễn Thị Nga)"
+   },
+   "b": {
+    "entity": "brg",
+    "person": "레뚜언아인(Lê Tuấn Anh)"
+   },
+   "status": "current",
+   "source": "vi_nga",
+   "note": "모자. 아들은 SeABank 부회장(2018~)"
+  },
+  {
+   "id": "x04",
+   "type": "org",
+   "a": {
+    "entity": "vtphat",
+    "person": "쯔엉미란(Trương Mỹ Lan)"
+   },
+   "b": {
+    "entity": "lohoi",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tml",
+   "note": "SCB 횡령(약 125억 달러)으로 2024년 4월 사형 선고. 2025년 횡령죄 사형 폐지로 무기징역으로 감형"
+  },
+  {
+   "id": "x05",
+   "type": "org",
+   "a": {
+    "entity": "thp",
+    "person": "쩐뀌타인(Trần Quí Thanh)"
+   },
+   "b": {
+    "entity": "lohoi",
+    "person": ""
+   },
+   "status": "current",
+   "source": "vi_thp",
+   "note": "2024년 4월 쩐뀌타인과 두 딸이 공안부에 체포됨"
+  },
+  {
+   "id": "x06",
+   "type": "org",
+   "a": {
+    "entity": "flc",
+    "person": "찐반뀌옛(Trịnh Văn Quyết)"
+   },
+   "b": {
+    "entity": "lohoi",
+    "person": ""
+   },
+   "status": "current",
+   "source": "vi_tvq",
+   "note": "주가 조작·사기로 2024년 8월 1심 징역 21년, 2025년 6월 항소심"
+  },
+  {
+   "id": "x07",
+   "type": "org",
+   "a": {
+    "entity": "lohoi",
+    "person": ""
+   },
+   "b": {
+    "entity": "cpv",
+    "person": ""
+   },
+   "status": "current",
+   "source": "vi_lo",
+   "note": "공산당 반부패 운동. 2024년 응우옌푸쫑 사망 뒤에도 이어짐"
   }
  ]
 }

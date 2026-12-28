@@ -1,0 +1,45 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_dcg": {
+"name": "위키백과, 다프네 카루아나 갈리치아",
+"url": "https://en.wikipedia.org/wiki/Daphne_Caruana_Galizia"
+},
+"w_yf": {
+"name": "위키백과, 요르겐 페네크",
+"url": "https://en.wikipedia.org/wiki/Yorgen_Fenech"
+},
+"w_km": {
+"name": "위키백과, 콘라드 미치",
+"url": "https://en.wikipedia.org/wiki/Konrad_Mizzi"
+},
+"w_ks": {
+"name": "위키백과, 키스 셈브리",
+"url": "https://en.wikipedia.org/wiki/Keith_Schembri"
+},
+"w_jm": {
+"name": "위키백과, 조지프 무스카트",
+"url": "https://en.wikipedia.org/wiki/Joseph_Muscat"
+},
+"w_ra": {
+"name": "위키백과, 로버트 아벨라",
+"url": "https://en.wikipedia.org/wiki/Robert_Abela"
+},
+"w_ga": {
+"name": "위키백과, 조지 아벨라",
+"url": "https://en.wikipedia.org/wiki/George_Abela"
+},
+"w_pan": {
+"name": "위키백과, 파나마 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Panama_Papers"
+}
+},
+"profiles": {
+"fenech:요르겐 페네크": {
+"role": "투마스 그룹 전 회장. 살해 공모 혐의 기소",
+"holdings": [],
+"src": "w_yf",
+"checked": false
+}
+}
+}

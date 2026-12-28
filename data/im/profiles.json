@@ -1,0 +1,14 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_im": {
+"name": "위키백과, 맨섬 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_Isle_of_Man"
+},
+"w_pp": {
+"name": "위키백과, 파라다이스 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Paradise_Papers"
+}
+},
+"profiles": {}
+}

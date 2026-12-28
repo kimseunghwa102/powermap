@@ -1,0 +1,66 @@
+{
+ "_doc": "맨섬 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "jets",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pp",
+   "note": "파라다이스 페이퍼스: 개인 제트기를 맨섬으로 들여와 유럽 부가세를 환급받는 구조가 드러남(루이스 해밀턴 등). 영국은 2018년 관행을 조사"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "jets",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pp",
+   "note": "애플비 문서"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "uk",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_im",
+   "note": "영국 왕실령. 법인세 0%"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_manxfinancialgroup",
+    "person": "Manx Financial Group"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "파라다이스 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "파라다이스 페이퍼스(2017) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Manx Financial Group"
+  }
+ ]
+}

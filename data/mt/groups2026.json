@@ -1,0 +1,44 @@
+{
+"_doc": "몰타 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 3
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가",
+"owner": "몰타 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "hsbc",
+"rank": 2,
+"name": "HSBC(영국)",
+"owner": "HSBC",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "fenech",
+"rank": 3,
+"name": "페네크 가문(투마스)",
+"owner": "요르겐 페네크",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+}
+]
+}

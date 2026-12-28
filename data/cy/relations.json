@@ -1,0 +1,111 @@
+{
+ "_doc": "키프로스 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "providers",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_cc",
+   "note": "2023년 ICIJ 키프로스 컨피덴셜: 키프로스 회사들이 러시아 재벌의 역외 자산을 관리"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "fredriksen",
+    "person": ""
+   },
+   "b": {
+    "entity": "state",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_fred",
+   "note": "노르웨이 출신 선박왕 프레드릭센은 키프로스 국적. 프론트라인·게베란이 키프로스 법인"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "interros",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tb",
+   "note": "2022년 포타닌의 인테로스가 틴코프 은행 지주 지분 약 35%를 인수"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "passports",
+    "person": ""
+   },
+   "b": {
+    "entity": "syllouris",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_gp",
+   "note": "2020년 알자지라 보도(키프로스 페이퍼스)로 범죄 전력자 여권 발급 알선 의혹이 나와 실루리스 의장 사임, 제도 폐지"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "christodoulides",
+    "person": "니코스 흐리스토둘리디스"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_nc",
+   "note": "대통령(2023~)"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_boc",
+   "note": "2013년 은행 위기 때 예금 일부를 손실 처리(베일인)"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_nicosanastasiades",
+    "person": "니코스 아나스타시아디스"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 국가원수. 역외회사 보유 자체는 불법이 아님",
+   "en": "Nicos Anastasiades"
+  }
+ ]
+}

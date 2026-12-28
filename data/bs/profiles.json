@@ -1,0 +1,37 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_bs": {
+"name": "위키백과, 바하마 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_Bahamas"
+},
+"w_bl": {
+"name": "위키백과, 바하마 리크스",
+"url": "https://en.wikipedia.org/wiki/Bahamas_Leaks"
+},
+"w_ftx": {
+"name": "위키백과, FTX",
+"url": "https://en.wikipedia.org/wiki/FTX"
+},
+"w_sbf": {
+"name": "위키백과, 샘 뱅크먼프리드",
+"url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+},
+"w_davis": {
+"name": "위키백과, 필립 데이비스",
+"url": "https://en.wikipedia.org/wiki/Philip_Davis_(Bahamian_politician)"
+},
+"w_kroes": {
+"name": "위키백과, 넬리 크루스",
+"url": "https://en.wikipedia.org/wiki/Neelie_Kroes"
+}
+},
+"profiles": {
+"ftx:샘 뱅크먼프리드": {
+"role": "FTX 창업자. 사기 유죄",
+"holdings": [],
+"src": "w_sbf",
+"checked": false
+}
+}
+}

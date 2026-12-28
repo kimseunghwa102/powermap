@@ -1,0 +1,88 @@
+{
+"_doc": "저지 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 7
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "저지 자치정부",
+"owner": "저지 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "glencore",
+"rank": 2,
+"name": "글렌코어",
+"owner": "글렌코어",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "에너지·화학·소재",
+"cap": null
+},
+{
+"id": "wpp",
+"rank": 3,
+"name": "WPP",
+"owner": "WPP",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "엔터·미디어",
+"cap": null
+},
+{
+"id": "ferg",
+"rank": 4,
+"name": "퍼거슨",
+"owner": "퍼거슨",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "ogier",
+"rank": 5,
+"name": "오지에",
+"owner": "오지에",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "mourant",
+"rank": 6,
+"name": "무랑",
+"owner": "무랑",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "appleby",
+"rank": 7,
+"name": "애플비",
+"owner": "애플비",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

@@ -1,0 +1,34 @@
+{
+"sources": [
+{
+"id": "w_cay",
+"name": "위키백과, 케이맨 제도 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_Cayman_Islands"
+},
+{
+"id": "w_ug",
+"name": "위키백과, 어글랜드 하우스",
+"url": "https://en.wikipedia.org/wiki/Ugland_House"
+},
+{
+"id": "w_maples",
+"name": "위키백과, 메이플스 그룹",
+"url": "https://en.wikipedia.org/wiki/Maples_Group"
+},
+{
+"id": "w_pp",
+"name": "위키백과, 파라다이스 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Paradise_Papers"
+},
+{
+"id": "w_vie",
+"name": "위키백과, 가변이익실체(VIE)",
+"url": "https://en.wikipedia.org/wiki/Variable_interest_entity"
+},
+{
+"id": "w_baba",
+"name": "위키백과, 알리바바 그룹",
+"url": "https://en.wikipedia.org/wiki/Alibaba_Group"
+}
+]
+}

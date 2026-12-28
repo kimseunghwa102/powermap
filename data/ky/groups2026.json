@@ -1,0 +1,77 @@
+{
+"_doc": "케이맨 제도 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 6
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "케이맨 자치정부",
+"owner": "케이맨 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "maples",
+"rank": 2,
+"name": "메이플스 그룹",
+"owner": "메이플스 그룹",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "walkers",
+"rank": 3,
+"name": "워커스",
+"owner": "워커스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "ogier",
+"rank": 4,
+"name": "오지에",
+"owner": "오지에",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "appleby",
+"rank": 5,
+"name": "애플비",
+"owner": "애플비",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "vie",
+"rank": 6,
+"name": "중국 기업의 케이맨 지주회사",
+"owner": "중국 빅테크",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "인터넷·IT·게임",
+"cap": null
+}
+]
+}

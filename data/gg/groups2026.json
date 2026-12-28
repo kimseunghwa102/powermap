@@ -1,0 +1,55 @@
+{
+"_doc": "건지 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 4
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "건지 자치정부",
+"owner": "건지 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "tise",
+"rank": 2,
+"name": "TISE",
+"owner": "TISE",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "careyolsen",
+"rank": 3,
+"name": "캐리 올슨",
+"owner": "캐리 올슨",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "ravenscroft",
+"rank": 4,
+"name": "레이븐스크로프트",
+"owner": "레이븐스크로프트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

@@ -1,0 +1,33 @@
+{
+"_doc": "모리셔스 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 2
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "국가",
+"owner": "모리셔스 정부",
+"ownerCorp": true,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "conyers",
+"rank": 2,
+"name": "코니어스",
+"owner": "코니어스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

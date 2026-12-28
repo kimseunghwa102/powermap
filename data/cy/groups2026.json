@@ -1,0 +1,55 @@
+{
+"_doc": "키프로스 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 4
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "interros",
+"rank": 1,
+"name": "인테로스(포타닌)",
+"owner": "블라디미르 포타닌",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "fredriksen",
+"rank": 2,
+"name": "프레드릭센 가문",
+"owner": "존 프레드릭센",
+"ownerCorp": false,
+"affiliates": 2,
+"assets": null,
+"sector": "운송·물류",
+"cap": null
+},
+{
+"id": "state",
+"rank": 3,
+"name": "국가",
+"owner": "키프로스 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "providers",
+"rank": 4,
+"name": "역외 서비스 회사",
+"owner": "키프로스 법인 설립 업계",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

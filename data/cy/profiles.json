@@ -1,0 +1,43 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_cc": {
+"name": "위키백과, 키프로스 컨피덴셜",
+"url": "https://en.wikipedia.org/wiki/Cyprus_Confidential"
+},
+"w_fro": {
+"name": "위키백과, 프론트라인",
+"url": "https://en.wikipedia.org/wiki/Frontline_plc"
+},
+"w_fred": {
+"name": "위키백과, 존 프레드릭센",
+"url": "https://en.wikipedia.org/wiki/John_Fredriksen"
+},
+"w_tb": {
+"name": "위키백과, T-뱅크",
+"url": "https://en.wikipedia.org/wiki/T-Bank_(Russia)"
+},
+"w_gp": {
+"name": "위키백과, 키프로스 투자 이민",
+"url": "https://en.wikipedia.org/wiki/Cypriot_investment_program"
+},
+"w_nc": {
+"name": "위키백과, 니코스 흐리스토둘리디스",
+"url": "https://en.wikipedia.org/wiki/Nikos_Christodoulides"
+},
+"w_boc": {
+"name": "위키백과, 키프로스 은행",
+"url": "https://en.wikipedia.org/wiki/Bank_of_Cyprus"
+}
+},
+"profiles": {
+"fredriksen:존 프레드릭센": {
+"role": "선박왕. 프론트라인 대주주",
+"holdings": [
+"프론트라인 약 40%(헤멘 경유)"
+],
+"src": "w_fro",
+"checked": false
+}
+}
+}

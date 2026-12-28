@@ -1,0 +1,35 @@
+{
+ "_doc": "건지 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "uk",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_gg",
+   "note": "영국 왕실령. 법인세 0%(일부 금융업 10%)"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "tise",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tise",
+   "note": "역외 채권·펀드를 상장하는 거래소"
+  }
+ ]
+}

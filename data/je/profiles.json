@@ -1,0 +1,35 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_je": {
+"name": "위키백과, 저지 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_Jersey"
+},
+"w_gl": {
+"name": "위키백과, 글렌코어",
+"url": "https://en.wikipedia.org/wiki/Glencore"
+},
+"w_pp": {
+"name": "위키백과, 파라다이스 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Paradise_Papers"
+},
+"w_ig": {
+"name": "위키백과, 이반 글라센버그",
+"url": "https://en.wikipedia.org/wiki/Ivan_Glasenberg"
+},
+"w_wpp": {
+"name": "위키백과, WPP",
+"url": "https://en.wikipedia.org/wiki/WPP_plc"
+}
+},
+"profiles": {
+"glencore:이반 글라센버그": {
+"role": "글렌코어 전 CEO",
+"holdings": [
+"글렌코어 약 9%"
+],
+"src": "w_ig",
+"checked": false
+}
+}
+}

@@ -1,0 +1,59 @@
+{
+ "sources": [
+  {
+   "id": "w_cc",
+   "name": "위키백과, 키프로스 컨피덴셜",
+   "url": "https://en.wikipedia.org/wiki/Cyprus_Confidential"
+  },
+  {
+   "id": "w_fro",
+   "name": "위키백과, 프론트라인",
+   "url": "https://en.wikipedia.org/wiki/Frontline_plc"
+  },
+  {
+   "id": "w_fred",
+   "name": "위키백과, 존 프레드릭센",
+   "url": "https://en.wikipedia.org/wiki/John_Fredriksen"
+  },
+  {
+   "id": "w_tb",
+   "name": "위키백과, T-뱅크",
+   "url": "https://en.wikipedia.org/wiki/T-Bank_(Russia)"
+  },
+  {
+   "id": "w_gp",
+   "name": "위키백과, 키프로스 투자 이민",
+   "url": "https://en.wikipedia.org/wiki/Cypriot_investment_program"
+  },
+  {
+   "id": "w_nc",
+   "name": "위키백과, 니코스 흐리스토둘리디스",
+   "url": "https://en.wikipedia.org/wiki/Nikos_Christodoulides"
+  },
+  {
+   "id": "w_boc",
+   "name": "위키백과, 키프로스 은행",
+   "url": "https://en.wikipedia.org/wiki/Bank_of_Cyprus"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_mc": {
+"name": "위키백과, 모나코 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_Monaco"
+},
+"w_a2": {
+"name": "위키백과, 알베르 2세",
+"url": "https://en.wikipedia.org/wiki/Albert_II,_Prince_of_Monaco"
+},
+"w_r3": {
+"name": "위키백과, 레니에 3세",
+"url": "https://en.wikipedia.org/wiki/Rainier_III,_Prince_of_Monaco"
+},
+"w_sbm": {
+"name": "위키백과, SBM",
+"url": "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_bains_de_mer_de_Monaco"
+},
+"w_ryb": {
+"name": "위키백과, 드미트리 리볼로블레프",
+"url": "https://en.wikipedia.org/wiki/Dmitry_Rybolovlev"
+}
+},
+"profiles": {
+"rybolovlev:드미트리 리볼로블레프": {
+"role": "AS 모나코 대주주",
+"holdings": [
+"AS 모나코"
+],
+"src": "w_ryb",
+"checked": false
+}
+}
+}

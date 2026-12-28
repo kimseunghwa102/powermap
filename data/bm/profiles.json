@@ -1,0 +1,38 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_bm": {
+"name": "위키백과, 버뮤다 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_Bermuda"
+},
+"w_app": {
+"name": "위키백과, 애플비",
+"url": "https://en.wikipedia.org/wiki/Appleby_(law_firm)"
+},
+"w_pp": {
+"name": "위키백과, 파라다이스 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Paradise_Papers"
+},
+"w_con": {
+"name": "위키백과, 코니어스",
+"url": "https://en.wikipedia.org/wiki/Conyers_Dill_%26_Pearman"
+},
+"w_ml": {
+"name": "위키백과, 모리셔스 리크스",
+"url": "https://en.wikipedia.org/wiki/Mauritius_Leaks"
+},
+"w_bac": {
+"name": "위키백과, 바카디",
+"url": "https://en.wikipedia.org/wiki/Bacardi"
+},
+"w_jm": {
+"name": "위키백과, 자딘 매시선",
+"url": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+},
+"w_burt": {
+"name": "위키백과, 데이비드 버트",
+"url": "https://en.wikipedia.org/wiki/David_Burt_(politician)"
+}
+},
+"profiles": {}
+}

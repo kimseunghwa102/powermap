@@ -1,0 +1,95 @@
+{
+ "_doc": "리히텐슈타인 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "house",
+    "person": "한스아담 2세"
+   },
+   "b": {
+    "entity": "house",
+    "person": "알로이스 세자"
+   },
+   "status": "current",
+   "source": "w_al",
+   "note": "부자. 2004년부터 아들이 섭정"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "princely",
+    "person": ""
+   },
+   "b": {
+    "entity": "house",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_lgt",
+   "note": "대공 가문 재단이 LGT를 100% 소유"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "princely",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tax",
+   "note": "2008년 LGT 트로이한트 직원 하인리히 키버가 고객 자료를 독일 BND에 넘김"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "b": {
+    "entity": "bnd",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tax",
+   "note": "BND가 자료를 사들여 독일 탈세 수사"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "b": {
+    "entity": "zumwinkel",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_tax",
+   "note": "춤빙켈 도이체포스트 CEO가 사임하고 2009년 탈세 유죄"
+  },
+  {
+   "id": "o05",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_li",
+   "note": "정부가 LLB 약 57%를 보유"
+  }
+ ]
+}

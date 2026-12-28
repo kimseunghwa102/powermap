@@ -1,0 +1,30 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_cay": {
+"name": "위키백과, 케이맨 제도 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_Cayman_Islands"
+},
+"w_ug": {
+"name": "위키백과, 어글랜드 하우스",
+"url": "https://en.wikipedia.org/wiki/Ugland_House"
+},
+"w_maples": {
+"name": "위키백과, 메이플스 그룹",
+"url": "https://en.wikipedia.org/wiki/Maples_Group"
+},
+"w_pp": {
+"name": "위키백과, 파라다이스 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Paradise_Papers"
+},
+"w_vie": {
+"name": "위키백과, 가변이익실체(VIE)",
+"url": "https://en.wikipedia.org/wiki/Variable_interest_entity"
+},
+"w_baba": {
+"name": "위키백과, 알리바바 그룹",
+"url": "https://en.wikipedia.org/wiki/Alibaba_Group"
+}
+},
+"profiles": {}
+}

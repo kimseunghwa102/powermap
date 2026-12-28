@@ -1,0 +1,96 @@
+{
+ "_doc": "모나코 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 레니에 3세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "알베르 2세"
+   },
+   "status": "current",
+   "source": "w_r3",
+   "note": "부자. 어머니는 배우 그레이스 켈리"
+  },
+  {
+   "id": "m01",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "故 레니에 3세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "故 그레이스 켈리"
+   },
+   "status": "current",
+   "source": "w_r3",
+   "note": "1956년 결혼"
+  },
+  {
+   "id": "m02",
+   "type": "marriage",
+   "a": {
+    "entity": "grimaldi",
+    "person": "알베르 2세"
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": "샤를렌 왕비"
+   },
+   "status": "current",
+   "source": "w_a2",
+   "note": "2011년 결혼. 남아공 수영 선수 출신"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "grimaldi",
+    "person": ""
+   },
+   "b": {
+    "entity": "state",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_sbm",
+   "note": "대공 가문이 다스리는 정부가 SBM 지분 약 60%를 보유"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "rybolovlev",
+    "person": ""
+   },
+   "b": {
+    "entity": "grimaldi",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ryb",
+   "note": "러시아 비료 재벌 리볼로블레프가 모나코에 살며 AS 모나코를 인수. 미술품 거래상 부비에와의 분쟁이 모나코 사법 스캔들로 번짐"
+  },
+  {
+   "id": "off_001",
+   "type": "offshore",
+   "a": {
+    "entity": "offp_unaoil",
+    "person": "Unaoil"
+   },
+   "b": {
+    "entity": "icij_leaks",
+    "person": "판도라 페이퍼스"
+   },
+   "status": "current",
+   "source": "icij_leaks",
+   "note": "판도라 페이퍼스(2021) 문서에 이름이 나옴(ICIJ 보도). 분류: 기업·기관. 역외회사 보유 자체는 불법이 아님",
+   "en": "Unaoil"
+  }
+ ]
+}

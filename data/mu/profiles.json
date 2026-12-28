@@ -1,0 +1,34 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_ml": {
+"name": "위키백과, 모리셔스 리크스",
+"url": "https://en.wikipedia.org/wiki/Mauritius_Leaks"
+},
+"w_nr": {
+"name": "위키백과, 나빈 람굴람",
+"url": "https://en.wikipedia.org/wiki/Navin_Ramgoolam"
+},
+"w_sr": {
+"name": "위키백과, 시우사구르 람굴람",
+"url": "https://en.wikipedia.org/wiki/Seewoosagur_Ramgoolam"
+},
+"w_aj": {
+"name": "위키백과, 아네루드 주그노트",
+"url": "https://en.wikipedia.org/wiki/Anerood_Jugnauth"
+},
+"w_pj": {
+"name": "위키백과, 프라빈드 주그노트",
+"url": "https://en.wikipedia.org/wiki/Pravind_Jugnauth"
+},
+"w_mu": {
+"name": "위키백과, 모리셔스 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_Mauritius"
+},
+"w_mt": {
+"name": "위키백과, 모리셔스 텔레콤",
+"url": "https://en.wikipedia.org/wiki/Mauritius_Telecom"
+}
+},
+"profiles": {}
+}

@@ -64,6 +64,76 @@
    "id": "wikidata_hx",
    "name": "위키데이터(Wikidata), 인물 사이의 혼인·부모·자녀·형제 관계 (2026.12.28 조회)",
    "url": "https://www.wikidata.org/"
+  },
+  {
+   "id": "amplegal",
+   "name": "AMP Legal 회사 사이트",
+   "url": "https://amplegal.com.vn/"
+  },
+  {
+   "id": "amplegal_proj",
+   "name": "AMP Legal, 주요 프로젝트",
+   "url": "https://amplegal.com.vn/du-an/"
+  },
+  {
+   "id": "w_va",
+   "name": "위키백과, 비엣아 사건",
+   "url": "https://en.wikipedia.org/wiki/Vi%E1%BB%87t_%C3%81_scandal"
+  },
+  {
+   "id": "vi_brg",
+   "name": "위키백과(베트남어), BRG 그룹",
+   "url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_BRG"
+  },
+  {
+   "id": "vi_nga",
+   "name": "위키백과(베트남어), 응우옌티응아",
+   "url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Nga_(doanh_nh%C3%A2n)"
+  },
+  {
+   "id": "vi_th",
+   "name": "위키백과(베트남어), 타이흐엉",
+   "url": "https://vi.wikipedia.org/wiki/Th%C3%A1i_H%C6%B0%C6%A1ng"
+  },
+  {
+   "id": "w_tml",
+   "name": "위키백과, 쯔엉미란",
+   "url": "https://en.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_M%E1%BB%B9_Lan"
+  },
+  {
+   "id": "w_scb",
+   "name": "위키백과, 사이공상업은행",
+   "url": "https://en.wikipedia.org/wiki/Sai_Gon_Joint_Stock_Commercial_Bank"
+  },
+  {
+   "id": "vi_thp",
+   "name": "위키백과(베트남어), 떤히엡팟",
+   "url": "https://vi.wikipedia.org/wiki/T%C3%A2n_Hi%E1%BB%87p_Ph%C3%A1t"
+  },
+  {
+   "id": "vi_tvq",
+   "name": "위키백과(베트남어), 찐반뀌옛",
+   "url": "https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_V%C4%83n_Quy%E1%BA%BFt"
+  },
+  {
+   "id": "vi_bthn",
+   "name": "위키백과(베트남어), 부이타인년",
+   "url": "https://vi.wikipedia.org/wiki/B%C3%B9i_Th%C3%A0nh_Nh%C6%A1n"
+  },
+  {
+   "id": "vi_lo",
+   "name": "위키백과(베트남어), 불타는 화로 운동",
+   "url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_%C4%91%E1%BB%91t_l%C3%B2"
+  },
+  {
+   "id": "w_vnpt",
+   "name": "위키백과, VNPT",
+   "url": "https://en.wikipedia.org/wiki/Vietnam_Posts_and_Telecommunications_Group"
+  },
+  {
+   "id": "w_mobi",
+   "name": "위키백과, 모비폰",
+   "url": "https://en.wikipedia.org/wiki/MobiFone"
   }
  ]
 }

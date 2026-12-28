@@ -1,0 +1,55 @@
+{
+"_doc": "영국령 버진아일랜드 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 4
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "BVI 자치정부",
+"owner": "BVI 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "mossack",
+"rank": 2,
+"name": "모색 폰세카",
+"owner": "모색 폰세카",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "trident",
+"rank": 3,
+"name": "트라이던트 트러스트",
+"owner": "트라이던트 트러스트",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "harneys",
+"rank": 4,
+"name": "하니스",
+"owner": "하니스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}

@@ -1,0 +1,64 @@
+{
+ "sources": [
+  {
+   "id": "w_bm",
+   "name": "위키백과, 버뮤다 경제",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_Bermuda"
+  },
+  {
+   "id": "w_app",
+   "name": "위키백과, 애플비",
+   "url": "https://en.wikipedia.org/wiki/Appleby_(law_firm)"
+  },
+  {
+   "id": "w_pp",
+   "name": "위키백과, 파라다이스 페이퍼스",
+   "url": "https://en.wikipedia.org/wiki/Paradise_Papers"
+  },
+  {
+   "id": "w_con",
+   "name": "위키백과, 코니어스",
+   "url": "https://en.wikipedia.org/wiki/Conyers_Dill_%26_Pearman"
+  },
+  {
+   "id": "w_ml",
+   "name": "위키백과, 모리셔스 리크스",
+   "url": "https://en.wikipedia.org/wiki/Mauritius_Leaks"
+  },
+  {
+   "id": "w_bac",
+   "name": "위키백과, 바카디",
+   "url": "https://en.wikipedia.org/wiki/Bacardi"
+  },
+  {
+   "id": "w_jm",
+   "name": "위키백과, 자딘 매시선",
+   "url": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+  },
+  {
+   "id": "w_burt",
+   "name": "위키백과, 데이비드 버트",
+   "url": "https://en.wikipedia.org/wiki/David_Burt_(politician)"
+  },
+  {
+   "id": "icij_leaks",
+   "name": "ICIJ 파나마·파라다이스·판도라 페이퍼스 (위키백과 명단 정리, 2026.12 확인)",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Pandora_Papers"
+  },
+  {
+   "id": "icij_pa",
+   "name": "위키백과, 파나마 페이퍼스에 이름이 나온 사람 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Panama_Papers"
+  },
+  {
+   "id": "icij_pr",
+   "name": "위키백과, 파라다이스 페이퍼스에 이름이 나온 사람·기관 목록",
+   "url": "https://en.wikipedia.org/wiki/List_of_people_and_organisations_named_in_the_Paradise_Papers"
+  },
+  {
+   "id": "icij_db",
+   "name": "ICIJ 역외 유출 데이터베이스",
+   "url": "https://offshoreleaks.icij.org/"
+  }
+ ]
+}

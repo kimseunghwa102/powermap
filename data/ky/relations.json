@@ -1,0 +1,65 @@
+{
+ "_doc": "케이맨 제도 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "appleby",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pp",
+   "note": "2017년 파라다이스 페이퍼스는 애플비 내부 문서에서 나옴"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "maples",
+    "person": ""
+   },
+   "b": {
+    "entity": "obama",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ug",
+   "note": "오바마가 어글랜드 하우스를 조세 회피의 상징으로 언급(2008)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "vie",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_vie",
+   "note": "중국 빅테크는 해외 상장을 위해 케이맨 지주회사와 VIE 계약 구조를 씀"
+  },
+  {
+   "id": "o04",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "uk",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_cay",
+   "note": "영국 해외영토. 법인세·소득세가 없음"
+  }
+ ]
+}

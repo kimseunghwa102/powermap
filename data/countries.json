@@ -85,9 +85,9 @@
    "lon": 105.85,
    "capital": "하노이",
    "n": {
-    "co": 686,
+    "co": 694,
     "stk": 440,
-    "rel": 29,
+    "rel": 37,
     "mar": 3
    }
   },
@@ -952,6 +952,222 @@
     "co": 46,
     "stk": 8,
     "rel": 9,
+    "mar": 0
+   }
+  },
+  {
+   "id": "ky",
+   "name": "케이맨 제도",
+   "status": "ready",
+   "data": "data/ky/",
+   "title": "케이맨 제도에는 누구의 돈이 있을까",
+   "iso3": "CYM",
+   "en": "CAYMAN ISLANDS",
+   "lat": 19.29,
+   "lon": -81.37,
+   "capital": "조지타운",
+   "n": {
+    "co": 9,
+    "stk": 0,
+    "rel": 4,
+    "mar": 0
+   }
+  },
+  {
+   "id": "vg",
+   "name": "영국령 버진아일랜드",
+   "status": "ready",
+   "data": "data/vg/",
+   "title": "BVI에는 누구의 페이퍼컴퍼니가 있을까",
+   "iso3": "VGB",
+   "en": "BRITISH VIRGIN ISLANDS",
+   "lat": 18.43,
+   "lon": -64.62,
+   "capital": "로드타운",
+   "n": {
+    "co": 4,
+    "stk": 0,
+    "rel": 5,
+    "mar": 0
+   }
+  },
+  {
+   "id": "bm",
+   "name": "버뮤다",
+   "status": "ready",
+   "data": "data/bm/",
+   "title": "버뮤다에는 누구의 돈이 있을까",
+   "iso3": "BMU",
+   "en": "BERMUDA",
+   "lat": 32.29,
+   "lon": -64.78,
+   "capital": "해밀턴",
+   "n": {
+    "co": 8,
+    "stk": 0,
+    "rel": 6,
+    "mar": 0
+   }
+  },
+  {
+   "id": "je",
+   "name": "저지",
+   "status": "ready",
+   "data": "data/je/",
+   "title": "저지에는 누구의 회사가 있을까",
+   "iso3": "JEY",
+   "en": "JERSEY",
+   "lat": 49.19,
+   "lon": -2.11,
+   "capital": "세인트헬리어",
+   "n": {
+    "co": 7,
+    "stk": 1,
+    "rel": 4,
+    "mar": 0
+   }
+  },
+  {
+   "id": "gg",
+   "name": "건지",
+   "status": "ready",
+   "data": "data/gg/",
+   "title": "건지에는 누구의 돈이 있을까",
+   "iso3": "GGY",
+   "en": "GUERNSEY",
+   "lat": 49.45,
+   "lon": -2.54,
+   "capital": "세인트피터포트",
+   "n": {
+    "co": 4,
+    "stk": 0,
+    "rel": 2,
+    "mar": 0
+   }
+  },
+  {
+   "id": "im",
+   "name": "맨섬",
+   "status": "ready",
+   "data": "data/im/",
+   "title": "맨섬에는 누구의 돈이 있을까",
+   "iso3": "IMN",
+   "en": "ISLE OF MAN",
+   "lat": 54.15,
+   "lon": -4.48,
+   "capital": "더글러스",
+   "n": {
+    "co": 3,
+    "stk": 0,
+    "rel": 4,
+    "mar": 0
+   }
+  },
+  {
+   "id": "bs",
+   "name": "바하마",
+   "status": "ready",
+   "data": "data/bs/",
+   "title": "바하마에는 누구의 돈이 있을까",
+   "iso3": "BHS",
+   "en": "BAHAMAS",
+   "lat": 25.05,
+   "lon": -77.35,
+   "capital": "나소",
+   "n": {
+    "co": 4,
+    "stk": 0,
+    "rel": 5,
+    "mar": 0
+   }
+  },
+  {
+   "id": "cy",
+   "name": "키프로스",
+   "status": "ready",
+   "data": "data/cy/",
+   "title": "키프로스에는 누구의 돈이 있을까",
+   "iso3": "CYP",
+   "en": "CYPRUS",
+   "lat": 35.17,
+   "lon": 33.36,
+   "capital": "니코시아",
+   "n": {
+    "co": 16,
+    "stk": 2,
+    "rel": 7,
+    "mar": 0
+   }
+  },
+  {
+   "id": "mt",
+   "name": "몰타",
+   "status": "ready",
+   "data": "data/mt/",
+   "title": "몰타에는 누구의 돈이 있을까",
+   "iso3": "MLT",
+   "en": "MALTA",
+   "lat": 35.9,
+   "lon": 14.51,
+   "capital": "발레타",
+   "n": {
+    "co": 16,
+    "stk": 0,
+    "rel": 12,
+    "mar": 0
+   }
+  },
+  {
+   "id": "mc",
+   "name": "모나코",
+   "status": "ready",
+   "data": "data/mc/",
+   "title": "모나코에는 누구의 돈이 있을까",
+   "iso3": "MCO",
+   "en": "MONACO",
+   "lat": 43.73,
+   "lon": 7.42,
+   "capital": "모나코",
+   "n": {
+    "co": 3,
+    "stk": 1,
+    "rel": 6,
+    "mar": 2
+   }
+  },
+  {
+   "id": "li",
+   "name": "리히텐슈타인",
+   "status": "ready",
+   "data": "data/li/",
+   "title": "리히텐슈타인에는 누구의 돈이 있을까",
+   "iso3": "LIE",
+   "en": "LIECHTENSTEIN",
+   "lat": 47.14,
+   "lon": 9.52,
+   "capital": "파두츠",
+   "n": {
+    "co": 5,
+    "stk": 1,
+    "rel": 6,
+    "mar": 0
+   }
+  },
+  {
+   "id": "mu",
+   "name": "모리셔스",
+   "status": "ready",
+   "data": "data/mu/",
+   "title": "모리셔스에는 누구의 돈이 지나갈까",
+   "iso3": "MUS",
+   "en": "MAURITIUS",
+   "lat": -20.16,
+   "lon": 57.5,
+   "capital": "포트루이스",
+   "n": {
+    "co": 18,
+    "stk": 1,
+    "rel": 6,
     "mar": 0
    }
   }

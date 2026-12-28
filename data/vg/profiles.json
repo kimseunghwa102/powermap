@@ -1,0 +1,26 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_bvi": {
+"name": "위키백과, BVI 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_British_Virgin_Islands"
+},
+"w_panama": {
+"name": "위키백과, 파나마 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Panama_Papers"
+},
+"w_pandora": {
+"name": "위키백과, 판도라 페이퍼스",
+"url": "https://en.wikipedia.org/wiki/Pandora_Papers"
+},
+"w_fahie": {
+"name": "위키백과, 앤드루 파히",
+"url": "https://en.wikipedia.org/wiki/Andrew_Fahie"
+},
+"w_wh": {
+"name": "위키백과, 나탈리오 휘틀리",
+"url": "https://en.wikipedia.org/wiki/Natalio_Wheatley"
+}
+},
+"profiles": {}
+}

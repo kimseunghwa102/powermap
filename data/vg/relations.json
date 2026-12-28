@@ -1,0 +1,80 @@
+{
+ "_doc": "영국령 버진아일랜드 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "mossack",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_panama",
+   "note": "파나마 페이퍼스(2016)의 회사 약 21만 곳 가운데 11만 곳 이상이 BVI 법인"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "trident",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_pandora",
+   "note": "판도라 페이퍼스(2021) 자료를 낸 14개 역외 서비스 회사 중 하나"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "fahie",
+    "person": "앤드루 파히"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_fahie",
+   "note": "2022년 4월 마이애미에서 마약 밀매·자금세탁 공모로 체포. 2024년 미국 법원에서 유죄, 징역 11년 3개월"
+  },
+  {
+   "id": "pt02",
+   "type": "party",
+   "a": {
+    "entity": "wheatley",
+    "person": "나탈리오 휘틀리"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_wh",
+   "note": "총리(2022~)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "uk",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_bvi",
+   "note": "영국 해외영토. 2022년 영국 조사위원회가 통치 실패를 지적"
+  }
+ ]
+}

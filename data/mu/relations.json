@@ -1,0 +1,95 @@
+{
+ "_doc": "모리셔스 재계·정계 관계. 공개 자료(위키백과·보도)로 확인한 것만.",
+ "relations": [
+  {
+   "id": "f01",
+   "type": "family",
+   "a": {
+    "entity": "ramgoolam",
+    "person": "故 시우사구르 람굴람"
+   },
+   "b": {
+    "entity": "ramgoolam",
+    "person": "나빈 람굴람"
+   },
+   "status": "current",
+   "source": "w_nr",
+   "note": "부자. 아버지는 초대 총리, 아들은 총리(1995~2000, 2005~2014, 2024~)"
+  },
+  {
+   "id": "f02",
+   "type": "family",
+   "a": {
+    "entity": "jugnauth",
+    "person": "故 아네루드 주그노트"
+   },
+   "b": {
+    "entity": "jugnauth",
+    "person": "프라빈드 주그노트"
+   },
+   "status": "current",
+   "source": "w_pj",
+   "note": "부자. 2017년 아버지가 아들에게 총리직을 넘김"
+  },
+  {
+   "id": "pt01",
+   "type": "party",
+   "a": {
+    "entity": "ramgoolam",
+    "person": "나빈 람굴람"
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_nr",
+   "note": "총리(2024.11~)"
+  },
+  {
+   "id": "o01",
+   "type": "org",
+   "a": {
+    "entity": "conyers",
+    "person": ""
+   },
+   "b": {
+    "entity": "leaks",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_ml",
+   "note": "2019년 ICIJ 모리셔스 리크스: 아프리카·아시아 투자가 모리셔스 법인을 거쳐 세금을 줄인 구조"
+  },
+  {
+   "id": "o02",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "india",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mu",
+   "note": "인도 외국인 직접투자의 큰 몫이 모리셔스를 거쳐 들어감(2016년 조약 개정 전까지)"
+  },
+  {
+   "id": "o03",
+   "type": "org",
+   "a": {
+    "entity": "state",
+    "person": ""
+   },
+   "b": {
+    "entity": "govt",
+    "person": ""
+   },
+   "status": "current",
+   "source": "w_mt",
+   "note": "국가가 모리셔스 텔레콤 지분 다수를 보유"
+  }
+ ]
+}

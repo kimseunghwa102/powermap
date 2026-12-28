@@ -1,0 +1,14 @@
+{
+"_doc": "인물 파일(공개 경영·공직 정보만).",
+"sources": {
+"w_gg": {
+"name": "위키백과, 건지 경제",
+"url": "https://en.wikipedia.org/wiki/Economy_of_Guernsey"
+},
+"w_tise": {
+"name": "위키백과, TISE",
+"url": "https://en.wikipedia.org/wiki/The_International_Stock_Exchange"
+}
+},
+"profiles": {}
+}

@@ -1,0 +1,66 @@
+{
+"_doc": "리히텐슈타인 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 5
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "princely",
+"rank": 1,
+"name": "대공 가문(LGT)",
+"owner": "한스아담 2세",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "state",
+"rank": 2,
+"name": "국가",
+"owner": "리히텐슈타인 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "vp",
+"rank": 3,
+"name": "VP 은행",
+"owner": "VP 은행",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "hilti",
+"rank": 4,
+"name": "힐티 가문 신탁",
+"owner": "마르틴 힐티 가문 신탁",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "건설·기계",
+"cap": null
+},
+{
+"id": "ivoclar",
+"rank": 5,
+"name": "이보클라 가문",
+"owner": "이보클라 소유 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "바이오·제약",
+"cap": null
+}
+]
+}

@@ -1,0 +1,68 @@
+{
+ "_doc": "모나코 정치 가문·정치 기구. 기업집단은 groups2026.json.",
+ "sectors": {
+  "전자": "#2f5fd0",
+  "에너지·화학": "#d9822b",
+  "철강·소재": "#5b6b7a",
+  "자동차·기계": "#c0392b",
+  "건설": "#8e6c3a",
+  "식품·소비재": "#2e9e6b",
+  "유통·물류": "#17a2b8",
+  "운송·항공": "#7d4fb3",
+  "금융": "#b8860b",
+  "미디어": "#d63384",
+  "기타": "#8a8f98",
+  "정관계": "#9b8cff",
+  "종교계": "#c9a227",
+  "역외 자금": "#b46cff"
+ },
+ "entities": [
+  {
+   "id": "govt",
+   "name": "공국 정부",
+   "kind": "family",
+   "sector": "당·국가",
+   "count": null,
+   "note": "모나코 정부",
+   "pol": true,
+   "party": true
+  },
+  {
+   "id": "grimaldi",
+   "name": "그리말디 가문",
+   "kind": "family",
+   "sector": "정관계",
+   "count": null,
+   "note": "모나코 대공 가문(1297~)",
+   "pol": true
+  },
+  {
+   "id": "leaks",
+   "name": "역외 유출 문서(ICIJ)",
+   "kind": "family",
+   "sector": "재계",
+   "count": null,
+   "note": "파나마·판도라 페이퍼스",
+   "pol": true
+  },
+  {
+   "id": "icij_leaks",
+   "name": "역외 유출 문서(파나마·파라다이스·판도라 페이퍼스)",
+   "kind": "family",
+   "sector": "역외 자금",
+   "count": null,
+   "offadd": true,
+   "note": "국제탐사보도언론인협회(ICIJ)가 2016~2021년 공개한 조세회피처 법률·회계 회사 유출 문서. 이 나라에서 이름이 나온 공인·기업을 이었어요. 역외회사를 가진 것 자체는 불법이 아니고, 문서에 이름이 나왔다고 잘못을 했다는 뜻도 아니에요."
+  },
+  {
+   "id": "offp_unaoil",
+   "name": "Unaoil",
+   "kind": "family",
+   "sector": "기타",
+   "count": null,
+   "offadd": true,
+   "pol": false,
+   "note": "기업·기관. Monaco based energy company"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+"_doc": "버뮤다 기업집단. 정부 지정 명단이 없어 지배 가문, 국가, 외국 모회사 기준으로 묶음. 순위=상장 계열사 시가총액 합계.",
+"asOf": "2026-12-28",
+"totals": {
+"groups": 6
+},
+"sources": [],
+"extraSectors": {},
+"groups": [
+{
+"id": "state",
+"rank": 1,
+"name": "버뮤다 자치정부",
+"owner": "버뮤다 정부",
+"ownerCorp": true,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "appleby",
+"rank": 2,
+"name": "애플비",
+"owner": "애플비",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "conyers",
+"rank": 3,
+"name": "코니어스",
+"owner": "코니어스",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "금융",
+"cap": null
+},
+{
+"id": "bacardi",
+"rank": 4,
+"name": "바카디 가문",
+"owner": "바카디 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "소비재·식품",
+"cap": null
+},
+{
+"id": "keswick",
+"rank": 5,
+"name": "케직 가문(자딘)",
+"owner": "케직 가문",
+"ownerCorp": false,
+"affiliates": 1,
+"assets": null,
+"sector": "지주·종합",
+"cap": null
+},
+{
+"id": "reins",
+"rank": 6,
+"name": "재보험 법인",
+"owner": "버뮤다 재보험사",
+"ownerCorp": false,
+"affiliates": 3,
+"assets": null,
+"sector": "금융",
+"cap": null
+}
+]
+}
