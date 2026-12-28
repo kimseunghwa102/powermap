@@ -20,6 +20,24 @@
    }
   },
   {
+   "id": "world",
+   "name": "전 세계 통합",
+   "status": "ready",
+   "data": "data/world/",
+   "title": "세계 경제는 누가 어디서 만나 쥐고 있을까",
+   "iso3": "WLD",
+   "en": "WORLD (ALL COUNTRIES)",
+   "lat": 46.8,
+   "lon": 9.84,
+   "capital": "다보스",
+   "n": {
+    "co": 609,
+    "stk": 0,
+    "rel": 333,
+    "mar": 47
+   }
+  },
+  {
    "id": "jp",
    "name": "일본",
    "status": "ready",
