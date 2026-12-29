@@ -409,6 +409,27 @@ body.gate #gate{display:block}body.gate{overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){.lsw-p,#lswx,#lswx div,#lswt{transition:none}}
 </style>
+<style>
+#hits .pm-forum small,#gate #ghits .pm-forum small{white-space:normal;line-height:1.5;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;flex-basis:100%}
+#hits .pm-forum small{color:var(--mute);font-size:12px}
+#hits .pm-forum b,#gate #ghits .pm-forum b{white-space:normal;overflow-wrap:anywhere}
+.pm-forum-title{font-size:11px;font-weight:700;color:#18956b;padding:8px 10px}
+#gate .pm-forum-title{color:#81e5bb}.pm-forum-profile{margin-top:15px}.pm-forum-profile a{display:block;text-decoration:none;margin:6px 0}.pm-forum-profile small{display:block;color:var(--mute);font-size:12px;line-height:1.5}
+</style>
+<script>
+window.PMForumIndex=(function(){
+ let ready=null,DB=null;
+ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const key=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/[\s\p{M}.,-]/gu,'');
+ const href=id=>'./forums.html?person='+encodeURIComponent(id);
+ function load(){if(DB)return Promise.resolve(DB);if(!ready)ready=fetch('./data/world/forum-person-search-v13.json').then(r=>{if(!r.ok)throw Error('forum search '+r.status);return r.json()}).then(d=>{DB=d;d.lookup=d.rows.map(r=>({r,keys:[r[1],...r[2]].map(key)}));return d}).catch(e=>{ready=null;throw e});return ready}
+ function find(q,exact=false){const k=key(q);if(!k||!DB)return[];return DB.lookup.map(x=>({r:x.r,rank:x.keys.includes(k)?0:exact?99:x.keys.some(n=>n.startsWith(k))?1:k.length>=2&&x.keys.some(n=>n.includes(k))?2:99})).filter(x=>x.rank<99).sort((a,b)=>a.rank-b.rank||b.r[3].length-a.r[3].length).map(x=>x.r)}
+ const names=r=>r[3].map(i=>DB.organizations[i]).filter(Boolean);
+ const summary=(r,max=5)=>{const a=names(r);return a.slice(0,max).join(' · ')+(a.length>max?' 외 '+(a.length-max)+'곳':'')};
+ function render(input,out,gate){const q=input.value.trim();if(!q)return;load().then(()=>{if(!out.isConnected||input.value.trim()!==q)return;out.querySelectorAll('[data-pm-forum]').forEach(x=>x.remove());const a=find(q).slice(0,10);if(!a.length)return;const hint=out.querySelector('.hint');if(hint)hint.remove();const items='<li class="pm-forum-title" data-pm-forum>포럼·단체 기록 (별도 인물 데이터)</li>'+a.map(r=>'<li class="pm-forum" data-pm-forum><button type="button" '+(gate?'role="option" ':'')+'data-forum="'+esc(r[0])+'">'+(gate?'<span class="cc">FORUM</span><span class="ty p">인물</span>':'<span class="badge">포럼 인물</span>')+'<b>'+esc(r[1])+'</b><small>관련 '+r[3].length+'곳 · '+esc(summary(r,999))+'</small></button></li>').join('');out.insertAdjacentHTML('afterbegin',items)}).catch(()=>{})}
+ function profile(host,name){load().then(()=>{if(!host.isConnected)return;const a=find(name,true);if(!a.length){host.innerHTML='<h3>포럼·단체 기록</h3><small>현재 포럼 데이터에 정확히 일치하는 이름이 없습니다.</small><a href="./forums.html?q='+encodeURIComponent(name)+'">포럼 전체 검색 ↗</a>';return}host.innerHTML='<h3>관련 포럼·단체 기록</h3><small>별도의 포럼 명단에서 같은 이름으로 확인한 기록입니다. 동일 인물 여부와 역할은 출처로 확인하세요.</small>'+a.map(r=>'<a href="'+href(r[0])+'"><b>'+esc(r[1])+' · '+r[3].length+'곳 ↗</b><small>'+esc(names(r).join(' · '))+'</small></a>').join('')}).catch(()=>{if(host.isConnected)host.innerHTML='<h3>포럼·단체 기록</h3><a href="./forums.html?q='+encodeURIComponent(name)+'">포럼 검색 ↗</a>'})}
+ return {load,render,profile,href,find,summary};
+})();</script>
 <style>#cc{max-width:min(42vw,220px);text-overflow:ellipsis;overflow:hidden;white-space:nowrap}@media(max-width:600px){#cc{max-width:32vw}}</style>
 <style id="wgcss">#v-globe.on{display:block;animation:none}
 #wg{position:relative;height:calc(100vh - 52px);height:calc(100dvh - 52px);min-height:520px;overflow:hidden;background:radial-gradient(ellipse at 45% 50%,#03140d 0%,#010604 70%);font-family:ui-monospace,Menlo,monospace;color:#bff7da}
@@ -527,7 +548,7 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
  <div class="hud tl"><div class="ttl">파워맵<small>GLOBAL POWER NETWORK · ORBITAL VIEW</small></div></div>
  <div class="hud tr"><div>UPLINK <span class="blink">●</span> <span id="gclk">--:--:--</span> UTC</div><div class="dim">ORBIT ALT 35,786 KM · GEO</div><div>SIGNAL<span class="bar"><i></i></span></div><div class="dim" id="gcur">CURSOR ---.-- / ---.--</div><div class="glang">LANG <select id="glang" aria-label="언어"></select></div></div>
  <div class="boot" id="gboot"></div>
- <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="모든 나라 기업·그룹·인물 검색" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
+ <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="기업·그룹·인물·포럼 기록 검색" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
  <div class="hud bl"><div class="dim">대상을 끌어서 돌리고, 나라를 누르면 조준해요</div><div class="dim">DRAG · ROTATE ＋ TAP · LOCK ＋ ENTER</div></div>
  <div class="list" id="glist" role="listbox" aria-label="나라 목록"><h3><span>TARGETS</span><span id="gcnt"></span></h3></div>
  <div class="lock" id="glock" aria-live="polite"><div class="rd"><span class="amb">● LOCK ACQUIRED</span><b id="glname"></b><span class="dim" id="glsub"></span></div><button class="go" id="ggo">진입 ▸</button></div>
@@ -582,7 +603,7 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
 </div>
 <aside>
   <div class="top">
-    <div class="sbox"><input id="q" type="search" placeholder="기업·그룹·인물 검색" autocomplete="off" aria-label="검색"><kbd>/</kbd></div>
+    <div class="sbox"><input id="q" type="search" placeholder="기업·그룹·인물·포럼 기록 검색" autocomplete="off" aria-label="검색"><kbd>/</kbd></div>
     <ul id="hits" style="list-style:none;padding:0"></ul>
     <div class="tabs" role="tablist">
       <button role="tab" id="tF" aria-selected="true" data-p="pF">정보</button>
@@ -883,6 +904,7 @@ function file(){
     (p.cos.length?'<h3>재산 원천 기업</h3>'+p.cos.map(x=>{const q=comp[x];return `<button class="lnk" data-id="${esc(x)}"><i class="sw" style="background:${col(q)}"></i><b>${esc(q.name)}</b><span class="w" style="margin-left:auto">${esc(q.mcap)}</span></button>`}).join(''):'')+
     stkHTML(p.id,null)+(p.rels.length?'<h3>혼인·혈연·직책 링크</h3>'+p.rels.map(r=>{const ot=r.a.pid===p.id?r.b:r.a,t=rT(r);return `<button class="lnk" data-id="${esc(ot.pid)}"><span class="badge ${r.status==='divorced'?'d':(t==='marriage'?'g':'ok')}">${r.status==='divorced'?'이혼':TL[t]}</span><b>${esc(PN(ot))}</b>${embHTML(byId[ot.entity])}${r.uncertain?'<span class="badge">판독 불확실</span>':''}${r.note?`<small style="flex-basis:100%">${esc(r.note)}</small>`:''}</button>`}).join(''):'')+
     srcLine([f.src,...(f.wealth||[]).map(x=>x.src),PR[p.id]&&!f.src&&!f.wealth?'press':null],p.forbes&&!fw?[FS]:[])+'<div class="src">'+(LANG!=='ko'?tp('holdNote'):'보유 주식은 공시된 주요 상장사만 적었고 지분율은 생략했어요. 주소·사생활 정보는 담지 않아요.')+'</div>';
+    const forumProfile=document.createElement('section');forumProfile.className='pm-forum-profile';forumProfile.innerHTML='<small>포럼 기록을 불러오는 중…</small>';c.appendChild(forumProfile);PMForumIndex.profile(forumProfile,p.name);
     $('photoDel')&&($('photoDel').onclick=()=>{delete MY[sel];saveMy();setPhotos();file()});
   }
   c.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const id=b.dataset.id;pick(id);focus(id)});
@@ -915,7 +937,7 @@ $('go').onclick=()=>{
   out.innerHTML=`<p style="margin:14px 0 4px"><span class="w">${p.length-1}다리</span> 건너 이어져요</p>`+chainHTML(p);
 };
 let QA=null;function qAlt(){if(QA)return;QA={};fetch('data/search.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{for(const r of d.rows||[])if(r[4])QA[r[0]+'|'+r[1]]=r[4].toLowerCase();const el=$('q');if(el.value.trim())el.dispatchEvent(new Event('input'))}).catch(()=>{QA=null})}
-$('q').addEventListener('focus',qAlt);
+$('q').addEventListener('focus',()=>{qAlt();PMForumIndex.load().catch(()=>{})});
 $('q').oninput=e=>{
   const q=e.target.value.trim(),out=$('hits');if(!q){out.innerHTML='';return}
   qAlt();const ql=q.toLowerCase(),cid=(CUR&&CUR.id)||'',M=(x,...f)=>f.filter(Boolean).join(' ').toLowerCase().includes(ql)||(QA&&(QA[cid+'|'+x.id]||'').includes(ql));
@@ -923,9 +945,9 @@ $('q').oninput=e=>{
     ...Object.values(byId).filter(x=>M(x,x.name,x.aka)&&(x.deg||x.g26)).map(x=>({id:x.id,h:embHTML(x)+(x.g26?`<small>${esc(SITE.rankBadge||'재계')} ${x.rank}위 · ${esc(x.owner)}</small>`:'')})),
     ...Object.values(HN).filter(x=>M(x,x.name)).map(x=>({id:x.id,h:`<span class="badge">${({holdco:'비상장',foundation:'재단',public:'공공'})[x.kind]}</span><b>${esc(x.name)}</b><small>지분 ${(OUT[x.id]||[]).length}곳</small>`})),
     ...Object.values(people).filter(x=>M(x,x.name)).map(x=>({id:x.id,h:`<span class="badge">인물</span><b>${esc(x.name)}</b><small>${esc(orgOf(x.org).name)}${PR[x.id]?.role?' · '+esc(PR[x.id].role):''}</small>`}))].slice(0,24);
-  out.innerHTML=hs.map(h=>`<li><button data-id="${esc(h.id)}">${h.h}</button></li>`).join('')||'<li class="hint" style="padding:8px">찾는 이름이 없어요</li>';
+  out.innerHTML=hs.map(h=>`<li><button data-id="${esc(h.id)}">${h.h}</button></li>`).join('')||'<li class="hint" style="padding:8px">찾는 이름이 없어요</li>';PMForumIndex.render($('q'),out,false);
 };
-$('hits').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;$('hits').innerHTML='';$('q').value='';pick(id);focus(id)};
+$('hits').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.forum){location.href=PMForumIndex.href(b.dataset.forum);return}const id=b.dataset.id;$('hits').innerHTML='';$('q').value='';pick(id);focus(id)};
 document.addEventListener('keydown',e=>{const t=e.target,typing=/INPUT|TEXTAREA|SELECT/.test(t.tagName);
   if(e.key==='/'&&!typing&&location.hash==='#map'){e.preventDefault();$('q').focus();return}
   if(e.key==='Escape'){if(t.id==='q'){$('q').value='';$('hits').innerHTML='';$('q').blur();return}if(path)clearPath();if(sel)pick(null)}});
@@ -1253,18 +1275,18 @@ function sxFind(q){q=q.trim().toLowerCase();if(!q||!SX)return[];const ex=[],st=[
 function sxShow(){const q=$g('gq').value,ul=$g('ghits');if(!q.trim()){ul.innerHTML='';return}
  if(!SX){ul.innerHTML='<li class="hint">검색 목록을 불러오는 중…</li>';sxLoad().then(sxShow);return}
  const hs=sxFind(q),nm=cc=>{const c=LIST.find(x=>x.id===cc);return c?c.iso3:cc.toUpperCase()};
- ul.innerHTML=hs.map((x,i)=>`<li><button role="option" data-i="${i}"><span class="cc">${E(nm(x.cc))}</span><span class="ty ${x.t}">${TY[x.t]}</span><b>${E(sxn(x))}</b><small>${E(PMI.ln(x.cc,x.s))}${x.a?' · '+E(x.a.slice(0,60)):''}</small></button></li>`).join('')||'<li class="hint">찾는 이름이 없어요</li>';ul._hs=hs}
+ ul.innerHTML=hs.map((x,i)=>`<li><button role="option" data-i="${i}"><span class="cc">${E(nm(x.cc))}</span><span class="ty ${x.t}">${TY[x.t]}</span><b>${E(sxn(x))}</b><small>${E(PMI.ln(x.cc,x.s))}${x.a?' · '+E(x.a.slice(0,60)):''}</small></button></li>`).join('')||'<li class="hint">찾는 이름이 없어요</li>';ul._hs=hs;PMForumIndex.render($g('gq'),ul,true)}
 function sxGo(x){if(!x)return;if(window.PM_go){PM_go(x);return}try{sessionStorage.setItem('pm-open',x.id)}catch(e){}$g('ghits').innerHTML='';$g('gq').blur();
  if(sel===x.cc&&lockA>=.9){enter(x.cc);return}aim(x.cc);setTimeout(()=>enter(x.cc),RM?0:950)}
 function openPending(){let id=null;try{id=sessionStorage.getItem('pm-open');sessionStorage.removeItem('pm-open')}catch(e){}if(!id)return;const t=performance.now();
  const tr=()=>{const ok=typeof window.__has==='function'&&window.__has(id);
   if(ok&&typeof openMap==='function'){openMap(id);return}if(performance.now()-t<15000)setTimeout(tr,200)};setTimeout(tr,RM?0:700)}
-$g('gq').addEventListener('focus',()=>sxLoad());$g('gq').addEventListener('input',sxShow);
-$g('ghits').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sxGo($g('ghits')._hs[+b.dataset.i])});
+$g('gq').addEventListener('focus',()=>{sxLoad();PMForumIndex.load().catch(()=>{})});$g('gq').addEventListener('input',sxShow);
+$g('ghits').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.forum){location.href=PMForumIndex.href(b.dataset.forum);return}sxGo($g('ghits')._hs[+b.dataset.i])});
 $g('gq').addEventListener('keydown',e=>{const bs=[...$g('ghits').querySelectorAll('button')];if(e.key==='Escape'){$g('gq').value='';$g('ghits').innerHTML='';$g('gq').blur();return}
  if(!bs.length)return;let i=bs.findIndex(b=>b.classList.contains('kb'));
  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();bs.forEach(b=>b.classList.remove('kb'));i=e.key==='ArrowDown'?Math.min(bs.length-1,i+1):Math.max(0,i-1);bs[i].classList.add('kb');bs[i].scrollIntoView({block:'nearest'})}
- else if(e.key==='Enter'){e.preventDefault();sxGo($g('ghits')._hs[+(bs[i]||bs[0]).dataset.i])}});
+ else if(e.key==='Enter'){e.preventDefault();(bs[i]||bs[0]).click()}});
 /* 나라 화면 → 관제 화면: 들어온 순서를 거꾸로 */
 function exitTo(){if(run)return;const c=LIST.find(x=>x.id===BOOT);if(RM||!c){open();return}
  document.body.classList.add('warpin');
