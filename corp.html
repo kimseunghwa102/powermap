@@ -1,0 +1,126 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>파워맵 · 기업 관계지도</title><meta name="description" content="나라별 공시 지분과 공개 자료로 본 기업 간 지분·합작·공급·제휴 관계지도">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com"><link rel="preload" as="fetch" href="data/corp/corp.json" crossorigin>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{background:#030b08;color:#dff5ea;font:14px/1.5 system-ui,-apple-system,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;display:flex;flex-direction:column}
+a{color:#7fe8bd}button,select,input{font:inherit;color:inherit}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid #1d3a30;background:#04110c}
+header .bk{color:#7fe8bd;text-decoration:none;border:1px solid #2b5545;border-radius:8px;padding:6px 10px;white-space:nowrap}
+header h1{margin:0;font-size:18px;letter-spacing:-.02em}header h1 small{display:block;font:500 10px ui-monospace,Menlo,monospace;letter-spacing:.18em;color:#55c896}
+#stats{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}#stats span{background:#0a1f18;border:1px solid #1f4134;border-radius:8px;padding:4px 9px;font-size:12px;color:#9cc7b5}#stats b{color:#8ff3c4;font-variant-numeric:tabular-nums;margin-right:3px}
+#bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:8px 16px;border-bottom:1px solid #16302a;background:#04100c}
+select,input[type=search]{background:#0b1f19;border:1px solid #2a4c40;border-radius:9px;padding:8px 10px;min-height:40px}input[type=search]{flex:1;min-width:150px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#0b1f19;border:1px solid #2a4c40;border-radius:20px;padding:6px 11px;cursor:pointer;min-height:36px;user-select:none}.chip i{width:10px;height:10px;border-radius:50%}.chip.off{opacity:.38}
+#wrap{flex:1;display:flex;min-height:0;position:relative}#g{flex:1;min-width:0;position:relative}svg{width:100%;height:100%;display:block;touch-action:none}
+#hint{position:absolute;left:12px;bottom:10px;color:#6fa892;font-size:12px;pointer-events:none;max-width:70%}
+#hits{position:absolute;z-index:5;left:16px;right:16px;top:0;list-style:none;margin:0;padding:0;background:#071a14;border:1px solid #2a4c40;border-radius:10px;max-height:50vh;overflow:auto;display:none}#hits.on{display:block}#hits button{display:flex;gap:8px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #12302a;padding:10px 12px;cursor:pointer}#hits button:hover,#hits button.kb{background:#123a2e}#hits small{color:#8ab3a3;margin-left:auto}
+aside{width:360px;max-width:42vw;border-left:1px solid #1d3a30;background:#05130e;overflow:auto;padding:14px 16px 40px}
+aside h2{margin:2px 0 2px;font-size:19px}aside h3{margin:16px 0 6px;font-size:13px;color:#7fe8bd;letter-spacing:.04em}aside .sub{color:#8ab3a3;font-size:12px}
+.rel{display:block;width:100%;text-align:left;background:#0a1d17;border:1px solid #183a2f;border-radius:9px;padding:8px 10px;margin:5px 0;cursor:pointer}.rel:hover{border-color:#3fae82}.rel b{font-weight:600}.rel small{display:block;color:#8ab3a3;font-size:12px}
+.tag{display:inline-block;font-size:11px;border-radius:5px;padding:1px 6px;margin-right:6px;color:#031109;font-weight:700}
+.btn{display:inline-block;background:#103328;border:1px solid #3a8a68;border-radius:9px;padding:8px 12px;margin:8px 8px 0 0;color:#aef5d2;text-decoration:none;cursor:pointer}
+.note{color:#7b9e90;font-size:12px;margin-top:18px;border-top:1px solid #16302a;padding-top:10px}
+#xclose{display:none}
+.lbl{font-size:10px;fill:#cfeee0;paint-order:stroke;stroke:#030b08;stroke-width:3px;pointer-events:none}
+@media(max-width:760px){aside{position:absolute;left:0;right:0;bottom:0;width:auto;max-width:none;max-height:56%;border-left:0;border-top:1px solid #2a4c40;border-radius:16px 16px 0 0;transform:translateY(105%);transition:transform .25s;z-index:6;padding-bottom:calc(30px + env(safe-area-inset-bottom))}aside.on{transform:none}#xclose{display:block;position:sticky;top:0;margin-left:auto;background:#0b1f19;border:1px solid #2a4c40;border-radius:8px;padding:6px 10px}#stats{margin-left:0}header h1{font-size:16px}}
+@media(prefers-reduced-motion:reduce){aside{transition:none}}
+</style></head><body>
+<header><a class="bk" href="./index.html#map" data-t="← 파워맵">← 파워맵</a><h1><span data-t="기업 관계지도">기업 관계지도</span><small>CORPORATE LINK MAP</small></h1><div id="stats"></div></header>
+<div id="bar">
+ <select id="scope" aria-label="범위"></select>
+ <input id="q" type="search" placeholder="회사 찾기" autocomplete="off" aria-label="회사 찾기">
+ <select id="minp" aria-label="최소 지분"><option value="0">지분 전체</option><option value="5">5% 이상</option><option value="10">10% 이상</option><option value="20">20% 이상</option><option value="50">50% 이상</option></select>
+ <span id="types"></span>
+</div>
+<div id="wrap"><div id="g"><ul id="hits"></ul><svg id="svg" aria-label="기업 관계지도"></svg><div id="hint"></div></div><aside id="side"><button id="xclose" data-t="닫기">닫기</button><div id="pn"></div></aside></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+(()=>{
+let LANG='ko';try{const q=new URLSearchParams(location.search).get('lang');LANG=q||localStorage.getItem('pm-lang')||'ko'}catch(e){}
+const KO=LANG==='ko';
+const EN={'← 파워맵':'← PowerMap','기업 관계지도':'Corporate link map','닫기':'Close','회사 찾기':'Find a company','지분 전체':'All stakes','5% 이상':'5%+','10% 이상':'10%+','20% 이상':'20%+','50% 이상':'50%+',
+'나라 사이 연결':'Cross-border links','회사·기관':'companies & bodies','연결':'links','나라 사이':'cross-border','상호출자':'cross-holdings','순환출자':'circular','지분 출자':'Stake','합작':'Joint venture','공급':'Supply','제휴':'Alliance',
+'주주(이 회사 지분을 가진 곳)':'Shareholders','출자(이 회사가 지분을 가진 곳)':'Holdings','합작·공급·제휴':'JVs, supply & alliances','이 회사 중심으로 보기':'Center on this company','나라 지도에서 보기':'Open country map','출처':'Source','기준':'as of',
+'회사를 누르면 연결이 보여요. 끌어서 옮기고, 두 손가락이나 휠로 확대해요.':'Tap a company to see its links. Drag to move, pinch or scroll to zoom.','찾는 회사가 없어요':'No match','시가총액':'Market cap','중심':'Focus',
+'이 범위의 상호출자':'Cross-holdings here','이 범위의 순환출자':'Circular holdings here','지도 밖 회사·기관':'Outside the map','국가·공공기관':'State or public body','지주회사·재단':'Holding company or foundation',
+'안내':'About','지분은 나라별 공시 자료(각 나라 파워맵과 같은 출처)이고, 사람이 가진 지분은 뺐어요. 합작·공급·제휴는 위키백과 등 공개 자료로 확인한 주요 연결만 넣었어요. 지분이 있다고 지배하거나 경영한다는 뜻은 아니에요.':'Stakes come from each country\'s filings (same sources as the country maps); stakes held by people are left out. Joint ventures, supply and alliances are major links confirmed in public sources such as Wikipedia. A stake does not by itself mean control.'};
+const T=s=>KO?s:(EN[s]||s);
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));$('q').placeholder=T('회사 찾기');[...$('minp').options].forEach(o=>o.textContent=T(o.textContent));document.documentElement.lang=KO?'ko':'en';
+function $(i){return document.getElementById(i)}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TY={stake:['지분 출자','#3fd3a0'],cross:['상호출자','#ffb347'],jv:['합작','#c49bff'],supply:['공급','#5fb4ff'],ally:['제휴','#a9b8b1']};
+let D,N={},E=[],ON=new Set(Object.keys(TY)),scope='x',minp=0,sel=null,focusId=null,sim,zoomer;
+fetch('data/corp/corp.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.nodes.forEach(n=>N[n[0]]={id:n[0],cc:n[1],ko:n[2],en:n[3],usd:n[4],g:n[5],ind:n[6],k:n[7],out:[],inn:[]});
+ E=d.edges.map(e=>({a:e[0],b:e[1],t:e[2],p:e[3],asof:e[4],s:e[5],note:e[6],cur:e[7]}));E.forEach(e=>{N[e.a].out.push(e);N[e.b].inn.push(e)});
+ const st=d.stats;$('stats').innerHTML=[[st.nodes,'회사·기관'],[st.edges,'연결'],[st.xborder,'나라 사이'],[st.cross,'상호출자'],[st.cycles,'순환출자']].map(x=>`<span><b>${x[0].toLocaleString()}</b>${T(x[1])}</span>`).join('');
+ const cnt={};E.forEach(e=>{const a=N[e.a].cc,b=N[e.b].cc;if(a===b&&a!=='x')cnt[a]=(cnt[a]||0)+1});
+ $('scope').innerHTML=`<option value="x">${T('나라 사이 연결')} (${st.xborder})</option>`+Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).map(c=>`<option value="${c}">${esc(cname(c))} (${cnt[c]})</option>`).join('');
+ $('types').innerHTML=Object.entries(TY).map(([k,v])=>`<span class="chip" data-ty="${k}" role="button" tabindex="0" aria-pressed="true"><i style="background:${v[1]}"></i>${T(v[0])}</span>`).join(' ');
+ const P=new URLSearchParams(location.search);if(P.get('cc')&&cnt[P.get('cc')]){scope=P.get('cc');$('scope').value=scope}
+ if(P.get('id')&&N[P.get('id')]){focusId=sel=P.get('id');scope='f'}
+ draw();panel()}).catch(e=>{$('hint').textContent='데이터를 불러오지 못했어요. 새로고침해 주세요.'});
+const cname=c=>c==='x'?T('지도 밖 회사·기관'):(D.countries[c]?(KO?D.countries[c][0]:(D.countries[c][1]||c)):c);
+const nm=n=>KO?n.ko:(n.en||n.ko);
+const usd=v=>{if(v==null)return'';const u=v*1e8;try{return new Intl.NumberFormat(KO?'ko-KR':'en',{style:'currency',currency:'USD',notation:'compact',maximumFractionDigits:1}).format(u)}catch(e){return'$'+Math.round(u/1e9)+'B'}};
+const pal=d3.schemeTableau10.concat(d3.schemeSet2);const hc=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return pal[Math.abs(h)%pal.length]};
+const col=n=>n.k==='x'?'#5a6f68':scope==='x'||scope==='f'?hc(n.cc):(n.g?hc(n.g):(n.k==='p'?'#e7c86b':'#6f8f84'));
+const rad=n=>n.usd?3.5+Math.sqrt(n.usd)/11:(n.k==='p'?6:n.k==='x'?6:4);
+function pick(){const ok=e=>ON.has(e.t)&&(e.p==null||e.t!=='stake'&&e.t!=='cross'||e.p>=minp);
+ if(scope==='f'){const s=new Set([focusId]);E.forEach(e=>{if(ok(e)&&(e.a===focusId||e.b===focusId)){s.add(e.a);s.add(e.b)}});return E.filter(e=>ok(e)&&s.has(e.a)&&s.has(e.b))}
+ if(scope==='x')return E.filter(e=>ok(e)&&(N[e.a].cc!==N[e.b].cc||e.cur));
+ return E.filter(e=>ok(e)&&N[e.a].cc===scope&&N[e.b].cc===scope)}
+function draw(){const svg=d3.select('#svg');svg.selectAll('*').remove();const W=$('g').clientWidth,H=$('g').clientHeight;
+ const es=pick(),ids=new Set();es.forEach(e=>{ids.add(e.a);ids.add(e.b)});if(focusId)ids.add(focusId);
+ const nodes=[...ids].map(i=>Object.assign(N[i],{x:N[i].x??W/2+(Math.random()-.5)*W*.6,y:N[i].y??H/2+(Math.random()-.5)*H*.6}));
+ const links=es.map(e=>({...e,source:N[e.a],target:N[e.b]}));
+ const defs=svg.append('defs');Object.entries(TY).forEach(([k,v])=>defs.append('marker').attr('id','m'+k).attr('viewBox','0 -4 8 8').attr('refX',8).attr('markerWidth',6).attr('markerHeight',6).attr('orient','auto').append('path').attr('d','M0,-4L8,0L0,4').attr('fill',v[1]));
+ const g=svg.append('g');zoomer=d3.zoom().scaleExtent([.15,6]).on('zoom',ev=>{g.attr('transform',ev.transform);lb.style('display',d=>ev.transform.k>1.6||d.big||d.hot?null:'none')});svg.call(zoomer).on('dblclick.zoom',null);
+ svg.on('click',ev=>{if(ev.target===svg.node()){sel=null;paint();panel()}});
+ const L=g.append('g').selectAll('line').data(links).join('line').attr('stroke',d=>TY[d.t][1]).attr('stroke-opacity',.55).attr('stroke-width',d=>d.p?Math.min(1+d.p/12,5):1.4).attr('stroke-dasharray',d=>d.t==='ally'?'4 3':d.t==='supply'?'6 2':null).attr('marker-end',d=>d.t==='ally'||d.t==='cross'?null:`url(#m${d.t})`);
+ const C=g.append('g').selectAll('circle').data(nodes).join('circle').attr('r',rad).attr('fill',d=>d.k==='x'?'#0c1c17':col(d)).attr('stroke',d=>d.k==='x'?'#8fb3a5':d.k==='p'?'#ffe39a':'#031009').attr('stroke-width',d=>d.k==='x'||d.k==='p'?1.6:1).attr('stroke-dasharray',d=>d.k==='p'?'2 2':null).style('cursor','pointer')
+  .on('click',(ev,d)=>{ev.stopPropagation();sel=d.id;paint();panel()}).call(d3.drag().on('start',(ev,d)=>{if(!ev.active)sim.alphaTarget(.2).restart();d.fx=d.x;d.fy=d.y}).on('drag',(ev,d)=>{d.fx=ev.x;d.fy=ev.y}).on('end',(ev,d)=>{if(!ev.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
+ C.append('title').text(d=>nm(d));
+ nodes.forEach(n=>n.big=rad(n)>9||nodes.length<90);
+ const lb=g.append('g').selectAll('text').data(nodes).join('text').attr('class','lbl').attr('dy',d=>-rad(d)-3).attr('text-anchor','middle').text(d=>nm(d).replace(/\(.*?\)/g,'').slice(0,18)).style('display',d=>d.big?null:'none');
+ const n=nodes.length;sim=d3.forceSimulation(nodes).force('l',d3.forceLink(links).distance(d=>scope==='x'?60:38).strength(.5)).force('c',d3.forceManyBody().strength(n>400?-28:-70)).force('x',d3.forceX(W/2).strength(.04)).force('y',d3.forceY(H/2).strength(.05)).force('col',d3.forceCollide(d=>rad(d)+1.5))
+  .alphaDecay(n>400?.05:.03).on('tick',()=>{L.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>{const dx=d.target.x-d.source.x,dy=d.target.y-d.source.y,l=Math.hypot(dx,dy)||1;return d.target.x-dx/l*(rad(d.target)+2)}).attr('y2',d=>{const dx=d.target.x-d.source.x,dy=d.target.y-d.source.y,l=Math.hypot(dx,dy)||1;return d.target.y-dy/l*(rad(d.target)+2)});C.attr('cx',d=>d.x).attr('cy',d=>d.y);lb.attr('x',d=>d.x).attr('y',d=>d.y)});
+ window._p={L,C,lb};paint();
+ $('hint').textContent=nodes.length?T('회사를 누르면 연결이 보여요. 끌어서 옮기고, 두 손가락이나 휠로 확대해요.'):T('찾는 회사가 없어요');
+ if(focusId)setTimeout(()=>center(focusId),900)}
+function paint(){const p=window._p;if(!p)return;const nb=new Set();if(sel){nb.add(sel);p.L.each(d=>{if(d.a===sel||d.b===sel){nb.add(d.a);nb.add(d.b)}})}
+ p.C.attr('opacity',d=>!sel||nb.has(d.id)?1:.15);p.L.attr('stroke-opacity',d=>!sel?.5:(d.a===sel||d.b===sel?.95:.05));p.lb.each(d=>d.hot=sel&&nb.has(d.id)).style('display',d=>d.big||d.hot?null:'none').attr('opacity',d=>!sel||nb.has(d.id)?1:.15)}
+function center(id){const n=N[id];if(!n||n.x==null)return;const W=$('g').clientWidth,H=$('g').clientHeight;d3.select('#svg').transition().duration(600).call(zoomer.transform,d3.zoomIdentity.translate(W/2,H/2).scale(1.6).translate(-n.x,-n.y))}
+const kind=n=>n.k==='p'?T('국가·공공기관'):n.k==='h'||n.k==='f'?T('지주회사·재단'):n.k==='x'?T('지도 밖 회사·기관'):'';
+function relRow(e,other,dir){const o=N[other],src=D.sources[e.s];return `<button class="rel" data-go="${esc(other)}"><span class="tag" style="background:${TY[e.t][1]}">${T(TY[e.t][0])}</span><b>${esc(nm(o))}</b>${e.p!=null?` · <b>${e.p}%</b>`:''}<small>${esc(cname(o.cc))}${e.note?' · '+esc(e.note):''}${e.asof?' · '+esc(e.asof)+(KO?' 기준':''):''}${src&&src[1]?` · <a href="${esc(src[1])}" target="_blank" rel="noopener">${T('출처')}</a>`:''}</small></button>`}
+function panel(){const pn=$('pn');if(!D)return;
+ if(!sel){let h=`<h2>${esc(scope==='f'&&focusId?nm(N[focusId]):scope==='x'?T('나라 사이 연결'):cname(scope))}</h2>`;
+  if(scope!=='x'&&scope!=='f'){const cr=D.cross.filter(p=>N[p[0]].cc===scope),cy=D.cycles.filter(p=>N[p[0]].cc===scope);
+   if(cr.length)h+=`<h3>${T('이 범위의 상호출자')} · ${cr.length}</h3>`+cr.map(p=>`<button class="rel" data-go="${esc(p[0])}"><b>${esc(nm(N[p[0]]))} ⇄ ${esc(nm(N[p[1]]))}</b></button>`).join('');
+   if(cy.length)h+=`<h3>${T('이 범위의 순환출자')} · ${cy.length}</h3>`+cy.map(p=>`<button class="rel" data-go="${esc(p[0])}"><b>${p.map(x=>esc(nm(N[x]))).join(' · ')}</b></button>`).join('')}
+  h+=`<div class="note"><b>${T('안내')}</b><br>${T('지분은 나라별 공시 자료(각 나라 파워맵과 같은 출처)이고, 사람이 가진 지분은 뺐어요. 합작·공급·제휴는 위키백과 등 공개 자료로 확인한 주요 연결만 넣었어요. 지분이 있다고 지배하거나 경영한다는 뜻은 아니에요.')}</div>`;pn.innerHTML=h;$('side').classList.remove('on');return}
+ const n=N[sel],sh=n.inn.filter(e=>e.t==='stake'||e.t==='cross').sort((a,b)=>(b.p||0)-(a.p||0)),ho=n.out.filter(e=>e.t==='stake'||e.t==='cross').sort((a,b)=>(b.p||0)-(a.p||0)),ot=n.out.concat(n.inn).filter(e=>e.t!=='stake'&&e.t!=='cross');
+ let h=`<h2>${esc(nm(n))}</h2><div class="sub">${esc(cname(n.cc))}${!KO||n.en===n.ko?'':' · '+esc(n.en)}${n.ind?' · '+esc(n.ind):''}${kind(n)?' · '+kind(n):''}${n.usd?` · ${T('시가총액')} ${usd(n.usd)}`:''}${n.g&&D.groups[n.g]?' · '+esc(D.groups[n.g]):''}</div>`;
+ h+=`<button class="btn" data-focus="${esc(n.id)}">${T('이 회사 중심으로 보기')}</button>`+(n.cc!=='x'?`<a class="btn" href="./index.html#map" data-cc="${esc(n.cc)}">${T('나라 지도에서 보기')} ↗</a>`:'');
+ if(sh.length)h+=`<h3>${T('주주(이 회사 지분을 가진 곳)')} · ${sh.length}</h3>`+sh.map(e=>relRow(e,e.a)).join('');
+ if(ho.length)h+=`<h3>${T('출자(이 회사가 지분을 가진 곳)')} · ${ho.length}</h3>`+ho.slice(0,200).map(e=>relRow(e,e.b)).join('');
+ if(ot.length)h+=`<h3>${T('합작·공급·제휴')} · ${ot.length}</h3>`+ot.map(e=>relRow(e,e.a===n.id?e.b:e.a)).join('');
+ pn.innerHTML=h;$('side').classList.add('on')}
+$('pn').addEventListener('click',ev=>{if(ev.target.closest('a[target]'))return;const cc=ev.target.closest('[data-cc]');if(cc){try{localStorage.setItem('pm-cc',cc.dataset.cc)}catch(e){}return}
+ const f=ev.target.closest('[data-focus]');if(f){focusId=sel=f.dataset.focus;scope='f';if(!$('scope').querySelector('[value=f]'))$('scope').insertAdjacentHTML('afterbegin',`<option value="f"></option>`);$('scope').querySelector('[value=f]').textContent=T('중심')+': '+nm(N[focusId]);$('scope').value='f';draw();panel();return}
+ const b=ev.target.closest('[data-go]');if(b){const id=b.dataset.go;goTo(id)}});
+function goTo(id){const n=N[id];const vis=window._p&&window._p.C.data().some(d=>d.id===id);if(!vis){if(n.cc!=='x'&&scope!=='f'&&$('scope').querySelector(`[value="${n.cc}"]`)&&(n.inn.concat(n.out).some(e=>N[e.a].cc===N[e.b].cc))){scope=n.cc;$('scope').value=scope}else{focusId=id;scope='f';if(!$('scope').querySelector('[value=f]'))$('scope').insertAdjacentHTML('afterbegin','<option value="f"></option>');$('scope').querySelector('[value=f]').textContent=T('중심')+': '+nm(n);$('scope').value='f'}draw()}sel=id;paint();panel();setTimeout(()=>center(id),vis?0:900)}
+$('xclose').onclick=()=>{sel=null;paint();panel()};
+$('scope').onchange=e=>{scope=e.target.value;sel=null;if(scope!=='f')focusId=null;draw();panel()};
+$('minp').onchange=e=>{minp=+e.target.value;draw()};
+$('types').addEventListener('click',ev=>{const c=ev.target.closest('[data-ty]');if(!c)return;const k=c.dataset.ty;ON.has(k)?ON.delete(k):ON.add(k);c.classList.toggle('off',!ON.has(k));c.setAttribute('aria-pressed',ON.has(k));draw()});
+$('types').addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.target.click()}});
+const key=s=>String(s||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s/g,'');
+$('q').oninput=()=>{const q=key($('q').value),out=$('hits');if(!q||!D){out.classList.remove('on');out.innerHTML='';return}
+ const r=Object.values(N).filter(n=>key(n.ko).includes(q)||key(n.en).includes(q)).sort((a,b)=>(b.usd||0)-(a.usd||0)||(b.inn.length+b.out.length)-(a.inn.length+a.out.length)).slice(0,20);
+ out.innerHTML=r.map(n=>`<li><button data-id="${esc(n.id)}"><b>${esc(nm(n))}</b><small>${esc(cname(n.cc))} · ${n.inn.length+n.out.length}</small></button></li>`).join('')||`<li style="padding:10px">${T('찾는 회사가 없어요')}</li>`;out.classList.add('on')};
+$('hits').onclick=ev=>{const b=ev.target.closest('[data-id]');if(!b)return;$('hits').classList.remove('on');$('q').value='';$('q').blur();goTo(b.dataset.id)};
+$('q').addEventListener('keydown',e=>{const bs=[...$('hits').querySelectorAll('button')];if(!bs.length)return;let i=bs.findIndex(b=>b.classList.contains('kb'));if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();bs.forEach(b=>b.classList.remove('kb'));i=e.key==='ArrowDown'?(i+1)%bs.length:(i<=0?bs.length-1:i-1);bs[i].classList.add('kb')}else if(e.key==='Enter'){e.preventDefault();(bs[i]||bs[0]).click()}else if(e.key==='Escape'){$('hits').classList.remove('on')}});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('q').focus()}});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(D)draw()},300)});
+})();
+</script></body></html>
