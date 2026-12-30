@@ -35,6 +35,7 @@ for cc in CC:
     H=S.get('holders') or {}
     try:PS=json.load(open(f'{D}/{cc}/sources.json'));PS=PS.get('sources',PS)
     except Exception:PS={}
+    if isinstance(PS,list):PS={x.get('id'):x for x in PS if isinstance(x,dict)}
     if S.get('source'):SRC['stk:'+cc]=[S['source'].get('name',''),S['source'].get('url','')]
     for s in S.get('stakes',[]):
         a,b=s.get('from',''),s.get('to','')
