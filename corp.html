@@ -43,19 +43,19 @@ const EN={'← 파워맵':'← PowerMap','기업 관계지도':'Corporate link m
 '주주(이 회사 지분을 가진 곳)':'Shareholders','출자(이 회사가 지분을 가진 곳)':'Holdings','합작·공급·제휴':'JVs, supply & alliances','이 회사 중심으로 보기':'Center on this company','나라 지도에서 보기':'Open country map','출처':'Source','기준':'as of',
 '회사를 누르면 연결이 보여요. 끌어서 옮기고, 두 손가락이나 휠로 확대해요.':'Tap a company to see its links. Drag to move, pinch or scroll to zoom.','찾는 회사가 없어요':'No match','시가총액':'Market cap','중심':'Focus',
 '이 범위의 상호출자':'Cross-holdings here','이 범위의 순환출자':'Circular holdings here','지도 밖 회사·기관':'Outside the map','국가·공공기관':'State or public body','지주회사·재단':'Holding company or foundation',
-'안내':'About','지분은 나라별 공시 자료(각 나라 파워맵과 같은 출처)이고, 사람이 가진 지분은 뺐어요. 합작·공급·제휴는 위키백과 등 공개 자료로 확인한 주요 연결만 넣었어요. 지분이 있다고 지배하거나 경영한다는 뜻은 아니에요.':'Stakes come from each country\'s filings (same sources as the country maps); stakes held by people are left out. Joint ventures, supply and alliances are major links confirmed in public sources such as Wikipedia. A stake does not by itself mean control.'};
+'안내':'About','국가·연기금 지분':'State & pension stakes','지분은 나라별 공시 자료(각 나라 파워맵과 같은 출처)이고, 사람이 가진 지분은 뺐어요. 합작·공급·제휴는 위키백과 등 공개 자료로 확인한 주요 연결만 넣었어요. 지분이 있다고 지배하거나 경영한다는 뜻은 아니에요.':'Stakes come from each country\'s filings (same sources as the country maps); stakes held by people are left out. Joint ventures, supply and alliances are major links confirmed in public sources such as Wikipedia. A stake does not by itself mean control.'};
 const T=s=>KO?s:(EN[s]||s);
 document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));$('q').placeholder=T('회사 찾기');[...$('minp').options].forEach(o=>o.textContent=T(o.textContent));document.documentElement.lang=KO?'ko':'en';
 function $(i){return document.getElementById(i)}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const TY={stake:['지분 출자','#3fd3a0'],cross:['상호출자','#ffb347'],jv:['합작','#c49bff'],supply:['공급','#5fb4ff'],ally:['제휴','#a9b8b1']};
-let D,N={},E=[],ON=new Set(Object.keys(TY)),scope='x',minp=0,sel=null,focusId=null,sim,zoomer;
+let D,N={},E=[],ON=new Set(Object.keys(TY).concat('pub')),scope='x',minp=0,sel=null,focusId=null,sim,zoomer;
 fetch('data/corp/corp.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.nodes.forEach(n=>N[n[0]]={id:n[0],cc:n[1],ko:n[2],en:n[3],usd:n[4],g:n[5],ind:n[6],k:n[7],out:[],inn:[]});
  E=d.edges.map(e=>({a:e[0],b:e[1],t:e[2],p:e[3],asof:e[4],s:e[5],note:e[6],cur:e[7]}));E.forEach(e=>{N[e.a].out.push(e);N[e.b].inn.push(e)});
  const st=d.stats;$('stats').innerHTML=[[st.nodes,'회사·기관'],[st.edges,'연결'],[st.xborder,'나라 사이'],[st.cross,'상호출자'],[st.cycles,'순환출자']].map(x=>`<span><b>${x[0].toLocaleString()}</b>${T(x[1])}</span>`).join('');
  const cnt={};E.forEach(e=>{const a=N[e.a].cc,b=N[e.b].cc;if(a===b&&a!=='x')cnt[a]=(cnt[a]||0)+1});
  $('scope').innerHTML=`<option value="x">${T('나라 사이 연결')} (${st.xborder})</option>`+Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).map(c=>`<option value="${c}">${esc(cname(c))} (${cnt[c]})</option>`).join('');
- $('types').innerHTML=Object.entries(TY).map(([k,v])=>`<span class="chip" data-ty="${k}" role="button" tabindex="0" aria-pressed="true"><i style="background:${v[1]}"></i>${T(v[0])}</span>`).join(' ');
+ $('types').innerHTML=Object.entries(TY).map(([k,v])=>`<span class="chip" data-ty="${k}" role="button" tabindex="0" aria-pressed="true"><i style="background:${v[1]}"></i>${T(v[0])}</span>`).join(' ')+` <span class="chip" data-ty="pub" role="button" tabindex="0" aria-pressed="true"><i style="background:#e7c86b"></i>${T('국가·연기금 지분')}</span>`;
  const P=new URLSearchParams(location.search);if(P.get('cc')&&cnt[P.get('cc')]){scope=P.get('cc');$('scope').value=scope}
  if(P.get('id')&&N[P.get('id')]){focusId=sel=P.get('id');scope='f'}
  draw();panel()}).catch(e=>{$('hint').textContent='데이터를 불러오지 못했어요. 새로고침해 주세요.'});
@@ -65,7 +65,7 @@ const usd=v=>{if(v==null)return'';const u=v*1e8;try{return new Intl.NumberFormat
 const pal=d3.schemeTableau10.concat(d3.schemeSet2);const hc=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return pal[Math.abs(h)%pal.length]};
 const col=n=>n.k==='x'?'#5a6f68':scope==='x'||scope==='f'?hc(n.cc):(n.g?hc(n.g):(n.k==='p'?'#e7c86b':'#6f8f84'));
 const rad=n=>n.usd?3.5+Math.sqrt(n.usd)/11:(n.k==='p'?6:n.k==='x'?6:4);
-function pick(){const ok=e=>ON.has(e.t)&&(e.p==null||e.t!=='stake'&&e.t!=='cross'||e.p>=minp);
+function pick(){const ok=e=>ON.has(e.t)&&(ON.has('pub')||N[e.a].k!=='p')&&(e.p==null||e.t!=='stake'&&e.t!=='cross'||e.p>=minp);
  if(scope==='f'){const s=new Set([focusId]);E.forEach(e=>{if(ok(e)&&(e.a===focusId||e.b===focusId)){s.add(e.a);s.add(e.b)}});return E.filter(e=>ok(e)&&s.has(e.a)&&s.has(e.b))}
  if(scope==='x')return E.filter(e=>ok(e)&&(N[e.a].cc!==N[e.b].cc||e.cur));
  return E.filter(e=>ok(e)&&N[e.a].cc===scope&&N[e.b].cc===scope)}
