@@ -25,7 +25,7 @@ aside h2{margin:2px 0 2px;font-size:19px}aside h3{margin:16px 0 6px;font-size:13
 @media(max-width:760px){aside{position:absolute;left:0;right:0;bottom:0;width:auto;max-width:none;max-height:56%;border-left:0;border-top:1px solid #2a4c40;border-radius:16px 16px 0 0;transform:translateY(105%);transition:transform .25s;z-index:6;padding-bottom:calc(30px + env(safe-area-inset-bottom))}aside.on{transform:none}#xclose{display:block;position:sticky;top:0;margin-left:auto;background:#0b1f19;border:1px solid #2a4c40;border-radius:8px;padding:6px 10px}#stats{margin-left:0}header h1{font-size:16px}}
 @media(prefers-reduced-motion:reduce){aside{transition:none}}
 </style></head><body>
-<header><a class="bk" href="./index.html#map" data-t="← 파워맵">← 파워맵</a><h1><span data-t="기업 관계지도">기업 관계지도</span><small>CORPORATE LINK MAP</small></h1><div id="stats"></div></header>
+<header><h1><span data-t="기업 관계지도">기업 관계지도</span><small>CORPORATE LINK MAP</small></h1><div id="stats"></div></header>
 <div id="bar">
  <select id="scope" aria-label="범위"></select>
  <input id="q" type="search" placeholder="회사 찾기" autocomplete="off" aria-label="회사 찾기">
@@ -123,4 +123,4 @@ $('q').addEventListener('keydown',e=>{const bs=[...$('hits').querySelectorAll('b
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('q').focus()}});
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(D)draw()},300)});
 })();
-</script></body></html>
+</script><script src="pmnav.js"></script></body></html>
