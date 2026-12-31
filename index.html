@@ -502,7 +502,8 @@ window.PMForumIndex=(function(){
 .wg-coach .k{font:600 10px ui-monospace,Menlo,monospace;letter-spacing:.2em;color:#38f2a0aa}
 .wg-coach h3{margin:4px 0 12px;font-size:20px;color:#eafff3}
 .wg-coach ol{margin:0 0 16px;padding-left:22px;color:#a9dcc4}.wg-coach li{margin:0 0 10px}.wg-coach li b{display:block;color:#eafff3;font-size:15px}.wg-coach li span{font-size:13px}
-.wg-coach button{width:100%;min-height:48px;border:0;border-radius:12px;background:#38f2a0;color:#03140d;font:700 16px var(--f,system-ui);cursor:pointer}
+.wg-coach .wel{width:min(560px,calc(100% - 28px));max-height:calc(100% - 28px);overflow:auto}.wg-coach .wl{margin:0 0 14px;color:#a9dcc4;font-size:14px;line-height:1.55}.wg-coach .wq{display:flex;align-items:center;gap:8px;background:#021009;border:1px solid #38f2a088;border-radius:12px;padding:0 12px;min-height:50px}.wg-coach .wq span{color:#38f2a0}.wg-coach .wq input{flex:1;min-width:0;background:none;border:0;outline:0;color:#eafff3;font:16px var(--f,system-ui);min-height:48px}.wg-coach .wex,.wg-coach .wcc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0;font-size:12px;color:#6fbf98}.wg-coach .wex button,.wg-coach .wcc button{width:auto;min-height:34px;padding:0 12px;border:1px solid #38f2a055;border-radius:17px;background:#062016;color:#c8f7df;font:500 13px var(--f,system-ui)}.wg-coach .wgo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0}.wg-coach .wt{display:block;text-decoration:none;border:1px solid #38f2a044;border-radius:12px;padding:10px 12px;background:#05190f}.wg-coach .wt:hover,.wg-coach .wt:focus-visible{border-color:#38f2a0}.wg-coach .wt b{display:block;color:#eafff3;font-size:15px}.wg-coach .wt span{color:#86c7a8;font-size:12px}.wg-coach .wn{margin:10px 0 0;color:#6fa892;font-size:12px}.wg-coach .wcc{margin-bottom:14px}@media(max-width:520px){.wg-coach .wgo{grid-template-columns:1fr}.wg-coach .wt{display:flex;justify-content:space-between;align-items:center;gap:8px}.wg-coach h3{font-size:18px}}
+.wg-coach #wgCoachGo{width:100%;min-height:48px;border:0;border-radius:12px;background:#38f2a0;color:#03140d;font:700 16px var(--f,system-ui);cursor:pointer}
 .wg-help{width:34px;height:34px;padding:0!important;border-radius:50%!important;font-weight:700;cursor:pointer}
 .wg-x{font-size:13px!important;padding:6px 12px!important;border-radius:999px!important}
 @media (max-width:820px){
@@ -548,7 +549,7 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
  <div class="hud tl"><div class="ttl">파워맵<small>GLOBAL POWER NETWORK · ORBITAL VIEW</small></div></div>
  <div class="hud tr"><div>UPLINK <span class="blink">●</span> <span id="gclk">--:--:--</span> UTC</div><div class="dim">ORBIT ALT 35,786 KM · GEO</div><div>SIGNAL<span class="bar"><i></i></span></div><div class="dim" id="gcur">CURSOR ---.-- / ---.--</div><div class="glang">LANG <select id="glang" aria-label="언어"></select></div></div>
  <div class="boot" id="gboot"></div>
- <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="기업·그룹·인물·포럼 기록 검색" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
+ <div class="gsearch" role="search"><span class="gsi">⌖</span><input id="gq" type="search" placeholder="회사·인물·그룹·포럼 검색 (예: 이재용, 토요타)" autocomplete="off" aria-label="전체 나라 검색" aria-controls="ghits"><ul id="ghits" role="listbox" aria-label="검색 결과"></ul></div>
  <div class="hud bl"><div class="dim">대상을 끌어서 돌리고, 나라를 누르면 조준해요</div><div class="dim">DRAG · ROTATE ＋ TAP · LOCK ＋ ENTER</div></div>
  <div class="list" id="glist" role="listbox" aria-label="나라 목록"><h3><span>TARGETS</span><span id="gcnt"></span></h3></div>
  <div class="lock" id="glock" aria-live="polite"><div class="rd"><span class="amb">● LOCK ACQUIRED</span><b id="glname"></b><span class="dim" id="glsub"></span></div><button class="go" id="ggo">진입 ▸</button></div>
@@ -558,15 +559,20 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
 <!--WG:HTML--><section class="view" id="v-globe"><div id="wg">
  <canvas id="wgc" aria-label="전 세계 권력 지구본"></canvas>
  <div class="wg-scan" aria-hidden="true"></div><div class="wg-dive" id="wgDive" aria-hidden="true"></div>
- <div class="wg-hud wg-tl"><small>GLOBAL POWER GRID · LIVE</small><b id="wgTitle">전 세계 통합</b><div class="wg-stats" id="wgStats"></div></div>
+ <div class="wg-hud wg-tl"><small>GLOBAL POWER GRID · LIVE</small><b id="wgTitle">세계 권력 관계 지도</b><div class="wg-stats" id="wgStats"></div></div>
  <div class="wg-layers" id="wgLayers" role="group" aria-label="보기"><button data-l="orb" aria-pressed="true">포럼 궤도</button><button data-l="arc" aria-pressed="true">나라 사이 연결</button><button data-l="off" aria-pressed="false">역외 기록</button></div>
  <div class="wg-forums" id="wgForums"><h3><span>ORBIT</span><span id="wgFn"></span></h3><div id="wgFl"></div></div>
  <div class="wg-card" id="wgCard" hidden></div>
  <div class="wg-sel" id="wgSel" hidden></div>
- <div class="wg-coach" id="wgCoach" hidden><div class="box"><div class="k">QUICK GUIDE</div><h3>세계 권력 지도 사용법</h3><ol><li><b>나라 누르기</b><span>숫자와 진입 버튼이 바로 떠요</span></li><li><b>포럼 위성 누르기</b><span>회원이 있는 나라로 빛이 이어져요</span></li><li><b>검색하거나 확대하기</b><span>회사·인물을 찾거나, 크게 확대하면 그 나라 지도로 들어가요</span></li></ol><button id="wgCoachGo">시작하기</button></div></div>
+ <div class="wg-coach" id="wgCoach" hidden><div class="box wel"><div class="k">POWERMAP · 세계 권력 관계 지도</div><h3>누가 누구와 연결돼 있는지 한눈에</h3><p class="wl">65개 나라 재벌 가문·기업 지분·정치인·엘리트 포럼의 관계를 공시와 공개 자료로 이은 지도예요.</p>
+<label class="wq"><span>⌖</span><input id="wgWq" type="search" placeholder="회사·인물·그룹 이름으로 찾기" autocomplete="off" aria-label="검색"></label>
+<div class="wex" id="wgWex"><span>예시</span><button data-q="이재용">이재용</button><button data-q="삼성전자">삼성전자</button><button data-q="토요타">토요타</button><button data-q="일론 머스크">일론 머스크</button><button data-q="빌더버그">빌더버그</button></div>
+<div class="wgo"><a href="#map" class="wt"><b>관계도</b><span>가문·기업·인물 연결</span></a><a href="./corp.html" class="wt"><b>기업 관계</b><span>지분·합작·공급</span></a><a href="./network.html" class="wt"><b>포럼·인물</b><span>엘리트 모임 명단</span></a></div>
+<div class="wcc" id="wgWcc"><span>나라로 바로 가기</span></div>
+<button id="wgCoachGo">지구본 둘러보기</button><p class="wn">나라를 누르면 숫자와 진입 버튼이 떠요. 오른쪽 아래 ? 를 누르면 이 화면이 다시 나와요.</p></div></div>
  <aside class="wg-panel" id="wgPanel" aria-live="polite"></aside>
  <div class="wg-hint" id="wgHint">끌어서 돌리고, 확대하면 나라 지도로 내려가요</div>
- <div class="wg-bot"><a class="wg-btn" href="#map">네트워크 지도</a><a class="wg-btn ghost" href="#classic">기존 화면</a><button class="wg-btn ghost wg-help" id="wgHelp" aria-label="사용법">?</button><div class="wg-tick"><span id="wgTick"></span></div></div>
+ <div class="wg-bot"><a class="wg-btn" href="#map">관계도로 보기</a><a class="wg-btn ghost" href="./corp.html">기업 관계</a><button class="wg-btn ghost wg-help" id="wgHelp" aria-label="처음 화면 다시 보기">?</button><div class="wg-tick"><span id="wgTick"></span></div></div>
 </div></section>
 <!--/WG:HTML-->
 <section class="view" id="v-home">
@@ -603,7 +609,7 @@ body.pm-zo .view.on{transform:scale(.82);opacity:.15;transition:transform .5s cu
 </div>
 <aside>
   <div class="top">
-    <div class="sbox"><input id="q" type="search" placeholder="기업·그룹·인물·포럼 기록 검색" autocomplete="off" aria-label="검색"><kbd>/</kbd></div>
+    <div class="sbox"><input id="q" type="search" placeholder="회사·인물·그룹·포럼 검색 (예: 이재용, 토요타)" autocomplete="off" aria-label="검색"><kbd>/</kbd></div>
     <ul id="hits" style="list-style:none;padding:0"></ul>
     <div class="tabs" role="tablist">
       <button role="tab" id="tF" aria-selected="true" data-p="pF">정보</button>
@@ -1060,7 +1066,7 @@ function init(){if(D)return;fetch('data/world/globe.json',{cache:'no-cache'}).th
  if(!window.topojson){const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js';s.onload=getLand;document.head.appendChild(s)}else getLand()}
 function getLand(){fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(r=>r.json()).then(t=>{land=topojson.feature(t,t.objects.land)}).catch(()=>{})}
 function build(){cv=$w('wgc');ctx=cv.getContext('2d');
- $w('wgTitle').textContent=K('전 세계 통합');
+ $w('wgTitle').textContent=K('세계 권력 관계 지도');
  const nf=FS.length,nm=FS.reduce((a,f)=>a+f.n,0),nc=Object.keys(CC).length,np=D.pairs.length,tc=Object.values(CC).reduce((a,c)=>a+c.cap,0);
  $w('wgStats').innerHTML=`<span><i>${nc}</i>${K('나라')}</span><span><i>${nf}</i>${K('포럼·모임')}</span><span><i>${nm}</i>${K('포럼 연결')}</span><span><i>${np}</i>${K('나라 사이 연결')}</span><span><i>${fmtUSD(tc)}</i>${K('상장사 가치')}</span>`;
  $w('wgFn').textContent=nf;
@@ -1131,7 +1137,7 @@ function draw(now){const t=(now-t0)/1000;z+=(zt-z)*.15;const r=R*z;proj.scale(r)
  if(hov){const p=hov.c?hov.c.px:null,x=hov.f?FP.find(q=>q.f===hov.f):null,txt=hov.c?`${hov.c.name} · ${fmtUSD(hov.c.cap)}`:(hov.f?`${NMx(hov.f.name)} · ${hov.f.n}`:'');const at=p||(x&&[x.x,x.y]);if(at){ctx.font='12px system-ui,sans-serif';const w=ctx.measureText(txt).width+14;ctx.fillStyle='#020c08ee';ctx.strokeStyle='#38f2a066';ctx.beginPath();ctx.roundRect?ctx.roundRect(at[0]+12,at[1]+10,w,24,6):ctx.rect(at[0]+12,at[1]+10,w,24);ctx.fill();ctx.stroke();ctx.fillStyle='#eafff3';ctx.fillText(txt,at[0]+19,at[1]+26)}}
 }
 function sat(p,t,a){const on=p.f.id===selF,isH=hov&&hov.f===p.f;ctx.globalAlpha=a;const s=on?7:(isH?6:4.5);ctx.save();ctx.translate(p.x,p.y);ctx.rotate(t*.6+p.f.i);ctx.fillStyle=on?'#ffb547':'#3ec7ff';ctx.shadowColor=ctx.fillStyle;ctx.shadowBlur=on?16:8;ctx.fillRect(-s/2,-s/2,s,s);ctx.fillRect(-s*1.6,-1,s*.9,2);ctx.fillRect(s*.7,-1,s*.9,2);ctx.restore();ctx.shadowBlur=0;
- if(p.front||on){ctx.font=(on?'600 ':'')+'10px ui-monospace,Menlo,monospace';ctx.fillStyle=on?'#ffd28a':'#9fe3ff';const nm=NMx(p.f.name).replace(/\(.*?\)/g,'').trim();ctx.fillText(nm.length>18?nm.slice(0,17)+'…':nm,p.x+9,p.y+3)}ctx.globalAlpha=1}
+ if(on||isH||(p.front&&!selF&&p.f.i<8)){ctx.font=(on?'600 ':'')+'10px ui-monospace,Menlo,monospace';ctx.fillStyle=on?'#ffd28a':'#9fe3ff';const nm=NMx(p.f.name).replace(/\(.*?\)/g,'').trim();ctx.fillText(nm.length>18?nm.slice(0,17)+'…':nm,p.x+9,p.y+3)}ctx.globalAlpha=1}
 function hit(px){if(L2.orb)for(const p of FP){if(Math.hypot(p.x-px[0],p.y-px[1])<(ptype==='touch'?22:14))return{f:p.f}}let best=null,bd=1e9;Object.values(CC).forEach(c=>{if(!c.px)return;const d=Math.hypot(c.px[0]-px[0],c.px[1]-px[1]);if(d<Math.max(cr(c)*Math.sqrt(z)+8,ptype==='touch'?22:13)&&d<bd){bd=d;best=c}});return best?{c:best}:null}
 function rotTo(c){anim={t:performance.now(),d:RM?1:900,i:d3.interpolate(rot.slice(),[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0])}}
 function card(){const el=$w('wgCard');if(!selC||!CC[selC]){el.hidden=true;return}const c=CC[selC],nf=FS.reduce((a,f)=>a+f.m.filter(m=>m[0]===selC).length,0);
@@ -1178,9 +1184,15 @@ function click(e){const b=e.target.closest('button,[data-c]');if(!b)return;if(b.
  if(b.dataset.dive){dive(b.dataset.dive);return}if(b.dataset.f){pickF(b.dataset.f);return}if(b.dataset.c){pickC(b.dataset.c);return}if(b.dataset.e){openMap(b.dataset.e)}}
 function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}else if(!drag&&!selC&&!RM)rot=[rot[0]+.06,rot[1],0];
  if(!cv.width)size();draw(now);placeCard();requestAnimationFrame(loop)}
-function coach(on){const el=$w('wgCoach');el.hidden=!on;if(on)setTimeout(()=>$w('wgCoachGo').focus(),50)}
+function coach(on){const el=$w('wgCoach');el.hidden=!on;if(on)setTimeout(()=>{const q=$w('wgWq');(matchMedia('(pointer:fine)').matches&&q?q:$w('wgCoachGo')).focus()},50)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$w('wgCoach').hidden){try{localStorage.setItem('pm-coach','1')}catch(x){}coach(false)}});
 function show(){if(!D){init();return}if(!$w('wgPanel').onclick){$w('wgPanel').onclick=click;$w('wgCard').onclick=click;$w('wgSel').onclick=click;
- const cg=$w('wgCoach');cg.querySelectorAll('h3,li b,li span,button,.k').forEach(x=>{if(x.children.length===0)x.textContent=K(x.textContent)});
+ const cg=$w('wgCoach');cg.querySelectorAll('h3,li b,li span,button,.k,p,.wt b,.wt span,.wex>span,.wcc>span').forEach(x=>{if(x.children.length===0)x.textContent=K(x.textContent)});const wq=$w('wgWq');wq.placeholder=K(wq.placeholder);
+ const goQ=q=>{try{localStorage.setItem('pm-coach','1')}catch(e){}coach(false);const g=document.getElementById('gq');if(g){g.value=q;g.focus();g.dispatchEvent(new Event('input',{bubbles:true}))}};
+ wq.onkeydown=e=>{if(e.key==='Enter'&&wq.value.trim()){e.preventDefault();goQ(wq.value.trim())}};wq.oninput=()=>{clearTimeout(wq._t);if(wq.value.trim().length>=2)wq._t=setTimeout(()=>goQ(wq.value.trim()),700)};
+ $w('wgWex').onclick=e=>{const b=e.target.closest('[data-q]');if(b)goQ(b.dataset.q)};
+ const wc=$w('wgWcc');if(!wc.querySelector('button')){['kr','us','jp','cn','in','de','gb','vn'].filter(c=>CC[c]).forEach(c=>wc.insertAdjacentHTML('beforeend','<button data-c="'+c+'">'+esc(CC[c].name)+'</button>'))}wc.onclick=e=>{const b=e.target.closest('[data-c]');if(b){try{localStorage.setItem('pm-coach','1')}catch(x){}coach(false);dive(b.dataset.c)}};
+ cg.querySelectorAll('.wt').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('pm-coach','1')}catch(x){}}));
  $w('wgCoachGo').onclick=()=>{try{localStorage.setItem('pm-coach','1')}catch(e){}coach(false)};$w('wgHelp').onclick=()=>coach(true);
  let seen=null;try{seen=localStorage.getItem('pm-coach')}catch(e){}let bk=null;try{bk=sessionStorage.getItem('pm-back')}catch(e){}if(!seen)coach(true)}if(run)return;run=true;size();requestAnimationFrame(loop)}
 function hide(){run=false}
