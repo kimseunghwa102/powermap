@@ -1103,6 +1103,7 @@ function orbPos(f,t,r){const k=[1.32,1.5,1.7][f.orb],tilt=[-.35,.28,-.08][f.orb]
 function lift(p,h){return[cx+(p[0]-cx)*(1+h),cy+(p[1]-cy)*(1+h)]}
 function arcPts(a,b,hmax){const ip=d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat]),d=d3.geoDistance([a.lon,a.lat],[b.lon,b.lat]),n=24,pts=[];
  for(let i=0;i<=n;i++){const t=i/n,ll=ip(t);const vis=front(ll[0],ll[1]);const p=proj(ll)||null;if(!p){pts.push(null);continue}const h=hmax*Math.sin(Math.PI*t)*Math.min(1,d/1.2);pts.push(vis||h>.08?lift(p,h):null)}return pts}
+function arcAt(a,b,hmax,t){const ll=d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat])(t),d=d3.geoDistance([a.lon,a.lat],[b.lon,b.lat]);const p=proj(ll);if(!p)return null;const h=hmax*Math.sin(Math.PI*t)*Math.min(1,d/1.2);return front(ll[0],ll[1])||h>.08?lift(p,h):null}
 let FP=[];
 function draw(now){const t=(now-t0)/1000;z+=(zt-z)*(1-Math.pow(.85,Math.min(3,(now-(draw.l||now))/16.7)));draw.l=now;if(Math.abs(zt-z)<1e-4)z=zt;const r=R*z;proj.scale(r).rotate(rot);ctx.clearRect(0,0,W,H);
  ctx.fillStyle='#38f2a0';stars.forEach(s=>{ctx.globalAlpha=s[2]*(.45+.4*Math.sin(t*1.1+s[0]));ctx.fillRect(s[0],s[1],1,1)});ctx.globalAlpha=1;
@@ -1121,7 +1122,7 @@ function draw(now){const t=(now-t0)/1000;z+=(zt-z)*(1-Math.pow(.85,Math.min(3,(n
  if(L2.arc){D.pairs.forEach(([a,b,n],i)=>{const A=CC[a],B=CC[b];if(!A||!B)return;const on=selC&&(selC===a||selC===b),dim=(selC&&!on)||sf;const pts=arcPts(A,B,.22);
   ctx.beginPath();let pen=false;pts.forEach(p=>{if(!p){pen=false;return}pen?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]);pen=true});
   ctx.strokeStyle=on?'#4fe3c9':(dim?'#4fe3c911':'#4fe3c955');ctx.lineWidth=on?2:Math.min(2.4,.8+n*.25);ctx.shadowColor='#4fe3c9';ctx.shadowBlur=on?10:0;ctx.stroke();ctx.shadowBlur=0;
-  if(!RM&&!dim){const k=((t*.25+i*.13)%1),q=pts[Math.round(k*(pts.length-1))];if(q){ctx.beginPath();ctx.arc(q[0],q[1],on?2.6:1.8,0,7);ctx.fillStyle='#bffff0';ctx.fill()}}})}
+  if(!RM&&!dim){const k=((t*.18+i*.13)%1);ctx.fillStyle='#bffff0';for(let j=0;j<4;j++){const kk=k-j*.018;if(kk<0)break;const q=arcAt(A,B,.22,kk);if(!q)continue;ctx.globalAlpha=1-j*.28;ctx.beginPath();ctx.arc(q[0],q[1],(on?2.6:1.8)*(1-j*.18),0,7);ctx.fill()}ctx.globalAlpha=1}})}
  // 나라 점
  ctx.font='600 10px ui-monospace,Menlo,monospace';
  Object.values(CC).forEach(c=>{c.px=null;if(!front(c.lon,c.lat))return;const p=proj([c.lon,c.lat]);if(!p)return;c.px=p;const rr=cr(c)*Math.sqrt(z),isS=selC===c.id,isM=mem[c.id],isH=hov&&hov.c===c,dim=(sf&&!isM)||(selC&&!isS&&!D.pairs.some(q=>(q[0]===selC&&q[1]===c.id)||(q[1]===selC&&q[0]===c.id)));
