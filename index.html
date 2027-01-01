@@ -431,7 +431,7 @@ window.PMForumIndex=(function(){
  return {load,render,profile,href,find,summary};
 })();</script>
 <style>#cc{max-width:min(42vw,220px);text-overflow:ellipsis;overflow:hidden;white-space:nowrap}@media(max-width:600px){#cc{max-width:32vw}}</style>
-<style id="wgcss">#v-globe.on{display:block;animation:none}
+<style id="wgperf">/* 지구본 위 흐림·합성 효과를 빼서 움직임을 부드럽게 */#wg *,#wg{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}#wg .wg-scan{mix-blend-mode:normal;opacity:.6}#wg .wg-coach{background:#010604e6}#wg .wg-forums,#wg .wg-panel{background-color:#020c08f2}#wgc{transform:translateZ(0)}</style><style id="wgcss">#v-globe.on{display:block;animation:none}
 #wg{position:relative;height:calc(100vh - 52px);height:calc(100dvh - 52px);min-height:520px;overflow:hidden;background:radial-gradient(ellipse at 45% 50%,#03140d 0%,#010604 70%);font-family:ui-monospace,Menlo,monospace;color:#bff7da}
 #wgc{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
 #wgc.drag{cursor:grabbing}
@@ -1092,26 +1092,27 @@ function build(){cv=$w('wgc');ctx=cv.getContext('2d');
  let bk=null;try{bk=sessionStorage.getItem('pm-back');sessionStorage.removeItem('pm-back')}catch(e){}
  if(bk&&CC[bk]){const c=CC[bk];rot=[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0];z=zt=3.2;selC=bk;setTimeout(()=>{panel();card()},60);const d=$w('wgDive');d.classList.add('on');setTimeout(()=>{zt=1;d.classList.remove('on')},RM?0:120)}
  panel()}
-function size(){if(!cv)return;dpr=Math.min(2,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+function size(){if(!cv)return;dpr=Math.min(1.75,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
  const mob=W<=820;R=mob?Math.min(W*.33,H*.28):Math.min((W-640)*.36,H*.34);R=Math.max(R,110);cx=mob?W/2:250+(W-250-370)/2;cy=mob?H*.6:H*.5;
- proj=d3.geoOrthographic().translate([cx,cy]).clipAngle(90).precision(.7);path=d3.geoPath(proj,ctx);
+ proj=d3.geoOrthographic().translate([cx,cy]).clipAngle(90).precision(1.2);path=d3.geoPath(proj,ctx);
  stars=Array.from({length:Math.round(W*H/7000)},()=>[Math.random()*W,Math.random()*H,Math.random()*.8+.2])}
 const front=(lon,lat)=>d3.geoDistance([lon,lat],[-rot[0],-rot[1]])<1.55;
 function cr(c){return 2.5+13*Math.sqrt((c.cap||0)/maxCap)}
 function orbPos(f,t,r){const k=[1.32,1.5,1.7][f.orb],tilt=[-.35,.28,-.08][f.orb],sp=[.05,-.035,.025][f.orb],a=f.ph+t*sp*(RM?0:1),rx=r*k,ry=r*k*.3;
  const x=cx+Math.cos(a)*rx*Math.cos(tilt)-Math.sin(a)*ry*Math.sin(tilt),y=cy+Math.cos(a)*rx*Math.sin(tilt)+Math.sin(a)*ry*Math.cos(tilt);return{x,y,front:Math.sin(a)>0}}
 function lift(p,h){return[cx+(p[0]-cx)*(1+h),cy+(p[1]-cy)*(1+h)]}
-function arcPts(a,b,hmax){const ip=d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat]),d=d3.geoDistance([a.lon,a.lat],[b.lon,b.lat]),n=36,pts=[];
+function arcPts(a,b,hmax){const ip=d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat]),d=d3.geoDistance([a.lon,a.lat],[b.lon,b.lat]),n=24,pts=[];
  for(let i=0;i<=n;i++){const t=i/n,ll=ip(t);const vis=front(ll[0],ll[1]);const p=proj(ll)||null;if(!p){pts.push(null);continue}const h=hmax*Math.sin(Math.PI*t)*Math.min(1,d/1.2);pts.push(vis||h>.08?lift(p,h):null)}return pts}
 let FP=[];
-function draw(now){const t=(now-t0)/1000;z+=(zt-z)*.15;const r=R*z;proj.scale(r).rotate(rot);ctx.clearRect(0,0,W,H);
+function draw(now){const t=(now-t0)/1000;z+=(zt-z)*(1-Math.pow(.85,Math.min(3,(now-(draw.l||now))/16.7)));draw.l=now;if(Math.abs(zt-z)<1e-4)z=zt;const r=R*z;proj.scale(r).rotate(rot);ctx.clearRect(0,0,W,H);
  ctx.fillStyle='#38f2a0';stars.forEach(s=>{ctx.globalAlpha=s[2]*(.45+.4*Math.sin(t*1.1+s[0]));ctx.fillRect(s[0],s[1],1,1)});ctx.globalAlpha=1;
  // 궤도(뒤쪽)
  FP=FS.map(f=>({f,...orbPos(f,t,r)}));
  if(L2.orb){ctx.lineWidth=1;[0,1,2].forEach(o=>{const k=[1.32,1.5,1.7][o],tilt=[-.35,.28,-.08][o];ctx.beginPath();ctx.ellipse(cx,cy,r*k,r*k*.3,tilt,Math.PI,2*Math.PI);ctx.strokeStyle='#3ec7ff22';ctx.setLineDash(o===1?[3,6]:[]);ctx.stroke()});ctx.setLineDash([]);FP.filter(p=>!p.front).forEach(p=>sat(p,t,.45))}
  // 지구
  const gr=ctx.createRadialGradient(cx-r*.3,cy-r*.35,r*.1,cx,cy,r*1.05);gr.addColorStop(0,'#0b3b2a');gr.addColorStop(1,'#010806');
- ctx.beginPath();path({type:'Sphere'});ctx.fillStyle=gr;ctx.fill();ctx.shadowColor='#38f2a0';ctx.shadowBlur=26;ctx.strokeStyle='#38f2a066';ctx.lineWidth=1.2;ctx.stroke();ctx.shadowBlur=0;
+ const hl=ctx.createRadialGradient(cx,cy,r*.98,cx,cy,r*1.09);hl.addColorStop(0,'#38f2a044');hl.addColorStop(1,'#38f2a000');ctx.beginPath();ctx.arc(cx,cy,r*1.09,0,7);ctx.fillStyle=hl;ctx.fill();
+ ctx.beginPath();path({type:'Sphere'});ctx.fillStyle=gr;ctx.fill();ctx.strokeStyle='#38f2a066';ctx.lineWidth=1.2;ctx.stroke();
  ctx.beginPath();path(grat);ctx.strokeStyle='#38f2a018';ctx.lineWidth=.6;ctx.stroke();
  if(land){ctx.beginPath();path(land);ctx.fillStyle='#0d4430';ctx.fill();ctx.strokeStyle='#38f2a070';ctx.lineWidth=.5;ctx.stroke()}
  // 선택한 포럼 회원 나라
@@ -1126,7 +1127,7 @@ function draw(now){const t=(now-t0)/1000;z+=(zt-z)*.15;const r=R*z;proj.scale(r)
  Object.values(CC).forEach(c=>{c.px=null;if(!front(c.lon,c.lat))return;const p=proj([c.lon,c.lat]);if(!p)return;c.px=p;const rr=cr(c)*Math.sqrt(z),isS=selC===c.id,isM=mem[c.id],isH=hov&&hov.c===c,dim=(sf&&!isM)||(selC&&!isS&&!D.pairs.some(q=>(q[0]===selC&&q[1]===c.id)||(q[1]===selC&&q[0]===c.id)));
   if(L2.off&&c.off){ctx.beginPath();ctx.arc(p[0],p[1],rr+3+Math.min(14,Math.sqrt(c.off)*1.6),0,7);ctx.strokeStyle=dim?'#b46cff22':'#b46cffaa';ctx.lineWidth=1.4;ctx.setLineDash([2,3]);ctx.stroke();ctx.setLineDash([])}
   const k=(t*.8+c.lat*.03)%1;if(!dim){ctx.beginPath();ctx.arc(p[0],p[1],rr+k*10,0,7);ctx.strokeStyle=`rgba(${isM||isS?'255,181,71':'56,242,160'},${(1-k)*.5})`;ctx.lineWidth=1;ctx.stroke()}
-  ctx.beginPath();ctx.arc(p[0],p[1],rr,0,7);const g2=ctx.createRadialGradient(p[0],p[1],0,p[0],p[1],rr);g2.addColorStop(0,isM||isS?'#ffe2b0':'#d9fff0');g2.addColorStop(1,isM||isS?'#ffb547aa':'#38f2a066');ctx.fillStyle=g2;ctx.globalAlpha=dim?.25:1;ctx.fill();ctx.globalAlpha=1;
+  ctx.globalAlpha=dim?.25:1;ctx.beginPath();ctx.arc(p[0],p[1],rr,0,7);ctx.fillStyle=isM||isS?'#ffb54799':'#38f2a05c';ctx.fill();ctx.beginPath();ctx.arc(p[0],p[1],rr*.55,0,7);ctx.fillStyle=isM||isS?'#ffe2b0':'#d9fff0';ctx.fill();ctx.globalAlpha=1;
   if(isM){ctx.fillStyle='#ffb547';ctx.fillText(c.iso+' ×'+isM,p[0]+rr+4,p[1]-4)}else if(!dim&&(rr>6||isH||isS||z>1.6)){ctx.fillStyle=isS?'#ffd28a':'#9ff5c8';ctx.fillText(c.iso,p[0]+rr+4,p[1]-4)}
   if(isS){const g=rr+16;ctx.strokeStyle='#ffb547';ctx.lineWidth=1.4;[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([u,v])=>{ctx.beginPath();ctx.moveTo(p[0]+u*g,p[1]+v*(g-7));ctx.lineTo(p[0]+u*g,p[1]+v*g);ctx.lineTo(p[0]+u*(g-7),p[1]+v*g);ctx.stroke()})}});
  // 포럼 빔
@@ -1136,7 +1137,7 @@ function draw(now){const t=(now-t0)/1000;z+=(zt-z)*.15;const r=R*z;proj.scale(r)
  // 툴팁
  if(hov){const p=hov.c?hov.c.px:null,x=hov.f?FP.find(q=>q.f===hov.f):null,txt=hov.c?`${hov.c.name} · ${fmtUSD(hov.c.cap)}`:(hov.f?`${NMx(hov.f.name)} · ${hov.f.n}`:'');const at=p||(x&&[x.x,x.y]);if(at){ctx.font='12px system-ui,sans-serif';const w=ctx.measureText(txt).width+14;ctx.fillStyle='#020c08ee';ctx.strokeStyle='#38f2a066';ctx.beginPath();ctx.roundRect?ctx.roundRect(at[0]+12,at[1]+10,w,24,6):ctx.rect(at[0]+12,at[1]+10,w,24);ctx.fill();ctx.stroke();ctx.fillStyle='#eafff3';ctx.fillText(txt,at[0]+19,at[1]+26)}}
 }
-function sat(p,t,a){const on=p.f.id===selF,isH=hov&&hov.f===p.f;ctx.globalAlpha=a;const s=on?7:(isH?6:4.5);ctx.save();ctx.translate(p.x,p.y);ctx.rotate(t*.6+p.f.i);ctx.fillStyle=on?'#ffb547':'#3ec7ff';ctx.shadowColor=ctx.fillStyle;ctx.shadowBlur=on?16:8;ctx.fillRect(-s/2,-s/2,s,s);ctx.fillRect(-s*1.6,-1,s*.9,2);ctx.fillRect(s*.7,-1,s*.9,2);ctx.restore();ctx.shadowBlur=0;
+function sat(p,t,a){const on=p.f.id===selF,isH=hov&&hov.f===p.f;ctx.globalAlpha=a;const s=on?7:(isH?6:4.5);ctx.save();ctx.translate(p.x,p.y);ctx.rotate(t*.6+p.f.i);const sc=on?'#ffb547':'#3ec7ff';ctx.fillStyle=sc+'33';ctx.fillRect(-s,-s,s*2,s*2);ctx.fillStyle=sc;ctx.fillRect(-s/2,-s/2,s,s);ctx.fillRect(-s*1.6,-1,s*.9,2);ctx.fillRect(s*.7,-1,s*.9,2);ctx.restore();
  if(on||isH||(p.front&&!selF&&p.f.i<8)){ctx.font=(on?'600 ':'')+'10px ui-monospace,Menlo,monospace';ctx.fillStyle=on?'#ffd28a':'#9fe3ff';const nm=NMx(p.f.name).replace(/\(.*?\)/g,'').trim();ctx.fillText(nm.length>18?nm.slice(0,17)+'…':nm,p.x+9,p.y+3)}ctx.globalAlpha=1}
 function hit(px){if(L2.orb)for(const p of FP){if(Math.hypot(p.x-px[0],p.y-px[1])<(ptype==='touch'?22:14))return{f:p.f}}let best=null,bd=1e9;Object.values(CC).forEach(c=>{if(!c.px)return;const d=Math.hypot(c.px[0]-px[0],c.px[1]-px[1]);if(d<Math.max(cr(c)*Math.sqrt(z)+8,ptype==='touch'?22:13)&&d<bd){bd=d;best=c}});return best?{c:best}:null}
 function rotTo(c){anim={t:performance.now(),d:RM?1:900,i:d3.interpolate(rot.slice(),[-c.lon,-Math.max(-55,Math.min(55,c.lat)),0])}}
@@ -1182,7 +1183,7 @@ function panel(){const P=$w('wgPanel');if(!P||!D)return;let h='';
  if(!selF&&!selC)h='<a style="display:block;color:#56efac;padding:10px 0" href="./forums.html">'+(LANG==='ko'?'포럼 탐색 · 인물 검색 ↗':'Explore forums ↗')+'</a>'+h;P.innerHTML=h;P.scrollTop=0;if(selF)roster(selF)}
 function click(e){const b=e.target.closest('button,[data-c]');if(!b)return;if(b.hasAttribute('data-cx')){pickC(null);return}if(b.hasAttribute('data-unf')){pickF(null);return}if(b.hasAttribute('data-more')){const P=$w('wgPanel');P.scrollIntoView({behavior:'smooth',block:'start'});P.scrollTop=0;return}if(b.hasAttribute('data-x')){selF=null;selC=null;document.querySelectorAll('#wgFl .wg-f').forEach(x=>x.setAttribute('aria-pressed','false'));panel();card();banner();return}
  if(b.dataset.dive){dive(b.dataset.dive);return}if(b.dataset.f){pickF(b.dataset.f);return}if(b.dataset.c){pickC(b.dataset.c);return}if(b.dataset.e){openMap(b.dataset.e)}}
-function loop(now){if(!run)return;if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}else if(!drag&&!selC&&!RM)rot=[rot[0]+.06,rot[1],0];
+function loop(now){if(!run)return;const dt=Math.min(.05,(now-(loop.l||now))/1000);loop.l=now;if(anim){const k=Math.min(1,(now-anim.t)/anim.d),e=d3.easeCubicInOut(k);rot=anim.i(e);if(k>=1)anim=null}else if(!drag&&!selC&&!RM)rot=[rot[0]+3.6*dt,rot[1],0];
  if(!cv.width)size();draw(now);placeCard();requestAnimationFrame(loop)}
 function coach(on){const el=$w('wgCoach');el.hidden=!on;if(on)setTimeout(()=>{const q=$w('wgWq');(matchMedia('(pointer:fine)').matches&&q?q:$w('wgCoachGo')).focus()},50)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$w('wgCoach').hidden){try{localStorage.setItem('pm-coach','1')}catch(x){}coach(false)}});
