@@ -1101,9 +1101,9 @@ function cr(c){return 2.5+13*Math.sqrt((c.cap||0)/maxCap)}
 function orbPos(f,t,r){const k=[1.32,1.5,1.7][f.orb],tilt=[-.35,.28,-.08][f.orb],sp=[.05,-.035,.025][f.orb],a=f.ph+t*sp*(RM?0:1),rx=r*k,ry=r*k*.3;
  const x=cx+Math.cos(a)*rx*Math.cos(tilt)-Math.sin(a)*ry*Math.sin(tilt),y=cy+Math.cos(a)*rx*Math.sin(tilt)+Math.sin(a)*ry*Math.cos(tilt);return{x,y,front:Math.sin(a)>0}}
 function lift(p,h){return[cx+(p[0]-cx)*(1+h),cy+(p[1]-cy)*(1+h)]}
-function arcPts(a,b,hmax){const ip=d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat]),d=d3.geoDistance([a.lon,a.lat],[b.lon,b.lat]),n=24,pts=[];
+function arcPts(a,b,hmax){arcAt(a,b,hmax,0);const c=ARC.get(a.id+'|'+b.id),ip=c.ip,d=c.d,n=24,pts=[];
  for(let i=0;i<=n;i++){const t=i/n,ll=ip(t);const vis=front(ll[0],ll[1]);const p=proj(ll)||null;if(!p){pts.push(null);continue}const h=hmax*Math.sin(Math.PI*t)*Math.min(1,d/1.2);pts.push(vis||h>.08?lift(p,h):null)}return pts}
-function arcAt(a,b,hmax,t){const ll=d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat])(t),d=d3.geoDistance([a.lon,a.lat],[b.lon,b.lat]);const p=proj(ll);if(!p)return null;const h=hmax*Math.sin(Math.PI*t)*Math.min(1,d/1.2);return front(ll[0],ll[1])||h>.08?lift(p,h):null}
+const ARC=new Map();function arcAt(a,b,hmax,t){const key=a.id+'|'+b.id;let c=ARC.get(key);if(!c){c={ip:d3.geoInterpolate([a.lon,a.lat],[b.lon,b.lat]),d:d3.geoDistance([a.lon,a.lat],[b.lon,b.lat])};ARC.set(key,c)}const ll=c.ip(t),d=c.d;const p=proj(ll);if(!p)return null;const h=hmax*Math.sin(Math.PI*t)*Math.min(1,d/1.2);return front(ll[0],ll[1])||h>.08?lift(p,h):null}
 let FP=[];
 function draw(now){const t=(now-t0)/1000;z+=(zt-z)*(1-Math.pow(.85,Math.min(3,(now-(draw.l||now))/16.7)));draw.l=now;if(Math.abs(zt-z)<1e-4)z=zt;const r=R*z;proj.scale(r).rotate(rot);ctx.clearRect(0,0,W,H);
  ctx.fillStyle='#38f2a0';stars.forEach(s=>{ctx.globalAlpha=s[2]*(.45+.4*Math.sin(t*1.1+s[0]));ctx.fillRect(s[0],s[1],1,1)});ctx.globalAlpha=1;
