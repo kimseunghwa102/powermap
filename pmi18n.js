@@ -14,7 +14,8 @@
  var POST=[[new RegExp(N+'\\s*명','g'),'people'],[new RegExp(N+'\\s*곳','g'),'groups'],[new RegExp(N+'\\s*건','g'),'recs'],[new RegExp(N+'\\s*개\\s?','g'),null],[/(\d{3,4})년/g,'yr']];
  var H=/[가-힣]/,M=null,RX=null;
  function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
- function tr(s){if(!s||!H.test(s))return s;var t=s.trim();if(M[t]!=null)return s.replace(t,M[t]);
+ var P={};
+ function tr(s){if(!s||!H.test(s))return s;var t=s.trim();if(M[t]!=null)return s.replace(t,M[t]);if(/^[가-힣]{1,2}$/.test(t)&&P[t])return s.replace(t,P[t]);
   PRE.forEach(function(r){s=s.replace(r[0],U[r[1]][L])});
   if(RX)s=s.replace(RX,function(m){return M[m]});
   POST.forEach(function(r){s=s.replace(r[0],r[1]?U[r[1]][L]:'$1 ')});
@@ -32,5 +33,6 @@
  Promise.all([fetch('data/i18n/pg_'+L+'.json').then(function(r){return r.json()}),fetch('data/i18n/pg_names.json').then(function(r){return r.json()})]).then(function(x){
   M=Object.assign({},x[1],x[0].t);var k=Object.keys(M).filter(function(s){return s.length>1&&H.test(s)}).sort(function(a,b){return b.length-a.length});
   RX=k.length?new RegExp(k.map(esc).join('|'),'g'):null;
+  Object.keys(x[1]).forEach(function(n){if(/^[가-힣]{2,4}$/.test(n)){var w=String(x[1][n]).split(/[\s-]+/).filter(Boolean);var ini=(w[0]||'')[0]+((w[1]||'')[0]||'');[n.slice(0,2),n.slice(0,1)].forEach(function(p){if(!(p in P))P[p]=ini.toUpperCase()})}});
   if(document.body)start();else document.addEventListener('DOMContentLoaded',start)}).catch(show);
 })();
