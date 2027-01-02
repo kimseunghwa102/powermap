@@ -11,14 +11,14 @@
   yr:{en:'$1',vi:'$1',es:'$1',zh:'$1年',ja:'$1年',id:'$1'}};
  var N='(\\d[\\d,.]*)';
  var PRE=[[new RegExp(N+'\\s*곳 이상 공통','g'),'sh'],[new RegExp(N+'\\s*곳 이상 보기','g'),'see'],[new RegExp(N+'\\s*곳 이상','g'),'plus'],[new RegExp('나머지 '+N+'\\s*곳 보기','g'),'rest'],[new RegExp('출처 '+N+'\\s*개 더 보기','g'),'src'],[new RegExp(' 외 '+N+'\\s*(?:건|곳|명)','g'),'more'],[new RegExp(N+'\\s*개 기록','g'),'recs']];
- var POST=[[new RegExp(N+'\\s*명','g'),'people'],[new RegExp(N+'\\s*곳','g'),'groups'],[new RegExp(N+'\\s*건','g'),'recs'],[new RegExp(N+'\\s*개\\s?','g'),null],[/(\d{3,4})년/g,'yr']];
+ var POST=[[new RegExp(N+'\\s*명','g'),'people'],[new RegExp(N+'\\s*곳','g'),'groups'],[new RegExp(N+'\\s*건','g'),'recs'],[new RegExp(N+'\\s*개\\s?','g'),null],[/(\d{3,4})년/g,'yr'],[/\s*[가-힣][가-힣\s]*…/g,null]];
  var H=/[가-힣]/,M=null,RX=null;
  function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
  var P={};
  function tr(s){if(!s||!H.test(s))return s;var t=s.trim();if(M[t]!=null)return s.replace(t,M[t]);if(/^[가-힣]{1,2}$/.test(t)&&P[t])return s.replace(t,P[t]);
   PRE.forEach(function(r){s=s.replace(r[0],U[r[1]][L])});
   if(RX)s=s.replace(RX,function(m){return M[m]});
-  POST.forEach(function(r){s=s.replace(r[0],r[1]?U[r[1]][L]:'$1 ')});
+  POST.forEach(function(r){s=s.replace(r[0],r[1]?U[r[1]][L]:(r[0].source.indexOf('…')>0?'…':'$1 '))});
   return s}
  var A=['placeholder','title','aria-label','alt'];
  function skip(el){for(var e=el;e&&e.nodeType===1;e=e.parentElement){var tg=e.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='TEXTAREA'||e.getAttribute('translate')==='no'||e.id==='pmnav')return true}return false}
